@@ -5,5 +5,23 @@
   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg",
   "img": "img/7b90ddf73046.jpg"
+ },
+ "org:ONE": {
+  "file": "File:Bangkok Lumpinee Boxing Stadium 1.jpg",
+  "img": "img/3f0c70bfca3e.jpg",
+  "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+  "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+ },
+ "org:Boksen": {
+  "file": "File:Yekaterinburg's downtown.jpg",
+  "img": "img/b3df6f0165cf.jpg",
+  "cred": "S. Kleinmichel · CC BY 4.0",
+  "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+ },
+ "org:UFC": {
+  "file": "File:Las Vegas 05.2020 - T-Mobile Arena.jpg",
+  "img": "img/a1373a34b035.jpg",
+  "cred": "Ron Mader · CC BY-SA 2.0",
+  "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
  }
 }

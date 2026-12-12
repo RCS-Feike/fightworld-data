@@ -1,15 +1,1185 @@
 {
  "v": 1,
- "at": "2026-12-12T23:36:25+00:00",
+ "at": "2026-12-12T23:40:59+00:00",
  "changed": {
-  "fighters": "2026-12-12T22:52:52+00:00",
+  "fighters": "2026-12-12T23:40:59+00:00",
   "champions": "2026-12-12T23:03:28+00:00",
   "news": "2026-12-12T23:36:25+00:00",
-  "cards": "2026-12-12T23:36:25+00:00",
-  "events": "2026-12-12T22:52:52+00:00"
+  "cards": "2026-12-12T23:40:59+00:00",
+  "events": "2026-12-12T23:40:59+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
  "events": [
+  {
+   "id": "w-bkfc-91-naples-0718",
+   "date": "2026-07-18",
+   "org": "BKFC",
+   "orgLabel": "BKFC",
+   "disc": "Boksen",
+   "title": "BKFC 91 Naples: Hunt vs. Pugliesi",
+   "est": "20:00",
+   "venue": "Arena Flegrea",
+   "city": "Naples",
+   "cc": "IT",
+   "tz": "Europe/Rome",
+   "wiki": "2026 in Bare Knuckle Fighting Championship#BKFC 91 Naples: Hunt vs. Pugliesi",
+   "src": "2026 in Bare Knuckle Fighting Championship"
+  },
+  {
+   "id": "w-xtb-ksw-120-0718",
+   "date": "2026-07-18",
+   "org": "KSW",
+   "orgLabel": "KSW",
+   "disc": "MMA",
+   "title": "XTB KSW 120: Haratyk vs. Leśko 2",
+   "est": "20:00",
+   "venue": "Polsat Plus Arena",
+   "city": "Gdynia",
+   "cc": "PL",
+   "tz": "Europe/Warsaw",
+   "wiki": "2026 in Konfrontacja Sztuk Walki#XTB KSW 120: Haratyk vs. Leśko 2",
+   "src": "2026 in Konfrontacja Sztuk Walki"
+  },
+  {
+   "id": "w-pfl-austin-0718",
+   "date": "2026-07-18",
+   "org": "PFL",
+   "orgLabel": "PFL",
+   "disc": "MMA",
+   "title": "PFL Austin: Eblen vs. Kasanganay 2",
+   "est": "20:00",
+   "venue": "Moody Center",
+   "city": "Austin",
+   "cc": "US",
+   "tz": "America/Chicago",
+   "wiki": "",
+   "src": "List of Professional Fighters League events"
+  },
+  {
+   "id": "w-rizin-landmark-15-0718",
+   "date": "2026-07-18",
+   "org": "RIZIN",
+   "orgLabel": "RIZIN",
+   "disc": "MMA",
+   "title": "Rizin Landmark 15",
+   "est": "14:00",
+   "venue": "Hiroshima Prefectural Sports Center",
+   "city": "Hiroshima",
+   "cc": "JP",
+   "tz": "Asia/Tokyo",
+   "wiki": "2026 in Rizin Fighting Federation#Rizin Landmark 15",
+   "src": "2026 in Rizin Fighting Federation"
+  },
+  {
+   "id": "w-ufc-fight-night-0718",
+   "date": "2026-07-18",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC Fight Night: du Plessis vs. Usman",
+   "est": "19:00",
+   "venue": "Paycom Center",
+   "city": "Oklahoma City",
+   "cc": "US",
+   "tz": "America/Chicago",
+   "wiki": "",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-k-1-dontaku-2026-0720",
+   "date": "2026-07-20",
+   "org": "K-1",
+   "orgLabel": "K-1",
+   "disc": "Kickboksen",
+   "title": "K-1 Dontaku 2026",
+   "est": "18:00",
+   "venue": "Marine Messe Fukuoka Hall B",
+   "city": "Fukuoka",
+   "cc": "JP",
+   "tz": "Asia/Tokyo",
+   "wiki": "2026 in K-1#K-1 Dontaku 2026",
+   "src": "2026 in K-1"
+  },
+  {
+   "id": "w-bkfc-fight-night-uruguay-0725",
+   "date": "2026-07-25",
+   "org": "BKFC",
+   "orgLabel": "BKFC",
+   "disc": "Boksen",
+   "title": "BKFC Fight Night Uruguay: Reyno vs. Krejci",
+   "est": "20:00",
+   "venue": "Antel Arena",
+   "city": "Montevideo",
+   "cc": "",
+   "tz": "",
+   "wiki": "2026 in Bare Knuckle Fighting Championship#BKFC Fight Night Uruguay: Reyno vs. Krejci",
+   "src": "2026 in Bare Knuckle Fighting Championship"
+  },
+  {
+   "id": "w-pfl-washington-dc-0725",
+   "date": "2026-07-25",
+   "org": "PFL",
+   "orgLabel": "PFL",
+   "disc": "MMA",
+   "title": "PFL Washington DC: Jean vs. Rodriguez",
+   "est": "20:00",
+   "venue": "CareFirst Arena",
+   "city": "Washington",
+   "cc": "US",
+   "tz": "America/Los_Angeles",
+   "wiki": "",
+   "src": "List of Professional Fighters League events"
+  },
+  {
+   "id": "w-ufc-fight-night-0725",
+   "date": "2026-07-25",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC Fight Night: Ankalaev vs. Guskov",
+   "est": "19:00",
+   "venue": "Etihad Arena",
+   "city": "Abu Dhabi",
+   "cc": "AE",
+   "tz": "Asia/Dubai",
+   "wiki": "",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-pfl-new-york-0731",
+   "date": "2026-07-31",
+   "org": "PFL",
+   "orgLabel": "PFL",
+   "disc": "MMA",
+   "title": "PFL New York: Nurmagomedov vs. Colgan",
+   "est": "20:00",
+   "venue": "UBS Arena",
+   "city": "Elmont",
+   "cc": "US",
+   "tz": "America/New_York",
+   "wiki": "",
+   "src": "List of Professional Fighters League events"
+  },
+  {
+   "id": "w-bkfc-fight-night-newcastle-0801",
+   "date": "2026-08-01",
+   "org": "BKFC",
+   "orgLabel": "BKFC",
+   "disc": "Boksen",
+   "title": "BKFC Fight Night Newcastle: Garside vs. Taylor",
+   "est": "20:00",
+   "venue": "Walker Activity Dome",
+   "city": "Newcastle upon Tyne",
+   "cc": "GB",
+   "tz": "Europe/London",
+   "wiki": "2026 in Bare Knuckle Fighting Championship#BKFC Fight Night Newcastle: Garside vs. Taylor",
+   "src": "2026 in Bare Knuckle Fighting Championship"
+  },
+  {
+   "id": "w-k-1-world-gp-90kg-preliminary-in-yekater-0801",
+   "date": "2026-08-01",
+   "org": "K-1",
+   "orgLabel": "K-1",
+   "disc": "Kickboksen",
+   "title": "K-1 World GP -90kg Preliminary in Yekaterinburg",
+   "est": "18:00",
+   "venue": "Archangel Michael Complex",
+   "city": "Yekaterinburg",
+   "cc": "RU",
+   "tz": "Europe/Moscow",
+   "wiki": "2026 in K-1#K-1 World GP -90kg Preliminary in Yekaterinburg",
+   "src": "2026 in K-1"
+  },
+  {
+   "id": "w-oktagon-92-0801",
+   "date": "2026-08-01",
+   "org": "OKTAGON",
+   "orgLabel": "OKTAGON",
+   "disc": "MMA",
+   "title": "Oktagon 92: Szabová vs. Pudilová",
+   "est": "19:00",
+   "venue": "Central Tennis Court Štvanice",
+   "city": "Prague",
+   "cc": "CZ",
+   "tz": "Europe/Prague",
+   "wiki": "2026 in Oktagon MMA#Oktagon 92: Szabová vs. Pudilová",
+   "src": "2026 in Oktagon MMA"
+  },
+  {
+   "id": "w-ufc-fight-night-0801",
+   "date": "2026-08-01",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC Fight Night: Medić vs. Rodriguez",
+   "est": "19:00",
+   "venue": "Belgrade Arena",
+   "city": "Belgrade",
+   "cc": "RS",
+   "tz": "Europe/Belgrade",
+   "wiki": "",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-pfl-charlotte-0807",
+   "date": "2026-08-07",
+   "org": "PFL",
+   "orgLabel": "PFL",
+   "disc": "MMA",
+   "title": "PFL Charlotte: Battle vs. Rosta",
+   "est": "20:00",
+   "venue": "Bojangles Coliseum",
+   "city": "Charlotte",
+   "cc": "US",
+   "tz": "America/New_York",
+   "wiki": "",
+   "src": "List of Professional Fighters League events"
+  },
+  {
+   "id": "w-bkfc-fight-night-sturgis-0808",
+   "date": "2026-08-08",
+   "org": "BKFC",
+   "orgLabel": "BKFC",
+   "disc": "Boksen",
+   "title": "BKFC Fight Night Sturgis: Acheson vs. Jones",
+   "est": "20:00",
+   "venue": "Buffalo Chip Campground",
+   "city": "Sturgis",
+   "cc": "US",
+   "tz": "America/New_York",
+   "wiki": "2026 in Bare Knuckle Fighting Championship#BKFC Fight Night Sturgis: Acheson vs. Jones",
+   "src": "2026 in Bare Knuckle Fighting Championship"
+  },
+  {
+   "id": "w-one-fight-night-45-0808",
+   "date": "2026-08-08",
+   "org": "ONE",
+   "orgLabel": "ONE",
+   "disc": "Gemengd",
+   "title": "ONE Fight Night 45",
+   "est": "19:00",
+   "venue": "Lumpinee Boxing Stadium",
+   "city": "Bangkok",
+   "cc": "TH",
+   "tz": "Asia/Bangkok",
+   "wiki": "",
+   "src": "List of ONE Championship events"
+  },
+  {
+   "id": "w-ufc-fight-night-0808",
+   "date": "2026-08-08",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC Fight Night: Gamrot vs. Salkilld",
+   "est": "19:00",
+   "venue": "Meta Apex",
+   "city": "Las Vegas",
+   "cc": "US",
+   "tz": "America/Los_Angeles",
+   "wiki": "",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-rizin-54-0811",
+   "date": "2026-08-11",
+   "org": "RIZIN",
+   "orgLabel": "RIZIN",
+   "disc": "MMA",
+   "title": "Rizin 54",
+   "est": "14:00",
+   "venue": "Toyota Arena Tokyo",
+   "city": "Tokyo",
+   "cc": "JP",
+   "tz": "Asia/Tokyo",
+   "wiki": "2026 in Rizin Fighting Federation#Rizin 54",
+   "src": "2026 in Rizin Fighting Federation"
+  },
+  {
+   "id": "w-ufc-330-0815",
+   "date": "2026-08-15",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC 330: Makhachev vs. Machado Garry",
+   "est": "19:00",
+   "venue": "Xfinity Mobile Arena",
+   "city": "Philadelphia",
+   "cc": "US",
+   "tz": "America/New_York",
+   "wiki": "UFC 330",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-bkfc-fight-night-mohegan-sun-0821",
+   "date": "2026-08-21",
+   "org": "BKFC",
+   "orgLabel": "BKFC",
+   "disc": "Boksen",
+   "title": "BKFC Fight Night Mohegan Sun: Henry vs. Trinidad",
+   "est": "20:00",
+   "venue": "Mohegan Sun Arena",
+   "city": "Uncasville",
+   "cc": "US",
+   "tz": "America/New_York",
+   "wiki": "2026 in Bare Knuckle Fighting Championship#BKFC Fight Night Mohegan Sun: Henry vs. Trinidad",
+   "src": "2026 in Bare Knuckle Fighting Championship"
+  },
+  {
+   "id": "w-pfl-tampa-0822",
+   "date": "2026-08-22",
+   "org": "PFL",
+   "orgLabel": "PFL",
+   "disc": "MMA",
+   "title": "PFL Tampa: Cyborg vs. Vieira",
+   "est": "20:00",
+   "venue": "Benchmark International Arena",
+   "city": "Tampa",
+   "cc": "US",
+   "tz": "America/New_York",
+   "wiki": "",
+   "src": "List of Professional Fighters League events"
+  },
+  {
+   "id": "w-ufc-fight-night-0822",
+   "date": "2026-08-22",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC Fight Night: Hernandez vs. Rodrigues",
+   "est": "19:00",
+   "venue": "Golden 1 Center",
+   "city": "Sacramento",
+   "cc": "US",
+   "tz": "America/Los_Angeles",
+   "wiki": "",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-bkfc-92-boston-0829",
+   "date": "2026-08-29",
+   "org": "BKFC",
+   "orgLabel": "BKFC",
+   "disc": "Boksen",
+   "title": "BKFC 92 Boston: Stewart vs. Gigliotti",
+   "est": "20:00",
+   "venue": "Fenway Park",
+   "city": "Boston",
+   "cc": "US",
+   "tz": "America/New_York",
+   "wiki": "2026 in Bare Knuckle Fighting Championship#BKFC 92 Boston: Stewart vs. Gigliotti",
+   "src": "2026 in Bare Knuckle Fighting Championship"
+  },
+  {
+   "id": "w-ufc-fight-night-0829",
+   "date": "2026-08-29",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC Fight Night: Nurmagomedov vs. Song",
+   "est": "19:00",
+   "venue": "SPD Bank Oriental Sports Center",
+   "city": "Shanghai",
+   "cc": "CN",
+   "tz": "Asia/Shanghai",
+   "wiki": "",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-glory-109-0905",
+   "date": "2026-09-05",
+   "org": "Glory",
+   "orgLabel": "GLORY",
+   "disc": "Kickboksen",
+   "title": "Glory 109",
+   "est": "19:00",
+   "venue": "RTM Stage",
+   "city": "Rotterdam",
+   "cc": "NL",
+   "tz": "Europe/Amsterdam",
+   "wiki": "2026 in Glory#Glory 109",
+   "src": "2026 in Glory"
+  },
+  {
+   "id": "w-one-fight-night-46-0905",
+   "date": "2026-09-05",
+   "org": "ONE",
+   "orgLabel": "ONE",
+   "disc": "Gemengd",
+   "title": "ONE Fight Night 46",
+   "est": "19:00",
+   "venue": "Lumpinee Boxing Stadium",
+   "city": "Bangkok",
+   "cc": "TH",
+   "tz": "Asia/Bangkok",
+   "wiki": "",
+   "src": "List of ONE Championship events"
+  },
+  {
+   "id": "w-ufc-fight-night-0905",
+   "date": "2026-09-05",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC Fight Night: Hooker vs. Parnasse",
+   "est": "19:00",
+   "venue": "Accor Arena",
+   "city": "Paris",
+   "cc": "FR",
+   "tz": "Europe/Paris",
+   "wiki": "",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-super-rizin-5-0910",
+   "date": "2026-09-10",
+   "org": "RIZIN",
+   "orgLabel": "RIZIN",
+   "disc": "MMA",
+   "title": "Super Rizin 5",
+   "est": "14:00",
+   "venue": "Kyocera Dome Osaka",
+   "city": "Osaka",
+   "cc": "JP",
+   "tz": "Asia/Tokyo",
+   "wiki": "2026 in Rizin Fighting Federation#Super Rizin 5",
+   "src": "2026 in Rizin Fighting Federation"
+  },
+  {
+   "id": "w-bkfc-93-hollywood-0911",
+   "date": "2026-09-11",
+   "org": "BKFC",
+   "orgLabel": "BKFC",
+   "disc": "Boksen",
+   "title": "BKFC 93 Hollywood: Perdomo vs. Hill",
+   "est": "20:00",
+   "venue": "Seminole Hard Rock Hotel & Casino Hollywood",
+   "city": "Hollywood",
+   "cc": "US",
+   "tz": "America/New_York",
+   "wiki": "2026 in Bare Knuckle Fighting Championship#BKFC 93 Hollywood: Perdomo vs. Hill",
+   "src": "2026 in Bare Knuckle Fighting Championship"
+  },
+  {
+   "id": "w-k-1-world-max-2026-70kg-world-championsh-0912",
+   "date": "2026-09-12",
+   "org": "K-1",
+   "orgLabel": "K-1",
+   "disc": "Kickboksen",
+   "title": "K-1 World MAX 2026 -70kg World Championship Tournament Final 16",
+   "est": "18:00",
+   "venue": "Yoyogi 2nd Gymnasium",
+   "city": "Tokyo",
+   "cc": "JP",
+   "tz": "Asia/Tokyo",
+   "wiki": "2026 in K-1#K-1 World MAX 2026 -70kg World Championship Tournament Final 16",
+   "src": "2026 in K-1"
+  },
+  {
+   "id": "w-oktagon-93-0912",
+   "date": "2026-09-12",
+   "org": "OKTAGON",
+   "orgLabel": "OKTAGON",
+   "disc": "MMA",
+   "title": "Oktagon 93: Roušal vs. Mågård",
+   "est": "19:00",
+   "venue": "Winning Group Arena",
+   "city": "Brno",
+   "cc": "CZ",
+   "tz": "Europe/Prague",
+   "wiki": "2026 in Oktagon MMA#Oktagon 93: Roušal vs. Mågård",
+   "src": "2026 in Oktagon MMA"
+  },
+  {
+   "id": "w-ufc-fight-night-0912",
+   "date": "2026-09-12",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC Fight Night: Silva vs. Delgado",
+   "est": "19:00",
+   "venue": "Desert Diamond Arena",
+   "city": "Glendale",
+   "cc": "US",
+   "tz": "America/Phoenix",
+   "wiki": "",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-k-1-fighting-network-in-korea-2026-0919",
+   "date": "2026-09-19",
+   "org": "K-1",
+   "orgLabel": "K-1",
+   "disc": "Kickboksen",
+   "title": "K-1 Fighting Network in Korea 2026",
+   "est": "18:00",
+   "venue": "Sangju Indoor Gymnasium",
+   "city": "Sangju",
+   "cc": "KR",
+   "tz": "Asia/Seoul",
+   "wiki": "2026 in K-1#K-1 Fighting Network in Korea 2026",
+   "src": "2026 in K-1"
+  },
+  {
+   "id": "w-xtb-ksw-121-0919",
+   "date": "2026-09-19",
+   "org": "KSW",
+   "orgLabel": "KSW",
+   "disc": "MMA",
+   "title": "XTB KSW 121: Vojčák vs. Wójcik",
+   "est": "20:00",
+   "venue": "Home Credit Arena",
+   "city": "Liberec",
+   "cc": "CZ",
+   "tz": "Europe/Prague",
+   "wiki": "2026 in Konfrontacja Sztuk Walki#XTB KSW 121: Vojčák vs. Wójcik",
+   "src": "2026 in Konfrontacja Sztuk Walki"
+  },
+  {
+   "id": "w-ufc-331-0919",
+   "date": "2026-09-19",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC 331: Van vs. Pantoja 2",
+   "est": "19:00",
+   "venue": "Crypto.com Arena",
+   "city": "Los Angeles",
+   "cc": "US",
+   "tz": "America/Los_Angeles",
+   "wiki": "UFC 331",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-bkfc-94-manchester-0926",
+   "date": "2026-09-26",
+   "org": "BKFC",
+   "orgLabel": "BKFC",
+   "disc": "Boksen",
+   "title": "BKFC 94 Manchester: Till vs. Romero",
+   "est": "20:00",
+   "venue": "Manchester Arena",
+   "city": "Manchester",
+   "cc": "GB",
+   "tz": "Europe/London",
+   "wiki": "2026 in Bare Knuckle Fighting Championship#BKFC 94 Manchester: Till vs. Romero",
+   "src": "2026 in Bare Knuckle Fighting Championship"
+  },
+  {
+   "id": "w-k-1-world-gp-90kg-qualification-in-brasi-0926",
+   "date": "2026-09-26",
+   "org": "K-1",
+   "orgLabel": "K-1",
+   "disc": "Kickboksen",
+   "title": "K-1 World GP -90kg Qualification in Brasília",
+   "est": "18:00",
+   "venue": "AABB Brasília",
+   "city": "Brasília",
+   "cc": "BR",
+   "tz": "America/Sao_Paulo",
+   "wiki": "2026 in K-1#K-1 World GP -90kg Qualification in Brasília",
+   "src": "2026 in K-1"
+  },
+  {
+   "id": "w-oktagon-94-0926",
+   "date": "2026-09-26",
+   "org": "OKTAGON",
+   "orgLabel": "OKTAGON",
+   "disc": "MMA",
+   "title": "Oktagon 94: Eckerlin vs. Kozma",
+   "est": "19:00",
+   "venue": "Deutsche Bank Park",
+   "city": "Frankfurt",
+   "cc": "DE",
+   "tz": "Europe/Berlin",
+   "wiki": "2026 in Oktagon MMA#Oktagon 94: Eckerlin vs. Kozma",
+   "src": "2026 in Oktagon MMA"
+  },
+  {
+   "id": "w-ufc-fight-night-0926",
+   "date": "2026-09-26",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC Fight Night: Rosas Jr. vs. Barcelos",
+   "est": "19:00",
+   "venue": "Meta Apex",
+   "city": "Las Vegas",
+   "cc": "US",
+   "tz": "America/Los_Angeles",
+   "wiki": "",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-pfl-mena-11-1002",
+   "date": "2026-10-02",
+   "org": "PFL",
+   "orgLabel": "PFL",
+   "disc": "MMA",
+   "title": "PFL MENA 11",
+   "est": "20:00",
+   "venue": "Boulevard City",
+   "city": "Riyadh",
+   "cc": "SA",
+   "tz": "Asia/Riyadh",
+   "wiki": "PFL MENA 11",
+   "src": "List of Professional Fighters League events"
+  },
+  {
+   "id": "w-bkfc-fight-night-australia-1003",
+   "date": "2026-10-03",
+   "org": "BKFC",
+   "orgLabel": "BKFC",
+   "disc": "Boksen",
+   "title": "BKFC Fight Night Australia: Hepi vs. Shewmaker",
+   "est": "20:00",
+   "venue": "Eatons Hills Hotel",
+   "city": "Queensland",
+   "cc": "AU",
+   "tz": "Australia/Brisbane",
+   "wiki": "2026 in Bare Knuckle Fighting Championship#BKFC Fight Night Australia: Hepi vs. Shewmaker",
+   "src": "2026 in Bare Knuckle Fighting Championship"
+  },
+  {
+   "id": "w-one-fight-night-47-1003",
+   "date": "2026-10-03",
+   "org": "ONE",
+   "orgLabel": "ONE",
+   "disc": "Gemengd",
+   "title": "ONE Fight Night 47",
+   "est": "19:00",
+   "venue": "Lumpinee Boxing Stadium",
+   "city": "Bangkok",
+   "cc": "TH",
+   "tz": "Asia/Bangkok",
+   "wiki": "",
+   "src": "List of ONE Championship events"
+  },
+  {
+   "id": "w-rizin-landmark-16-1003",
+   "date": "2026-10-03",
+   "org": "RIZIN",
+   "orgLabel": "RIZIN",
+   "disc": "MMA",
+   "title": "Rizin Landmark 16",
+   "est": "14:00",
+   "venue": "Happiness Arena",
+   "city": "Nagasaki",
+   "cc": "JP",
+   "tz": "Asia/Tokyo",
+   "wiki": "2026 in Rizin Fighting Federation#Rizin Landmark 16",
+   "src": "2026 in Rizin Fighting Federation"
+  },
+  {
+   "id": "w-ufc-332-1003",
+   "date": "2026-10-03",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC 332: Silva vs. Wang",
+   "est": "19:00",
+   "venue": "Delta Center",
+   "city": "Salt Lake City",
+   "cc": "US",
+   "tz": "America/Denver",
+   "wiki": "UFC 332",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-bkfc-fight-night-betheleham-1009",
+   "date": "2026-10-09",
+   "org": "BKFC",
+   "orgLabel": "BKFC",
+   "disc": "Boksen",
+   "title": "BKFC Fight Night Betheleham: Cisneros vs. Petersen",
+   "est": "20:00",
+   "venue": "Wind Creek Event Center",
+   "city": "Bethlehem",
+   "cc": "US",
+   "tz": "America/New_York",
+   "wiki": "2026 in Bare Knuckle Fighting Championship#BKFC Fight Night Betheleham: Cisneros vs. Petersen",
+   "src": "2026 in Bare Knuckle Fighting Championship"
+  },
+  {
+   "id": "w-k-1-world-gp-90kg-preliminary-in-iasi-1009",
+   "date": "2026-10-09",
+   "org": "K-1",
+   "orgLabel": "K-1",
+   "disc": "Kickboksen",
+   "title": "K-1 World GP -90kg Preliminary in Iași",
+   "est": "18:00",
+   "venue": "Sala Polivalenta Ora",
+   "city": "Iași",
+   "cc": "RO",
+   "tz": "Europe/Bucharest",
+   "wiki": "2026 in K-1#K-1 World GP -90kg Preliminary in Iași",
+   "src": "2026 in K-1"
+  },
+  {
+   "id": "w-xtb-ksw-122-1010",
+   "date": "2026-10-10",
+   "org": "KSW",
+   "orgLabel": "KSW",
+   "disc": "MMA",
+   "title": "XTB KSW 122: Yakymenko vs. Morelli",
+   "est": "20:00",
+   "venue": "Hala Podpromie",
+   "city": "Rzeszów",
+   "cc": "PL",
+   "tz": "Europe/Warsaw",
+   "wiki": "2026 in Konfrontacja Sztuk Walki#XTB KSW 122: Yakymenko vs. Morelli",
+   "src": "2026 in Konfrontacja Sztuk Walki"
+  },
+  {
+   "id": "w-pfl-africa-3-1010",
+   "date": "2026-10-10",
+   "org": "PFL",
+   "orgLabel": "PFL",
+   "disc": "MMA",
+   "title": "PFL Africa 3",
+   "est": "20:00",
+   "venue": "Mohammed V Sports Complex",
+   "city": "Casablanca",
+   "cc": "MA",
+   "tz": "Africa/Casablanca",
+   "wiki": "PFL Africa 3 (2026)",
+   "src": "List of Professional Fighters League events"
+  },
+  {
+   "id": "w-ufc-fight-night-1010",
+   "date": "2026-10-10",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC Fight Night: Allen vs. Duncan",
+   "est": "19:00",
+   "venue": "Meta Apex",
+   "city": "Las Vegas",
+   "cc": "US",
+   "tz": "America/Los_Angeles",
+   "wiki": "",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-pfl-chicago-1016",
+   "date": "2026-10-16",
+   "org": "PFL",
+   "orgLabel": "PFL",
+   "disc": "MMA",
+   "title": "PFL Chicago: Carmouche vs. Bishop 2",
+   "est": "20:00",
+   "venue": "Wintrust Arena",
+   "city": "Chicago",
+   "cc": "US",
+   "tz": "America/Chicago",
+   "wiki": "",
+   "src": "List of Professional Fighters League events"
+  },
+  {
+   "id": "w-bkfc-fight-night-belgrade-1017",
+   "date": "2026-10-17",
+   "org": "BKFC",
+   "orgLabel": "BKFC",
+   "disc": "Boksen",
+   "title": "BKFC Fight Night Belgrade: Faulkner vs. Prašović",
+   "est": "20:00",
+   "venue": "Belgrade Arena",
+   "city": "Belgrade",
+   "cc": "RS",
+   "tz": "Europe/Belgrade",
+   "wiki": "2026 in Bare Knuckle Fighting Championship#BKFC Fight Night Belgrade: Faulkner vs. Prašović",
+   "src": "2026 in Bare Knuckle Fighting Championship"
+  },
+  {
+   "id": "w-bkfc-95-newark-1017",
+   "date": "2026-10-17",
+   "org": "BKFC",
+   "orgLabel": "BKFC",
+   "disc": "Boksen",
+   "title": "BKFC 95 Newark: Herring vs. Dodson",
+   "est": "20:00",
+   "venue": "Prudential Center",
+   "city": "Newark",
+   "cc": "US",
+   "tz": "America/New_York",
+   "wiki": "2026 in Bare Knuckle Fighting Championship#BKFC 95 Newark: Herring vs. Dodson",
+   "src": "2026 in Bare Knuckle Fighting Championship"
+  },
+  {
+   "id": "w-glory-110-1017",
+   "date": "2026-10-17",
+   "org": "Glory",
+   "orgLabel": "GLORY",
+   "disc": "Kickboksen",
+   "title": "Glory 110",
+   "est": "19:00",
+   "venue": "Lotto Arena",
+   "city": "Antwerp",
+   "cc": "BE",
+   "tz": "Europe/Brussels",
+   "wiki": "2026 in Glory#Glory 110",
+   "src": "2026 in Glory"
+  },
+  {
+   "id": "w-oktagon-95-1017",
+   "date": "2026-10-17",
+   "org": "OKTAGON",
+   "orgLabel": "OKTAGON",
+   "disc": "MMA",
+   "title": "Oktagon 95: Škvor vs. Narkun",
+   "est": "19:00",
+   "venue": "Mattoni Arena",
+   "city": "Karlovy Vary",
+   "cc": "CZ",
+   "tz": "Europe/Prague",
+   "wiki": "2026 in Oktagon MMA#Oktagon 95: Škvor vs. Narkun",
+   "src": "2026 in Oktagon MMA"
+  },
+  {
+   "id": "w-ufc-fight-night-1017",
+   "date": "2026-10-17",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC Fight Night: Buckley vs. Malott",
+   "est": "19:00",
+   "venue": "Rogers Place",
+   "city": "Edmonton",
+   "cc": "CA",
+   "tz": "America/Edmonton",
+   "wiki": "",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-bkfc-fight-night-clearwater-1023",
+   "date": "2026-10-23",
+   "org": "BKFC",
+   "orgLabel": "BKFC",
+   "disc": "Boksen",
+   "title": "BKFC Fight Night Clearwater: Reber vs. Street",
+   "est": "20:00",
+   "venue": "OCC Road House",
+   "city": "Clearwater",
+   "cc": "US",
+   "tz": "America/New_York",
+   "wiki": "2026 in Bare Knuckle Fighting Championship#BKFC Fight Night Clearwater: Reber vs. Street",
+   "src": "2026 in Bare Knuckle Fighting Championship"
+  },
+  {
+   "id": "w-k-1-world-gp-90kg-qualification-in-dortm-1024",
+   "date": "2026-10-24",
+   "org": "K-1",
+   "orgLabel": "K-1",
+   "disc": "Kickboksen",
+   "title": "K-1 World GP -90kg Qualification in Dortmund",
+   "est": "18:00",
+   "venue": "Helmut-Körnig-Halle",
+   "city": "Dortmund",
+   "cc": "DE",
+   "tz": "Europe/Berlin",
+   "wiki": "2026 in K-1#K-1 World GP -90kg Qualification in Dortmund",
+   "src": "2026 in K-1"
+  },
+  {
+   "id": "w-ufc-333-1024",
+   "date": "2026-10-24",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC 333: Volkanovski vs. Evloev",
+   "est": "19:00",
+   "venue": "Etihad Arena",
+   "city": "Abu Dhabi",
+   "cc": "AE",
+   "tz": "Asia/Dubai",
+   "wiki": "UFC 333",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-k-1-world-gp-90kg-qualification-in-melbo-1031",
+   "date": "2026-10-31",
+   "org": "K-1",
+   "orgLabel": "K-1",
+   "disc": "Kickboksen",
+   "title": "K-1 World GP -90kg Qualification in Melbourne",
+   "est": "18:00",
+   "venue": "Pullman Albert Park",
+   "city": "Melbourne",
+   "cc": "AU",
+   "tz": "Australia/Sydney",
+   "wiki": "2026 in K-1#K-1 World GP -90kg Qualification in Melbourne",
+   "src": "2026 in K-1"
+  },
+  {
+   "id": "w-oktagon-96-1031",
+   "date": "2026-10-31",
+   "org": "OKTAGON",
+   "orgLabel": "OKTAGON",
+   "disc": "MMA",
+   "title": "Oktagon 96: Gogoladze vs. Klinkhammer",
+   "est": "19:00",
+   "venue": "SAP Arena",
+   "city": "Munich",
+   "cc": "DE",
+   "tz": "Europe/Berlin",
+   "wiki": "2026 in Oktagon MMA#Oktagon 96: Gogoladze vs. Klinkhammer",
+   "src": "2026 in Oktagon MMA"
+  },
+  {
+   "id": "w-ufc-fight-night-1031",
+   "date": "2026-10-31",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC Fight Night: Moicano vs. Nolan",
+   "est": "19:00",
+   "venue": "Meta Apex",
+   "city": "Las Vegas",
+   "cc": "US",
+   "tz": "America/Los_Angeles",
+   "wiki": "",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-bkfc-96-glasgow-1107",
+   "date": "2026-11-07",
+   "org": "BKFC",
+   "orgLabel": "BKFC",
+   "disc": "Boksen",
+   "title": "BKFC 96 Glasgow: Cooke vs. Weir",
+   "est": "20:00",
+   "venue": "OVO Hydro",
+   "city": "Glasgow",
+   "cc": "GB",
+   "tz": "Europe/London",
+   "wiki": "2026 in Bare Knuckle Fighting Championship#BKFC 96 Glasgow: Cooke vs. Weir",
+   "src": "2026 in Bare Knuckle Fighting Championship"
+  },
+  {
+   "id": "w-k-1-world-gp-90kg-qualification-in-milan-1107",
+   "date": "2026-11-07",
+   "org": "K-1",
+   "orgLabel": "K-1",
+   "disc": "Kickboksen",
+   "title": "K-1 World GP -90kg Qualification in Milan",
+   "est": "18:00",
+   "venue": "Allianz Cloud",
+   "city": "Milan",
+   "cc": "IT",
+   "tz": "Europe/Rome",
+   "wiki": "2026 in K-1#K-1 World GP -90kg Qualification in Milan",
+   "src": "2026 in K-1"
+  },
+  {
+   "id": "w-oktagon-97-1107",
+   "date": "2026-11-07",
+   "org": "OKTAGON",
+   "orgLabel": "OKTAGON",
+   "disc": "MMA",
+   "title": "Oktagon 97: Severino vs. Holzer",
+   "est": "19:00",
+   "venue": "ZAG-Arena",
+   "city": "Hanover",
+   "cc": "DE",
+   "tz": "Europe/Berlin",
+   "wiki": "2026 in Oktagon MMA#Oktagon 97: Severino vs. Holzer",
+   "src": "2026 in Oktagon MMA"
+  },
+  {
+   "id": "w-one-fight-night-48-1107",
+   "date": "2026-11-07",
+   "org": "ONE",
+   "orgLabel": "ONE",
+   "disc": "Gemengd",
+   "title": "ONE Fight Night 48",
+   "est": "19:00",
+   "venue": "Lumpinee Boxing Stadium",
+   "city": "Bangkok",
+   "cc": "TH",
+   "tz": "Asia/Bangkok",
+   "wiki": "",
+   "src": "List of ONE Championship events"
+  },
+  {
+   "id": "w-ufc-fight-night-1107",
+   "date": "2026-11-07",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC Fight Night: Cortes-Acosta vs. Walker",
+   "est": "19:00",
+   "venue": "Meta Apex",
+   "city": "Las Vegas",
+   "cc": "US",
+   "tz": "America/Los_Angeles",
+   "wiki": "",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-rizin-55-1108",
+   "date": "2026-11-08",
+   "org": "RIZIN",
+   "orgLabel": "RIZIN",
+   "disc": "MMA",
+   "title": "Rizin 55",
+   "est": "14:00",
+   "venue": "LaLa Arena Tokyo-Bay",
+   "city": "Funabashi",
+   "cc": "JP",
+   "tz": "Asia/Tokyo",
+   "wiki": "2026 in Rizin Fighting Federation#Rizin 55",
+   "src": "2026 in Rizin Fighting Federation"
+  },
+  {
+   "id": "w-pfl-dubai-1114",
+   "date": "2026-11-14",
+   "org": "PFL",
+   "orgLabel": "PFL",
+   "disc": "MMA",
+   "title": "PFL Dubai: Nemkov vs. Bilostenniy",
+   "est": "20:00",
+   "venue": "Coca-Cola Arena",
+   "city": "Dubai",
+   "cc": "AE",
+   "tz": "Asia/Dubai",
+   "wiki": "",
+   "src": "List of Professional Fighters League events"
+  },
+  {
+   "id": "w-ufc-334-1114",
+   "date": "2026-11-14",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC 334: Gane vs. Hokit",
+   "est": "19:00",
+   "venue": "Madison Square Garden",
+   "city": "New York City",
+   "cc": "US",
+   "tz": "America/New_York",
+   "wiki": "UFC 334",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-bkfc-fight-night-myrtle-beach-1120",
+   "date": "2026-11-20",
+   "org": "BKFC",
+   "orgLabel": "BKFC",
+   "disc": "Boksen",
+   "title": "BKFC Fight Night Myrtle Beach: Richardson vs. Oxendine",
+   "est": "20:00",
+   "venue": "John T. Rhodes Myrtle Beach Sports Center",
+   "city": "Myrtle Beach",
+   "cc": "US",
+   "tz": "America/New_York",
+   "wiki": "2026 in Bare Knuckle Fighting Championship#BKFC Fight Night Myrtle Beach: Richardson vs. Oxendine",
+   "src": "2026 in Bare Knuckle Fighting Championship"
+  },
+  {
+   "id": "w-xtb-ksw-123-1121",
+   "date": "2026-11-21",
+   "org": "KSW",
+   "orgLabel": "KSW",
+   "disc": "MMA",
+   "title": "XTB KSW 123: Mircea vs. Held",
+   "est": "20:00",
+   "venue": "Enea Arena",
+   "city": "Szczecin",
+   "cc": "PL",
+   "tz": "Europe/Warsaw",
+   "wiki": "2026 in Konfrontacja Sztuk Walki#XTB KSW 123: Mircea vs. Held",
+   "src": "2026 in Konfrontacja Sztuk Walki"
+  },
+  {
+   "id": "w-oktagon-98-1121",
+   "date": "2026-11-21",
+   "org": "OKTAGON",
+   "orgLabel": "OKTAGON",
+   "disc": "MMA",
+   "title": "Oktagon 98: Batfalský vs. De Paepe",
+   "est": "19:00",
+   "venue": "Werk Arena",
+   "city": "Třinec",
+   "cc": "CZ",
+   "tz": "Europe/Prague",
+   "wiki": "2026 in Oktagon MMA#Oktagon 98: Batfalský vs. De Paepe",
+   "src": "2026 in Oktagon MMA"
+  },
+  {
+   "id": "w-ufc-fight-night-1121",
+   "date": "2026-11-21",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC Fight Night: Procházka vs. Stirling",
+   "est": "19:00",
+   "venue": "Ali Bin Hamad al-Attiyah Arena",
+   "city": "Al Rayyan",
+   "cc": "QA",
+   "tz": "Asia/Qatar",
+   "wiki": "",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-k-1-revenge-ii-1123",
+   "date": "2026-11-23",
+   "org": "K-1",
+   "orgLabel": "K-1",
+   "disc": "Kickboksen",
+   "title": "K-1 Revenge II",
+   "est": "18:00",
+   "venue": "Korakuen Hall",
+   "city": "Tokyo",
+   "cc": "JP",
+   "tz": "Asia/Tokyo",
+   "wiki": "2026 in K-1#K-1 Revenge II",
+   "src": "2026 in K-1"
+  },
+  {
+   "id": "w-k-1-fighting-network-in-armenia-2026-1127",
+   "date": "2026-11-27",
+   "org": "K-1",
+   "orgLabel": "K-1",
+   "disc": "Kickboksen",
+   "title": "K-1 Fighting Network in Armenia 2026",
+   "est": "18:00",
+   "venue": "",
+   "city": "Yerevan",
+   "cc": "AM",
+   "tz": "Asia/Yerevan",
+   "wiki": "2026 in K-1#K-1 Fighting Network in Armenia 2026",
+   "src": "2026 in K-1"
+  },
+  {
+   "id": "w-k-1-fighting-network-in-france-2026-1127",
+   "date": "2026-11-27",
+   "org": "K-1",
+   "orgLabel": "K-1",
+   "disc": "Kickboksen",
+   "title": "K-1 Fighting Network in France 2026",
+   "est": "18:00",
+   "venue": "Palais des Sports Dijon",
+   "city": "Dijon",
+   "cc": "FR",
+   "tz": "Europe/Paris",
+   "wiki": "",
+   "src": "List of K-1 events"
+  },
+  {
+   "id": "w-glory-rivals-6-1128",
+   "date": "2026-11-28",
+   "org": "Glory",
+   "orgLabel": "GLORY",
+   "disc": "Kickboksen",
+   "title": "Glory Rivals 6",
+   "est": "19:00",
+   "venue": "Maaspoort",
+   "city": "Den Bosch",
+   "cc": "NL",
+   "tz": "Europe/Amsterdam",
+   "wiki": "2026 in Glory#Glory Rivals 6",
+   "src": "2026 in Glory"
+  },
   {
    "id": "w-bkfc-fight-night-hershey-1204",
    "date": "2026-12-04",
@@ -832,7 +2002,7 @@
    ],
    "done": true,
    "page": "2026 in Professional Fighters League",
-   "at": "2026-12-12T23:36:21+00:00"
+   "at": "2026-12-12T23:40:41+00:00"
   },
   "w-pfl-africa-4-1212": {
    "fights": [
@@ -961,7 +2131,7 @@
    ],
    "done": false,
    "page": "PFL Africa 4 (2026)",
-   "at": "2026-12-12T23:36:22+00:00"
+   "at": "2026-12-12T23:40:42+00:00"
   },
   "w-ufc-335-1212": {
    "fights": [
@@ -1083,8 +2253,13 @@
       "c": "F",
       "w": false
      },
-     "a": "Malcolm Wellmaker",
-     "b": "John Yannis"
+     "a": "John Yannis",
+     "b": "Malcolm Wellmaker",
+     "m": "DEC",
+     "dt": "S",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
     },
     {
      "sec": "pre",
@@ -1118,7 +2293,7 @@
    ],
    "done": true,
    "page": "UFC 335",
-   "at": "2026-12-12T23:36:22+00:00"
+   "at": "2026-12-12T23:40:42+00:00"
   },
   "w-bkfc-fight-night-hershey-1204": {
    "fights": [
@@ -1261,7 +2436,7 @@
    ],
    "done": false,
    "page": "2026 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-12T23:36:21+00:00"
+   "at": "2026-12-12T23:40:40+00:00"
   },
   "w-bkfc-97-hollywood-fl-1211": {
    "fights": [
@@ -1359,7 +2534,7 @@
    ],
    "done": false,
    "page": "2026 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-12T23:36:21+00:00"
+   "at": "2026-12-12T23:40:41+00:00"
   },
   "w-glory-collision-10-1212": {
    "fights": [
@@ -1575,7 +2750,7 @@
    ],
    "done": true,
    "page": "2026 in Glory",
-   "at": "2026-12-12T23:36:21+00:00"
+   "at": "2026-12-12T23:40:41+00:00"
   },
   "w-glory-rivals-7-0116": {
    "fights": [
@@ -1650,7 +2825,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-12T23:36:22+00:00"
+   "at": "2026-12-12T23:40:43+00:00"
   },
   "w-bkfsea-bruise-cruise-0123": {
    "fights": [
@@ -1748,7 +2923,4834 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-12T23:36:22+00:00"
+   "at": "2026-12-12T23:40:43+00:00"
+  },
+  "w-bkfc-91-naples-0718": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "",
+      "w": false,
+      "raw": "Ironweight 102 kg",
+      "kg": 102
+     },
+     "a": "Lorenzo Hunt",
+     "b": "Walter Pugliesi",
+     "awp": "Lorenzo Hunt",
+     "title": true,
+     "role": "main",
+     "m": "KO",
+     "r": 4,
+     "tm": "1:09",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "CR",
+      "w": false,
+      "kg": 93
+     },
+     "a": "Jindrich Byrtus",
+     "b": "Ernesto Papa",
+     "title": true,
+     "role": "co",
+     "m": "TKO",
+     "r": 2,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "LH",
+      "w": false,
+      "kg": 84
+     },
+     "a": "Tomas Melis",
+     "b": "Toni Estorer",
+     "title": true,
+     "role": "",
+     "m": "TKO",
+     "r": 2,
+     "tm": "0:25",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 79
+     },
+     "a": "Danny Christie",
+     "b": "Enzo Tobbia",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Jimmy Sweeney",
+     "b": "Nicholas Vescio",
+     "role": "",
+     "m": "TKO",
+     "r": 2,
+     "tm": "0:22",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "LH",
+      "w": false,
+      "kg": 84
+     },
+     "a": "Leonardo Damiani",
+     "b": "Andrea Bicchi",
+     "role": "",
+     "m": "TKO",
+     "r": 3,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Dan Chapman",
+     "b": "Marco Giustarini",
+     "role": "",
+     "m": "KO",
+     "r": 2,
+     "tm": "0:08",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "CR",
+      "w": false,
+      "kg": 93
+     },
+     "a": "Arbi Chakaev",
+     "b": "Dominik Herold",
+     "role": "",
+     "m": "TKO",
+     "r": 1,
+     "tm": "0:44",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "LH",
+      "w": false,
+      "kg": 84
+     },
+     "a": "Gianni Melillo",
+     "b": "Dawid Chylinski",
+     "role": "",
+     "m": "TKO",
+     "r": 2,
+     "tm": "0:47",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "LH",
+      "w": false,
+      "kg": 84
+     },
+     "a": "Pawel Werszynin",
+     "b": "Ramy Elsayes",
+     "role": "",
+     "m": "KO",
+     "r": 1,
+     "tm": "1:04",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "L",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Cristian Sabbatini",
+     "b": "Charli Marta",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 79
+     },
+     "a": "Cristian Brinzan",
+     "b": "Marco Saccaro",
+     "m": "KO",
+     "r": 1,
+     "tm": "1:12",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Guglielmo Gicco",
+     "b": "Antonio Moscatiello",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    }
+   ],
+   "done": true,
+   "page": "2026 in Bare Knuckle Fighting Championship",
+   "at": "2026-12-12T23:40:32+00:00"
+  },
+  "w-k-1-dontaku-2026-0720": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "CR",
+      "w": false,
+      "kg": 90
+     },
+     "a": "Thian de Vries",
+     "b": "K-Jee",
+     "awp": "Thian de Vries",
+     "bwp": "K-Jee (kickboxer)",
+     "role": "main",
+     "m": "KO",
+     "r": 1,
+     "tm": "1:29",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 53
+     },
+     "a": "Neigo Katono",
+     "b": "Issei Ishii",
+     "awp": "Neigo Katono",
+     "bwp": "Issei Ishii",
+     "title": true,
+     "role": "co",
+     "m": "TKO",
+     "r": 2,
+     "tm": "2:46",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false
+     },
+     "a": "Mahmoud Sattari",
+     "b": "Akira Jr",
+     "awp": "Mahmoud Sattari",
+     "role": "",
+     "m": "KO",
+     "r": 1,
+     "tm": "0:26",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "SW",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Zhora Akopyan",
+     "b": "Kazuki Matsumoto",
+     "awp": "Zhora Akopyan",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "FL",
+      "w": true,
+      "kg": 52
+     },
+     "a": "SAHO",
+     "b": "Laysa Silva",
+     "awp": "Saho Yoshino",
+     "title": true,
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "SL",
+      "w": false,
+      "kg": 65
+     },
+     "a": "Ayumu",
+     "b": "Kotaro",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "SW",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Zack Pankhurst",
+     "b": "Achilleas Karapiperis",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "SW",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Lorenzo Di Vara",
+     "b": "Sergio Sanchez",
+     "role": "",
+     "m": "DEC",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "CW",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Kohei Hatanaka",
+     "b": "Viktor Akimov",
+     "bwp": "Viktor Akimov",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "A",
+      "w": true,
+      "kg": 45
+     },
+     "a": "Aki Suematsu",
+     "b": "Veronica Rodriguez",
+     "awp": "Aki Suematsu",
+     "title": true,
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 4,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "SB",
+      "w": false,
+      "kg": 55
+     },
+     "a": "Kengo Murata",
+     "b": "Isshi",
+     "role": "",
+     "m": "DEC",
+     "dt": "M",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "SF",
+      "w": false,
+      "kg": 60
+     },
+     "a": "Dawsayam Wor.Wanchai",
+     "b": "Ryuya Nishimoto",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 53
+     },
+     "a": "Kakeru Nagano",
+     "b": "Toranosuke Higashi",
+     "role": "",
+     "m": "DEC",
+     "dt": "M",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 53
+     },
+     "a": "Ryu Ohira",
+     "b": "Keito Ishigo",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3!00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 67.5
+     },
+     "a": "KONG Kosei",
+     "b": "KO-TA Bravely",
+     "role": "",
+     "m": "DEC",
+     "dt": "M",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 57.5
+     },
+     "a": "Akuseru",
+     "b": "Ginji",
+     "role": "",
+     "m": "KO",
+     "r": 3,
+     "tm": "1:53",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "CW",
+      "w": false,
+      "kg": 51
+     },
+     "a": "Jinsei Yoshikawa",
+     "b": "Kohaku",
+     "role": "",
+     "m": "KO",
+     "r": 1,
+     "tm": "2:33",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 53
+     },
+     "a": "Kenshin Tanabe",
+     "b": "Ritoru",
+     "m": "TKO",
+     "r": 1,
+     "tm": "1:58",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "SF",
+      "w": false,
+      "kg": 60
+     },
+     "a": "Musashi",
+     "b": "Kazumi",
+     "m": "KO",
+     "r": 1,
+     "tm": "1:47",
+     "win": "a"
+    }
+   ],
+   "done": true,
+   "page": "2026 in K-1",
+   "at": "2026-12-12T23:40:32+00:00"
+  },
+  "w-bkfc-fight-night-uruguay-0725": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Gaston Reyno",
+     "b": "Josh Krejci",
+     "role": "main",
+     "m": "TKO",
+     "r": 1,
+     "tm": "1:29",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Guido Cannetti",
+     "b": "Emiliano Nielli",
+     "awp": "Guido Cannetti",
+     "role": "co",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false,
+      "kg": 120
+     },
+     "a": "Javier Torres",
+     "b": "Luis Jimenez",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 61
+     },
+     "a": "Marilyn Contin",
+     "b": "Gisela Luna",
+     "role": "",
+     "m": "TKO",
+     "r": 1,
+     "tm": "1:13",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Nicolas Jara",
+     "b": "Ramon Mascarena",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Nicolas Mujica",
+     "b": "Gonzalo Diaz Arredondo",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "LH",
+      "w": false,
+      "kg": 84
+     },
+     "a": "Harel Nicodella",
+     "b": "Franco Perochena",
+     "role": "",
+     "m": "TKO",
+     "r": 3,
+     "tm": "0:48",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "FL",
+      "w": false,
+      "kg": 57
+     },
+     "a": "Jacqueline Ayala",
+     "b": "Giuliana Cosnard",
+     "role": "",
+     "m": "DEC",
+     "dt": "S",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 61
+     },
+     "a": "Nicolas Acevedo",
+     "b": "Victor Borda",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "L",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Joel Dorado",
+     "b": "Gonzalo Barrera",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 75
+     },
+     "a": "Leandro Torres",
+     "b": "Gonzalo Jara",
+     "m": "TKO",
+     "r": 3,
+     "tm": "1:38",
+     "win": "a"
+    }
+   ],
+   "done": true,
+   "page": "2026 in Bare Knuckle Fighting Championship",
+   "at": "2026-12-12T23:40:32+00:00"
+  },
+  "w-bkfc-fight-night-newcastle-0801": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 61
+     },
+     "a": "Bradley Taylor",
+     "b": "Lewis Garside",
+     "title": true,
+     "role": "main",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Lewis Keen",
+     "b": "Stew Martin",
+     "title": true,
+     "role": "co",
+     "m": "TKO",
+     "r": 4,
+     "tm": "1:27",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 75
+     },
+     "a": "Dylan Fail",
+     "b": "Liam Hutchinson",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false,
+      "kg": 120
+     },
+     "a": "James Walker",
+     "b": "Barry Boyle",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 79
+     },
+     "a": "Mikey Nolan",
+     "b": "John Ferguson",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "LH",
+      "w": false,
+      "kg": 84
+     },
+     "a": "Harrison Cave",
+     "b": "Danny Moir",
+     "role": "",
+     "m": "DRAW",
+     "r": 5,
+     "tm": "2:00",
+     "win": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 75
+     },
+     "a": "KJ Metcalfe",
+     "b": "Owen Webster",
+     "role": "",
+     "m": "TKO",
+     "r": 3,
+     "tm": "1:36",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 61
+     },
+     "a": "Cory Chapman",
+     "b": "Jack Blair",
+     "role": "",
+     "m": "TKO",
+     "r": 2,
+     "tm": "1:59",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "LH",
+      "w": false,
+      "kg": 84
+     },
+     "a": "Harry Bray",
+     "b": "Dylan Yendall",
+     "m": "TKO",
+     "r": 2,
+     "tm": "1:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "H",
+      "w": false,
+      "kg": 120
+     },
+     "a": "Chris Burton",
+     "b": "Daniel Curtin",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "FL",
+      "w": false,
+      "kg": 57
+     },
+     "a": "Sally Macdonald",
+     "b": "Sandra Rees",
+     "m": "TKO",
+     "r": 3,
+     "tm": "1:38",
+     "win": "a"
+    }
+   ],
+   "done": true,
+   "page": "2026 in Bare Knuckle Fighting Championship",
+   "at": "2026-12-12T23:40:32+00:00"
+  },
+  "w-bkfc-fight-night-sturgis-0808": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "CR",
+      "w": false,
+      "kg": 93
+     },
+     "a": "Bryant Acheson",
+     "b": "Mike Jones",
+     "role": "main",
+     "m": "KO",
+     "r": 1,
+     "tm": "1:58",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false,
+      "kg": 120
+     },
+     "a": "Bear Hill",
+     "b": "Brady Meister",
+     "role": "co",
+     "m": "KO",
+     "r": 3,
+     "tm": "0:52",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 79
+     },
+     "a": "Alonzo Martinez",
+     "b": "Zeb Vincent",
+     "awp": "Alonzo Martinez",
+     "role": "",
+     "m": "KO",
+     "r": 2,
+     "tm": "0:53",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 61
+     },
+     "a": "Shyanna Bintliff",
+     "b": "Crystal Pittman",
+     "role": "",
+     "m": "TKO",
+     "r": 3,
+     "tm": "1:12",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 79
+     },
+     "a": "Lucas Wright",
+     "b": "Bryan McDowell",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 75
+     },
+     "a": "Clay Collard",
+     "b": "Daniel Keepers",
+     "awp": "Clay Collard",
+     "role": "",
+     "m": "KO",
+     "r": 3,
+     "tm": "1:42",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Traevon Kroger",
+     "b": "KB Dubeau-Staby",
+     "m": "TKO",
+     "r": 1,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 79
+     },
+     "a": "Justin Walters",
+     "b": "Art Driscoll",
+     "m": "TKO",
+     "r": 2,
+     "tm": "1:22",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 75
+     },
+     "a": "Jason Simon",
+     "b": "Jason Sanderson",
+     "m": "KO",
+     "r": 1,
+     "tm": "0:43",
+     "win": "a"
+    }
+   ],
+   "done": true,
+   "page": "2026 in Bare Knuckle Fighting Championship",
+   "at": "2026-12-12T23:40:33+00:00"
+  },
+  "w-ufc-330-0815": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false
+     },
+     "a": "Islam Makhachev",
+     "b": "Ian Machado Garry",
+     "awp": "Islam Makhachev",
+     "bwp": "Ian Machado Garry",
+     "title": true,
+     "role": "main",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "S",
+      "w": true
+     },
+     "a": "Mackenzie Dern",
+     "b": "Gillian Robertson",
+     "awp": "Mackenzie Dern",
+     "bwp": "Gillian Robertson",
+     "title": true,
+     "role": "co",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false
+     },
+     "a": "Jalin Turner",
+     "b": "Kauê Fernandes",
+     "awp": "Jalin Turner",
+     "role": "",
+     "m": "KO",
+     "r": 1,
+     "tm": "0:39",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false
+     },
+     "a": "Dustin Stoltzfus",
+     "b": "Mansur Abdul-Malik",
+     "awp": "Dustin Stoltzfus",
+     "role": "",
+     "m": "SUB",
+     "r": 2,
+     "tm": "4:25",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false
+     },
+     "a": "Esteban Ribovics",
+     "b": "Edson Barboza",
+     "awp": "Esteban Ribovics",
+     "bwp": "Edson Barboza",
+     "role": "",
+     "m": "TKO",
+     "r": 2,
+     "tm": "1:32",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "W",
+      "w": false
+     },
+     "a": "Chidi Njokuani",
+     "b": "Joel Álvarez",
+     "awp": "Chidi Njokuani",
+     "bwp": "Joel Álvarez",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "CW",
+      "w": false,
+      "lb": 130
+     },
+     "a": "Charles Johnson",
+     "b": "Eduardo Henrique",
+     "awp": "Charles Johnson (fighter)",
+     "m": "SUB",
+     "r": 3,
+     "tm": "1:36",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "M",
+      "w": false
+     },
+     "a": "Donte Johnson",
+     "b": "Eric McConico Jr.",
+     "m": "KO",
+     "r": 1,
+     "tm": "1:38",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "M",
+      "w": false
+     },
+     "a": "Tresean Gore",
+     "b": "Vicente Luque",
+     "bwp": "Vicente Luque",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "LH",
+      "w": false
+     },
+     "a": "Lucas Fernando",
+     "b": "Rafael Tobias",
+     "m": "TKO",
+     "r": 3,
+     "tm": "1:10",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "W",
+      "w": false
+     },
+     "a": "Neil Magny",
+     "b": "Ramiz Brahimaj",
+     "awp": "Neil Magny",
+     "bwp": "Ramiz Brahimaj",
+     "m": "TKO",
+     "r": 2,
+     "tm": "3:20",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "W",
+      "w": false
+     },
+     "a": "Jeremiah Wells",
+     "b": "Myktybek Orolbai",
+     "awp": "Jeremiah Wells",
+     "bwp": "Myktybek Orolbai"
+    }
+   ],
+   "done": true,
+   "page": "UFC 330",
+   "at": "2026-12-12T23:40:33+00:00"
+  },
+  "w-bkfc-fight-night-mohegan-sun-0821": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 75
+     },
+     "a": "Bryce Henry",
+     "b": "Carlos Trinidad",
+     "role": "main",
+     "m": "KO",
+     "r": 2,
+     "tm": "1:57",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "LH",
+      "w": false,
+      "kg": 84
+     },
+     "a": "Joseph Creer",
+     "b": "Cody Vidal",
+     "role": "co",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Joey Gambino",
+     "b": "Tommy Strydom",
+     "role": "",
+     "m": "TKO",
+     "r": 2,
+     "tm": "0:23",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 61
+     },
+     "a": "Lardy Navarro",
+     "b": "Robert Fichtner",
+     "role": "",
+     "m": "TKO",
+     "r": 2,
+     "tm": "0:31",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Kris Moutinho",
+     "b": "Michael Hernandez",
+     "role": "",
+     "m": "TKO",
+     "r": 3,
+     "tm": "0:52",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "LH",
+      "w": false,
+      "kg": 84
+     },
+     "a": "Chris Perreault",
+     "b": "Joe Powers",
+     "role": "",
+     "m": "TKO",
+     "r": 1,
+     "tm": "0:37",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Matt Denning",
+     "b": "Brandon Bushaw",
+     "role": "",
+     "m": "TKO",
+     "r": 4,
+     "tm": "1:34",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 61
+     },
+     "a": "Sophia Hayes",
+     "b": "Alexandra Ballou",
+     "m": "TKO",
+     "r": 2,
+     "tm": "1:05",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 61
+     },
+     "a": "Dominick Carey",
+     "b": "Jared Lennon",
+     "m": "KO",
+     "r": 1,
+     "tm": "0:21",
+     "win": "a"
+    }
+   ],
+   "done": true,
+   "page": "2026 in Bare Knuckle Fighting Championship",
+   "at": "2026-12-12T23:40:34+00:00"
+  },
+  "w-bkfc-92-boston-0829": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Kai Stewart",
+     "b": "Harry Gigliotti",
+     "awp": "Kai Stewart",
+     "title": true,
+     "role": "main",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 61
+     },
+     "a": "Christine Ferea",
+     "b": "Sofia Landi",
+     "awp": "Christine Ferea",
+     "title": true,
+     "role": "co",
+     "m": "KO",
+     "r": 2,
+     "tm": "0:33",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 75
+     },
+     "a": "Joe Lauzon",
+     "b": "Stash Kuykendall",
+     "awp": "Joe Lauzon",
+     "role": "",
+     "m": "TKO",
+     "r": 2,
+     "tm": "0:49",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Peter Barrett",
+     "b": "Elijah Harris",
+     "role": "",
+     "m": "TKO",
+     "r": 3,
+     "tm": "0:57",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Tray Martin",
+     "b": "Rico Disciullo",
+     "role": "",
+     "m": "KO",
+     "r": 4,
+     "tm": "1:21",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Charon Spain",
+     "b": "Charles Rosa",
+     "bwp": "Charles Rosa",
+     "role": "",
+     "m": "DEC",
+     "dt": "S",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 79
+     },
+     "a": "Dallas Davison",
+     "b": "Pat Casey",
+     "role": "",
+     "m": "KO",
+     "r": 2,
+     "tm": "0:59",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "S",
+      "w": false,
+      "kg": 52
+     },
+     "a": "Taylor Starling",
+     "b": "Kat Paprocki",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "",
+      "w": false,
+      "raw": "Ironweight 102 kg",
+      "kg": 102
+     },
+     "a": "Guilherme Viana",
+     "b": "Robinson Perez",
+     "awp": "Guilherme Viana",
+     "role": "",
+     "m": "TKO",
+     "r": 1,
+     "tm": "1:04",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "James Murrin",
+     "b": "Chris Rooney",
+     "m": "KO",
+     "r": 1,
+     "tm": "0:35",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Jake Pilla",
+     "b": "Angelo Colon",
+     "m": "TKO",
+     "r": 2,
+     "tm": "1:07",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "LH",
+      "w": false,
+      "kg": 84
+     },
+     "a": "David Simpson",
+     "b": "David Burke",
+     "m": "KO",
+     "r": 1,
+     "tm": "0:27",
+     "win": "a"
+    }
+   ],
+   "done": true,
+   "page": "2026 in Bare Knuckle Fighting Championship",
+   "at": "2026-12-12T23:40:34+00:00"
+  },
+  "w-glory-109-0905": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 77
+     },
+     "a": "Chico Kwasi",
+     "b": "Teodor Hristov",
+     "awp": "Chico Kwasi",
+     "bwp": "Teodor Hristov",
+     "title": true,
+     "role": "main",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false,
+      "kg": 95,
+      "plus": true
+     },
+     "a": "Tariq Osaro",
+     "b": "Errol Zimmerman",
+     "awp": "Tariq Osaro",
+     "bwp": "Errol Zimmerman",
+     "role": "co",
+     "m": "TKO",
+     "r": 2,
+     "tm": "1:54",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 77
+     },
+     "a": "Mohammed Boutasaa",
+     "b": "Figuereido Landman",
+     "awp": "Mohammed Boutasaa",
+     "bwp": "Figuereido Landman",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 77
+     },
+     "a": "Jay Overmeer",
+     "b": "Don Sno",
+     "awp": "Jay Overmeer",
+     "bwp": "Don Sno",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 77
+     },
+     "a": "Dmitry Menshikov",
+     "b": "Diaguely Camara",
+     "awp": "Dmitry Menshikov",
+     "bwp": "Diaguely Camara",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 77
+     },
+     "a": "Antonio Krajinović",
+     "b": "Michael Samperi",
+     "role": "",
+     "m": "TKO",
+     "r": 3,
+     "tm": "1:51",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 85
+     },
+     "a": "Imad Hadar",
+     "b": "Ulric Tiebe",
+     "role": "",
+     "m": "TKO",
+     "r": 2,
+     "tm": "1:49",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 77
+     },
+     "a": "Anwar Ouled Chaib",
+     "b": "Christian Baya",
+     "bwp": "Christian Baya",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 77
+     },
+     "a": "Mohammed Hamdi",
+     "b": "Valentin Knau",
+     "role": "",
+     "m": "TKO",
+     "r": 2,
+     "tm": "1:13",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 77
+     },
+     "a": "Nikola Todorović",
+     "b": "Vedat Hödük",
+     "awp": "Nikola Todorović",
+     "bwp": "Vedat Hödük",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 77
+     },
+     "a": "Fikri Sabri",
+     "b": "Artiom Livădari",
+     "bwp": "Artiom Livadari",
+     "role": "",
+     "m": "KO",
+     "r": 2,
+     "tm": "0:36",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 65
+     },
+     "a": "Imran Ben Slama",
+     "b": "Abdo Chahidi",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    }
+   ],
+   "done": true,
+   "page": "2026 in Glory",
+   "at": "2026-12-12T23:40:34+00:00"
+  },
+  "w-bkfc-93-hollywood-0911": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false,
+      "kg": 120
+     },
+     "a": "Leonardo Perdomo",
+     "b": "Bear Hill",
+     "role": "main",
+     "m": "TKO",
+     "r": 1,
+     "tm": "0:14",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Bryan Duran",
+     "b": "Charles Bennett",
+     "bwp": "Charles Bennett (fighter)",
+     "role": "co",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 61
+     },
+     "a": "Andrew Strode",
+     "b": "Gee Perez",
+     "title": true,
+     "role": "",
+     "m": "TKO",
+     "r": 3,
+     "tm": "1:59",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "",
+      "w": false,
+      "raw": "Ironweight 102 kg",
+      "kg": 102
+     },
+     "a": "Esteban Rodriguez",
+     "b": "Stephen Townsel",
+     "role": "",
+     "m": "TKO",
+     "r": 1,
+     "tm": "0:46",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 61
+     },
+     "a": "Matt Russo",
+     "b": "Jancarlos Rivera",
+     "role": "",
+     "m": "TKO",
+     "r": 4,
+     "tm": "1:36",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 75
+     },
+     "a": "Murat Kazgan",
+     "b": "James Rodriguez",
+     "role": "",
+     "m": "KO",
+     "r": 1,
+     "tm": "1:31",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 61
+     },
+     "a": "Ernesto Suarez",
+     "b": "Ronny Hauser",
+     "role": "",
+     "m": "DEC",
+     "dt": "S",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "FL",
+      "w": false,
+      "kg": 57
+     },
+     "a": "Tyler Randall",
+     "b": "Chris Garcia",
+     "role": "",
+     "m": "DEC",
+     "dt": "M",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "",
+      "w": false,
+      "raw": "Ironweight 102 kg",
+      "kg": 102
+     },
+     "a": "Chino Blume",
+     "b": "Caleb Joseph Avila",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "L",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Adyam Devillafuerte",
+     "b": "Miguel Hinojosa",
+     "m": "KO",
+     "r": 1,
+     "tm": "1:54",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Eduardo Suarez",
+     "b": "Jose Davila",
+     "m": "TKO",
+     "r": 2,
+     "tm": "0:34",
+     "win": "a"
+    }
+   ],
+   "done": true,
+   "page": "2026 in Bare Knuckle Fighting Championship",
+   "at": "2026-12-12T23:40:34+00:00"
+  },
+  "w-k-1-fighting-network-in-korea-2026-0919": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "SW",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Kim Hyun Jun",
+     "b": "Jinku Oda",
+     "role": "main",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "SW",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Masaki Oishi",
+     "b": "Yang Hong Cheol",
+     "role": "co",
+     "m": "KO",
+     "r": 1,
+     "tm": "2:59",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "CW",
+      "w": false,
+      "kg": 63
+     },
+     "a": "Toki Harada",
+     "b": "Lee Hyun Seok",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "CW",
+      "w": false,
+      "kg": 54
+     },
+     "a": "Kim Min Ji",
+     "b": "Melty Kira",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "SW",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Kwon Ki Seop",
+     "b": "Lee Ha Rim",
+     "role": "",
+     "m": "KO",
+     "r": 1,
+     "tm": "2:05",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "SF",
+      "w": false,
+      "kg": 60
+     },
+     "a": "Choo Hyung Rim",
+     "b": "Kang Duk Hoon",
+     "role": "",
+     "m": "TKO",
+     "r": 1,
+     "tm": "2:07",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "CW",
+      "w": false,
+      "kg": 63.5
+     },
+     "a": "Lee Sung Bin",
+     "b": "Choi In Sun",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "CW",
+      "w": false,
+      "kg": 74
+     },
+     "a": "Kim Yubin",
+     "b": "Lee Seunghyun",
+     "role": "",
+     "m": "DEC",
+     "dt": "M",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 55
+     },
+     "a": "Kim Gang Min",
+     "b": "Song Se Min",
+     "role": "",
+     "m": "DEC",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    }
+   ],
+   "done": true,
+   "page": "2026 in K-1",
+   "at": "2026-12-12T23:40:34+00:00"
+  },
+  "w-ufc-331-0919": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "FL",
+      "w": false
+     },
+     "a": "Joshua Van",
+     "b": "Alexandre Pantoja",
+     "awp": "Joshua Van",
+     "bwp": "Alexandre Pantoja",
+     "title": true,
+     "role": "main",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false
+     },
+     "a": "Arman Tsarukyan",
+     "b": "Maurício Ruffy",
+     "awp": "Arman Tsarukyan",
+     "bwp": "Maurício Ruffy",
+     "role": "co",
+     "m": "KO",
+     "r": 1,
+     "tm": "4:56",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false
+     },
+     "a": "Patrício Pitbull",
+     "b": "Choi Doo-ho",
+     "awp": "Patrício Pitbull",
+     "bwp": "Choi Doo-ho",
+     "role": "",
+     "m": "TKO",
+     "r": 1,
+     "tm": "3:28",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false
+     },
+     "a": "Sean Sharaf",
+     "b": "Gable Steveson",
+     "bwp": "Gable Steveson",
+     "role": "",
+     "m": "KO",
+     "r": 1,
+     "tm": "0:12",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "LH",
+      "w": false
+     },
+     "a": "Alonzo Menifield",
+     "b": "Iwo Baraniewski",
+     "awp": "Alonzo Menifield",
+     "bwp": "Iwo Baraniewski",
+     "role": "",
+     "m": "DEC",
+     "dt": "S",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "B",
+      "w": false
+     },
+     "a": "Marlon Vera",
+     "b": "Charles Jourdain",
+     "awp": "Marlon Vera",
+     "bwp": "Charles Jourdain",
+     "m": "TKO",
+     "r": 3,
+     "tm": "2:02",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "H",
+      "w": false
+     },
+     "a": "Robelis Despaigne",
+     "b": "Tai Tuivasa",
+     "awp": "Robelis Despaigne",
+     "bwp": "Tai Tuivasa",
+     "m": "DEC",
+     "dt": "S",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "F",
+      "w": false
+     },
+     "a": "Michael Aswell Jr.",
+     "b": "Yoo Joo-sang",
+     "m": "DEC",
+     "dt": "S",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "M",
+      "w": false
+     },
+     "a": "Ryan Gandra",
+     "b": "Osman Diaz",
+     "m": "TKO",
+     "r": 1,
+     "tm": "2:04",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "M",
+      "w": false
+     },
+     "a": "Edmen Shahbazyan",
+     "b": "Brunno Ferreira",
+     "awp": "Edmen Shahbazyan",
+     "bwp": "Brunno Ferreira",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "FL",
+      "w": true
+     },
+     "a": "Casey O'Neill",
+     "b": "Eduarda Moura",
+     "awp": "Casey O'Neill",
+     "m": "SUB",
+     "r": 1,
+     "tm": "3:22",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "F",
+      "w": false
+     },
+     "a": "Joanderson Brito",
+     "b": "Giga Chikadze",
+     "awp": "Joanderson Brito",
+     "bwp": "Giga Chikadze",
+     "m": "KO",
+     "r": 1,
+     "tm": "1:57",
+     "win": "a"
+    }
+   ],
+   "done": true,
+   "page": "UFC 331",
+   "at": "2026-12-12T23:40:35+00:00"
+  },
+  "w-bkfc-94-manchester-0926": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "CR",
+      "w": false,
+      "kg": 93
+     },
+     "a": "Darren Till",
+     "b": "Yoel Romero",
+     "awp": "Darren Till",
+     "bwp": "Yoel Romero",
+     "role": "main",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 79
+     },
+     "a": "Jack Cullen",
+     "b": "David Mundell",
+     "awp": "Jack Cullen (boxer)",
+     "bwp": "David Mundell (fighter)",
+     "title": true,
+     "role": "co",
+     "m": "DEC",
+     "dt": "S",
+     "r": 6,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 79
+     },
+     "a": "Gaz Corran",
+     "b": "Mac Bygraves",
+     "title": true,
+     "role": "",
+     "m": "TKO",
+     "r": 3,
+     "tm": "0:26",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "CR",
+      "w": false,
+      "kg": 93
+     },
+     "a": "Karl Thompson",
+     "b": "Anthony Thornton",
+     "title": true,
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 79
+     },
+     "a": "Joe Lister",
+     "b": "Harry Bray",
+     "role": "",
+     "m": "TKO",
+     "r": 2,
+     "tm": "1:58",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 75
+     },
+     "a": "Mikey Henderson",
+     "b": "Matthew Wiwczaryk",
+     "role": "",
+     "m": "TKO",
+     "r": 1,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Stew Martin",
+     "b": "Joshy Williams",
+     "role": "",
+     "m": "TKO",
+     "r": 2,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 75
+     },
+     "a": "Bartlomiej Król",
+     "b": "Luke Vaughan",
+     "role": "",
+     "m": "TKO",
+     "r": 1,
+     "tm": "0:55",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 79
+     },
+     "a": "Leigh Cohoon",
+     "b": "Ste Wallwork",
+     "role": "",
+     "m": "TKO",
+     "r": 2,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 79
+     },
+     "a": "Benjamin Lowe",
+     "b": "Dan McGraffin",
+     "m": "TKO",
+     "r": 1,
+     "tm": "1:42",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 75
+     },
+     "a": "Tyrone Hamer",
+     "b": "Liam Dooley",
+     "m": "KO",
+     "r": 3,
+     "tm": "1:59",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 75
+     },
+     "a": "Luke Bassnett",
+     "b": "Darren Willans",
+     "m": "KO",
+     "r": 2,
+     "tm": "1:57",
+     "win": "a"
+    }
+   ],
+   "done": true,
+   "page": "2026 in Bare Knuckle Fighting Championship",
+   "at": "2026-12-12T23:40:35+00:00"
+  },
+  "w-pfl-mena-11-1002": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "LH",
+      "w": false
+     },
+     "a": "Mostafa Rashed Neda",
+     "b": "Osama Elsaidy",
+     "role": "main",
+     "m": "SUB",
+     "r": 2,
+     "tm": "3:33",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false
+     },
+     "a": "Badreddine Diani",
+     "b": "Hazem Kayyali",
+     "role": "co",
+     "m": "SUB",
+     "r": 2,
+     "tm": "3:05",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false
+     },
+     "a": "Ylies Djiroun",
+     "b": "Assem Ghanem",
+     "role": "",
+     "m": "TKO",
+     "r": 1,
+     "tm": "3:06",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false
+     },
+     "a": "Mehdi Saadi",
+     "b": "Shadi Kabbani",
+     "role": "",
+     "m": "DEC",
+     "dt": "S",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "W",
+      "w": false
+     },
+     "a": "Abdelkrim Zouad",
+     "b": "Omar Hussein",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "L",
+      "w": false
+     },
+     "a": "Mohammad Fahmi",
+     "b": "Ahmed El Sisy",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "CW",
+      "w": false,
+      "lb": 139
+     },
+     "a": "Fatima Al Ammari",
+     "b": "Aya Lounes",
+     "m": "TKO",
+     "r": 2,
+     "tm": "1:05",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "B",
+      "w": false
+     },
+     "a": "Alridah Alnemar",
+     "b": "Ali Alshowakh",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    }
+   ],
+   "done": true,
+   "page": "PFL MENA 11",
+   "at": "2026-12-12T23:40:36+00:00"
+  },
+  "w-ufc-332-1003": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "FL",
+      "w": true
+     },
+     "a": "Natália Silva",
+     "b": "Wang Cong",
+     "awp": "Natália Silva (fighter)",
+     "bwp": "Wang Cong",
+     "role": "main",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false
+     },
+     "a": "Payton Talbott",
+     "b": "Deiveson Figueiredo",
+     "awp": "Payton Talbott",
+     "bwp": "Deiveson Figueiredo",
+     "role": "co",
+     "m": "TKO",
+     "r": 1,
+     "tm": "2:09",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "CW",
+      "w": false,
+      "lb": 156.5
+     },
+     "a": "Esteban Ribovics",
+     "b": "King Green",
+     "awp": "Esteban Ribovics",
+     "bwp": "King Green",
+     "role": "",
+     "m": "TKO",
+     "r": 1,
+     "tm": "4:08",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false
+     },
+     "a": "Roberto Soldić",
+     "b": "Khaos Williams",
+     "awp": "Roberto Soldić",
+     "bwp": "Khaos Williams",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false
+     },
+     "a": "Roman Kopylov",
+     "b": "Ateba Gautier",
+     "awp": "Roman Kopylov",
+     "bwp": "Ateba Gautier",
+     "role": "",
+     "m": "KO",
+     "r": 1,
+     "tm": "3:12",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "FL",
+      "w": false
+     },
+     "a": "Imanol Rodríguez",
+     "b": "Alden Coria",
+     "awp": "Imanol Rodríguez",
+     "m": "TKO",
+     "r": 1,
+     "tm": "3:11",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "M",
+      "w": false
+     },
+     "a": "Damian Pinas",
+     "b": "Andrey Pulyaev",
+     "awp": "Damian Pinas",
+     "m": "KO",
+     "r": 1,
+     "tm": "1:15",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "F",
+      "w": false
+     },
+     "a": "Marcus McGhee",
+     "b": "Anthony Romero",
+     "awp": "Marcus McGhee",
+     "m": "TKO",
+     "r": 1,
+     "tm": "4:58",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "H",
+      "w": false
+     },
+     "a": "Anthony Wint",
+     "b": "Lucas Armand",
+     "awp": "Anthony Wint",
+     "m": "TKO",
+     "r": 1,
+     "tm": "0:23",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "H",
+      "w": false
+     },
+     "a": "Johnny Walker",
+     "b": "Mick Parkin",
+     "awp": "Johnny Walker (fighter)",
+     "bwp": "Mick Parkin",
+     "m": "KO",
+     "r": 1,
+     "tm": "3:35",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "W",
+      "w": false
+     },
+     "a": "Jacobe Smith",
+     "b": "Bruce Whitehead",
+     "m": "KO",
+     "r": 1,
+     "tm": "1:32",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "L",
+      "w": false
+     },
+     "a": "Alexander Hernandez",
+     "b": "Rafael dos Anjos",
+     "awp": "Alexander Hernandez",
+     "bwp": "Rafael dos Anjos",
+     "m": "TKO",
+     "r": 2,
+     "tm": "3:12",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "M",
+      "w": false
+     },
+     "a": "Ismail Naurdiev",
+     "b": "Marvin Vettori",
+     "awp": "Ismail Naurdiev",
+     "bwp": "Marvin Vettori",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "W",
+      "w": false
+     },
+     "a": "Eric Nolan",
+     "b": "Court McGee",
+     "bwp": "Court McGee",
+     "m": "KO",
+     "r": 3,
+     "tm": "3:26",
+     "win": "a"
+    }
+   ],
+   "done": true,
+   "page": "UFC 332",
+   "at": "2026-12-12T23:40:36+00:00"
+  },
+  "w-bkfc-fight-night-betheleham-1009": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 75
+     },
+     "a": "Ryan Petersen",
+     "b": "Gregoris Cisneros",
+     "role": "main",
+     "m": "TKO",
+     "r": 1,
+     "tm": "1:59",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "CR",
+      "w": false,
+      "kg": 93
+     },
+     "a": "Sean Schultz",
+     "b": "Lex Ludlow",
+     "role": "co",
+     "m": "KO",
+     "r": 1,
+     "tm": "1:47",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Antonio Castillo Jr",
+     "b": "Jay Haas",
+     "bwp": "Jay Haas (mixed martial artist)",
+     "role": "",
+     "m": "KO",
+     "r": 2,
+     "tm": "1:45",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 79
+     },
+     "a": "Douglas LoBasso",
+     "b": "Justin Walters",
+     "role": "",
+     "m": "TKO",
+     "r": 1,
+     "tm": "1:24",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "LH",
+      "w": false,
+      "kg": 84
+     },
+     "a": "Mike Liberto",
+     "b": "Jojo Schillizzi",
+     "role": "",
+     "m": "KO",
+     "r": 1,
+     "tm": "1:59",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 61
+     },
+     "a": "Travis Thompson",
+     "b": "Nick Burgos",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "",
+      "w": false,
+      "raw": "Ironweight 102 kg",
+      "kg": 102
+     },
+     "a": "Maurice Morris",
+     "b": "Lewis Rumsey",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 75
+     },
+     "a": "Christian Torres",
+     "b": "Brett Shoenfelt",
+     "role": "",
+     "m": "KO",
+     "r": 1,
+     "tm": "0:16",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "H",
+      "w": false,
+      "kg": 120
+     },
+     "a": "Brian Newman",
+     "b": "Mark Culp",
+     "m": "TKO",
+     "r": 1,
+     "tm": "0:21",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "FL",
+      "w": false,
+      "kg": 57
+     },
+     "a": "Marisol Ruelas",
+     "b": "Taylor Dagner",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "H",
+      "w": false,
+      "kg": 120
+     },
+     "a": "Nathaniel James",
+     "b": "Marc Worthington",
+     "m": "KO",
+     "r": 2,
+     "tm": "0:32",
+     "win": "a"
+    }
+   ],
+   "done": true,
+   "page": "2026 in Bare Knuckle Fighting Championship",
+   "at": "2026-12-12T23:40:37+00:00"
+  },
+  "w-pfl-africa-3-1010": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false
+     },
+     "a": "Abdoulaye Kane",
+     "b": "Badr Medkouri",
+     "role": "main",
+     "m": "TKO",
+     "r": 1,
+     "tm": "4:06",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false
+     },
+     "a": "Yanis Ghemmouri",
+     "b": "Taha Bendaoud",
+     "role": "co",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false
+     },
+     "a": "Shido Boris Esperança",
+     "b": "Peace Nguphane",
+     "role": "",
+     "m": "TKO",
+     "r": 1,
+     "tm": "1:03",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false
+     },
+     "a": "Patrick Ocheme",
+     "b": "Cornel Thompson",
+     "role": "",
+     "m": "KO",
+     "r": 1,
+     "tm": "2:46",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false
+     },
+     "a": "David Samuel",
+     "b": "Rivaldo Pereira",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "W",
+      "w": false
+     },
+     "a": "Mouhamed Ba",
+     "b": "Yabna N'Tchalá",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "B",
+      "w": false
+     },
+     "a": "Reda Abdellaoui",
+     "b": "Salim Mhamdi",
+     "m": "SUB",
+     "r": 1,
+     "tm": "2:11",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "B",
+      "w": false
+     },
+     "a": "Dwight Joseph",
+     "b": "Boule Godogo",
+     "m": "DEC",
+     "dt": "S",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "L",
+      "w": false
+     },
+     "a": "Demba Seck",
+     "b": "Hussain Al Kurdi",
+     "m": "NC",
+     "r": 1,
+     "tm": "0:37",
+     "win": ""
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "CW",
+      "w": false,
+      "lb": 132
+     },
+     "a": "Jane Osigwe",
+     "b": "Sanaa Mandar",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "L",
+      "w": false
+     },
+     "a": "Abderrahman Errachidy",
+     "b": "Oussama El Idrissi",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    }
+   ],
+   "done": true,
+   "page": "PFL Africa 3 (2026)",
+   "at": "2026-12-12T23:40:37+00:00"
+  },
+  "w-bkfc-fight-night-belgrade-1017": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false,
+      "kg": 120
+     },
+     "a": "Agi Faulkner",
+     "b": "Dilan Prašović",
+     "bwp": "Dilan Prašović",
+     "title": true,
+     "role": "main"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 79
+     },
+     "a": "Aleksandar Konovalov",
+     "b": "Eddy Ruiz",
+     "awp": "Aleksandar Konovalov",
+     "role": "co"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 79
+     },
+     "a": "Stefan Dobrijevic",
+     "b": "Stefan Negucic",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Dejan Zlatičanin",
+     "b": "Said Akhyadov",
+     "awp": "Dejan Zlatičanin",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 75
+     },
+     "a": "Vladislav Tuinov",
+     "b": "Alfred Koci",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false,
+      "kg": 120
+     },
+     "a": "Agron Smakici",
+     "b": "Istvan Bernath",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Sheena Bathory",
+     "b": "Sara Bitto",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 75
+     },
+     "a": "Dusan Radovic",
+     "b": "Felipe Maia",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 79
+     },
+     "a": "Strahinja Karabegovic",
+     "b": "Brajan Jovanovic",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Miroslav Pittner",
+     "b": "Slavi Haralambov",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 75
+     },
+     "a": "Danilo Kalicanin",
+     "b": "Roberto Ackovski",
+     "role": ""
+    }
+   ],
+   "done": false,
+   "page": "2026 in Bare Knuckle Fighting Championship",
+   "at": "2026-12-12T23:40:37+00:00"
+  },
+  "w-bkfc-95-newark-1017": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 61
+     },
+     "a": "Jamel Herring",
+     "b": "John Dodson",
+     "awp": "Jamel Herring",
+     "bwp": "John Dodson (fighter)",
+     "title": true,
+     "role": "main",
+     "m": "DEC",
+     "dt": "S",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 75
+     },
+     "a": "Jimmie Rivera",
+     "b": "Brandon Meyer",
+     "awp": "Jimmie Rivera",
+     "role": "co",
+     "m": "KO",
+     "r": 4,
+     "tm": "0:46",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Tony Soto",
+     "b": "Anthony Pike",
+     "role": "",
+     "m": "KO",
+     "r": 2,
+     "tm": "0:40",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "FL",
+      "w": false,
+      "kg": 57
+     },
+     "a": "Santo Curatolo",
+     "b": "Anthony Yost",
+     "role": "",
+     "m": "KO",
+     "r": 2,
+     "tm": "0:37",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Dalvin Blair",
+     "b": "Paris Boyd",
+     "role": "",
+     "m": "KO",
+     "r": 1,
+     "tm": "1:22",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 79
+     },
+     "a": "Noah Geathoun",
+     "b": "Dustin Bailey",
+     "role": "",
+     "m": "DRAW",
+     "r": 3,
+     "tm": "2:00",
+     "win": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Cole Cameron",
+     "b": "Phil Caracappa",
+     "role": "",
+     "m": "KO",
+     "r": 1,
+     "tm": "1:44",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 75
+     },
+     "a": "Mike Medrano",
+     "b": "Rob Emerson",
+     "bwp": "Rob Emerson",
+     "m": "DEC",
+     "dt": "S",
+     "r": 3,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "L",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Dylan Pitt",
+     "b": "Nicholas Sarasoga",
+     "m": "TKO",
+     "r": 1,
+     "tm": "0:52",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "FL",
+      "w": false,
+      "kg": 57
+     },
+     "a": "Brooke Evans",
+     "b": "Gabrielle Roman",
+     "m": "TKO",
+     "r": 2,
+     "tm": "1:59",
+     "win": "a"
+    }
+   ],
+   "done": true,
+   "page": "2026 in Bare Knuckle Fighting Championship",
+   "at": "2026-12-12T23:40:37+00:00"
+  },
+  "w-glory-110-1017": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 65
+     },
+     "a": "Miguel Trindade",
+     "b": "Deniz Demirkapu",
+     "awp": "Miguel Trindade",
+     "bwp": "Deniz Demirkapu",
+     "title": true,
+     "role": "main",
+     "m": "TKO",
+     "r": 3,
+     "tm": "1:33",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "LH",
+      "w": false,
+      "kg": 95
+     },
+     "a": "Michael Boapeah",
+     "b": "Alin Nechita",
+     "awp": "Michael Boapeah",
+     "bwp": "Alin Nechita",
+     "title": true,
+     "role": "co",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false,
+      "kg": 95,
+      "plus": true
+     },
+     "a": "Nidal Bchiri",
+     "b": "Nordine Mahieddine",
+     "awp": "Nidal Bchiri",
+     "bwp": "Nordine Mahieddine",
+     "role": "",
+     "m": "KO",
+     "r": 1,
+     "tm": "2:59",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 65
+     },
+     "a": "Berjan Peposhi",
+     "b": "Jeremi Monteiro",
+     "awp": "Berjan Peposhi",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 85
+     },
+     "a": "Joshua Akingbade",
+     "b": "Alex Fernandez",
+     "awp": "Joshua Akingbade",
+     "role": "",
+     "m": "TKO",
+     "r": 2,
+     "tm": "2:12",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false,
+      "kg": 95,
+      "plus": true
+     },
+     "a": "Nabil Khachab",
+     "b": "Ionuț Iancu",
+     "awp": "Nabil Khachab",
+     "bwp": "Ionuț Iancu",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 85
+     },
+     "a": "Boban Ilioski",
+     "b": "Aimane Latifi",
+     "role": "",
+     "m": "TKO",
+     "r": 1,
+     "tm": "1:09",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false,
+      "kg": 95,
+      "plus": true
+     },
+     "a": "Sofian Laïdouni",
+     "b": "Karim Zeghad",
+     "awp": "Sofian Laidouni",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false,
+      "kg": 95,
+      "plus": true
+     },
+     "a": "Bouziane Kaddani",
+     "b": "Asdren Gashi",
+     "role": "",
+     "m": "KO",
+     "r": 3,
+     "tm": "2:59",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 77
+     },
+     "a": "Valentino Valente",
+     "b": "Shefit Qose",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "LH",
+      "w": false,
+      "kg": 95
+     },
+     "a": "Florent Gautier",
+     "b": "Abdelilah Azzouzi",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 77
+     },
+     "a": "Hamza Bouhani",
+     "b": "Kenny Moukpwo",
+     "role": "",
+     "m": "DEC",
+     "dt": "M",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 65
+     },
+     "a": "Noah Ibrahimi",
+     "b": "Amine El Boujadaini",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    }
+   ],
+   "done": true,
+   "page": "2026 in Glory",
+   "at": "2026-12-12T23:40:38+00:00"
+  },
+  "w-bkfc-fight-night-clearwater-1023": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 61
+     },
+     "a": "Ryan Reber",
+     "b": "Justin Street",
+     "role": "main",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 61
+     },
+     "a": "Michael Larrimore",
+     "b": "Nate Morrow",
+     "role": "co",
+     "m": "KO",
+     "r": 2,
+     "tm": "1:31",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 79
+     },
+     "a": "Doug Coltrane",
+     "b": "Tony Murphy",
+     "role": "",
+     "m": "KO",
+     "r": 2,
+     "tm": "0:53",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 75
+     },
+     "a": "Rickie McConnico",
+     "b": "Mike Heckert",
+     "role": "",
+     "m": "TKO",
+     "r": 3,
+     "tm": "0:47",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "FL",
+      "w": false,
+      "kg": 57
+     },
+     "a": "Chachi Versace",
+     "b": "Angelo Trujillo",
+     "role": "",
+     "m": "DEC",
+     "dt": "M",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 61
+     },
+     "a": "Danny Korbel",
+     "b": "Jadon Dee",
+     "m": "KO",
+     "r": 2,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "LH",
+      "w": false,
+      "kg": 84
+     },
+     "a": "Sam Delao",
+     "b": "Chris Keirn",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 79
+     },
+     "a": "Tyler Baker",
+     "b": "Yari Kaganovsky",
+     "m": "TKO",
+     "r": 1,
+     "tm": "0:43",
+     "win": "a"
+    }
+   ],
+   "done": true,
+   "page": "2026 in Bare Knuckle Fighting Championship",
+   "at": "2026-12-12T23:40:38+00:00"
+  },
+  "w-ufc-333-1024": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false
+     },
+     "a": "Alexander Volkanovski",
+     "b": "Movsar Evloev",
+     "awp": "Alexander Volkanovski",
+     "bwp": "Movsar Evloev",
+     "title": true,
+     "role": "main",
+     "m": "TKO",
+     "r": 2,
+     "tm": "4:54",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false
+     },
+     "a": "Petr Yan",
+     "b": "Merab Dvalishvili",
+     "awp": "Petr Yan",
+     "bwp": "Merab Dvalishvili",
+     "title": true,
+     "role": "co",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "FL",
+      "w": false
+     },
+     "a": "Lone'er Kavanagh",
+     "b": "Ramazan Temirov",
+     "awp": "Lone'er Kavanagh",
+     "bwp": "Ramazan Temirov",
+     "role": "",
+     "m": "TKO",
+     "r": 1,
+     "tm": "4:28",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false
+     },
+     "a": "Alexander Volkov",
+     "b": "Rizvan Kuniev",
+     "awp": "Alexander Volkov (fighter)",
+     "bwp": "Rizvan Kuniev",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false
+     },
+     "a": "Aaron Pico",
+     "b": "Losene Keita",
+     "awp": "Aaron Pico",
+     "bwp": "Losene Keita",
+     "role": "",
+     "m": "TKO",
+     "r": 1,
+     "tm": "1:14",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "LH",
+      "w": false
+     },
+     "a": "Dominick Reyes",
+     "b": "Azamat Murzakanov",
+     "awp": "Dominick Reyes",
+     "bwp": "Azamat Murzakanov",
+     "m": "TKO",
+     "r": 1,
+     "tm": "2:40",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "LH",
+      "w": false
+     },
+     "a": "Abdul-Rakhman Yakhyaev",
+     "b": "Nikita Krylov",
+     "awp": "Abdul-Rakhman Yakhyaev",
+     "bwp": "Nikita Krylov",
+     "m": "TKO",
+     "r": 1,
+     "tm": "2:38",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "M",
+      "w": false
+     },
+     "a": "Abusupiyan Magomedov",
+     "b": "Cameron Rowston",
+     "awp": "Abusupiyan Magomedov"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "L",
+      "w": false
+     },
+     "a": "Grant Dawson",
+     "b": "Nurullo Aliev",
+     "awp": "Grant Dawson",
+     "bwp": "Nurullo Aliev",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "B",
+      "w": false
+     },
+     "a": "Colby Thicknesse",
+     "b": "Asaf Chopurov",
+     "awp": "Colby Thicknesse",
+     "m": "DEC",
+     "dt": "S",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "M",
+      "w": false
+     },
+     "a": "Abubakar Vagaev",
+     "b": "Jacob Malkoun",
+     "bwp": "Jacob Malkoun",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "F",
+      "w": false
+     },
+     "a": "Daniel Santos",
+     "b": "Bolaji Oki",
+     "awp": "Daniel Santos (fighter)",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "L",
+      "w": false
+     },
+     "a": "Kody Steele",
+     "b": "Noah Gugnon",
+     "m": "KO",
+     "r": 1,
+     "tm": "3:54",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "CW",
+      "w": false,
+      "lb": 120.5
+     },
+     "a": "Iasmin Lucindo",
+     "b": "Nicolle Caliari",
+     "awp": "Iasmin Lucindo",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    }
+   ],
+   "done": true,
+   "page": "UFC 333",
+   "at": "2026-12-12T23:40:38+00:00"
+  },
+  "w-bkfc-96-glasgow-1107": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "LH",
+      "w": false,
+      "kg": 84
+     },
+     "a": "Sean Weir",
+     "b": "Leigh Cohoon",
+     "title": true,
+     "role": "main",
+     "m": "TKO",
+     "r": 1,
+     "tm": "1:41",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 79
+     },
+     "a": "Danny Christie",
+     "b": "Stevie Ray",
+     "bwp": "Stevie Ray (fighter)",
+     "role": "co",
+     "m": "TKO",
+     "r": 2,
+     "tm": "1:59",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false,
+      "kg": 120
+     },
+     "a": "Gzim Selmani",
+     "b": "Reece Heer",
+     "awp": "Rezar",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 61
+     },
+     "a": "Scott Malone",
+     "b": "Kieron Sewell",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 6,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false,
+      "kg": 120
+     },
+     "a": "Barry Boyle",
+     "b": "Kaseem Saleem",
+     "role": "",
+     "m": "KO",
+     "r": 2,
+     "tm": "0:44",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 75
+     },
+     "a": "KJ Metcalfe",
+     "b": "Doalty Torrance",
+     "role": "",
+     "m": "TKO",
+     "r": 2,
+     "tm": "1:14",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 61
+     },
+     "a": "Corey Chapman",
+     "b": "Lewis Dixon",
+     "role": "",
+     "m": "KO",
+     "r": 1,
+     "tm": "0:40",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Dan Morel",
+     "b": "Owen Webster",
+     "role": "",
+     "m": "TKO",
+     "r": 4,
+     "tm": "1:17",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Lewis Knox",
+     "b": "Tommy Carus",
+     "m": "TKO",
+     "r": 4,
+     "tm": "1:27",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "LH",
+      "w": false,
+      "kg": 84
+     },
+     "a": "Rhys Pagan",
+     "b": "Danny Moir",
+     "m": "TKO",
+     "r": 1,
+     "tm": "1:22",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 79
+     },
+     "a": "Charlie Thomson",
+     "b": "Ian Mulroy",
+     "m": "TKO",
+     "r": 4,
+     "tm": "1:26",
+     "win": "a"
+    }
+   ],
+   "done": true,
+   "page": "2026 in Bare Knuckle Fighting Championship",
+   "at": "2026-12-12T23:40:39+00:00"
+  },
+  "w-ufc-334-1114": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false
+     },
+     "a": "Ciryl Gane",
+     "b": "Josh Hokit",
+     "awp": "Ciryl Gane",
+     "bwp": "Josh Hokit",
+     "title": true,
+     "role": "main",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": true
+     },
+     "a": "Kayla Harrison",
+     "b": "Amanda Nunes",
+     "awp": "Kayla Harrison",
+     "bwp": "Amanda Nunes",
+     "title": true,
+     "role": "co",
+     "m": "SUB",
+     "r": 4,
+     "tm": "1:29",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false
+     },
+     "a": "Caio Borralho",
+     "b": "Yousri Belgaroui",
+     "awp": "Caio Borralho",
+     "bwp": "Yousri Belgaroui",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false
+     },
+     "a": "Uroš Medić",
+     "b": "Kevin Holland",
+     "awp": "Uroš Medić",
+     "bwp": "Kevin Holland",
+     "role": "",
+     "m": "DRAW",
+     "r": 3,
+     "tm": "5:00",
+     "win": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "FL",
+      "w": false
+     },
+     "a": "Luis Gurule",
+     "b": "Bilal Hasan",
+     "bwp": "Bilal Hasan",
+     "role": "",
+     "m": "DEC",
+     "dt": "S",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "W",
+      "w": false
+     },
+     "a": "Stephen Thompson",
+     "b": "Charles Radtke",
+     "awp": "Stephen Thompson (fighter)",
+     "m": "TKO",
+     "r": 3,
+     "tm": "2:54",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "L",
+      "w": false
+     },
+     "a": "Chris Duncan",
+     "b": "Drew Dober",
+     "awp": "Chris Duncan (fighter)",
+     "bwp": "Drew Dober",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "CW",
+      "w": false,
+      "lb": 160.2
+     },
+     "a": "Terrance McKinney",
+     "b": "Jim Miller",
+     "awp": "Terrance McKinney",
+     "bwp": "Jim Miller (fighter)",
+     "m": "TKO",
+     "r": 1,
+     "tm": "1:53",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "CW",
+      "w": false,
+      "lb": 190
+     },
+     "a": "César Almeida",
+     "b": "Donte Johnson",
+     "awp": "César Almeida (fighter)",
+     "m": "TKO",
+     "r": 1,
+     "tm": "3:20",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "L",
+      "w": false
+     },
+     "a": "Melquizael Costa",
+     "b": "Jared Gordon",
+     "awp": "Melquizael Costa",
+     "bwp": "Jared Gordon",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "B",
+      "w": true
+     },
+     "a": "Beatriz Mesquita",
+     "b": "Macy Chiasson",
+     "awp": "Beatriz Mesquita",
+     "bwp": "Macy Chiasson",
+     "m": "SUB",
+     "r": 1,
+     "tm": "3:23",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "CW",
+      "w": false,
+      "lb": 136.4
+     },
+     "a": "Juan Díaz",
+     "b": "Alateng Heili",
+     "bwp": "Alateng Heili",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "L",
+      "w": false
+     },
+     "a": "Evan Elder",
+     "b": "Samuel Sanches",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    }
+   ],
+   "done": true,
+   "page": "UFC 334",
+   "at": "2026-12-12T23:40:40+00:00"
+  },
+  "w-bkfc-fight-night-myrtle-beach-1120": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 61
+     },
+     "a": "Keith Richardson",
+     "b": "Joshua Oxendine",
+     "awp": "Keith Richardson (fighter)",
+     "role": "main",
+     "m": "TKO",
+     "r": 3,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "CR",
+      "w": false,
+      "kg": 93
+     },
+     "a": "Derek Brunson",
+     "b": "Theo Doukas",
+     "awp": "Derek Brunson",
+     "role": "co",
+     "m": "KO",
+     "r": 2,
+     "tm": "0:36",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 75
+     },
+     "a": "Rodney Hinton",
+     "b": "Ryan Jett",
+     "role": "",
+     "m": "DEC",
+     "dt": "M",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Brandon Bushaw",
+     "b": "Joshua Claudio",
+     "role": "",
+     "m": "TKO",
+     "r": 4,
+     "tm": "1:02",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 61
+     },
+     "a": "Windson Ramos",
+     "b": "Robert Fichtner",
+     "role": "",
+     "m": "TKO",
+     "r": 2,
+     "tm": "0:39",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 79
+     },
+     "a": "Evan Pierce",
+     "b": "Diego Romo",
+     "role": "",
+     "m": "TKO",
+     "r": 4,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 61
+     },
+     "a": "Austin Coleman",
+     "b": "Alex Eliam",
+     "role": "",
+     "m": "KO",
+     "r": 1,
+     "tm": "1:30",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Ashton Caniglia",
+     "b": "Amos Collins",
+     "m": "DEC",
+     "dt": "S",
+     "r": 3,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "LH",
+      "w": false,
+      "kg": 84
+     },
+     "a": "Brian Maxwell",
+     "b": "Justin Howell",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "CR",
+      "w": false,
+      "kg": 93
+     },
+     "a": "Maurice Morris",
+     "b": "Lewis Glover",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "2:00",
+     "win": "a"
+    }
+   ],
+   "done": true,
+   "page": "2026 in Bare Knuckle Fighting Championship",
+   "at": "2026-12-12T23:40:40+00:00"
+  },
+  "w-k-1-revenge-ii-1123": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "SW",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Darryl Verdonk",
+     "b": "Hyun Jun Kim",
+     "awp": "Darryl Verdonk",
+     "role": "main",
+     "m": "DEC",
+     "dt": "U",
+     "r": 4,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "SL",
+      "w": false,
+      "kg": 65
+     },
+     "a": "Alassane Kamara",
+     "b": "Shu Inagaki",
+     "role": "co",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "",
+      "w": false,
+      "raw": "Ctachweight 76 kg",
+      "kg": 76
+     },
+     "a": "Koya Saito",
+     "b": "Rei Sugiwaka",
+     "role": "",
+     "m": "TKO",
+     "r": 2,
+     "tm": "0:47",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "SF",
+      "w": false,
+      "kg": 60
+     },
+     "a": "Ryota Ishida",
+     "b": "Toma",
+     "awp": "Ryota Ishida",
+     "bwp": "Toma Tanabe",
+     "role": "",
+     "m": "KO",
+     "r": 3,
+     "tm": "1:24",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "SF",
+      "w": false,
+      "kg": 60
+     },
+     "a": "Chhut Serey Vannthong",
+     "b": "Riki",
+     "awp": "Chhut Serey Vannthong",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "SB",
+      "w": false,
+      "kg": 55
+     },
+     "a": "Kengo Murata",
+     "b": "Chikara Iwao",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 4,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "SB",
+      "w": false,
+      "kg": 55
+     },
+     "a": "Eito Kurokawa",
+     "b": "Koji Ikeda",
+     "awp": "Eito Kurokawa",
+     "bwp": "Koji Ikeda",
+     "role": "",
+     "m": "KO",
+     "r": 2,
+     "tm": "",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "SB",
+      "w": false,
+      "kg": 55
+     },
+     "a": "Futa Hashimoto",
+     "b": "Kaito Kikuchi",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 4,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "SL",
+      "w": false,
+      "kg": 65
+     },
+     "a": "Yuuki Sakamoto",
+     "b": "Daizo Sasaki",
+     "bwp": "Daizo Sasaki",
+     "role": "",
+     "m": "TKO",
+     "r": 2,
+     "tm": "1;27",
+     "win": "a"
+    }
+   ],
+   "done": true,
+   "page": "2026 in K-1",
+   "at": "2026-12-12T23:40:40+00:00"
+  },
+  "w-glory-rivals-6-1128": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Anouar Afakir",
+     "b": "Tayfun Özcan",
+     "bwp": "Tayfun Özcan",
+     "role": "main",
+     "m": "TKO",
+     "r": 2,
+     "tm": "2:15",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 77
+     },
+     "a": "Nick Regter",
+     "b": "Youssef Khalouta",
+     "role": "co",
+     "m": "DEC",
+     "r": 4,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 85
+     },
+     "a": "Chahid Hammouti",
+     "b": "Anwar Dira",
+     "awp": "Chahid Hammouti",
+     "role": "",
+     "m": "TKO",
+     "r": 1,
+     "tm": "2:18",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false,
+      "kg": 95,
+      "plus": true
+     },
+     "a": "Ali Cenik",
+     "b": "Ali Garcia",
+     "role": "",
+     "m": "DEC",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 65
+     },
+     "a": "Amin Bakkali",
+     "b": "Dennis Haddad",
+     "role": "",
+     "m": "DEC",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 65
+     },
+     "a": "Youssef Younis",
+     "b": "Zakaria Belarej",
+     "role": "",
+     "m": "DEC",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 85
+     },
+     "a": "Anass Touchassie",
+     "b": "Dirrick Binnendijk",
+     "role": "",
+     "m": "DEC",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 77
+     },
+     "a": "Marcus Dillard",
+     "b": "Ayyoub Boutahar",
+     "role": "",
+     "m": "TKO",
+     "r": 1,
+     "tm": "",
+     "win": "a"
+    }
+   ],
+   "done": true,
+   "page": "2026 in Glory",
+   "at": "2026-12-12T23:40:40+00:00"
   }
  },
  "champions": {
@@ -2372,7 +8374,10 @@
    "lang": "en",
    "url": "https://www.onefc.com/news/jeremy-mercera-vs-karim-el-omrani-heavyweight-kickboxing-fight-added-to-the-inner-circle-43-full-card-revealed/",
    "title": "Jeremy Mercera Vs. Karim El Omrani Heavyweight Kickboxing Fight Added To The Inner Circle 43, Full Card Revealed",
-   "spoiler": false
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "rfc3861ab15",
@@ -2397,7 +8402,10 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/usyk-wants-trilogy-as-joshua-beats-fury/",
    "title": "Oleksandr Usyk says he wants heavyweight trilogy after seeing Anthony Joshua beat Tyson Fury",
-   "spoiler": true
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r64cd0f8ca7",
@@ -2408,7 +8416,10 @@
    "lang": "en",
    "url": "https://www.onefc.com/news/full-card-revealed-for-one-friday-fights-183-on-december-18/",
    "title": "Full Card Revealed For ONE Friday Fights 183 On December 18",
-   "spoiler": false
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r42d477d52f",
@@ -2419,7 +8430,10 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/chisora-on-furys-performance-vs-joshua/",
    "title": "Derek Chisora sums up Tyson Fury’s performance in decision loss to Anthony Joshua",
-   "spoiler": false
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "redea2f622b",
@@ -2430,7 +8444,10 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/canelo-set-to-face-two-weight-champion/",
    "title": "Canelo Alvarez set to face unbeaten two weight world champion in next fight",
-   "spoiler": false
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rab9a8363a3",
@@ -2441,7 +8458,10 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/joshua-names-who-fury-should-fight-next/",
    "title": "Anthony Joshua names who Tyson Fury should fight next: “I don’t think he’ll retire”",
-   "spoiler": false
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rce455b154b",
@@ -2452,7 +8472,10 @@
    "lang": "en",
    "url": "https://www.onefc.com/features/i-have-that-alter-ego-olivia-bahsous-inspired-by-nba-legend-kobe-bryant-ahead-of-the-inner-circle-43/",
    "title": "‘I Have That Alter Ego’ – Olivia Bahsous Inspired By NBA Legend Kobe Bryant Ahead Of The Inner Circle 43",
-   "spoiler": false
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r20f1f88c99",
@@ -2463,7 +8486,10 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/anthony-joshua-on-tyson-fury-future/",
    "title": "Anthony Joshua delivers clear verdict on whether Tyson Fury should retire after one-sided fight",
-   "spoiler": false
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r5442f9534d",
@@ -2474,7 +8500,10 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/hrgovic-on-fury-defeat-to-joshua/",
    "title": "Filip Hrgovic sums up Tyson Fury’s future after dominant defeat to Anthony Joshua",
-   "spoiler": true
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r792559b22d",
@@ -2485,7 +8514,10 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/carl-froch-fury-performance-joshua/",
    "title": "Carl Froch sums up Tyson Fury’s performance after one-sided defeat to Anthony Joshua",
-   "spoiler": true
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rce90ee30a9",
@@ -2496,7 +8528,10 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/usyk-sums-up-furys-defeat-to-joshua/",
    "title": "Oleksandr Usyk sums up Tyson Fury’s clear defeat to Anthony Joshua",
-   "spoiler": true
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r662b7baa07",
@@ -2507,7 +8542,10 @@
    "lang": "en",
    "url": "https://www.onefc.com/features/the-best-pictures-from-the-inner-circle-42/",
    "title": "The Best Pictures From The Inner Circle 42",
-   "spoiler": false
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "rd5893539b6",
@@ -2532,7 +8570,10 @@
    "lang": "en",
    "url": "https://www.ufc.com/news/live-results-scorecards-fury-vs-joshua",
    "title": "Final Results & Scorecards | Fury vs Joshua",
-   "spoiler": true
+   "spoiler": true,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
    "id": "r20b54aa587",
@@ -2557,7 +8598,10 @@
    "lang": "en",
    "url": "https://www.ufc.com/news/alex-pereira-bigger-faster-strong-ufc-335",
    "title": "Alex Pereira | Bigger, Faster, Stronger",
-   "spoiler": false
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
    "id": "r97d13890c4",
@@ -2568,7 +8612,10 @@
    "lang": "en",
    "url": "https://cagesidepress.com/2026/12/11/ufc-responds-to-james-krause-fight-fixing-indictments/",
    "title": "UFC Responds to James Krause, Fight Fixing Indictments",
-   "spoiler": false
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
    "id": "r5383fa2acd",
@@ -2579,7 +8626,10 @@
    "lang": "en",
    "url": "https://www.onefc.com/news/the-inner-circle-42-co-main-event-result-jonathan-di-bella-rallies-past-wang-junguang-retains-one-world-title/",
    "title": "The Inner Circle 42 Co-Main Event Result: Jonathan Di Bella Rallies Past Wang Junguang, Retains ONE World Title",
-   "spoiler": true
+   "spoiler": true,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r11da726cc0",
@@ -2590,7 +8640,10 @@
    "lang": "en",
    "url": "https://www.onefc.com/news/one-friday-fights-182-main-event-result-dedduanglek-scores-round-three-stoppage-over-denis-dotsenko/",
    "title": "ONE Friday Fights 182 Main Event Result: Dedduanglek Scores Round Three Stoppage Over Denis Dotsenko",
-   "spoiler": true
+   "spoiler": true,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "rb9a73437f7",
@@ -2601,7 +8654,10 @@
    "lang": "en",
    "url": "https://www.onefc.com/news/one-friday-fights-182-co-main-event-result-korpai-twirls-to-fourth-straight-ko-against-sonrak/",
    "title": "ONE Friday Fights 182 Co-Main Event Result: Korpai Twirls To Fourth Straight KO Against Sonrak",
-   "spoiler": true
+   "spoiler": true,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r61915e8903",
@@ -2612,7 +8668,10 @@
    "lang": "en",
    "url": "https://www.onefc.com/news/the-inner-circle-42-main-event-result-tang-kai-grinds-out-decision-over-enkh-orgil-baatarkhuu/",
    "title": "The Inner Circle 42 Main Event Result: Tang Kai Grinds Out Decision Over Enkh-Orgil Baatarkhuu",
-   "spoiler": true
+   "spoiler": true,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r1e3b6f1638",
@@ -2637,7 +8696,10 @@
    "lang": "en",
    "url": "https://cagesidepress.com/2026/12/11/one-friday-fights-182-the-inner-circle-42-live-stream-and-results/",
    "title": "ONE Friday Fights 182 & The Inner Circle 42 Live Stream and Results",
-   "spoiler": true
+   "spoiler": true,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r861716e0ae",
@@ -2648,7 +8710,10 @@
    "lang": "en",
    "url": "https://cagesidepress.com/2026/12/10/muhammad-ali-boxing-revival-act-signed-trump-becomes-law/",
    "title": "Muhammad Ali Boxing Revival Act Signed by Trump, Becomes Law",
-   "spoiler": false
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r8dc705c43e",
@@ -2673,7 +8738,10 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/live-boxing-updates/121080/dmitry-bivol-vs-callum-smith-live-blog-round-by-round-results-dazn-boxing-news-2026",
    "title": "Dmitry Bivol vs Callum Smith: Live blog, round-by-round and results",
-   "spoiler": true
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r7bdfdb524e",
@@ -2684,7 +8752,10 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-results/121105/dmitry-bivol-routs-callum-smith-watch-full-fight-video-highlights-boxing-news-2026",
    "title": "Dmitry Bivol routs Callum Smith, watch full fight video highlights",
-   "spoiler": false
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r90537562eb",
@@ -2695,7 +8766,10 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/live-boxing-updates/121085/erislandy-lara-vs-tim-tszyu-live-blog-round-by-round-results-boxing-news-2026",
    "title": "Erislandy Lara vs Tim Tszyu: Live blog, round-by-round and results",
-   "spoiler": true
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "re49211250d",
@@ -2706,7 +8780,10 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-results/121059/anthony-joshua-beats-tyson-fury-long-awaited-clash-highlights-netflix-boxing-news-2026",
    "title": "Anthony Joshua beats Tyson Fury in long-awaited clash: Highlights and results",
-   "spoiler": true
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r659a3f1a9c",
@@ -2717,7 +8794,10 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/live-boxing-updates/120941/tyson-fury-vs-anthony-joshua-live-blog-round-by-round-results-boxing-news-2026",
    "title": "Tyson Fury vs Anthony Joshua: Live blog, round-by-round and results",
-   "spoiler": true
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "re122efafac",
@@ -2728,7 +8808,10 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-results/121017/deontay-wilder-knocked-out-by-bakole-fury-vs-joshua-undercard-results-boxing-news-2026",
    "title": "Deontay Wilder knocked out by Martin Bakole on Fury vs Joshua undercard",
-   "spoiler": false
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rf2744f4d2c",
@@ -2739,7 +8822,10 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-news/120949/takuma-inoue-vs-christian-medina-unification-reportedly-in-the-works",
    "title": "Takuma Inoue vs Christian Medina unification reportedly in the works",
-   "spoiler": false
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rf052ab0343",
@@ -2750,7 +8836,10 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-news/120929/bob-arum-says-dana-white-between-rock-and-hard-place-boxing-news-2026",
    "title": "‘He has to give serious consideration whether he wants to stay in boxing’: Bob Arum says Dana White between rock and hard place",
-   "spoiler": false
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   }
  ],
  "fighters": {
@@ -3189,6 +9278,723 @@
    "cc": "US",
    "born": "1993-03-24",
    "h": 163
+  },
+  "Lorenzo Hunt": {
+   "wp": "Lorenzo_Hunt",
+   "cc": "US",
+   "born": "1982-09-09"
+  },
+  "Thian de Vries": {
+   "wp": "Thian_de_Vries",
+   "born": "2001-04-26"
+  },
+  "K-Jee": {
+   "wp": "K-Jee_(kickboxer)",
+   "born": "1990-11-05"
+  },
+  "Neigo Katono": {
+   "wp": "Neigo_Katono",
+   "born": "2006-09-22"
+  },
+  "Issei Ishii": {
+   "wp": "Issei_Ishii",
+   "born": "1998-09-15"
+  },
+  "Mahmoud Sattari": {
+   "wp": "Mahmoud_Sattari",
+   "cc": "IR",
+   "born": "1991-02-22",
+   "h": 186
+  },
+  "Zhora Akopyan": {
+   "wp": "Zhora_Akopyan",
+   "cc": "BY",
+   "h": 179
+  },
+  "SAHO": {
+   "wp": "Saho_Yoshino",
+   "cc": "JP",
+   "born": "1999-10-15"
+  },
+  "Viktor Akimov": {
+   "wp": "Viktor_Akimov"
+  },
+  "Aki Suematsu": {
+   "wp": "Aki_Suematsu",
+   "born": "2005-11-12"
+  },
+  "Guido Cannetti": {
+   "wp": "Guido_Cannetti",
+   "cc": "AR",
+   "born": "1979-12-19"
+  },
+  "Alonzo Martinez": {
+   "wp": "Alonzo_Martinez",
+   "cc": "US",
+   "born": "1984-04-22"
+  },
+  "Ian Machado Garry": {
+   "wp": "Ian_Machado_Garry",
+   "cc": "IE",
+   "born": "1997-11-17"
+  },
+  "Gillian Robertson": {
+   "wp": "Gillian_Robertson",
+   "cc": "CA",
+   "born": "1995-05-17"
+  },
+  "Jalin Turner": {
+   "wp": "Jalin_Turner",
+   "cc": "US",
+   "born": "1995-05-18"
+  },
+  "Dustin Stoltzfus": {
+   "wp": "Dustin_Stoltzfus",
+   "cc": "US",
+   "born": "1991-11-15"
+  },
+  "Esteban Ribovics": {
+   "wp": "Esteban_Ribovics",
+   "cc": "AR",
+   "born": "1996-04-27"
+  },
+  "Edson Barboza": {
+   "wp": "Edson_Barboza",
+   "cc": "BR",
+   "born": "1986-01-21",
+   "h": 180
+  },
+  "Chidi Njokuani": {
+   "wp": "Chidi_Njokuani",
+   "cc": "US",
+   "born": "1988-12-31"
+  },
+  "Joel Álvarez": {
+   "wp": "Joel_Álvarez",
+   "cc": "ES",
+   "born": "1993-03-02",
+   "h": 191
+  },
+  "Vicente Luque": {
+   "wp": "Vicente_Luque",
+   "cc": "BR",
+   "born": "1991-11-27",
+   "h": 180
+  },
+  "Neil Magny": {
+   "wp": "Neil_Magny",
+   "cc": "US",
+   "born": "1987-08-03",
+   "h": 191
+  },
+  "Ramiz Brahimaj": {
+   "wp": "Ramiz_Brahimaj",
+   "cc": "US",
+   "born": "1992-11-17"
+  },
+  "Jeremiah Wells": {
+   "wp": "Jeremiah_Wells",
+   "cc": "US",
+   "born": "1986-10-30"
+  },
+  "Myktybek Orolbai": {
+   "wp": "Myktybek_Orolbai",
+   "cc": "KG",
+   "born": "1998-02-10",
+   "h": 178
+  },
+  "Christine Ferea": {
+   "wp": "Christine_Ferea",
+   "cc": "US",
+   "born": "1982-09-10"
+  },
+  "Joe Lauzon": {
+   "wp": "Joe_Lauzon",
+   "cc": "US",
+   "born": "1984-05-22",
+   "h": 178
+  },
+  "Charles Rosa": {
+   "wp": "Charles_Rosa",
+   "cc": "US",
+   "born": "1986-08-24"
+  },
+  "Guilherme Viana": {
+   "wp": "Guilherme_Viana",
+   "cc": "BR",
+   "born": "1986-05-13"
+  },
+  "Tariq Osaro": {
+   "wp": "Tariq_Osaro",
+   "born": "1995-09-12"
+  },
+  "Errol Zimmerman": {
+   "wp": "Errol_Zimmerman",
+   "cc": "NL",
+   "born": "1986-04-20",
+   "h": 190
+  },
+  "Mohammed Boutasaa": {
+   "wp": "Mohammed_Boutasaa",
+   "cc": "NL"
+  },
+  "Figuereido Landman": {
+   "wp": "Figuereido_Landman",
+   "born": "2004-01-01"
+  },
+  "Don Sno": {
+   "wp": "Don_Sno",
+   "born": "2001-06-24"
+  },
+  "Diaguely Camara": {
+   "wp": "Diaguely_Camara",
+   "born": "1993-02-18"
+  },
+  "Christian Baya": {
+   "wp": "Christian_Baya",
+   "cc": "AO",
+   "born": "1991-07-28"
+  },
+  "Vedat Hödük": {
+   "wp": "Vedat_Hödük",
+   "cc": "TR",
+   "born": "1994-04-02"
+  },
+  "Artiom Livădari": {
+   "wp": "Artiom_Livadari",
+   "born": "2001-12-07"
+  },
+  "Charles Bennett": {
+   "wp": "Charles_Bennett_(fighter)",
+   "cc": "US",
+   "born": "1979-11-23"
+  },
+  "Alexandre Pantoja": {
+   "wp": "Alexandre_Pantoja",
+   "cc": "BR",
+   "born": "1990-04-16",
+   "h": 165
+  },
+  "Arman Tsarukyan": {
+   "wp": "Arman_Tsarukyan",
+   "cc": "AM",
+   "born": "1996-10-11",
+   "h": 170
+  },
+  "Maurício Ruffy": {
+   "wp": "Maurício_Ruffy",
+   "cc": "BR",
+   "born": "1996-06-17"
+  },
+  "Patrício Pitbull": {
+   "wp": "Patrício_Pitbull",
+   "cc": "BR",
+   "born": "1987-07-07",
+   "h": 165
+  },
+  "Choi Doo-ho": {
+   "wp": "Choi_Doo-ho",
+   "cc": "KR",
+   "born": "1991-04-06",
+   "h": 178
+  },
+  "Gable Steveson": {
+   "wp": "Gable_Steveson",
+   "cc": "US",
+   "born": "2000-05-31",
+   "h": 185
+  },
+  "Alonzo Menifield": {
+   "wp": "Alonzo_Menifield",
+   "cc": "US",
+   "born": "1987-10-18"
+  },
+  "Iwo Baraniewski": {
+   "wp": "Iwo_Baraniewski",
+   "cc": "PL",
+   "born": "1998-11-20"
+  },
+  "Marlon Vera": {
+   "wp": "Marlon_Vera",
+   "cc": "EC",
+   "born": "1992-12-02"
+  },
+  "Charles Jourdain": {
+   "wp": "Charles_Jourdain",
+   "cc": "CA",
+   "born": "1995-11-27"
+  },
+  "Robelis Despaigne": {
+   "wp": "Robelis_Despaigne",
+   "cc": "CU",
+   "born": "1988-09-09",
+   "h": 200
+  },
+  "Tai Tuivasa": {
+   "wp": "Tai_Tuivasa",
+   "cc": "AU",
+   "born": "1993-03-16",
+   "h": 188
+  },
+  "Edmen Shahbazyan": {
+   "wp": "Edmen_Shahbazyan",
+   "cc": "US",
+   "born": "1997-11-20",
+   "h": 188
+  },
+  "Brunno Ferreira": {
+   "wp": "Brunno_Ferreira",
+   "born": "1992-11-04"
+  },
+  "Casey O'Neill": {
+   "wp": "Casey_O'Neill",
+   "cc": "AU",
+   "born": "1997-10-07"
+  },
+  "Joanderson Brito": {
+   "wp": "Joanderson_Brito",
+   "born": "1995-02-15"
+  },
+  "Giga Chikadze": {
+   "wp": "Giga_Chikadze",
+   "cc": "GE",
+   "born": "1988-08-25"
+  },
+  "Darren Till": {
+   "wp": "Darren_Till",
+   "cc": "GB",
+   "born": "1992-12-24",
+   "h": 183
+  },
+  "Yoel Romero": {
+   "wp": "Yoel_Romero",
+   "cc": "CU",
+   "born": "1977-04-30",
+   "h": 191
+  },
+  "Jack Cullen": {
+   "wp": "Jack_Cullen_(boxer)"
+  },
+  "David Mundell": {
+   "wp": "David_Mundell_(fighter)",
+   "cc": "US",
+   "born": "1991-08-01"
+  },
+  "Wang Cong": {
+   "wp": "Wang_Cong",
+   "cc": "CN",
+   "born": "1992-05-15"
+  },
+  "Payton Talbott": {
+   "wp": "Payton_Talbott",
+   "cc": "US",
+   "born": "1998-09-09"
+  },
+  "Deiveson Figueiredo": {
+   "wp": "Deiveson_Figueiredo",
+   "cc": "BR",
+   "born": "1987-12-18",
+   "h": 165
+  },
+  "Roberto Soldić": {
+   "wp": "Roberto_Soldić",
+   "cc": "HR",
+   "born": "1995-01-25"
+  },
+  "Khaos Williams": {
+   "wp": "Khaos_Williams",
+   "cc": "US",
+   "born": "1994-03-30"
+  },
+  "Roman Kopylov": {
+   "wp": "Roman_Kopylov",
+   "cc": "RU",
+   "born": "1992-05-04",
+   "h": 183
+  },
+  "Ateba Gautier": {
+   "wp": "Ateba_Gautier",
+   "cc": "CM",
+   "born": "2002-04-10",
+   "h": 193
+  },
+  "Imanol Rodríguez": {
+   "wp": "Imanol_Rodríguez",
+   "cc": "MX",
+   "born": "1999-11-15"
+  },
+  "Marcus McGhee": {
+   "wp": "Marcus_McGhee",
+   "cc": "US",
+   "born": "1990-05-07"
+  },
+  "Anthony Wint": {
+   "wp": "Anthony_Wint",
+   "cc": "US",
+   "born": "1995-09-14"
+  },
+  "Johnny Walker": {
+   "wp": "Johnny_Walker_(fighter)",
+   "cc": "BR",
+   "born": "1992-03-30",
+   "h": 196
+  },
+  "Mick Parkin": {
+   "wp": "Mick_Parkin",
+   "cc": "GB",
+   "born": "1995-10-02"
+  },
+  "Alexander Hernandez": {
+   "wp": "Alexander_Hernandez",
+   "cc": "US",
+   "born": "1992-10-01"
+  },
+  "Rafael dos Anjos": {
+   "wp": "Rafael_dos_Anjos",
+   "cc": "BR",
+   "born": "1984-10-26",
+   "h": 175
+  },
+  "Ismail Naurdiev": {
+   "wp": "Ismail_Naurdiev",
+   "cc": "AT",
+   "born": "1996-08-18",
+   "h": 182
+  },
+  "Marvin Vettori": {
+   "wp": "Marvin_Vettori",
+   "cc": "IT",
+   "born": "1993-09-20",
+   "h": 183
+  },
+  "Court McGee": {
+   "wp": "Court_McGee",
+   "cc": "US",
+   "born": "1984-12-12"
+  },
+  "Jay Haas": {
+   "wp": "Jay_Haas_(mixed_martial_artist)",
+   "cc": "US",
+   "born": "1990-07-30"
+  },
+  "Dilan Prašović": {
+   "wp": "Dilan_Prašović",
+   "born": "1994-12-25"
+  },
+  "Aleksandar Konovalov": {
+   "wp": "Aleksandar_Konovalov",
+   "born": "1994-05-15"
+  },
+  "Dejan Zlatičanin": {
+   "wp": "Dejan_Zlatičanin",
+   "cc": "ME",
+   "born": "1984-04-24",
+   "h": 177
+  },
+  "Jamel Herring": {
+   "wp": "Jamel_Herring",
+   "cc": "US",
+   "born": "1985-10-30"
+  },
+  "John Dodson": {
+   "wp": "John_Dodson_(fighter)",
+   "cc": "US",
+   "born": "1984-09-26",
+   "h": 160
+  },
+  "Jimmie Rivera": {
+   "wp": "Jimmie_Rivera",
+   "cc": "US",
+   "born": "1989-06-29",
+   "h": 163
+  },
+  "Rob Emerson": {
+   "wp": "Rob_Emerson",
+   "cc": "US",
+   "born": "1981-07-30"
+  },
+  "Deniz Demirkapu": {
+   "wp": "Deniz_Demirkapu",
+   "born": "2000-06-23"
+  },
+  "Michael Boapeah": {
+   "wp": "Michael_Boapeah",
+   "born": "2000-01-01"
+  },
+  "Alin Nechita": {
+   "wp": "Alin_Nechita",
+   "born": "2003-07-23"
+  },
+  "Nidal Bchiri": {
+   "wp": "Nidal_Bchiri",
+   "born": "1991-10-03"
+  },
+  "Nordine Mahieddine": {
+   "wp": "Nordine_Mahieddine",
+   "cc": "FR",
+   "born": "1989-12-11",
+   "h": 188
+  },
+  "Berjan Peposhi": {
+   "wp": "Berjan_Peposhi"
+  },
+  "Joshua Akingbade": {
+   "wp": "Joshua_Akingbade"
+  },
+  "Nabil Khachab": {
+   "wp": "Nabil_Khachab"
+  },
+  "Ionuț Iancu": {
+   "wp": "Ionuț_Iancu",
+   "born": "1998-11-16"
+  },
+  "Sofian Laïdouni": {
+   "wp": "Sofian_Laidouni",
+   "born": "1995-02-18"
+  },
+  "Movsar Evloev": {
+   "wp": "Movsar_Evloev",
+   "cc": "RU",
+   "born": "1994-02-11"
+  },
+  "Merab Dvalishvili": {
+   "wp": "Merab_Dvalishvili",
+   "cc": "GE",
+   "born": "1991-01-10",
+   "h": 168
+  },
+  "Lone'er Kavanagh": {
+   "wp": "Lone'er_Kavanagh",
+   "cc": "GB",
+   "born": "1999-09-06"
+  },
+  "Ramazan Temirov": {
+   "wp": "Ramazan_Temirov",
+   "cc": "UZ",
+   "born": "1997-01-31"
+  },
+  "Alexander Volkov": {
+   "wp": "Alexander_Volkov_(fighter)",
+   "cc": "RU",
+   "born": "1988-10-24",
+   "h": 201
+  },
+  "Rizvan Kuniev": {
+   "wp": "Rizvan_Kuniev",
+   "cc": "RU",
+   "born": "1992-03-10"
+  },
+  "Aaron Pico": {
+   "wp": "Aaron_Pico",
+   "cc": "US",
+   "born": "1996-09-23"
+  },
+  "Losene Keita": {
+   "wp": "Losene_Keita",
+   "cc": "GN",
+   "born": "1997-12-30"
+  },
+  "Dominick Reyes": {
+   "wp": "Dominick_Reyes",
+   "cc": "US",
+   "born": "1989-12-26",
+   "h": 193
+  },
+  "Azamat Murzakanov": {
+   "wp": "Azamat_Murzakanov",
+   "cc": "RU",
+   "born": "1989-04-12"
+  },
+  "Abdul-Rakhman Yakhyaev": {
+   "wp": "Abdul-Rakhman_Yakhyaev",
+   "cc": "TR",
+   "born": "2001-01-03"
+  },
+  "Nikita Krylov": {
+   "wp": "Nikita_Krylov",
+   "cc": "UA",
+   "born": "1992-03-07"
+  },
+  "Abusupiyan Magomedov": {
+   "wp": "Abusupiyan_Magomedov",
+   "cc": "RU",
+   "born": "1990-09-02",
+   "h": 188
+  },
+  "Grant Dawson": {
+   "wp": "Grant_Dawson",
+   "cc": "US",
+   "born": "1994-02-20"
+  },
+  "Nurullo Aliev": {
+   "wp": "Nurullo_Aliev",
+   "cc": "TJ",
+   "born": "2000-10-16"
+  },
+  "Colby Thicknesse": {
+   "wp": "Colby_Thicknesse"
+  },
+  "Jacob Malkoun": {
+   "wp": "Jacob_Malkoun",
+   "cc": "AU",
+   "born": "1995-08-26"
+  },
+  "Daniel Santos": {
+   "wp": "Daniel_Santos_(fighter)",
+   "born": "1995-03-12"
+  },
+  "Iasmin Lucindo": {
+   "wp": "Iasmin_Lucindo",
+   "cc": "BR",
+   "born": "2002-01-08"
+  },
+  "Stevie Ray": {
+   "wp": "Stevie_Ray_(fighter)",
+   "cc": "GB",
+   "born": "1990-03-25",
+   "h": 178
+  },
+  "Gzim Selmani": {
+   "wp": "Rezar",
+   "cc": "AL",
+   "born": "1994-06-16",
+   "h": 193
+  },
+  "Josh Hokit": {
+   "wp": "Josh_Hokit",
+   "cc": "US",
+   "born": "1997-11-12"
+  },
+  "Amanda Nunes": {
+   "wp": "Amanda_Nunes",
+   "cc": "BR",
+   "born": "1988-05-30",
+   "h": 175
+  },
+  "Caio Borralho": {
+   "wp": "Caio_Borralho",
+   "cc": "BR",
+   "born": "1993-01-16"
+  },
+  "Yousri Belgaroui": {
+   "wp": "Yousri_Belgaroui",
+   "cc": "TN",
+   "born": "1992-06-02"
+  },
+  "Uroš Medić": {
+   "wp": "Uroš_Medić",
+   "cc": "RS",
+   "born": "1993-04-25"
+  },
+  "Kevin Holland": {
+   "wp": "Kevin_Holland",
+   "cc": "US",
+   "born": "1992-11-05"
+  },
+  "Bilal Hasan": {
+   "wp": "Bilal_Hasan",
+   "cc": "US",
+   "born": "2001-07-16"
+  },
+  "Stephen Thompson": {
+   "wp": "Stephen_Thompson_(fighter)",
+   "cc": "US",
+   "born": "1983-02-11",
+   "h": 183
+  },
+  "Chris Duncan": {
+   "wp": "Chris_Duncan_(fighter)",
+   "born": "1993-05-10"
+  },
+  "Drew Dober": {
+   "wp": "Drew_Dober",
+   "cc": "US",
+   "born": "1988-10-19",
+   "h": 173
+  },
+  "Terrance McKinney": {
+   "wp": "Terrance_McKinney",
+   "cc": "US",
+   "born": "1994-09-15"
+  },
+  "Jim Miller": {
+   "wp": "Jim_Miller_(fighter)",
+   "cc": "US",
+   "born": "1983-08-30",
+   "h": 173
+  },
+  "César Almeida": {
+   "wp": "César_Almeida_(fighter)",
+   "cc": "BR"
+  },
+  "Melquizael Costa": {
+   "wp": "Melquizael_Costa",
+   "cc": "BR",
+   "born": "1996-09-14"
+  },
+  "Beatriz Mesquita": {
+   "wp": "Beatriz_Mesquita",
+   "cc": "BR",
+   "born": "1991-04-07"
+  },
+  "Macy Chiasson": {
+   "wp": "Macy_Chiasson",
+   "cc": "US",
+   "born": "1991-07-27"
+  },
+  "Alateng Heili": {
+   "wp": "Alateng_Heili",
+   "cc": "CN",
+   "born": "1991-12-14"
+  },
+  "Keith Richardson": {
+   "wp": "Keith_Richardson_(fighter)",
+   "cc": "US",
+   "born": "1983-11-29"
+  },
+  "Derek Brunson": {
+   "wp": "Derek_Brunson",
+   "cc": "US",
+   "born": "1984-01-04",
+   "h": 185
+  },
+  "Darryl Verdonk": {
+   "wp": "Darryl_Verdonk",
+   "born": "1996-03-28"
+  },
+  "Ryota Ishida": {
+   "wp": "Ryota_Ishida",
+   "born": "2002-11-25"
+  },
+  "Toma": {
+   "wp": "Toma_Tanabe",
+   "born": "2002-10-27"
+  },
+  "Chhut Serey Vannthong": {
+   "wp": "Chhut_Serey_Vannthong",
+   "cc": "KH",
+   "born": "1999-12-03"
+  },
+  "Eito Kurokawa": {
+   "wp": "Eito_Kurokawa",
+   "born": "2003-11-28"
+  },
+  "Koji Ikeda": {
+   "wp": "Koji_Ikeda",
+   "cc": "JP",
+   "born": "1997-06-30"
+  },
+  "Daizo Sasaki": {
+   "wp": "Daizo_Sasaki",
+   "cc": "JP"
+  },
+  "Tayfun Özcan": {
+   "wp": "Tayfun_Özcan",
+   "cc": "NL"
+  },
+  "Chahid Hammouti": {
+   "wp": "Chahid_Hammouti",
+   "born": "2004-08-03"
   }
  },
  "tickets": []
