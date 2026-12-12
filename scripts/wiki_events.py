@@ -104,6 +104,8 @@ def wclass(s):
         out['raw'] = clean(s)
     if kg:
         out['kg'] = float(kg.group(1)) if '.' in kg.group(1) else int(kg.group(1))
+        if re.search(r'\+\s*' + re.escape(kg.group(1)), lo):
+            out['plus'] = True
     elif lb and c == 'CW':
         out['lb'] = float(lb.group(1)) if '.' in lb.group(1) else int(lb.group(1))
     return out
