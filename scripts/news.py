@@ -14,11 +14,7 @@ FEEDS = [
     ('UFC.com', 'https://www.ufc.com/rss/news', 'UFC'),
     ('ONE Championship', 'https://www.onefc.com/feed/', 'ONE'),
     ('GLORY Kickboxing', 'https://glorykickboxing.com/feed', 'Glory'),
-    ('PFL', 'https://pflmma.com/feed', 'PFL'),
     ('Cageside Press', 'https://cagesidepress.com/feed/', None),
-    ('MMA Junkie', 'https://mmajunkie.usatoday.com/feed', None),
-    ('Beyond Kickboxing', 'https://beyondkick.com/feed/', None),
-    ('LowKick MMA', 'https://www.lowkickmma.com/feed/', None),
     ('Boxing News', 'https://boxingnewsonline.net/feed/', 'Boksen'),
     ('Bad Left Hook', 'https://www.badlefthook.com/rss/index.xml', 'Boksen'),
 ]
@@ -50,7 +46,10 @@ def news(log, per_feed=8, total=40):
     items = []
     for src, url, org_def in FEEDS:
         try:
-            root = ET.fromstring(http(url, headers={'Accept': 'application/rss+xml, application/xml, text/xml'}).encode('utf-8'))
+            raw = http(url, headers={'Accept': 'application/rss+xml, application/xml, text/xml'})
+            raw = re.sub(r'&(?!#?\w+;)', '&amp;', raw)  # losse & in sommige feeds
+            raw = re.sub(r'[\x00-\x08\x0b\x0c\x0e-\x1f]', '', raw)
+            root = ET.fromstring(raw.encode('utf-8'))
         except Exception as e:  # noqa: BLE001
             log('news %s: %s' % (src, str(e)[:120]))
             continue

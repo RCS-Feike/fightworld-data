@@ -41,8 +41,18 @@ def api(base, **params):
     return json.loads(http(base + '?' + urllib.parse.urlencode(params)))
 
 
+_CACHE = {}
+
+
 def wiki_html(title):
-    """HTML van een Wikipedia-pagina (volgt doorverwijzingen). Geeft (echte titel, html) of (None, '')."""
+    """HTML van een Wikipedia-pagina (volgt doorverwijzingen). Geeft (echte titel, html) of (None, ''). Per run onthouden."""
+    if title in _CACHE:
+        return _CACHE[title]
+    _CACHE[title] = _wiki_html(title)
+    return _CACHE[title]
+
+
+def _wiki_html(title):
     j = api(WIKI, action='parse', page=title, prop='text', redirects='1', disableeditsection='1', disabletoc='1')
     if 'error' in j:
         return None, ''

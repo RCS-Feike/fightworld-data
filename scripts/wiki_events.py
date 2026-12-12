@@ -14,12 +14,12 @@ ORGS = [
     ('UFC', 'MMA', '19:00', ['List of UFC events']),
     ('PFL', 'MMA', '20:00', ['List of Professional Fighters League events', 'List of PFL events']),
     ('ONE', 'Gemengd', '19:00', ['List of ONE Championship events']),
-    ('Glory', 'Kickboksen', '19:00', ['List of Glory events', 'List of Glory kickboxing events']),
+    ('Glory', 'Kickboksen', '19:00', ['%d in Glory' % Y, '%d in Glory' % (Y + 1)]),
     ('K-1', 'Kickboksen', '18:00', ['%d in K-1' % Y, '%d in K-1' % (Y + 1), 'List of K-1 events']),
-    ('RIZIN', 'MMA', '14:00', ['List of Rizin Fighting Federation events', 'List of Rizin FF events']),
-    ('BKFC', 'Boksen', '20:00', ['List of Bare Knuckle Fighting Championship events', 'List of BKFC events']),
-    ('KSW', 'MMA', '20:00', ['List of KSW events']),
-    ('OKTAGON', 'MMA', '19:00', ['List of Oktagon MMA events']),
+    ('RIZIN', 'MMA', '14:00', ['%d in Rizin Fighting Federation' % Y, '%d in Rizin Fighting Federation' % (Y + 1)]),
+    ('BKFC', 'Boksen', '20:00', ['%d in Bare Knuckle Fighting Championship' % Y, '%d in Bare Knuckle Fighting Championship' % (Y + 1)]),
+    ('KSW', 'MMA', '20:00', ['%d in Konfrontacja Sztuk Walki' % Y, '%d in Konfrontacja Sztuk Walki' % (Y + 1)]),
+    ('OKTAGON', 'MMA', '19:00', ['%d in Oktagon MMA' % Y, '%d in Oktagon MMA' % (Y + 1)]),
 ]
 LABEL = {'Glory': 'GLORY'}
 
@@ -71,6 +71,8 @@ def events(log):
                     # alleen een eigen pagina (geen jaaroverzicht of de lijstpagina zelf)
                     if link and (link == title or re.match(r'^\d{4} in ', link) or link.lower().startswith('list of')):
                         link = ''
+                    if not link and re.match(r'^\d{4} in ', title):
+                        link = title + '#' + name  # vechtkaart staat in een sectie van de jaarpagina
                     city, cc, tz = place(r[il]['text']) if 0 <= il < len(r) else ('', '', '')
                     eid = 'w-' + slug(name.split(':')[0])[:40] + '-' + d[5:7] + d[8:]
                     if eid in seen:
@@ -119,7 +121,7 @@ def _fighter(cell):
 
 
 def method(s):
-    lo = clean(s).lower()
+    lo = re.sub(r'^ext\.?\s*r(?:ound)?\.?\s*', '', clean(s).lower())
     if lo.startswith('technical decision'):
         return 'DEC', 'T'
     if lo.startswith('decision') or lo.startswith('points'):
@@ -141,12 +143,18 @@ def method(s):
 
 def card(title):
     """Geeft {'fights': [...], 'done': bool} of None als de pagina geen vechtkaart-tabel heeft."""
-    t_real, h = wiki_html(title)
+    page, _, anchor = title.partition('#')
+    t_real, h = wiki_html(page)
     if not t_real:
         return None
+    norm = lambda z: re.sub(r'[^a-z0-9]+', ' ', z.lower()).strip()  # noqa: E731
     fights, sec, done = [], 'main', False
     for t in tables(h):
         rows = t['rows']
+        if anchor:  # alleen de tabel van dit evenement (kop van de sectie of eerste rij = naam evenement)
+            first = rows[0][0]['text'] if rows and rows[0] else ''
+            if norm(t.get('heading') or '') != norm(anchor) and not norm(first).startswith(norm(anchor)):
+                continue
         hi = next((k for k, r in enumerate(rows[:4]) if any('weight class' in c['text'].lower() for c in r)), -1)
         if hi < 0:
             continue
