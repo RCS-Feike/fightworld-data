@@ -1,0 +1,54 @@
+name: Gegevens verversen
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'   # elke 15 minuten (niet op het hele uur: dan is GitHub het drukst)
+  workflow_dispatch:
+    inputs:
+      alles:
+        description: 'Alles nu verversen'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: verversen
+  cancel-in-progress: false
+
+jobs:
+  verversen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Ophalen
+        env:
+          TM_KEY: ${{ secrets.TM_KEY }}
+        run: python3 scripts/run.py ${{ inputs.alles && '--alles' || '' }}
+      - name: Opslaan
+        id: opslaan
+        run: |
+          git config user.name "fightworld-robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          if git diff --cached --quiet; then echo "niets te bewaren"; exit 0; fi
+          if git diff --cached --name-only | grep -q 'docs/live.json'; then echo "nieuw=1" >> "$GITHUB_OUTPUT"; fi
+          git commit -q -m "Gegevens $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git pull -q --rebase && git push -q
+      - name: Klaarzetten voor GitHub Pages
+        if: steps.opslaan.outputs.nieuw == '1' || inputs.alles
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - name: Publiceren op GitHub Pages
+        if: steps.opslaan.outputs.nieuw == '1' || inputs.alles
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,86 @@
+"""Nieuws uit RSS-feeds: alleen kop + bron + datum + link (geen artikeltekst, geen foto's).
+
+Eigen samenvattingen + vertalingen komen apart uit docs/summaries.json (geschreven door een Claude-taak, 2x per dag).
+"""
+import email.utils
+import hashlib
+import re
+import xml.etree.ElementTree as ET
+
+from common import clean, http
+
+# naam, feed-adres, standaard-organisatie (None = uit de kop afleiden)
+FEEDS = [
+    ('UFC.com', 'https://www.ufc.com/rss/news', 'UFC'),
+    ('ONE Championship', 'https://www.onefc.com/feed/', 'ONE'),
+    ('GLORY Kickboxing', 'https://glorykickboxing.com/feed', 'Glory'),
+    ('PFL', 'https://pflmma.com/feed', 'PFL'),
+    ('Cageside Press', 'https://cagesidepress.com/feed/', None),
+    ('MMA Junkie', 'https://mmajunkie.usatoday.com/feed', None),
+    ('Beyond Kickboxing', 'https://beyondkick.com/feed/', None),
+    ('LowKick MMA', 'https://www.lowkickmma.com/feed/', None),
+    ('Boxing News', 'https://boxingnewsonline.net/feed/', 'Boksen'),
+    ('Bad Left Hook', 'https://www.badlefthook.com/rss/index.xml', 'Boksen'),
+]
+ORG_WORDS = [('UFC', r'\bUFC\b'), ('PFL', r'\bPFL\b'), ('ONE', r'\bONE (?:Championship|Fight Night|Friday|Samurai|\d)'),
+             ('Glory', r'\bGLORY\b|\bGlory \d|\bGlory Collision|\bGlory Rivals'), ('K-1', r'\bK-1\b'), ('RIZIN', r'\bRIZIN\b'),
+             ('BKFC', r'\bBKFC\b|bare knuckle'), ('KSW', r'\bKSW\b'), ('OKTAGON', r'\bOKTAGON\b'),
+             ('Boksen', r'\b(?:WBC|WBA|IBF|WBO|boxing|heavyweight champion)\b')]
+SPOIL = re.compile(r'\b(?:def\.|defeats?|beats?|stops?|knocks? out|submits?|wins?|won|results?|upsets?|retains?|crowned|dethrones?|edges?|outpoints?)\b', re.I)
+SKIP = re.compile(r'\b(?:betting|odds|picks|predictions?|best bets|parlay|wager)\b', re.I)  # geen gokpromotie in het nieuws
+
+
+def _org(title, default):
+    for org, pat in ORG_WORDS:
+        if re.search(pat, title, re.I if org in ('BKFC', 'Boksen') else 0):
+            return org
+    return default
+
+
+def _date(s):
+    try:
+        d = email.utils.parsedate_to_datetime(s)
+        return d.strftime('%Y-%m-%d'), d.timestamp()
+    except Exception:  # noqa: BLE001
+        m = re.search(r'(\d{4}-\d{2}-\d{2})', s or '')
+        return (m.group(1), 0) if m else ('', 0)
+
+
+def news(log, per_feed=8, total=40):
+    items = []
+    for src, url, org_def in FEEDS:
+        try:
+            root = ET.fromstring(http(url, headers={'Accept': 'application/rss+xml, application/xml, text/xml'}).encode('utf-8'))
+        except Exception as e:  # noqa: BLE001
+            log('news %s: %s' % (src, str(e)[:120]))
+            continue
+        ns = {'a': 'http://www.w3.org/2005/Atom'}
+        entries = root.findall('.//item') or root.findall('.//a:entry', ns)
+        n = 0
+        for it in entries:
+            title = clean(it.findtext('title') or it.findtext('a:title', namespaces=ns) or '')
+            link = (it.findtext('link') or '').strip()
+            if not link:
+                le = it.find('a:link', ns)
+                link = le.get('href') if le is not None else ''
+            pub = it.findtext('pubDate') or it.findtext('a:published', namespaces=ns) or it.findtext('a:updated', namespaces=ns) or ''
+            if not title or not link.startswith('http') or SKIP.search(title):
+                continue
+            org = _org(title, org_def)
+            if not org:
+                continue
+            d, ts = _date(pub)
+            items.append({'id': 'r' + hashlib.sha1(link.encode()).hexdigest()[:10], 'org': org, 'date': d, 'ts': ts, 'src': src,
+                          'lang': 'en', 'url': link, 'title': title, 'spoiler': bool(SPOIL.search(title))})
+            n += 1
+            if n >= per_feed:
+                break
+        log('news %s: %d' % (src, n))
+    seen, out = set(), []
+    for it in sorted(items, key=lambda x: -x['ts']):
+        key = re.sub(r'\W+', '', it['title'].lower())[:60]
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append(it)
+    return out[:total]
