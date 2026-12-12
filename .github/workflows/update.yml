@@ -51,4 +51,5 @@ jobs:
           path: docs
       - name: Publiceren op GitHub Pages
         if: steps.opslaan.outputs.nieuw == '1' || inputs.alles
+        continue-on-error: true   # lukt pas als Pages aan staat (Settings > Pages > Source: GitHub Actions)
         uses: actions/deploy-pages@v4
