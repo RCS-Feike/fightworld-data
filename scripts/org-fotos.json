@@ -1,1 +1,52 @@
-{}
+{
+ "UFC": {
+  "file": "File:Las Vegas 05.2020 - T-Mobile Arena.jpg",
+  "cred": "Ron Mader · CC BY-SA 2.0",
+  "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+ },
+ "PFL": {
+  "file": "File:LDLC Arena - Décines-Charpieu (FR69) - 2025-02-07 - 1.jpg",
+  "cred": "Chabe01 · CC BY-SA 4.0",
+  "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
+ },
+ "RIZIN": {
+  "file": "File:Nagoya Dome - 2.jpg",
+  "cred": "KKPCW（Kyu3） · CC BY-SA 4.0",
+  "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
+ },
+ "Boksen": {
+  "file": "File:Yekaterinburg's downtown.jpg",
+  "cred": "S. Kleinmichel · CC BY 4.0",
+  "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+ },
+ "K-1": {
+  "file": "File:文体の外観.jpg",
+  "cred": "Aotomo39 · CC0",
+  "credUrl": "https://commons.wikimedia.org/wiki/File:%E6%96%87%E4%BD%93%E3%81%AE%E5%A4%96%E8%A6%B3.jpg"
+ },
+ "Glory": {
+  "file": "File:Gelredome Arnhem 1.JPG",
+  "cred": "Pompidom · CC BY-SA 3.0",
+  "credUrl": "https://commons.wikimedia.org/wiki/File:Gelredome_Arnhem_1.JPG"
+ },
+ "ONE": {
+  "file": "File:Bangkok Lumpinee Boxing Stadium 1.jpg",
+  "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+  "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+ },
+ "Riyadh Season": {
+  "file": "File:MillenniumStadiumExterior.jpg",
+  "cred": "Jongleur100 · Public domain (PD-self)",
+  "credUrl": "https://commons.wikimedia.org/wiki/File:MillenniumStadiumExterior.jpg"
+ },
+ "Queensberry": {
+  "file": "File:Co-op Live Arena, Manchester (geograph 8015365).jpg",
+  "cred": "David Dixon · CC BY-SA 2.0",
+  "credUrl": "https://commons.wikimedia.org/wiki/File:Co-op_Live_Arena,_Manchester_(geograph_8015365).jpg"
+ },
+ "BKFC": {
+  "file": "File:Seminole Hard Rock Hotel & Casino Hollywood 2 (June 2019).jpg",
+  "cred": "Dmoore5556 · CC BY-SA 4.0",
+  "credUrl": "https://commons.wikimedia.org/wiki/File:Seminole_Hard_Rock_Hotel_%26_Casino_Hollywood_2_(June_2019).jpg"
+ }
+}

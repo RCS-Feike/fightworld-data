@@ -75,7 +75,7 @@ def main():
     # 2. kaarten + uitslagen per evenement met eigen Wikipedia-pagina
     t0 = today()
     live_lo, live_hi = (t0 - dt.timedelta(days=1)).isoformat(), (t0 + dt.timedelta(days=1)).isoformat()
-    old_lo, soon = (t0 - dt.timedelta(days=10)).isoformat(), (t0 + dt.timedelta(days=45)).isoformat()
+    old_lo, soon = (t0 - dt.timedelta(days=150)).isoformat(), (t0 + dt.timedelta(days=45)).isoformat()
     do_cards, do_old = due(meta, 'cards', force), due(meta, 'results_old', force)
     from wiki_events import card
     n_live = 0
