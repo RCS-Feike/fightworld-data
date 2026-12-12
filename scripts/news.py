@@ -22,7 +22,7 @@ ORG_WORDS = [('UFC', r'\bUFC\b'), ('PFL', r'\bPFL\b'), ('ONE', r'\bONE (?:Champi
              ('Glory', r'\bGLORY\b|\bGlory \d|\bGlory Collision|\bGlory Rivals'), ('K-1', r'\bK-1\b'), ('RIZIN', r'\bRIZIN\b'),
              ('BKFC', r'\bBKFC\b|bare knuckle'), ('KSW', r'\bKSW\b'), ('OKTAGON', r'\bOKTAGON\b'),
              ('Boksen', r'\b(?:WBC|WBA|IBF|WBO|boxing|heavyweight champion)\b')]
-SPOIL = re.compile(r'\b(?:def\.|defeats?|beats?|stops?|knocks? out|submits?|wins?|won|results?|upsets?|retains?|crowned|dethrones?|edges?|outpoints?)\b', re.I)
+SPOIL = re.compile(r'\b(?:def\.|defeats?|beats?|stops?|knocks? out|submits?|wins?|won|results?|upsets?|retains?|crowned|dethrones?|edges?|outpoints?|overcomes?|finish(?:es)?|taps?|scorecards?|dominates?|survives?|stuns?)\b', re.I)
 SKIP = re.compile(r'\b(?:betting|odds|picks|predictions?|best bets|parlay|wager)\b', re.I)  # geen gokpromotie in het nieuws
 
 

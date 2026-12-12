@@ -19,7 +19,7 @@ def _claim(ent, prop):
 
 
 def fighters(names_wp, cache, log, max_new=150):
-    todo = [(n, wp) for n, wp in names_wp.items() if n not in cache and wp][:max_new]
+    todo = [(n, wp) for n, wp in names_wp.items() if wp and (n not in cache or cache[n].get('wp') != wp.replace(' ', '_'))][:max_new]
     if not todo:
         return cache
     # Wikipedia-titel -> Wikidata-id

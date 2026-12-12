@@ -62,7 +62,7 @@ def champions(log):
                         continue
                     champ = clean(re.sub(r'\(.*?\)', '', r[ich]['text']))
                     vac = not champ or champ.lower().startswith('vacant')
-                    wp = r[ich]['links'][0]['title'] if r[ich]['links'] and not vac else ''
+                    wp = next((ln['title'] for ln in r[ich]['links'] if clean(ln['text']) and clean(ln['text']) in champ), '') if not vac else ''
                     rows_out.append({'c': c, 'w': 'women' in div.lower() or head.startswith('women'), 'i': 'interim' in div.lower() or 'interim' in r[ich]['text'].lower(),
                                      'd': d, 'name': None if vac else champ, 'wp': wp,
                                      'since': parse_date(r[isn]['text']) if 0 <= isn < len(r) else None})
