@@ -1,15 +1,30 @@
 {
  "v": 1,
- "at": "2026-12-12T22:48:00+00:00",
+ "at": "2026-12-12T22:52:52+00:00",
  "changed": {
-  "fighters": "2026-12-12T22:48:00+00:00",
-  "champions": "2026-12-12T22:48:00+00:00",
-  "news": "2026-12-12T22:48:00+00:00",
-  "cards": "2026-12-12T22:48:00+00:00",
-  "events": "2026-12-12T22:48:00+00:00"
+  "fighters": "2026-12-12T22:52:52+00:00",
+  "champions": "2026-12-12T22:52:52+00:00",
+  "news": "2026-12-12T22:52:52+00:00",
+  "cards": "2026-12-12T22:52:52+00:00",
+  "events": "2026-12-12T22:52:52+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
  "events": [
+  {
+   "id": "w-bkfc-fight-night-hershey-1204",
+   "date": "2026-12-04",
+   "org": "BKFC",
+   "orgLabel": "BKFC",
+   "disc": "Boksen",
+   "title": "BKFC Fight Night Hershey: Pague vs. Richman",
+   "est": "20:00",
+   "venue": "Giant Center",
+   "city": "Hershey",
+   "cc": "US",
+   "tz": "America/New_York",
+   "wiki": "2026 in Bare Knuckle Fighting Championship#BKFC Fight Night Hershey: Pague vs. Richman",
+   "src": "2026 in Bare Knuckle Fighting Championship"
+  },
   {
    "id": "w-k-1-fighting-network-in-france-2026-1205",
    "date": "2026-12-05",
@@ -22,8 +37,23 @@
    "city": "Dijon",
    "cc": "FR",
    "tz": "Europe/Paris",
-   "wiki": "",
+   "wiki": "2026 in K-1#K-1 Fighting Network in France 2026",
    "src": "2026 in K-1"
+  },
+  {
+   "id": "w-oktagon-99-1205",
+   "date": "2026-12-05",
+   "org": "OKTAGON",
+   "orgLabel": "OKTAGON",
+   "disc": "MMA",
+   "title": "Oktagon 99: Aras vs. Flores",
+   "est": "19:00",
+   "venue": "Westfalenhalle",
+   "city": "Dortmund",
+   "cc": "DE",
+   "tz": "Europe/Berlin",
+   "wiki": "2026 in Oktagon MMA#Oktagon 99: Aras vs. Flores",
+   "src": "2026 in Oktagon MMA"
   },
   {
    "id": "w-ufc-fight-night-1205",
@@ -41,6 +71,21 @@
    "src": "List of UFC events"
   },
   {
+   "id": "w-bkfc-97-hollywood-fl-1211",
+   "date": "2026-12-11",
+   "org": "BKFC",
+   "orgLabel": "BKFC",
+   "disc": "Boksen",
+   "title": "BKFC 97 Hollywood, FL: Henry vs. Collard",
+   "est": "20:00",
+   "venue": "Seminole Hard Rock Hotel & Casino Hollywood",
+   "city": "Hollywood",
+   "cc": "US",
+   "tz": "America/New_York",
+   "wiki": "2026 in Bare Knuckle Fighting Championship#BKFC 97 Hollywood, FL: Henry vs. Collard",
+   "src": "2026 in Bare Knuckle Fighting Championship"
+  },
+  {
    "id": "w-pfl-mena-12-1211",
    "date": "2026-12-11",
    "org": "PFL",
@@ -56,6 +101,21 @@
    "src": "List of Professional Fighters League events"
   },
   {
+   "id": "w-glory-collision-10-1212",
+   "date": "2026-12-12",
+   "org": "Glory",
+   "orgLabel": "GLORY",
+   "disc": "Kickboksen",
+   "title": "Glory Collision 10",
+   "est": "19:00",
+   "venue": "GelreDome",
+   "city": "Arnhem",
+   "cc": "NL",
+   "tz": "Europe/Amsterdam",
+   "wiki": "2026 in Glory#Glory Collision 10",
+   "src": "2026 in Glory"
+  },
+  {
    "id": "w-k-1-fighting-network-in-bulgaria-2026-1212",
    "date": "2026-12-12",
    "org": "K-1",
@@ -67,7 +127,7 @@
    "city": "Burgas",
    "cc": "BG",
    "tz": "Europe/Sofia",
-   "wiki": "",
+   "wiki": "2026 in K-1#K-1 Fighting Network in Bulgaria 2026",
    "src": "2026 in K-1"
   },
   {
@@ -116,6 +176,21 @@
    "src": "List of UFC events"
   },
   {
+   "id": "w-xtb-ksw-124-1219",
+   "date": "2026-12-19",
+   "org": "KSW",
+   "orgLabel": "KSW",
+   "disc": "MMA",
+   "title": "XTB KSW 124: Pawlak vs. Kuberski",
+   "est": "20:00",
+   "venue": "Gliwice Arena",
+   "city": "Gliwice",
+   "cc": "PL",
+   "tz": "Europe/Warsaw",
+   "wiki": "2026 in Konfrontacja Sztuk Walki#XTB KSW 124: Pawlak vs. Kuberski",
+   "src": "2026 in Konfrontacja Sztuk Walki"
+  },
+  {
    "id": "w-pfl-lyon-1219",
    "date": "2026-12-19",
    "org": "PFL",
@@ -142,8 +217,68 @@
    "city": "Yokohama",
    "cc": "JP",
    "tz": "Asia/Tokyo",
-   "wiki": "",
+   "wiki": "2026 in K-1#K-1 World MAX 2026 -70kg World Championship Tournament Final",
    "src": "2026 in K-1"
+  },
+  {
+   "id": "w-oktagon-100-1229",
+   "date": "2026-12-29",
+   "org": "OKTAGON",
+   "orgLabel": "OKTAGON",
+   "disc": "MMA",
+   "title": "Oktagon 100: Jotko vs. Muradov",
+   "est": "19:00",
+   "venue": "O2 Arena",
+   "city": "Prague",
+   "cc": "CZ",
+   "tz": "Europe/Prague",
+   "wiki": "2026 in Oktagon MMA#Oktagon 100: Jotko vs. Muradov",
+   "src": "2026 in Oktagon MMA"
+  },
+  {
+   "id": "w-super-rizin-6-1231",
+   "date": "2026-12-31",
+   "org": "RIZIN",
+   "orgLabel": "RIZIN",
+   "disc": "MMA",
+   "title": "Super Rizin 6",
+   "est": "14:00",
+   "venue": "Vantelin Dome Nagoya",
+   "city": "Nagoya",
+   "cc": "JP",
+   "tz": "Asia/Tokyo",
+   "wiki": "2026 in Rizin Fighting Federation#Super Rizin 6",
+   "src": "2026 in Rizin Fighting Federation"
+  },
+  {
+   "id": "w-glory-rivals-7-0116",
+   "date": "2027-01-16",
+   "org": "Glory",
+   "orgLabel": "GLORY",
+   "disc": "Kickboksen",
+   "title": "Glory Rivals 7",
+   "est": "19:00",
+   "venue": "Topsportcentrum Almere",
+   "city": "Almere",
+   "cc": "NL",
+   "tz": "Europe/Amsterdam",
+   "wiki": "2027 in Glory#Glory Rivals 7",
+   "src": "2027 in Glory"
+  },
+  {
+   "id": "w-oktagon-101-0116",
+   "date": "2027-01-16",
+   "org": "OKTAGON",
+   "orgLabel": "OKTAGON",
+   "disc": "MMA",
+   "title": "Oktagon 101: Dalaslan vs. Kinehan",
+   "est": "19:00",
+   "venue": "Hanns-Martin-Schleyer-Halle",
+   "city": "Stuttgart",
+   "cc": "DE",
+   "tz": "Europe/Berlin",
+   "wiki": "2027 in Oktagon MMA#Oktagon 101: Dalaslan vs. Kinehan",
+   "src": "2027 in Oktagon MMA"
   },
   {
    "id": "w-ufc-fight-night-0116",
@@ -161,6 +296,36 @@
    "src": "List of UFC events"
   },
   {
+   "id": "w-bkfsea-bruise-cruise-0123",
+   "date": "2027-01-23",
+   "org": "BKFC",
+   "orgLabel": "BKFC",
+   "disc": "Boksen",
+   "title": "BKFSea Bruise Cruise: Stewart vs. Duran",
+   "est": "20:00",
+   "venue": "Norwegian Jewel",
+   "city": "The Bahamas",
+   "cc": "",
+   "tz": "",
+   "wiki": "2027 in Bare Knuckle Fighting Championship#BKFSea Bruise Cruise: Stewart vs. Duran",
+   "src": "2027 in Bare Knuckle Fighting Championship"
+  },
+  {
+   "id": "w-ksw-125-0123",
+   "date": "2027-01-23",
+   "org": "KSW",
+   "orgLabel": "KSW",
+   "disc": "MMA",
+   "title": "KSW 125: Leśko vs. Różański",
+   "est": "20:00",
+   "venue": "ATM Studio",
+   "city": "Warsaw",
+   "cc": "PL",
+   "tz": "Europe/Warsaw",
+   "wiki": "2027 in Konfrontacja Sztuk Walki#KSW 125: Leśko vs. Różański",
+   "src": "2027 in Konfrontacja Sztuk Walki"
+  },
+  {
    "id": "w-ufc-fight-night-0123",
    "date": "2027-01-23",
    "org": "UFC",
@@ -176,6 +341,21 @@
    "src": "List of UFC events"
   },
   {
+   "id": "w-oktagon-102-0130",
+   "date": "2027-01-30",
+   "org": "OKTAGON",
+   "orgLabel": "OKTAGON",
+   "disc": "MMA",
+   "title": "Oktagon 102: Kincl vs. Humburger",
+   "est": "19:00",
+   "venue": "Home Credit Arena",
+   "city": "Liberec",
+   "cc": "CZ",
+   "tz": "Europe/Prague",
+   "wiki": "2027 in Oktagon MMA#Oktagon 102: Kincl vs. Humburger",
+   "src": "2027 in Oktagon MMA"
+  },
+  {
    "id": "w-ufc-336-0130",
    "date": "2027-01-30",
    "org": "UFC",
@@ -189,6 +369,21 @@
    "tz": "America/Toronto",
    "wiki": "UFC 336",
    "src": "List of UFC events"
+  },
+  {
+   "id": "w-glory-111-0206",
+   "date": "2027-02-06",
+   "org": "Glory",
+   "orgLabel": "GLORY",
+   "disc": "Kickboksen",
+   "title": "Glory 111",
+   "est": "19:00",
+   "venue": "RTM Stage",
+   "city": "Rotterdam",
+   "cc": "NL",
+   "tz": "Europe/Amsterdam",
+   "wiki": "2027 in Glory#Glory 111",
+   "src": "2027 in Glory"
   },
   {
    "id": "w-ufc-fight-night-0207",
@@ -217,7 +412,7 @@
    "city": "Tokyo",
    "cc": "JP",
    "tz": "Asia/Tokyo",
-   "wiki": "",
+   "wiki": "2027 in K-1#K-1 World GP 2027 -90kg World Championship Tournament Final 16",
    "src": "2027 in K-1"
   },
   {
@@ -234,6 +429,36 @@
    "tz": "America/New_York",
    "wiki": "",
    "src": "List of UFC events"
+  },
+  {
+   "id": "w-ksw-126-0220",
+   "date": "2027-02-20",
+   "org": "KSW",
+   "orgLabel": "KSW",
+   "disc": "MMA",
+   "title": "KSW 126",
+   "est": "20:00",
+   "venue": "",
+   "city": "Wrocław",
+   "cc": "PL",
+   "tz": "Europe/Warsaw",
+   "wiki": "2027 in Konfrontacja Sztuk Walki#KSW 126",
+   "src": "2027 in Konfrontacja Sztuk Walki"
+  },
+  {
+   "id": "w-oktagon-103-0220",
+   "date": "2027-02-20",
+   "org": "OKTAGON",
+   "orgLabel": "OKTAGON",
+   "disc": "MMA",
+   "title": "Oktagon 103: Vienna",
+   "est": "19:00",
+   "venue": "Wiener Stadthalle",
+   "city": "Vienna",
+   "cc": "AT",
+   "tz": "Europe/Vienna",
+   "wiki": "2027 in Oktagon MMA#Oktagon 103: Vienna",
+   "src": "2027 in Oktagon MMA"
   },
   {
    "id": "w-ufc-337-0220",
@@ -266,6 +491,21 @@
    "src": "List of UFC events"
   },
   {
+   "id": "w-oktagon-104-0306",
+   "date": "2027-03-06",
+   "org": "OKTAGON",
+   "orgLabel": "OKTAGON",
+   "disc": "MMA",
+   "title": "Oktagon 104: Fleury vs. Todev 2",
+   "est": "19:00",
+   "venue": "Mustang Aréna",
+   "city": "Ostrava",
+   "cc": "CZ",
+   "tz": "Europe/Prague",
+   "wiki": "2027 in Oktagon MMA#Oktagon 104: Fleury vs. Todev 2",
+   "src": "2027 in Oktagon MMA"
+  },
+  {
    "id": "w-ufc-fight-night-301-0306",
    "date": "2027-03-06",
    "org": "UFC",
@@ -281,6 +521,36 @@
    "src": "List of UFC events"
   },
   {
+   "id": "w-glory-rivals-8-0320",
+   "date": "2027-03-20",
+   "org": "Glory",
+   "orgLabel": "GLORY",
+   "disc": "Kickboksen",
+   "title": "Glory Rivals 8",
+   "est": "19:00",
+   "venue": "Topsportcentrum IISPA",
+   "city": "Almelo",
+   "cc": "NL",
+   "tz": "Europe/Amsterdam",
+   "wiki": "2027 in Glory#Glory Rivals 8",
+   "src": "2027 in Glory"
+  },
+  {
+   "id": "w-oktagon-106-0501",
+   "date": "2027-05-01",
+   "org": "OKTAGON",
+   "orgLabel": "OKTAGON",
+   "disc": "MMA",
+   "title": "Oktagon 106",
+   "est": "19:00",
+   "venue": "Ondrej Nepela Arena",
+   "city": "Bratislava",
+   "cc": "SK",
+   "tz": "Europe/Bratislava",
+   "wiki": "2027 in Oktagon MMA#Oktagon 106",
+   "src": "2027 in Oktagon MMA"
+  },
+  {
    "id": "w-k-1-world-gp-2027-90kg-world-championshi-0509",
    "date": "2027-05-09",
    "org": "K-1",
@@ -292,8 +562,38 @@
    "city": "Tokyo",
    "cc": "JP",
    "tz": "Asia/Tokyo",
-   "wiki": "",
+   "wiki": "2027 in K-1#K-1 World GP 2027 -90kg World Championship Tournament Final",
    "src": "2027 in K-1"
+  },
+  {
+   "id": "w-oktagon-infinity-0515",
+   "date": "2027-05-15",
+   "org": "OKTAGON",
+   "orgLabel": "OKTAGON",
+   "disc": "MMA",
+   "title": "Oktagon Infinity: Düsseldorf",
+   "est": "19:00",
+   "venue": "Merkur Spiel-Arena",
+   "city": "Düsseldorf",
+   "cc": "DE",
+   "tz": "Europe/Berlin",
+   "wiki": "2027 in Oktagon MMA#Oktagon Infinity: Düsseldorf",
+   "src": "2027 in Oktagon MMA"
+  },
+  {
+   "id": "w-oktagon-109-0619",
+   "date": "2027-06-19",
+   "org": "OKTAGON",
+   "orgLabel": "OKTAGON",
+   "disc": "MMA",
+   "title": "Oktagon 109",
+   "est": "19:00",
+   "venue": "T Arena",
+   "city": "Brno",
+   "cc": "CZ",
+   "tz": "Europe/Prague",
+   "wiki": "2027 in Oktagon MMA#Oktagon 109",
+   "src": "2027 in Oktagon MMA"
   },
   {
    "id": "w-k-1-genki-2027-0704",
@@ -307,8 +607,23 @@
    "city": "Tokyo",
    "cc": "JP",
    "tz": "Asia/Tokyo",
-   "wiki": "",
+   "wiki": "2027 in K-1#K-1 Genki 2027",
    "src": "2027 in K-1"
+  },
+  {
+   "id": "w-oktagon-0724",
+   "date": "2027-07-24",
+   "org": "OKTAGON",
+   "orgLabel": "OKTAGON",
+   "disc": "MMA",
+   "title": "Oktagon: Berlin 2027",
+   "est": "19:00",
+   "venue": "Uber Arena",
+   "city": "Berlin",
+   "cc": "DE",
+   "tz": "Europe/Berlin",
+   "wiki": "2027 in Oktagon MMA#Oktagon: Berlin 2027",
+   "src": "2027 in Oktagon MMA"
   },
   {
    "id": "w-k-1-fukuoka-2027-1011",
@@ -322,7 +637,7 @@
    "city": "Fukuoka",
    "cc": "JP",
    "tz": "Asia/Tokyo",
-   "wiki": "",
+   "wiki": "2027 in K-1#K-1 Fukuoka 2027",
    "src": "2027 in K-1"
   },
   {
@@ -337,7 +652,7 @@
    "city": "Tokyo",
    "cc": "JP",
    "tz": "Asia/Tokyo",
-   "wiki": "",
+   "wiki": "2027 in K-1#K-1 Revenge III",
    "src": "2027 in K-1"
   }
  ],
@@ -517,7 +832,7 @@
    ],
    "done": true,
    "page": "2026 in Professional Fighters League",
-   "at": "2026-12-12T22:46:48+00:00"
+   "at": "2026-12-12T22:52:43+00:00"
   },
   "w-pfl-africa-4-1212": {
    "fights": [
@@ -646,7 +961,7 @@
    ],
    "done": false,
    "page": "PFL Africa 4 (2026)",
-   "at": "2026-12-12T22:46:49+00:00"
+   "at": "2026-12-12T22:52:43+00:00"
   },
   "w-ufc-335-1212": {
    "fights": [
@@ -798,10 +1113,738 @@
    ],
    "done": true,
    "page": "UFC 335",
-   "at": "2026-12-12T22:46:49+00:00"
+   "at": "2026-12-12T22:52:44+00:00"
+  },
+  "w-bkfc-fight-night-hershey-1204": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 79
+     },
+     "a": "Dustin Pague",
+     "b": "Mike Richman",
+     "bwp": "Mike Richman",
+     "role": "main"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "",
+      "w": false,
+      "raw": "Ironweight 102 kg",
+      "kg": 102
+     },
+     "a": "Sam Alvey",
+     "b": "Jonathan Miller",
+     "awp": "Sam Alvey",
+     "role": "co"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 79
+     },
+     "a": "Matthew Semelsberger",
+     "b": "Michael Manno",
+     "awp": "Matthew Semelsberger",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 61
+     },
+     "a": "Benjamin Moser",
+     "b": "Julian Valencia",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false,
+      "kg": 120
+     },
+     "a": "Pat Carroll",
+     "b": "Nelson Best",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Elijah Harris",
+     "b": "Stevo Morris",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Jay Haas",
+     "b": "Eduardo Peralta",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false,
+      "kg": 61
+     },
+     "a": "Hunter Starner",
+     "b": "Blaine Shutt",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "CR",
+      "w": false,
+      "kg": 93
+     },
+     "a": "Lex Ludlow",
+     "b": "Mike Liberto",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Zach Pannell",
+     "b": "Zachary Shingara",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Colin Reeser",
+     "b": "Fabricio Berrun",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false,
+      "kg": 120
+     },
+     "a": "Brian Newman",
+     "b": "Dale Reed",
+     "role": ""
+    }
+   ],
+   "done": false,
+   "page": "2026 in Bare Knuckle Fighting Championship",
+   "at": "2026-12-12T22:52:42+00:00"
+  },
+  "w-bkfc-97-hollywood-fl-1211": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 75
+     },
+     "a": "Bryce Henry",
+     "b": "Clay Collard",
+     "bwp": "Clay Collard",
+     "role": "main"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 75
+     },
+     "a": "Gorjan Slaveski",
+     "b": "Joe Elmore",
+     "role": "co"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "FL",
+      "w": false,
+      "kg": 57
+     },
+     "a": "Jessica Eye",
+     "b": "Desiree Yanez",
+     "awp": "Jessica Eye",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 79
+     },
+     "a": "Francesco Ricchi",
+     "b": "Zeb Vincent",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "",
+      "w": false,
+      "raw": "Ironweight 102 kg",
+      "kg": 102
+     },
+     "a": "Brandon Alfano",
+     "b": "Alex Davis",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 75
+     },
+     "a": "Murat Kazgan",
+     "b": "Israel Rodriguez",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Howard Davis",
+     "b": "Elvin Brito",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 79
+     },
+     "a": "Leo Acanda",
+     "b": "Justin Walters",
+     "role": ""
+    }
+   ],
+   "done": false,
+   "page": "2026 in Bare Knuckle Fighting Championship",
+   "at": "2026-12-12T22:52:42+00:00"
+  },
+  "w-glory-collision-10-1212": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false,
+      "kg": 95
+     },
+     "a": "Mory Kromah",
+     "b": "Antonio Plazibat",
+     "awp": "Mory Kromah",
+     "bwp": "Antonio Plazibat",
+     "title": true,
+     "role": "main",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 77
+     },
+     "a": "Chico Kwasi",
+     "b": "Anwar Ouled-Chaib",
+     "awp": "Chico Kwasi",
+     "title": true,
+     "role": "co",
+     "m": "TKO",
+     "r": 1,
+     "tm": "2:49",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "LH",
+      "w": false,
+      "kg": 95
+     },
+     "a": "Tarik Khbabez",
+     "b": "Mohamed Touchassie",
+     "awp": "Tarik Khbabez",
+     "bwp": "Mohamed Touchassie",
+     "title": true,
+     "role": "",
+     "m": "DEC",
+     "dt": "S",
+     "r": 5,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "LH",
+      "w": false,
+      "kg": 95
+     },
+     "a": "Donovan Wisse",
+     "b": "Ștefan Lătescu",
+     "awp": "Donovan Wisse",
+     "bwp": "Ștefan Lătescu",
+     "role": "",
+     "m": "TKO",
+     "r": 1,
+     "tm": "2:18",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 77
+     },
+     "a": "Chico Kwasi",
+     "b": "Fikri Sabri",
+     "awp": "Chico Kwasi",
+     "role": "",
+     "m": "TKO",
+     "r": 2,
+     "tm": "2:59",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 77
+     },
+     "a": "Anwar Ouled-Chaib",
+     "b": "Jay Overmeer",
+     "bwp": "Jay Overmeer",
+     "role": "",
+     "m": "TKO",
+     "r": 2,
+     "tm": "2:47",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false,
+      "kg": 95
+     },
+     "a": "Bahram Rajabzadeh",
+     "b": "Sina Karimian",
+     "awp": "Bahram Rajabzadeh",
+     "bwp": "Sina Karimian",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 77
+     },
+     "a": "Chico Kwasi",
+     "b": "Mohammed Hamdi",
+     "awp": "Chico Kwasi",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 77
+     },
+     "a": "Fikri Sabri",
+     "b": "Dmitry Menshikov",
+     "bwp": "Dmitry Menshikov",
+     "role": "",
+     "m": "TKO",
+     "r": 2,
+     "tm": "2:01",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 77
+     },
+     "a": "Jay Overmeer",
+     "b": "Antonio Krajinović",
+     "awp": "Jay Overmeer",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 77
+     },
+     "a": "Anwar Ouled-Chaib",
+     "b": "Teodor Hristov",
+     "bwp": "Teodor Hristov",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 77
+     },
+     "a": "Hamicha",
+     "b": "Nikola Todorović",
+     "awp": "Hamicha",
+     "bwp": "Nikola Todorović",
+     "role": "",
+     "m": "DEC",
+     "dt": "M",
+     "r": 3,
+     "tm": "3:00",
+     "win": "a"
+    }
+   ],
+   "done": true,
+   "page": "2026 in Glory",
+   "at": "2026-12-12T22:52:43+00:00"
+  },
+  "w-glory-rivals-7-0116": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "CW",
+      "w": false,
+      "kg": 72.5
+     },
+     "a": "Younes Smaili",
+     "b": "Anouar Afakir",
+     "awp": "Younes Smaili",
+     "role": "main"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 85
+     },
+     "a": "TBA",
+     "b": "TBA",
+     "role": "co"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Jeffrey van Duijn",
+     "b": "Amin Bouhedadja",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false,
+      "kg": 95
+     },
+     "a": "Chahid Chaquibi",
+     "b": "Valentino Brunswijk",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 85
+     },
+     "a": "TBA",
+     "b": "TBA",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 85
+     },
+     "a": "TBA",
+     "b": "TBA",
+     "role": ""
+    }
+   ],
+   "done": false,
+   "page": "2027 in Glory",
+   "at": "2026-12-12T22:52:44+00:00"
+  },
+  "w-bkfsea-bruise-cruise-0123": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Kai Stewart",
+     "b": "Bryan Duran",
+     "awp": "Kai Stewart",
+     "title": true,
+     "role": "main"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 75
+     },
+     "a": "George Thorpe",
+     "b": "Josh Kuhne",
+     "role": "co"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Nathan Rivera",
+     "b": "Brandon Meneses",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "",
+      "w": false,
+      "raw": "Ironweight 102 kg",
+      "kg": 102
+     },
+     "a": "Julio Perez Rodriguez",
+     "b": "Gabriel Mota",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Ramiro Figueroa",
+     "b": "Mick Whitehead",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Famez",
+     "b": "Josh Marer",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Joey Gambino",
+     "b": "Matt Denning",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Cole Ferrell",
+     "b": "Amos Collins",
+     "role": ""
+    }
+   ],
+   "done": false,
+   "page": "2027 in Bare Knuckle Fighting Championship",
+   "at": "2026-12-12T22:52:44+00:00"
   }
  },
  "champions": {
+  "UFC": [
+   {
+    "c": "H",
+    "w": false,
+    "i": false,
+    "d": "",
+    "name": "Ciryl Gane",
+    "wp": "France",
+    "since": "2026-09-14"
+   },
+   {
+    "c": "LH",
+    "w": false,
+    "i": false,
+    "d": "",
+    "name": "Carlos Ulberg",
+    "wp": "New Zealand",
+    "since": "2026-04-11"
+   },
+   {
+    "c": "M",
+    "w": false,
+    "i": false,
+    "d": "",
+    "name": "Sean Strickland",
+    "wp": "United States",
+    "since": "2026-05-09"
+   },
+   {
+    "c": "W",
+    "w": false,
+    "i": false,
+    "d": "",
+    "name": "Islam Makhachev",
+    "wp": "Russia",
+    "since": "2025-11-15"
+   },
+   {
+    "c": "L",
+    "w": false,
+    "i": false,
+    "d": "",
+    "name": "Justin Gaethje",
+    "wp": "United States",
+    "since": "2026-06-14"
+   },
+   {
+    "c": "F",
+    "w": false,
+    "i": false,
+    "d": "",
+    "name": "Alexander Volkanovski",
+    "wp": "Australia",
+    "since": "2025-04-12"
+   },
+   {
+    "c": "B",
+    "w": false,
+    "i": false,
+    "d": "",
+    "name": "Petr Yan",
+    "wp": "Russia",
+    "since": "2025-12-06"
+   },
+   {
+    "c": "FL",
+    "w": false,
+    "i": false,
+    "d": "",
+    "name": "Joshua Van",
+    "wp": "Myanmar",
+    "since": "2025-12-06"
+   },
+   {
+    "c": "B",
+    "w": true,
+    "i": false,
+    "d": "",
+    "name": "Kayla Harrison",
+    "wp": "United States",
+    "since": "2025-06-07"
+   },
+   {
+    "c": "FL",
+    "w": true,
+    "i": false,
+    "d": "",
+    "name": "Natália Silva",
+    "wp": "Brazil",
+    "since": "2026-10-03"
+   },
+   {
+    "c": "S",
+    "w": true,
+    "i": false,
+    "d": "",
+    "name": "Mackenzie Dern",
+    "wp": "Brazil",
+    "since": "2025-10-25"
+   }
+  ],
   "ONE": [
    {
     "c": "H",
@@ -1595,6 +2638,17 @@
    "spoiler": true
   },
   {
+   "id": "r7bdfdb524e",
+   "org": "Boksen",
+   "date": "2026-12-12",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-results/121105/dmitry-bivol-routs-callum-smith-watch-full-fight-video-highlights-boxing-news-2026",
+   "title": "Dmitry Bivol routs Callum Smith, watch full fight video highlights",
+   "spoiler": false
+  },
+  {
    "id": "r90537562eb",
    "org": "Boksen",
    "date": "2026-12-12",
@@ -1658,17 +2712,6 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-news/120929/bob-arum-says-dana-white-between-rock-and-hard-place-boxing-news-2026",
    "title": "‘He has to give serious consideration whether he wants to stay in boxing’: Bob Arum says Dana White between rock and hard place",
-   "spoiler": false
-  },
-  {
-   "id": "r1a6c15cbf1",
-   "org": "Boksen",
-   "date": "2026-12-10",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/120925/tomoki-kameda-vs-mirco-cuello-in-the-works-for-vacant-wba-featherweight-belt",
-   "title": "Tomoki Kameda vs Mirco Cuello in the works for vacant WBA featherweight belt",
    "spoiler": false
   }
  ],
@@ -1905,6 +2948,124 @@
   },
   "Miguel Trindade": {
    "wp": "Portugal"
+  },
+  "Mike Richman": {
+   "wp": "Mike_Richman",
+   "cc": "US",
+   "born": "1985-06-23"
+  },
+  "Sam Alvey": {
+   "wp": "Sam_Alvey",
+   "cc": "US",
+   "born": "1986-05-06",
+   "h": 188
+  },
+  "Matthew Semelsberger": {
+   "wp": "Matthew_Semelsberger",
+   "cc": "US",
+   "born": "1992-11-23"
+  },
+  "Clay Collard": {
+   "wp": "Clay_Collard",
+   "cc": "US",
+   "born": "1993-03-10"
+  },
+  "Jessica Eye": {
+   "wp": "Jessica_Eye",
+   "cc": "US",
+   "born": "1986-07-27",
+   "h": 168
+  },
+  "Antonio Plazibat": {
+   "wp": "Antonio_Plazibat",
+   "cc": "HR",
+   "born": "1993-12-12"
+  },
+  "Mohamed Touchassie": {
+   "wp": "Mohamed_Touchassie",
+   "born": "2001-10-20"
+  },
+  "Donovan Wisse": {
+   "wp": "Donovan_Wisse",
+   "born": "1997-02-21"
+  },
+  "Ștefan Lătescu": {
+   "wp": "Ștefan_Lătescu",
+   "born": "2001-12-25"
+  },
+  "Jay Overmeer": {
+   "wp": "Jay_Overmeer",
+   "born": "1996-12-01"
+  },
+  "Bahram Rajabzadeh": {
+   "wp": "Bahram_Rajabzadeh",
+   "cc": "AZ",
+   "born": "1991-08-03",
+   "h": 187
+  },
+  "Sina Karimian": {
+   "wp": "Sina_Karimian",
+   "born": "1988-01-23"
+  },
+  "Dmitry Menshikov": {
+   "wp": "Dmitry_Menshikov",
+   "born": "1997-12-01"
+  },
+  "Teodor Hristov": {
+   "wp": "Teodor_Hristov",
+   "born": "2000-01-01"
+  },
+  "Hamicha": {
+   "wp": "Hamicha",
+   "cc": "NL",
+   "born": "1996-06-01"
+  },
+  "Nikola Todorović": {
+   "wp": "Nikola_Todorović",
+   "born": "1998-06-17"
+  },
+  "Younes Smaili": {
+   "wp": "Younes_Smaili",
+   "born": "1998-06-20"
+  },
+  "Kai Stewart": {
+   "wp": "Kai_Stewart",
+   "cc": "US",
+   "born": "2000-06-17",
+   "h": 173
+  },
+  "Ciryl Gane": {
+   "wp": "France"
+  },
+  "Carlos Ulberg": {
+   "wp": "New_Zealand"
+  },
+  "Sean Strickland": {
+   "wp": "United_States"
+  },
+  "Islam Makhachev": {
+   "wp": "Russia"
+  },
+  "Justin Gaethje": {
+   "wp": "United_States"
+  },
+  "Alexander Volkanovski": {
+   "wp": "Australia"
+  },
+  "Petr Yan": {
+   "wp": "Russia"
+  },
+  "Joshua Van": {
+   "wp": "Myanmar"
+  },
+  "Kayla Harrison": {
+   "wp": "United_States"
+  },
+  "Natália Silva": {
+   "wp": "Brazil"
+  },
+  "Mackenzie Dern": {
+   "wp": "Brazil"
   }
  },
  "tickets": []
