@@ -178,6 +178,14 @@ def main():
         s = summ.get(n['id'])
         news_out.append(dict(n, **({k: s[k] for k in ('sum', 'tr') if k in s} if s else {})))
 
+    # foto's bij het nieuws (Wikimedia Commons, vrije licenties; anders standaardfoto van de organisatie)
+    try:
+        from photos import photos
+        photos(news_out, data['events'], DOCS, log)
+    except Exception as e:  # noqa: BLE001
+        errors.append('photos: %s' % e)
+        log('FOUT photos: %s' % e)
+
     stamp = now().isoformat()
     for k in changed:
         meta.setdefault('changed', {})[k] = stamp
