@@ -1,0 +1,1911 @@
+{
+ "v": 1,
+ "at": "2026-12-12T22:48:00+00:00",
+ "changed": {
+  "fighters": "2026-12-12T22:48:00+00:00",
+  "champions": "2026-12-12T22:48:00+00:00",
+  "news": "2026-12-12T22:48:00+00:00",
+  "cards": "2026-12-12T22:48:00+00:00",
+  "events": "2026-12-12T22:48:00+00:00"
+ },
+ "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
+ "events": [
+  {
+   "id": "w-k-1-fighting-network-in-france-2026-1205",
+   "date": "2026-12-05",
+   "org": "K-1",
+   "orgLabel": "K-1",
+   "disc": "Kickboksen",
+   "title": "K-1 Fighting Network in France 2026",
+   "est": "18:00",
+   "venue": "Palais des Sports Dijon",
+   "city": "Dijon",
+   "cc": "FR",
+   "tz": "Europe/Paris",
+   "wiki": "",
+   "src": "2026 in K-1"
+  },
+  {
+   "id": "w-ufc-fight-night-1205",
+   "date": "2026-12-05",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC Fight Night: Adesanya vs. Kopylov",
+   "est": "19:00",
+   "venue": "anb Arena",
+   "city": "Riyadh",
+   "cc": "SA",
+   "tz": "Asia/Riyadh",
+   "wiki": "",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-pfl-mena-12-1211",
+   "date": "2026-12-11",
+   "org": "PFL",
+   "orgLabel": "PFL",
+   "disc": "MMA",
+   "title": "PFL MENA 12",
+   "est": "20:00",
+   "venue": "Dhahran Expo",
+   "city": "Khobar",
+   "cc": "SA",
+   "tz": "Asia/Riyadh",
+   "wiki": "PFL MENA 12",
+   "src": "List of Professional Fighters League events"
+  },
+  {
+   "id": "w-k-1-fighting-network-in-bulgaria-2026-1212",
+   "date": "2026-12-12",
+   "org": "K-1",
+   "orgLabel": "K-1",
+   "disc": "Kickboksen",
+   "title": "K-1 Fighting Network in Bulgaria 2026",
+   "est": "18:00",
+   "venue": "Hall Mladost",
+   "city": "Burgas",
+   "cc": "BG",
+   "tz": "Europe/Sofia",
+   "wiki": "",
+   "src": "2026 in K-1"
+  },
+  {
+   "id": "w-one-fight-night-49-1212",
+   "date": "2026-12-12",
+   "org": "ONE",
+   "orgLabel": "ONE",
+   "disc": "Gemengd",
+   "title": "ONE Fight Night 49",
+   "est": "19:00",
+   "venue": "Lumpinee Boxing Stadium",
+   "city": "Bangkok",
+   "cc": "TH",
+   "tz": "Asia/Bangkok",
+   "wiki": "",
+   "src": "List of ONE Championship events"
+  },
+  {
+   "id": "w-pfl-africa-4-1212",
+   "date": "2026-12-12",
+   "org": "PFL",
+   "orgLabel": "PFL",
+   "disc": "MMA",
+   "title": "PFL Africa 4",
+   "est": "20:00",
+   "venue": "BK Arena",
+   "city": "Kigali",
+   "cc": "RW",
+   "tz": "Africa/Kigali",
+   "wiki": "PFL Africa 4 (2026)",
+   "src": "List of Professional Fighters League events"
+  },
+  {
+   "id": "w-ufc-335-1212",
+   "date": "2026-12-12",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC 335: Oliveira vs. Lopes",
+   "est": "19:00",
+   "venue": "T-Mobile Arena",
+   "city": "Las Vegas",
+   "cc": "US",
+   "tz": "America/Los_Angeles",
+   "wiki": "UFC 335",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-pfl-lyon-1219",
+   "date": "2026-12-19",
+   "org": "PFL",
+   "orgLabel": "PFL",
+   "disc": "MMA",
+   "title": "PFL Lyon: Lapilus vs. McKee",
+   "est": "20:00",
+   "venue": "LDLC Arena",
+   "city": "Décines-Charpieu",
+   "cc": "FR",
+   "tz": "Europe/Paris",
+   "wiki": "",
+   "src": "List of Professional Fighters League events"
+  },
+  {
+   "id": "w-k-1-world-max-2026-70kg-world-championsh-1229",
+   "date": "2026-12-29",
+   "org": "K-1",
+   "orgLabel": "K-1",
+   "disc": "Kickboksen",
+   "title": "K-1 World MAX 2026 -70kg World Championship Tournament Final",
+   "est": "18:00",
+   "venue": "Yokohama Buntai",
+   "city": "Yokohama",
+   "cc": "JP",
+   "tz": "Asia/Tokyo",
+   "wiki": "",
+   "src": "2026 in K-1"
+  },
+  {
+   "id": "w-ufc-fight-night-0116",
+   "date": "2027-01-16",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC Fight Night: Rodríguez vs. Garcia",
+   "est": "19:00",
+   "venue": "American Airlines Center",
+   "city": "Dallas",
+   "cc": "US",
+   "tz": "America/Chicago",
+   "wiki": "",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-ufc-fight-night-0123",
+   "date": "2027-01-23",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC Fight Night: Bonfim vs. Brady",
+   "est": "19:00",
+   "venue": "Meta Apex",
+   "city": "Las Vegas",
+   "cc": "US",
+   "tz": "America/Los_Angeles",
+   "wiki": "",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-ufc-336-0130",
+   "date": "2027-01-30",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC 336: Van vs. Kape",
+   "est": "19:00",
+   "venue": "Scotiabank Arena",
+   "city": "Toronto",
+   "cc": "CA",
+   "tz": "America/Toronto",
+   "wiki": "UFC 336",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-ufc-fight-night-0207",
+   "date": "2027-02-07",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC Fight Night: Salkilld vs. Saint Denis",
+   "est": "19:00",
+   "venue": "Afterpay Arena",
+   "city": "Sydney",
+   "cc": "AU",
+   "tz": "Australia/Sydney",
+   "wiki": "",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-k-1-world-gp-2027-90kg-world-championshi-0211",
+   "date": "2027-02-11",
+   "org": "K-1",
+   "orgLabel": "K-1",
+   "disc": "Kickboksen",
+   "title": "K-1 World GP 2027 -90kg World Championship Tournament Final 16",
+   "est": "18:00",
+   "venue": "Yoyogi 2nd Gymnasium",
+   "city": "Tokyo",
+   "cc": "JP",
+   "tz": "Asia/Tokyo",
+   "wiki": "",
+   "src": "2027 in K-1"
+  },
+  {
+   "id": "w-ufc-fight-night-0213",
+   "date": "2027-02-13",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC Fight Night: Pyfer vs. Nickal",
+   "est": "19:00",
+   "venue": "Rocket Arena",
+   "city": "Cleveland",
+   "cc": "US",
+   "tz": "America/New_York",
+   "wiki": "",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-ufc-337-0220",
+   "date": "2027-02-20",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC 337",
+   "est": "19:00",
+   "venue": "Kia Center",
+   "city": "Orlando",
+   "cc": "US",
+   "tz": "America/New_York",
+   "wiki": "UFC 337",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-ufc-fight-night-300-0227",
+   "date": "2027-02-27",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC Fight Night 300",
+   "est": "19:00",
+   "venue": "Meta Apex",
+   "city": "Las Vegas",
+   "cc": "US",
+   "tz": "America/Los_Angeles",
+   "wiki": "UFC Fight Night 300",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-ufc-fight-night-301-0306",
+   "date": "2027-03-06",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC Fight Night 301",
+   "est": "19:00",
+   "venue": "Meta Apex",
+   "city": "Las Vegas",
+   "cc": "US",
+   "tz": "America/Los_Angeles",
+   "wiki": "",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-k-1-world-gp-2027-90kg-world-championshi-0509",
+   "date": "2027-05-09",
+   "org": "K-1",
+   "orgLabel": "K-1",
+   "disc": "Kickboksen",
+   "title": "K-1 World GP 2027 -90kg World Championship Tournament Final",
+   "est": "18:00",
+   "venue": "Yoyogi 2nd Gymnasium",
+   "city": "Tokyo",
+   "cc": "JP",
+   "tz": "Asia/Tokyo",
+   "wiki": "",
+   "src": "2027 in K-1"
+  },
+  {
+   "id": "w-k-1-genki-2027-0704",
+   "date": "2027-07-04",
+   "org": "K-1",
+   "orgLabel": "K-1",
+   "disc": "Kickboksen",
+   "title": "K-1 Genki 2027",
+   "est": "18:00",
+   "venue": "Yoyogi 2nd Gymnasium",
+   "city": "Tokyo",
+   "cc": "JP",
+   "tz": "Asia/Tokyo",
+   "wiki": "",
+   "src": "2027 in K-1"
+  },
+  {
+   "id": "w-k-1-fukuoka-2027-1011",
+   "date": "2027-10-11",
+   "org": "K-1",
+   "orgLabel": "K-1",
+   "disc": "Kickboksen",
+   "title": "K-1 Fukuoka 2027",
+   "est": "18:00",
+   "venue": "Fukuoka Kokusai Center",
+   "city": "Fukuoka",
+   "cc": "JP",
+   "tz": "Asia/Tokyo",
+   "wiki": "",
+   "src": "2027 in K-1"
+  },
+  {
+   "id": "w-k-1-revenge-iii-1123",
+   "date": "2027-11-23",
+   "org": "K-1",
+   "orgLabel": "K-1",
+   "disc": "Kickboksen",
+   "title": "K-1 Revenge III",
+   "est": "18:00",
+   "venue": "Korakuen Hall",
+   "city": "Tokyo",
+   "cc": "JP",
+   "tz": "Asia/Tokyo",
+   "wiki": "",
+   "src": "2027 in K-1"
+  }
+ ],
+ "cards": {
+  "w-pfl-mena-12-1211": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false
+     },
+     "a": "Ramazan Kuramagomedov",
+     "b": "Shamil Musaev",
+     "awp": "Ramazan Kuramagomedov",
+     "bwp": "Shamil Musaev (fighter)",
+     "role": "main",
+     "m": "DEC",
+     "dt": "M",
+     "r": 5,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false
+     },
+     "a": "Usman Nurmagomedov",
+     "b": "Alfie Davis",
+     "awp": "Usman Nurmagomedov",
+     "bwp": "Alfie Davis",
+     "title": true,
+     "role": "co"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false
+     },
+     "a": "Costello van Steenis",
+     "b": "Fabian Edwards",
+     "awp": "Costello van Steenis",
+     "bwp": "Fabian Edwards",
+     "title": true,
+     "role": "",
+     "m": "KO",
+     "r": 3,
+     "tm": "1:48",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false
+     },
+     "a": "Johnny Eblen",
+     "b": "Impa Kasanganay",
+     "awp": "Johnny Eblen",
+     "bwp": "Impa Kasanganay",
+     "role": "",
+     "m": "TKO",
+     "r": 2,
+     "tm": "2:39",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false
+     },
+     "a": "Thad Jean",
+     "b": "Ernesto Rodriguez",
+     "awp": "Thad Jean",
+     "role": "",
+     "m": "TKO",
+     "r": 3,
+     "tm": "2:44",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false
+     },
+     "a": "Usman Nurmagomedov",
+     "b": "Archie Colgan",
+     "awp": "Usman Nurmagomedov",
+     "title": true,
+     "role": "",
+     "m": "TKO",
+     "r": 1,
+     "tm": "3:42",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": true
+     },
+     "a": "Cris Cyborg",
+     "b": "Ketlen Vieira",
+     "awp": "Cris Cyborg",
+     "bwp": "Ketlen Vieira",
+     "title": true,
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false
+     },
+     "a": "Razhabali Shaydullaev",
+     "b": "A.J. McKee",
+     "awp": "Razhabali Shaydullaev",
+     "bwp": "A.J. McKee",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "FL",
+      "w": true
+     },
+     "a": "Jena Bishop",
+     "b": "Liz Carmouche",
+     "awp": "Jena Bishop",
+     "bwp": "Liz Carmouche",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "5:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false
+     },
+     "a": "Vadim Nemkov",
+     "b": "Sergey Bilostenniy",
+     "awp": "Vadim Nemkov",
+     "bwp": "Sergey Bilostenniy",
+     "title": true,
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false
+     },
+     "a": "Taylor Lapilus",
+     "b": "Mitchell McKee",
+     "awp": "Taylor Lapilus",
+     "role": ""
+    }
+   ],
+   "done": true,
+   "page": "2026 in Professional Fighters League",
+   "at": "2026-12-12T22:46:48+00:00"
+  },
+  "w-pfl-africa-4-1212": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false
+     },
+     "a": "Shido Boris Esperança",
+     "b": "David Samuel",
+     "role": "main"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false
+     },
+     "a": "Patrick Ocheme",
+     "b": "Hussain Al Kurdi",
+     "role": "co"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false
+     },
+     "a": "Dwight Joseph",
+     "b": "Raphael Uchegbu",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "S",
+      "w": true
+     },
+     "a": "Juliet Ukah",
+     "b": "Benita van Rooij",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false
+     },
+     "a": "Justin Clarke",
+     "b": "Kevin Odongo",
+     "role": ""
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "M",
+      "w": false
+     },
+     "a": "Emmanuel Lamptey",
+     "b": "Jordan Cabrel Fongno"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "W",
+      "w": false
+     },
+     "a": "Mouhamed Ba",
+     "b": "Rivaldo Pereira"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "S",
+      "w": true
+     },
+     "a": "Felista Mugo",
+     "b": "Sephora Kiala"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "W",
+      "w": false
+     },
+     "a": "Dona Salim Zigui",
+     "b": "Berci Noel Moufouha"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "B",
+      "w": false
+     },
+     "a": "Boule Godogo",
+     "b": "Ridouan Errami"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "M",
+      "w": false
+     },
+     "a": "Yahaya Yahuza",
+     "b": "Eslam Abdul Baset"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "L",
+      "w": false
+     },
+     "a": "Cornel Thompson",
+     "b": "Mor Dieye"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "B",
+      "w": false
+     },
+     "a": "Bilal Lamkhanat",
+     "b": "Isaac Omeda"
+    }
+   ],
+   "done": false,
+   "page": "PFL Africa 4 (2026)",
+   "at": "2026-12-12T22:46:49+00:00"
+  },
+  "w-ufc-335-1212": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false
+     },
+     "a": "Charles Oliveira",
+     "b": "Diego Lopes",
+     "awp": "Charles Oliveira",
+     "bwp": "Diego Lopes (fighter)",
+     "title": true,
+     "role": "main"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false
+     },
+     "a": "Alex Pereira",
+     "b": "Sergei Pavlovich",
+     "awp": "Alex Pereira",
+     "bwp": "Sergei Pavlovich",
+     "role": "co"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "FL",
+      "w": false
+     },
+     "a": "Brandon Moreno",
+     "b": "Charles Johnson",
+     "awp": "Brandon Moreno",
+     "bwp": "Charles Johnson (fighter)",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "CW",
+      "w": false,
+      "lb": 165
+     },
+     "a": "King Green",
+     "b": "Jared Gordon",
+     "awp": "King Green",
+     "bwp": "Jared Gordon",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "LH",
+      "w": false
+     },
+     "a": "Damian Pinas",
+     "b": "Christopher Ewert",
+     "awp": "Damian Pinas",
+     "role": ""
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "B",
+      "w": false
+     },
+     "a": "Kyler Phillips",
+     "b": "Ethyn Ewing",
+     "awp": "Kyler Phillips"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "L",
+      "w": false
+     },
+     "a": "Chase Hooper",
+     "b": "Chris Padilla",
+     "awp": "Chase Hooper"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "B",
+      "w": false
+     },
+     "a": "Chris Gutiérrez",
+     "b": "Cody Haddon",
+     "awp": "Chris Gutiérrez"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "CW",
+      "w": false,
+      "lb": 222
+     },
+     "a": "Quentin Pasley",
+     "b": "Junior Tafa",
+     "bwp": "Junior Tafa"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "B",
+      "w": true
+     },
+     "a": "Jacqueline Cavalcanti",
+     "b": "Michelle Montague",
+     "awp": "Jacqueline Cavalcanti"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "F",
+      "w": false
+     },
+     "a": "Malcolm Wellmaker",
+     "b": "John Yannis"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "S",
+      "w": true
+     },
+     "a": "Angela Hill",
+     "b": "Shanelle Dyer",
+     "awp": "Angela Hill"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "FL",
+      "w": false
+     },
+     "a": "Roque Conceição",
+     "b": "Nilson Rojas",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
+    }
+   ],
+   "done": true,
+   "page": "UFC 335",
+   "at": "2026-12-12T22:46:49+00:00"
+  }
+ },
+ "champions": {
+  "ONE": [
+   {
+    "c": "H",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": null,
+    "wp": "",
+    "since": "2026-05-15"
+   },
+   {
+    "c": "LH",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": null,
+    "wp": "",
+    "since": "2026-05-15"
+   },
+   {
+    "c": "M",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": null,
+    "wp": "",
+    "since": "2026-05-15"
+   },
+   {
+    "c": "W",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": null,
+    "wp": "",
+    "since": "2026-11-18"
+   },
+   {
+    "c": "L",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": "Tye Ruotolo",
+    "wp": "United States",
+    "since": "2026-11-06"
+   },
+   {
+    "c": "F",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": null,
+    "wp": "",
+    "since": "2026-12-10"
+   },
+   {
+    "c": "B",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": "Elbek Alyshov",
+    "wp": "Azerbaijan",
+    "since": "2026-07-31"
+   },
+   {
+    "c": "FL",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": "Avazbek Kholmirzaev",
+    "wp": "Uzbekistan",
+    "since": "2026-04-29"
+   },
+   {
+    "c": "S",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": "Joshua Pacio",
+    "wp": "Philippines",
+    "since": "2024-03-01"
+   },
+   {
+    "c": "H",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": "Roman Kryklia",
+    "wp": "Ukraine",
+    "since": "2026-06-19"
+   },
+   {
+    "c": "LH",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": "Roman Kryklia",
+    "wp": "Ukraine",
+    "since": "2019-11-16"
+   },
+   {
+    "c": "L",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": "Regian Eersel",
+    "wp": "Suriname",
+    "since": "2026-04-10"
+   },
+   {
+    "c": "F",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": "Superbon Singha Mawynn",
+    "wp": "Thailand",
+    "since": "2025-01-06"
+   },
+   {
+    "c": "B",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": "Jonathan Haggerty",
+    "wp": "England",
+    "since": "2023-11-04"
+   },
+   {
+    "c": "FL",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": "Superlek Kiatmuukao",
+    "wp": "Thailand",
+    "since": "2023-01-14"
+   },
+   {
+    "c": "S",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": "Jonathan Di Bella",
+    "wp": "Canada",
+    "since": "2025-10-04"
+   },
+   {
+    "c": "H",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": "Roman Kryklia",
+    "wp": "Ukraine",
+    "since": "2023-12-08"
+   },
+   {
+    "c": "L",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": "Regian Eersel",
+    "wp": "Suriname",
+    "since": "2022-10-22"
+   },
+   {
+    "c": "F",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": "Nico Carrillo",
+    "wp": "Scotland",
+    "since": "2026-07-21"
+   },
+   {
+    "c": "B",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": "Yod-Iq Or Pimolsri",
+    "wp": "Thailand",
+    "since": "2026-09-11"
+   },
+   {
+    "c": "FL",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": "Asadula Imangazaliev",
+    "wp": "Russia",
+    "since": "2026-06-26"
+   },
+   {
+    "c": "S",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": "Prajanchai P.K. Saenchai",
+    "wp": "Thailand",
+    "since": "2023-12-22"
+   },
+   {
+    "c": "A",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": "Nadaka Yoshinari",
+    "wp": "Japan",
+    "since": "2025-11-16"
+   },
+   {
+    "c": "W",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": "Tye Ruotolo",
+    "wp": "United States",
+    "since": "2023-11-04"
+   },
+   {
+    "c": "L",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": "Kade Ruotolo",
+    "wp": "United States",
+    "since": "2022-10-22"
+   },
+   {
+    "c": "FL",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": "Diogo Reis",
+    "wp": "Brazil",
+    "since": "2025-12-06"
+   },
+   {
+    "c": "A",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": null,
+    "wp": "",
+    "since": "2026-06-23"
+   },
+   {
+    "c": "S",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": "Stella Hemetsberger",
+    "wp": "Austria",
+    "since": "2026-02-14"
+   },
+   {
+    "c": "A",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": "Phetjeeja Lukjaoporongtom",
+    "wp": "Thailand",
+    "since": "2024-03-09"
+   },
+   {
+    "c": "S",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": "Stella Hemetsberger",
+    "wp": "Austria",
+    "since": "2025-09-06"
+   },
+   {
+    "c": "A",
+    "w": false,
+    "i": false,
+    "d": "mma",
+    "name": "Allycia Rodrigues",
+    "wp": "Brazil",
+    "since": "2020-08-28"
+   }
+  ],
+  "PFL": [
+   {
+    "c": "H",
+    "w": false,
+    "i": false,
+    "d": "",
+    "name": "Sergey Bilostenniy",
+    "wp": "Russia",
+    "since": "2026-11-14"
+   },
+   {
+    "c": "LH",
+    "w": false,
+    "i": false,
+    "d": "",
+    "name": "Corey Anderson",
+    "wp": "United States",
+    "since": "2025-10-03"
+   },
+   {
+    "c": "M",
+    "w": false,
+    "i": false,
+    "d": "",
+    "name": "Costello van Steenis",
+    "wp": "Spain",
+    "since": "2025-07-19"
+   },
+   {
+    "c": "M",
+    "w": false,
+    "i": true,
+    "d": "",
+    "name": "Johnny Eblen",
+    "wp": "United States",
+    "since": "2026-07-18"
+   },
+   {
+    "c": "W",
+    "w": false,
+    "i": false,
+    "d": "",
+    "name": "Thad Jean",
+    "wp": "United States",
+    "since": "2026-07-25"
+   },
+   {
+    "c": "L",
+    "w": false,
+    "i": false,
+    "d": "",
+    "name": "Usman Nurmagomedov",
+    "wp": "Russia",
+    "since": "2025-10-03"
+   },
+   {
+    "c": "F",
+    "w": false,
+    "i": false,
+    "d": "",
+    "name": "Razhabali Shaydullaev",
+    "wp": "Kyrgyzstan",
+    "since": "2026-09-10"
+   },
+   {
+    "c": "B",
+    "w": false,
+    "i": false,
+    "d": "",
+    "name": null,
+    "wp": "",
+    "since": null
+   },
+   {
+    "c": "F",
+    "w": false,
+    "i": false,
+    "d": "",
+    "name": "Cris Cyborg",
+    "wp": "Brazil",
+    "since": "2025-12-13"
+   },
+   {
+    "c": "FL",
+    "w": false,
+    "i": false,
+    "d": "",
+    "name": "Jena Bishop",
+    "wp": "United States",
+    "since": "2026-10-16"
+   }
+  ],
+  "Glory": [
+   {
+    "c": "H",
+    "w": false,
+    "i": false,
+    "d": "",
+    "name": "Mory Kromah",
+    "wp": "Guinea",
+    "since": "2026-02-07"
+   },
+   {
+    "c": "LH",
+    "w": false,
+    "i": false,
+    "d": "",
+    "name": "Tarik Khbabez",
+    "wp": "Morocco",
+    "since": "2026-12-12"
+   },
+   {
+    "c": "M",
+    "w": false,
+    "i": false,
+    "d": "",
+    "name": "Chico Kwasi",
+    "wp": "Suriname",
+    "since": "2026-04-25"
+   },
+   {
+    "c": "W",
+    "w": false,
+    "i": false,
+    "d": "",
+    "name": "Chico Kwasi",
+    "wp": "Suriname",
+    "since": "2024-04-27"
+   },
+   {
+    "c": "L",
+    "w": false,
+    "i": false,
+    "d": "",
+    "name": null,
+    "wp": "",
+    "since": "2025-09-01"
+   },
+   {
+    "c": "F",
+    "w": false,
+    "i": false,
+    "d": "",
+    "name": "Miguel Trindade",
+    "wp": "Portugal",
+    "since": "2026-10-17"
+   },
+   {
+    "c": "SB",
+    "w": true,
+    "i": false,
+    "d": "",
+    "name": null,
+    "wp": "",
+    "since": "2023-09-09"
+   }
+  ]
+ },
+ "news": [
+  {
+   "id": "r959cd40534",
+   "org": "UFC",
+   "date": "2026-12-13",
+   "ts": 1797127200.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-results",
+   "title": "Main Card Results | UFC 335: Oliveira vs Lopes",
+   "spoiler": true
+  },
+  {
+   "id": "raf6b0619bd",
+   "org": "UFC",
+   "date": "2026-12-12",
+   "ts": 1797115200.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-prelim-results",
+   "title": "Prelim Results | UFC 335: Oliveira vs Lopes",
+   "spoiler": true
+  },
+  {
+   "id": "r22062ce333",
+   "org": "UFC",
+   "date": "2026-12-12",
+   "ts": 1797114935.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/12/ufc-335-roque-conceicao-nilson-rojas/",
+   "title": "UFC 335: Roque Conceicao Overcomes Early Jitters, Shines Against Nilson Rojas",
+   "spoiler": false
+  },
+  {
+   "id": "rc499e71f20",
+   "org": "UFC",
+   "date": "2026-12-12",
+   "ts": 1797114900.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
+   "title": "Official Scorecards | UFC 335: Oliveira vs Lopes",
+   "spoiler": false
+  },
+  {
+   "id": "r3c84534e73",
+   "org": "ONE",
+   "date": "2026-12-12",
+   "ts": 1797113436.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/jeremy-mercera-vs-karim-el-omrani-heavyweight-kickboxing-fight-added-to-the-inner-circle-43-full-card-revealed/",
+   "title": "Jeremy Mercera Vs. Karim El Omrani Heavyweight Kickboxing Fight Added To The Inner Circle 43, Full Card Revealed",
+   "spoiler": false
+  },
+  {
+   "id": "rfc3861ab15",
+   "org": "UFC",
+   "date": "2026-12-12",
+   "ts": 1797105600.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/ufc-tonight-fight-fight-preview-ufc-335-oliveira-vs-lopes",
+   "title": "UFC TONIGHT: Fight By Fight Preview | UFC 335: Oliveira vs Lopes",
+   "spoiler": false
+  },
+  {
+   "id": "r72c2cf4c83",
+   "org": "Boksen",
+   "date": "2026-12-12",
+   "ts": 1797103603.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/usyk-wants-trilogy-as-joshua-beats-fury/",
+   "title": "Oleksandr Usyk says he wants heavyweight trilogy after seeing Anthony Joshua beat Tyson Fury",
+   "spoiler": true
+  },
+  {
+   "id": "r64cd0f8ca7",
+   "org": "ONE",
+   "date": "2026-12-12",
+   "ts": 1797085101.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/full-card-revealed-for-one-friday-fights-183-on-december-18/",
+   "title": "Full Card Revealed For ONE Friday Fights 183 On December 18",
+   "spoiler": false
+  },
+  {
+   "id": "r42d477d52f",
+   "org": "Boksen",
+   "date": "2026-12-12",
+   "ts": 1797082047.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/chisora-on-furys-performance-vs-joshua/",
+   "title": "Derek Chisora sums up Tyson Fury’s performance in decision loss to Anthony Joshua",
+   "spoiler": false
+  },
+  {
+   "id": "redea2f622b",
+   "org": "Boksen",
+   "date": "2026-12-12",
+   "ts": 1797077519.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/canelo-set-to-face-two-weight-champion/",
+   "title": "Canelo Alvarez set to face unbeaten two weight world champion in next fight",
+   "spoiler": false
+  },
+  {
+   "id": "rab9a8363a3",
+   "org": "Boksen",
+   "date": "2026-12-12",
+   "ts": 1797075222.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/joshua-names-who-fury-should-fight-next/",
+   "title": "Anthony Joshua names who Tyson Fury should fight next: “I don’t think he’ll retire”",
+   "spoiler": false
+  },
+  {
+   "id": "rce455b154b",
+   "org": "ONE",
+   "date": "2026-12-12",
+   "ts": 1797073553.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/features/i-have-that-alter-ego-olivia-bahsous-inspired-by-nba-legend-kobe-bryant-ahead-of-the-inner-circle-43/",
+   "title": "‘I Have That Alter Ego’ – Olivia Bahsous Inspired By NBA Legend Kobe Bryant Ahead Of The Inner Circle 43",
+   "spoiler": false
+  },
+  {
+   "id": "r20f1f88c99",
+   "org": "Boksen",
+   "date": "2026-12-12",
+   "ts": 1797072973.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/anthony-joshua-on-tyson-fury-future/",
+   "title": "Anthony Joshua delivers clear verdict on whether Tyson Fury should retire after one-sided fight",
+   "spoiler": false
+  },
+  {
+   "id": "r5442f9534d",
+   "org": "Boksen",
+   "date": "2026-12-12",
+   "ts": 1797071597.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/hrgovic-on-fury-defeat-to-joshua/",
+   "title": "Filip Hrgovic sums up Tyson Fury’s future after dominant defeat to Anthony Joshua",
+   "spoiler": true
+  },
+  {
+   "id": "r792559b22d",
+   "org": "Boksen",
+   "date": "2026-12-12",
+   "ts": 1797070505.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/carl-froch-fury-performance-joshua/",
+   "title": "Carl Froch sums up Tyson Fury’s performance after one-sided defeat to Anthony Joshua",
+   "spoiler": true
+  },
+  {
+   "id": "rce90ee30a9",
+   "org": "Boksen",
+   "date": "2026-12-12",
+   "ts": 1797068794.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/usyk-sums-up-furys-defeat-to-joshua/",
+   "title": "Oleksandr Usyk sums up Tyson Fury’s clear defeat to Anthony Joshua",
+   "spoiler": true
+  },
+  {
+   "id": "r662b7baa07",
+   "org": "ONE",
+   "date": "2026-12-12",
+   "ts": 1797057099.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/features/the-best-pictures-from-the-inner-circle-42/",
+   "title": "The Best Pictures From The Inner Circle 42",
+   "spoiler": false
+  },
+  {
+   "id": "rd5893539b6",
+   "org": "UFC",
+   "date": "2026-12-12",
+   "ts": 1797040788.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/charles-oliveira-eyes-bmf-title-defense-and-opportunity-lightweight-gold-ufc-335",
+   "title": "Charles Oliveira Eyes BMF Title Defense, Opportunity For Lightweight Gold",
+   "spoiler": false
+  },
+  {
+   "id": "rb1d7861553",
+   "org": "UFC",
+   "date": "2026-12-12",
+   "ts": 1797040740.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/live-results-scorecards-fury-vs-joshua",
+   "title": "Final Results & Scorecards | Fury vs Joshua",
+   "spoiler": true
+  },
+  {
+   "id": "r20b54aa587",
+   "org": "UFC",
+   "date": "2026-12-12",
+   "ts": 1797040688.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/diego-lopes-is-inspired-to-deliver-ufc-335",
+   "title": "Diego Lopes Is Inspired To Deliver",
+   "spoiler": false
+  },
+  {
+   "id": "rc96f607522",
+   "org": "UFC",
+   "date": "2026-12-12",
+   "ts": 1797040629.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/alex-pereira-bigger-faster-strong-ufc-335",
+   "title": "Alex Pereira | Bigger, Faster, Stronger",
+   "spoiler": false
+  },
+  {
+   "id": "r97d13890c4",
+   "org": "UFC",
+   "date": "2026-12-11",
+   "ts": 1797024862.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/11/ufc-responds-to-james-krause-fight-fixing-indictments/",
+   "title": "UFC Responds to James Krause, Fight Fixing Indictments",
+   "spoiler": false
+  },
+  {
+   "id": "r5383fa2acd",
+   "org": "ONE",
+   "date": "2026-12-11",
+   "ts": 1797009060.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/the-inner-circle-42-co-main-event-result-jonathan-di-bella-rallies-past-wang-junguang-retains-one-world-title/",
+   "title": "The Inner Circle 42 Co-Main Event Result: Jonathan Di Bella Rallies Past Wang Junguang, Retains ONE World Title",
+   "spoiler": true
+  },
+  {
+   "id": "r11da726cc0",
+   "org": "ONE",
+   "date": "2026-12-11",
+   "ts": 1797008771.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/one-friday-fights-182-main-event-result-dedduanglek-scores-round-three-stoppage-over-denis-dotsenko/",
+   "title": "ONE Friday Fights 182 Main Event Result: Dedduanglek Scores Round Three Stoppage Over Denis Dotsenko",
+   "spoiler": true
+  },
+  {
+   "id": "rb9a73437f7",
+   "org": "ONE",
+   "date": "2026-12-11",
+   "ts": 1797007667.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/one-friday-fights-182-co-main-event-result-korpai-twirls-to-fourth-straight-ko-against-sonrak/",
+   "title": "ONE Friday Fights 182 Co-Main Event Result: Korpai Twirls To Fourth Straight KO Against Sonrak",
+   "spoiler": true
+  },
+  {
+   "id": "r61915e8903",
+   "org": "ONE",
+   "date": "2026-12-11",
+   "ts": 1796998132.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/the-inner-circle-42-main-event-result-tang-kai-grinds-out-decision-over-enkh-orgil-baatarkhuu/",
+   "title": "The Inner Circle 42 Main Event Result: Tang Kai Grinds Out Decision Over Enkh-Orgil Baatarkhuu",
+   "spoiler": true
+  },
+  {
+   "id": "r1e3b6f1638",
+   "org": "UFC",
+   "date": "2026-12-11",
+   "ts": 1796990449.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/11/ufc-335-oliveira-vs-lopes-weigh-in-results/",
+   "title": "UFC 335: Oliveira vs. Lopes Weigh-In Results",
+   "spoiler": true
+  },
+  {
+   "id": "rc81e7be6d4",
+   "org": "ONE",
+   "date": "2026-12-11",
+   "ts": 1796983223.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/11/one-friday-fights-182-the-inner-circle-42-live-stream-and-results/",
+   "title": "ONE Friday Fights 182 & The Inner Circle 42 Live Stream and Results",
+   "spoiler": true
+  },
+  {
+   "id": "r861716e0ae",
+   "org": "Boksen",
+   "date": "2026-12-10",
+   "ts": 1796945503.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/10/muhammad-ali-boxing-revival-act-signed-trump-becomes-law/",
+   "title": "Muhammad Ali Boxing Revival Act Signed by Trump, Becomes Law",
+   "spoiler": false
+  },
+  {
+   "id": "r8dc705c43e",
+   "org": "UFC",
+   "date": "2026-12-10",
+   "ts": 1796943480.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/10/ufc-335-ethyn-ewing-title-run/",
+   "title": "UFC 335: Ethyn Ewing Expects to Be on Title Run Soon",
+   "spoiler": false
+  },
+  {
+   "id": "re68caf9ef6",
+   "org": "UFC",
+   "date": "2026-12-10",
+   "ts": 1796938291.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/10/ufc-335-damian-pinas-fighter-like/",
+   "title": "UFC 335: Damian Pinas Reveals Fighter He Wanted to Be Like",
+   "spoiler": false
+  },
+  {
+   "id": "r3d655dbd8f",
+   "org": "Boksen",
+   "date": "2026-12-12",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/live-boxing-updates/121080/dmitry-bivol-vs-callum-smith-live-blog-round-by-round-results-dazn-boxing-news-2026",
+   "title": "Dmitry Bivol vs Callum Smith: Live blog, round-by-round and results",
+   "spoiler": true
+  },
+  {
+   "id": "r90537562eb",
+   "org": "Boksen",
+   "date": "2026-12-12",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/live-boxing-updates/121085/erislandy-lara-vs-tim-tszyu-live-blog-round-by-round-results-boxing-news-2026",
+   "title": "Erislandy Lara vs Tim Tszyu: Live blog, round-by-round and results",
+   "spoiler": true
+  },
+  {
+   "id": "re49211250d",
+   "org": "Boksen",
+   "date": "2026-12-11",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-results/121059/anthony-joshua-beats-tyson-fury-long-awaited-clash-highlights-netflix-boxing-news-2026",
+   "title": "Anthony Joshua beats Tyson Fury in long-awaited clash: Highlights and results",
+   "spoiler": true
+  },
+  {
+   "id": "r659a3f1a9c",
+   "org": "Boksen",
+   "date": "2026-12-11",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/live-boxing-updates/120941/tyson-fury-vs-anthony-joshua-live-blog-round-by-round-results-boxing-news-2026",
+   "title": "Tyson Fury vs Anthony Joshua: Live blog, round-by-round and results",
+   "spoiler": true
+  },
+  {
+   "id": "re122efafac",
+   "org": "Boksen",
+   "date": "2026-12-11",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-results/121017/deontay-wilder-knocked-out-by-bakole-fury-vs-joshua-undercard-results-boxing-news-2026",
+   "title": "Deontay Wilder knocked out by Martin Bakole on Fury vs Joshua undercard",
+   "spoiler": false
+  },
+  {
+   "id": "rf2744f4d2c",
+   "org": "Boksen",
+   "date": "2026-12-11",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/120949/takuma-inoue-vs-christian-medina-unification-reportedly-in-the-works",
+   "title": "Takuma Inoue vs Christian Medina unification reportedly in the works",
+   "spoiler": false
+  },
+  {
+   "id": "rf052ab0343",
+   "org": "Boksen",
+   "date": "2026-12-10",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/120929/bob-arum-says-dana-white-between-rock-and-hard-place-boxing-news-2026",
+   "title": "‘He has to give serious consideration whether he wants to stay in boxing’: Bob Arum says Dana White between rock and hard place",
+   "spoiler": false
+  },
+  {
+   "id": "r1a6c15cbf1",
+   "org": "Boksen",
+   "date": "2026-12-10",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/120925/tomoki-kameda-vs-mirco-cuello-in-the-works-for-vacant-wba-featherweight-belt",
+   "title": "Tomoki Kameda vs Mirco Cuello in the works for vacant WBA featherweight belt",
+   "spoiler": false
+  }
+ ],
+ "fighters": {
+  "Ramazan Kuramagomedov": {
+   "wp": "Ramazan_Kuramagomedov",
+   "cc": "RU",
+   "born": "1996-08-23"
+  },
+  "Shamil Musaev": {
+   "wp": "Shamil_Musaev_(fighter)",
+   "cc": "RU",
+   "born": "1994-01-08"
+  },
+  "Usman Nurmagomedov": {
+   "wp": "Russia"
+  },
+  "Alfie Davis": {
+   "wp": "Alfie_Davis",
+   "cc": "GB",
+   "born": "1992-02-25"
+  },
+  "Costello van Steenis": {
+   "wp": "Spain"
+  },
+  "Fabian Edwards": {
+   "wp": "Fabian_Edwards",
+   "cc": "GB",
+   "born": "1993-03-24"
+  },
+  "Johnny Eblen": {
+   "wp": "United_States"
+  },
+  "Impa Kasanganay": {
+   "wp": "Impa_Kasanganay",
+   "cc": "US",
+   "born": "1994-01-17"
+  },
+  "Thad Jean": {
+   "wp": "United_States"
+  },
+  "Cris Cyborg": {
+   "wp": "Brazil"
+  },
+  "Ketlen Vieira": {
+   "wp": "Ketlen_Vieira",
+   "cc": "BR",
+   "born": "1991-08-26",
+   "h": 173
+  },
+  "Razhabali Shaydullaev": {
+   "wp": "Kyrgyzstan"
+  },
+  "A.J. McKee": {
+   "wp": "A.J._McKee",
+   "cc": "US",
+   "born": "1995-04-07"
+  },
+  "Jena Bishop": {
+   "wp": "United_States"
+  },
+  "Liz Carmouche": {
+   "wp": "Liz_Carmouche",
+   "cc": "US",
+   "born": "1984-02-19",
+   "h": 168
+  },
+  "Vadim Nemkov": {
+   "wp": "Vadim_Nemkov",
+   "cc": "RU",
+   "born": "1992-06-20",
+   "h": 183
+  },
+  "Sergey Bilostenniy": {
+   "wp": "Russia"
+  },
+  "Taylor Lapilus": {
+   "wp": "Taylor_Lapilus",
+   "cc": "FR",
+   "born": "1992-04-08"
+  },
+  "Charles Oliveira": {
+   "wp": "Charles_Oliveira",
+   "cc": "BR",
+   "born": "1989-10-17",
+   "h": 178
+  },
+  "Diego Lopes": {
+   "wp": "Diego_Lopes_(fighter)",
+   "cc": "BR",
+   "born": "1994-12-30",
+   "h": 180
+  },
+  "Alex Pereira": {
+   "wp": "Alex_Pereira",
+   "cc": "BR",
+   "born": "1987-07-07",
+   "h": 194
+  },
+  "Sergei Pavlovich": {
+   "wp": "Sergei_Pavlovich",
+   "cc": "RU",
+   "born": "1992-05-13",
+   "h": 191
+  },
+  "Brandon Moreno": {
+   "wp": "Brandon_Moreno",
+   "cc": "MX",
+   "born": "1993-12-07",
+   "h": 170
+  },
+  "Charles Johnson": {
+   "wp": "Charles_Johnson_(fighter)",
+   "cc": "US",
+   "born": "1991-01-10"
+  },
+  "King Green": {
+   "wp": "King_Green",
+   "cc": "US",
+   "born": "1986-09-09",
+   "h": 178
+  },
+  "Jared Gordon": {
+   "wp": "Jared_Gordon",
+   "cc": "US",
+   "born": "1988-09-06"
+  },
+  "Damian Pinas": {
+   "wp": "Damian_Pinas",
+   "cc": "SR",
+   "born": "2002-03-12"
+  },
+  "Kyler Phillips": {
+   "wp": "Kyler_Phillips",
+   "cc": "US",
+   "born": "1995-06-12"
+  },
+  "Chase Hooper": {
+   "wp": "Chase_Hooper",
+   "cc": "US",
+   "born": "1999-09-13"
+  },
+  "Chris Gutiérrez": {
+   "wp": "Chris_Gutiérrez",
+   "cc": "US",
+   "born": "1991-04-22"
+  },
+  "Junior Tafa": {
+   "wp": "Junior_Tafa",
+   "cc": "NZ",
+   "born": "1996-09-21"
+  },
+  "Jacqueline Cavalcanti": {
+   "wp": "Jacqueline_Cavalcanti",
+   "cc": "PT",
+   "born": "1997-08-29"
+  },
+  "Angela Hill": {
+   "wp": "Angela_Hill",
+   "cc": "US",
+   "born": "1988-01-12"
+  },
+  "Tye Ruotolo": {
+   "wp": "United_States"
+  },
+  "Elbek Alyshov": {
+   "wp": "Azerbaijan"
+  },
+  "Avazbek Kholmirzaev": {
+   "wp": "Uzbekistan"
+  },
+  "Joshua Pacio": {
+   "wp": "Philippines"
+  },
+  "Roman Kryklia": {
+   "wp": "Ukraine"
+  },
+  "Regian Eersel": {
+   "wp": "Suriname"
+  },
+  "Superbon Singha Mawynn": {
+   "wp": "Thailand"
+  },
+  "Jonathan Haggerty": {
+   "wp": "England"
+  },
+  "Superlek Kiatmuukao": {
+   "wp": "Thailand"
+  },
+  "Jonathan Di Bella": {
+   "wp": "Canada"
+  },
+  "Nico Carrillo": {
+   "wp": "Scotland"
+  },
+  "Yod-Iq Or Pimolsri": {
+   "wp": "Thailand"
+  },
+  "Asadula Imangazaliev": {
+   "wp": "Russia"
+  },
+  "Prajanchai P.K. Saenchai": {
+   "wp": "Thailand"
+  },
+  "Nadaka Yoshinari": {
+   "wp": "Japan"
+  },
+  "Kade Ruotolo": {
+   "wp": "United_States"
+  },
+  "Diogo Reis": {
+   "wp": "Brazil"
+  },
+  "Stella Hemetsberger": {
+   "wp": "Austria"
+  },
+  "Phetjeeja Lukjaoporongtom": {
+   "wp": "Thailand"
+  },
+  "Allycia Rodrigues": {
+   "wp": "Brazil"
+  },
+  "Corey Anderson": {
+   "wp": "United_States"
+  },
+  "Mory Kromah": {
+   "wp": "Guinea"
+  },
+  "Tarik Khbabez": {
+   "wp": "Morocco"
+  },
+  "Chico Kwasi": {
+   "wp": "Suriname"
+  },
+  "Miguel Trindade": {
+   "wp": "Portugal"
+  }
+ },
+ "tickets": []
+}
