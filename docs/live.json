@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-12T22:52:52+00:00",
+ "at": "2026-12-12T23:03:28+00:00",
  "changed": {
   "fighters": "2026-12-12T22:52:52+00:00",
-  "champions": "2026-12-12T22:52:52+00:00",
+  "champions": "2026-12-12T23:03:28+00:00",
   "news": "2026-12-12T22:52:52+00:00",
-  "cards": "2026-12-12T22:52:52+00:00",
+  "cards": "2026-12-12T23:03:28+00:00",
   "events": "2026-12-12T22:52:52+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -832,7 +832,7 @@
    ],
    "done": true,
    "page": "2026 in Professional Fighters League",
-   "at": "2026-12-12T22:52:43+00:00"
+   "at": "2026-12-12T23:03:21+00:00"
   },
   "w-pfl-africa-4-1212": {
    "fights": [
@@ -961,7 +961,7 @@
    ],
    "done": false,
    "page": "PFL Africa 4 (2026)",
-   "at": "2026-12-12T22:52:43+00:00"
+   "at": "2026-12-12T23:03:21+00:00"
   },
   "w-ufc-335-1212": {
    "fights": [
@@ -1113,7 +1113,7 @@
    ],
    "done": true,
    "page": "UFC 335",
-   "at": "2026-12-12T22:52:44+00:00"
+   "at": "2026-12-12T23:03:22+00:00"
   },
   "w-bkfc-fight-night-hershey-1204": {
    "fights": [
@@ -1256,7 +1256,7 @@
    ],
    "done": false,
    "page": "2026 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-12T22:52:42+00:00"
+   "at": "2026-12-12T23:03:21+00:00"
   },
   "w-bkfc-97-hollywood-fl-1211": {
    "fights": [
@@ -1354,7 +1354,7 @@
    ],
    "done": false,
    "page": "2026 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-12T22:52:42+00:00"
+   "at": "2026-12-12T23:03:21+00:00"
   },
   "w-glory-collision-10-1212": {
    "fights": [
@@ -1363,7 +1363,8 @@
      "cls": {
       "c": "H",
       "w": false,
-      "kg": 95
+      "kg": 95,
+      "plus": true
      },
      "a": "Mory Kromah",
      "b": "Antonio Plazibat",
@@ -1467,7 +1468,8 @@
      "cls": {
       "c": "H",
       "w": false,
-      "kg": 95
+      "kg": 95,
+      "plus": true
      },
      "a": "Bahram Rajabzadeh",
      "b": "Sina Karimian",
@@ -1568,7 +1570,7 @@
    ],
    "done": true,
    "page": "2026 in Glory",
-   "at": "2026-12-12T22:52:43+00:00"
+   "at": "2026-12-12T23:03:21+00:00"
   },
   "w-glory-rivals-7-0116": {
    "fights": [
@@ -1611,7 +1613,8 @@
      "cls": {
       "c": "H",
       "w": false,
-      "kg": 95
+      "kg": 95,
+      "plus": true
      },
      "a": "Chahid Chaquibi",
      "b": "Valentino Brunswijk",
@@ -1642,7 +1645,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-12T22:52:44+00:00"
+   "at": "2026-12-12T23:03:22+00:00"
   },
   "w-bkfsea-bruise-cruise-0123": {
    "fights": [
@@ -1740,7 +1743,7 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-12T22:52:44+00:00"
+   "at": "2026-12-12T23:03:22+00:00"
   }
  },
  "champions": {
@@ -1751,7 +1754,7 @@
     "i": false,
     "d": "",
     "name": "Ciryl Gane",
-    "wp": "France",
+    "wp": "Ciryl Gane",
     "since": "2026-09-14"
    },
    {
@@ -1760,7 +1763,7 @@
     "i": false,
     "d": "",
     "name": "Carlos Ulberg",
-    "wp": "New Zealand",
+    "wp": "Carlos Ulberg",
     "since": "2026-04-11"
    },
    {
@@ -1769,7 +1772,7 @@
     "i": false,
     "d": "",
     "name": "Sean Strickland",
-    "wp": "United States",
+    "wp": "Sean Strickland",
     "since": "2026-05-09"
    },
    {
@@ -1778,7 +1781,7 @@
     "i": false,
     "d": "",
     "name": "Islam Makhachev",
-    "wp": "Russia",
+    "wp": "Islam Makhachev",
     "since": "2025-11-15"
    },
    {
@@ -1787,7 +1790,7 @@
     "i": false,
     "d": "",
     "name": "Justin Gaethje",
-    "wp": "United States",
+    "wp": "Justin Gaethje",
     "since": "2026-06-14"
    },
    {
@@ -1796,7 +1799,7 @@
     "i": false,
     "d": "",
     "name": "Alexander Volkanovski",
-    "wp": "Australia",
+    "wp": "Alexander Volkanovski",
     "since": "2025-04-12"
    },
    {
@@ -1805,7 +1808,7 @@
     "i": false,
     "d": "",
     "name": "Petr Yan",
-    "wp": "Russia",
+    "wp": "Petr Yan",
     "since": "2025-12-06"
    },
    {
@@ -1814,7 +1817,7 @@
     "i": false,
     "d": "",
     "name": "Joshua Van",
-    "wp": "Myanmar",
+    "wp": "Joshua Van",
     "since": "2025-12-06"
    },
    {
@@ -1823,7 +1826,7 @@
     "i": false,
     "d": "",
     "name": "Kayla Harrison",
-    "wp": "United States",
+    "wp": "Kayla Harrison",
     "since": "2025-06-07"
    },
    {
@@ -1832,7 +1835,7 @@
     "i": false,
     "d": "",
     "name": "Natália Silva",
-    "wp": "Brazil",
+    "wp": "Natália Silva (fighter)",
     "since": "2026-10-03"
    },
    {
@@ -1841,7 +1844,7 @@
     "i": false,
     "d": "",
     "name": "Mackenzie Dern",
-    "wp": "Brazil",
+    "wp": "Mackenzie Dern",
     "since": "2025-10-25"
    }
   ],
@@ -1888,7 +1891,7 @@
     "i": false,
     "d": "mma",
     "name": "Tye Ruotolo",
-    "wp": "United States",
+    "wp": "Tye Ruotolo",
     "since": "2026-11-06"
    },
    {
@@ -1906,7 +1909,7 @@
     "i": false,
     "d": "mma",
     "name": "Elbek Alyshov",
-    "wp": "Azerbaijan",
+    "wp": "",
     "since": "2026-07-31"
    },
    {
@@ -1915,7 +1918,7 @@
     "i": false,
     "d": "mma",
     "name": "Avazbek Kholmirzaev",
-    "wp": "Uzbekistan",
+    "wp": "Avazbek Kholmirzaev",
     "since": "2026-04-29"
    },
    {
@@ -1924,7 +1927,7 @@
     "i": false,
     "d": "mma",
     "name": "Joshua Pacio",
-    "wp": "Philippines",
+    "wp": "Joshua Pacio",
     "since": "2024-03-01"
    },
    {
@@ -1933,7 +1936,7 @@
     "i": false,
     "d": "mma",
     "name": "Roman Kryklia",
-    "wp": "Ukraine",
+    "wp": "Roman Kryklia",
     "since": "2026-06-19"
    },
    {
@@ -1942,7 +1945,7 @@
     "i": false,
     "d": "mma",
     "name": "Roman Kryklia",
-    "wp": "Ukraine",
+    "wp": "Roman Kryklia",
     "since": "2019-11-16"
    },
    {
@@ -1951,7 +1954,7 @@
     "i": false,
     "d": "mma",
     "name": "Regian Eersel",
-    "wp": "Suriname",
+    "wp": "Regian Eersel",
     "since": "2026-04-10"
    },
    {
@@ -1960,7 +1963,7 @@
     "i": false,
     "d": "mma",
     "name": "Superbon Singha Mawynn",
-    "wp": "Thailand",
+    "wp": "Superbon Singha Mawynn",
     "since": "2025-01-06"
    },
    {
@@ -1969,7 +1972,7 @@
     "i": false,
     "d": "mma",
     "name": "Jonathan Haggerty",
-    "wp": "England",
+    "wp": "Jonathan Haggerty",
     "since": "2023-11-04"
    },
    {
@@ -1978,7 +1981,7 @@
     "i": false,
     "d": "mma",
     "name": "Superlek Kiatmuukao",
-    "wp": "Thailand",
+    "wp": "Superlek Kiatmuu9",
     "since": "2023-01-14"
    },
    {
@@ -1987,7 +1990,7 @@
     "i": false,
     "d": "mma",
     "name": "Jonathan Di Bella",
-    "wp": "Canada",
+    "wp": "Jonathan Di Bella",
     "since": "2025-10-04"
    },
    {
@@ -1996,7 +1999,7 @@
     "i": false,
     "d": "mma",
     "name": "Roman Kryklia",
-    "wp": "Ukraine",
+    "wp": "Roman Kryklia",
     "since": "2023-12-08"
    },
    {
@@ -2005,7 +2008,7 @@
     "i": false,
     "d": "mma",
     "name": "Regian Eersel",
-    "wp": "Suriname",
+    "wp": "Regian Eersel",
     "since": "2022-10-22"
    },
    {
@@ -2014,7 +2017,7 @@
     "i": false,
     "d": "mma",
     "name": "Nico Carrillo",
-    "wp": "Scotland",
+    "wp": "Nico Carrillo",
     "since": "2026-07-21"
    },
    {
@@ -2023,7 +2026,7 @@
     "i": false,
     "d": "mma",
     "name": "Yod-Iq Or Pimolsri",
-    "wp": "Thailand",
+    "wp": "Yod-IQ Or.Pimolsri",
     "since": "2026-09-11"
    },
    {
@@ -2032,7 +2035,7 @@
     "i": false,
     "d": "mma",
     "name": "Asadula Imangazaliev",
-    "wp": "Russia",
+    "wp": "Asadula Imangazaliev",
     "since": "2026-06-26"
    },
    {
@@ -2041,7 +2044,7 @@
     "i": false,
     "d": "mma",
     "name": "Prajanchai P.K. Saenchai",
-    "wp": "Thailand",
+    "wp": "Prajanchai P.K.Saenchaimuaythaigym",
     "since": "2023-12-22"
    },
    {
@@ -2050,7 +2053,7 @@
     "i": false,
     "d": "mma",
     "name": "Nadaka Yoshinari",
-    "wp": "Japan",
+    "wp": "Nadaka Yoshinari",
     "since": "2025-11-16"
    },
    {
@@ -2059,7 +2062,7 @@
     "i": false,
     "d": "mma",
     "name": "Tye Ruotolo",
-    "wp": "United States",
+    "wp": "Tye Ruotolo",
     "since": "2023-11-04"
    },
    {
@@ -2068,7 +2071,7 @@
     "i": false,
     "d": "mma",
     "name": "Kade Ruotolo",
-    "wp": "United States",
+    "wp": "Kade Ruotolo",
     "since": "2022-10-22"
    },
    {
@@ -2077,7 +2080,7 @@
     "i": false,
     "d": "mma",
     "name": "Diogo Reis",
-    "wp": "Brazil",
+    "wp": "Diogo Reis",
     "since": "2025-12-06"
    },
    {
@@ -2095,7 +2098,7 @@
     "i": false,
     "d": "mma",
     "name": "Stella Hemetsberger",
-    "wp": "Austria",
+    "wp": "Stella Hemetsberger",
     "since": "2026-02-14"
    },
    {
@@ -2104,7 +2107,7 @@
     "i": false,
     "d": "mma",
     "name": "Phetjeeja Lukjaoporongtom",
-    "wp": "Thailand",
+    "wp": "Phetjee Jaa Or.Meekun",
     "since": "2024-03-09"
    },
    {
@@ -2113,7 +2116,7 @@
     "i": false,
     "d": "mma",
     "name": "Stella Hemetsberger",
-    "wp": "Austria",
+    "wp": "Stella Hemetsberger",
     "since": "2025-09-06"
    },
    {
@@ -2122,7 +2125,7 @@
     "i": false,
     "d": "mma",
     "name": "Allycia Rodrigues",
-    "wp": "Brazil",
+    "wp": "Allycia Rodrigues",
     "since": "2020-08-28"
    }
   ],
@@ -2133,7 +2136,7 @@
     "i": false,
     "d": "",
     "name": "Sergey Bilostenniy",
-    "wp": "Russia",
+    "wp": "Sergey Bilostenniy",
     "since": "2026-11-14"
    },
    {
@@ -2142,7 +2145,7 @@
     "i": false,
     "d": "",
     "name": "Corey Anderson",
-    "wp": "United States",
+    "wp": "Corey Anderson (fighter)",
     "since": "2025-10-03"
    },
    {
@@ -2151,7 +2154,7 @@
     "i": false,
     "d": "",
     "name": "Costello van Steenis",
-    "wp": "Spain",
+    "wp": "Costello van Steenis",
     "since": "2025-07-19"
    },
    {
@@ -2160,7 +2163,7 @@
     "i": true,
     "d": "",
     "name": "Johnny Eblen",
-    "wp": "United States",
+    "wp": "Johnny Eblen",
     "since": "2026-07-18"
    },
    {
@@ -2169,7 +2172,7 @@
     "i": false,
     "d": "",
     "name": "Thad Jean",
-    "wp": "United States",
+    "wp": "Thad Jean",
     "since": "2026-07-25"
    },
    {
@@ -2178,7 +2181,7 @@
     "i": false,
     "d": "",
     "name": "Usman Nurmagomedov",
-    "wp": "Russia",
+    "wp": "Usman Nurmagomedov",
     "since": "2025-10-03"
    },
    {
@@ -2187,7 +2190,7 @@
     "i": false,
     "d": "",
     "name": "Razhabali Shaydullaev",
-    "wp": "Kyrgyzstan",
+    "wp": "Razhabali Shaydullaev",
     "since": "2026-09-10"
    },
    {
@@ -2205,7 +2208,7 @@
     "i": false,
     "d": "",
     "name": "Cris Cyborg",
-    "wp": "Brazil",
+    "wp": "Cris Cyborg",
     "since": "2025-12-13"
    },
    {
@@ -2214,7 +2217,7 @@
     "i": false,
     "d": "",
     "name": "Jena Bishop",
-    "wp": "United States",
+    "wp": "Jena Bishop",
     "since": "2026-10-16"
    }
   ],
@@ -2225,7 +2228,7 @@
     "i": false,
     "d": "",
     "name": "Mory Kromah",
-    "wp": "Guinea",
+    "wp": "Mory Kromah",
     "since": "2026-02-07"
    },
    {
@@ -2234,7 +2237,7 @@
     "i": false,
     "d": "",
     "name": "Tarik Khbabez",
-    "wp": "Morocco",
+    "wp": "Tarik Khbabez",
     "since": "2026-12-12"
    },
    {
@@ -2243,7 +2246,7 @@
     "i": false,
     "d": "",
     "name": "Chico Kwasi",
-    "wp": "Suriname",
+    "wp": "Chico Kwasi",
     "since": "2026-04-25"
    },
    {
@@ -2252,7 +2255,7 @@
     "i": false,
     "d": "",
     "name": "Chico Kwasi",
-    "wp": "Suriname",
+    "wp": "Chico Kwasi",
     "since": "2024-04-27"
    },
    {
@@ -2270,7 +2273,7 @@
     "i": false,
     "d": "",
     "name": "Miguel Trindade",
-    "wp": "Portugal",
+    "wp": "Miguel Trindade",
     "since": "2026-10-17"
    },
    {
@@ -2727,7 +2730,9 @@
    "born": "1994-01-08"
   },
   "Usman Nurmagomedov": {
-   "wp": "Russia"
+   "wp": "Usman_Nurmagomedov",
+   "cc": "RU",
+   "born": "1998-04-17"
   },
   "Alfie Davis": {
    "wp": "Alfie_Davis",
@@ -2735,7 +2740,9 @@
    "born": "1992-02-25"
   },
   "Costello van Steenis": {
-   "wp": "Spain"
+   "wp": "Costello_van_Steenis",
+   "cc": "NL",
+   "born": "1992-07-26"
   },
   "Fabian Edwards": {
    "wp": "Fabian_Edwards",
@@ -2743,7 +2750,9 @@
    "born": "1993-03-24"
   },
   "Johnny Eblen": {
-   "wp": "United_States"
+   "wp": "Johnny_Eblen",
+   "cc": "US",
+   "born": "1991-12-13"
   },
   "Impa Kasanganay": {
    "wp": "Impa_Kasanganay",
@@ -2751,10 +2760,14 @@
    "born": "1994-01-17"
   },
   "Thad Jean": {
-   "wp": "United_States"
+   "wp": "Thad_Jean",
+   "cc": "US",
+   "born": "1998-07-18"
   },
   "Cris Cyborg": {
-   "wp": "Brazil"
+   "wp": "Cris_Cyborg",
+   "cc": "BR",
+   "born": "1985-07-09"
   },
   "Ketlen Vieira": {
    "wp": "Ketlen_Vieira",
@@ -2763,7 +2776,9 @@
    "h": 173
   },
   "Razhabali Shaydullaev": {
-   "wp": "Kyrgyzstan"
+   "wp": "Razhabali_Shaydullaev",
+   "cc": "KG",
+   "born": "2000-10-11"
   },
   "A.J. McKee": {
    "wp": "A.J._McKee",
@@ -2771,7 +2786,8 @@
    "born": "1995-04-07"
   },
   "Jena Bishop": {
-   "wp": "United_States"
+   "wp": "Jena_Bishop",
+   "born": "1986-02-22"
   },
   "Liz Carmouche": {
    "wp": "Liz_Carmouche",
@@ -2786,7 +2802,9 @@
    "h": 183
   },
   "Sergey Bilostenniy": {
-   "wp": "Russia"
+   "wp": "Sergey_Bilostenniy",
+   "cc": "RU",
+   "born": "1995-10-23"
   },
   "Taylor Lapilus": {
    "wp": "Taylor_Lapilus",
@@ -2875,79 +2893,119 @@
    "born": "1988-01-12"
   },
   "Tye Ruotolo": {
-   "wp": "United_States"
+   "wp": "Tye_Ruotolo",
+   "cc": "US",
+   "born": "2003-01-09"
   },
   "Elbek Alyshov": {
    "wp": "Azerbaijan"
   },
   "Avazbek Kholmirzaev": {
-   "wp": "Uzbekistan"
+   "wp": "Avazbek_Kholmirzaev",
+   "born": "2000-12-04"
   },
   "Joshua Pacio": {
-   "wp": "Philippines"
+   "wp": "Joshua_Pacio",
+   "born": "1996-01-10",
+   "h": 165
   },
   "Roman Kryklia": {
-   "wp": "Ukraine"
+   "wp": "Roman_Kryklia",
+   "cc": "UA",
+   "born": "1991-10-11"
   },
   "Regian Eersel": {
-   "wp": "Suriname"
+   "wp": "Regian_Eersel",
+   "cc": "NL",
+   "born": "1992-12-16",
+   "h": 189
   },
   "Superbon Singha Mawynn": {
-   "wp": "Thailand"
+   "wp": "Superbon_Singha_Mawynn",
+   "cc": "TH",
+   "born": "1990-08-16"
   },
   "Jonathan Haggerty": {
-   "wp": "England"
+   "wp": "Jonathan_Haggerty",
+   "cc": "GB",
+   "born": "1997-02-18"
   },
   "Superlek Kiatmuukao": {
-   "wp": "Thailand"
+   "wp": "Superlek_Kiatmuu9",
+   "cc": "TH",
+   "born": "1995-11-06"
   },
   "Jonathan Di Bella": {
-   "wp": "Canada"
+   "wp": "Jonathan_Di_Bella",
+   "born": "1996-08-18"
   },
   "Nico Carrillo": {
-   "wp": "Scotland"
+   "wp": "Nico_Carrillo",
+   "born": "1998-10-17"
   },
   "Yod-Iq Or Pimolsri": {
-   "wp": "Thailand"
+   "wp": "Yod-IQ_Or.Pimolsri",
+   "cc": "TH",
+   "born": "2002-04-02"
   },
   "Asadula Imangazaliev": {
-   "wp": "Russia"
+   "wp": "Asadula_Imangazaliev",
+   "cc": "RU",
+   "born": "2003-07-31"
   },
   "Prajanchai P.K. Saenchai": {
-   "wp": "Thailand"
+   "wp": "Prajanchai_P.K.Saenchaimuaythaigym",
+   "cc": "TH",
+   "born": "1995-10-18"
   },
   "Nadaka Yoshinari": {
-   "wp": "Japan"
+   "wp": "Nadaka_Yoshinari"
   },
   "Kade Ruotolo": {
-   "wp": "United_States"
+   "wp": "Kade_Ruotolo",
+   "cc": "US",
+   "born": "2003-01-22",
+   "h": 180
   },
   "Diogo Reis": {
-   "wp": "Brazil"
+   "wp": "Diogo_Reis",
+   "cc": "BR",
+   "born": "2002-03-20"
   },
   "Stella Hemetsberger": {
-   "wp": "Austria"
+   "wp": "Stella_Hemetsberger",
+   "cc": "AT"
   },
   "Phetjeeja Lukjaoporongtom": {
-   "wp": "Thailand"
+   "wp": "Phetjee_Jaa_Or.Meekun",
+   "born": "2001-12-31"
   },
   "Allycia Rodrigues": {
-   "wp": "Brazil"
+   "wp": "Allycia_Rodrigues",
+   "cc": "BR",
+   "born": "1998-10-10"
   },
   "Corey Anderson": {
-   "wp": "United_States"
+   "wp": "Corey_Anderson_(fighter)",
+   "cc": "US",
+   "born": "1989-09-22"
   },
   "Mory Kromah": {
-   "wp": "Guinea"
+   "wp": "Mory_Kromah",
+   "born": "1999-08-04"
   },
   "Tarik Khbabez": {
-   "wp": "Morocco"
+   "wp": "Tarik_Khbabez",
+   "cc": "MA"
   },
   "Chico Kwasi": {
-   "wp": "Suriname"
+   "wp": "Chico_Kwasi",
+   "cc": "NL",
+   "born": "1998-03-11"
   },
   "Miguel Trindade": {
-   "wp": "Portugal"
+   "wp": "Miguel_Trindade",
+   "cc": "PT"
   },
   "Mike Richman": {
    "wp": "Mike_Richman",
@@ -3035,37 +3093,67 @@
    "h": 173
   },
   "Ciryl Gane": {
-   "wp": "France"
+   "wp": "Ciryl_Gane",
+   "cc": "FR",
+   "born": "1990-04-12",
+   "h": 193
   },
   "Carlos Ulberg": {
-   "wp": "New_Zealand"
+   "wp": "Carlos_Ulberg",
+   "cc": "NZ",
+   "born": "1990-11-17"
   },
   "Sean Strickland": {
-   "wp": "United_States"
+   "wp": "Sean_Strickland",
+   "cc": "US",
+   "born": "1991-02-27",
+   "h": 185
   },
   "Islam Makhachev": {
-   "wp": "Russia"
+   "wp": "Islam_Makhachev",
+   "cc": "RU",
+   "born": "1991-10-27",
+   "h": 178
   },
   "Justin Gaethje": {
-   "wp": "United_States"
+   "wp": "Justin_Gaethje",
+   "cc": "US",
+   "born": "1988-11-14",
+   "h": 180
   },
   "Alexander Volkanovski": {
-   "wp": "Australia"
+   "wp": "Alexander_Volkanovski",
+   "cc": "AU",
+   "born": "1988-09-29",
+   "h": 168
   },
   "Petr Yan": {
-   "wp": "Russia"
+   "wp": "Petr_Yan",
+   "cc": "RU",
+   "born": "1993-02-11",
+   "h": 171
   },
   "Joshua Van": {
-   "wp": "Myanmar"
+   "wp": "Joshua_Van",
+   "cc": "MM",
+   "born": "2001-10-10"
   },
   "Kayla Harrison": {
-   "wp": "United_States"
+   "wp": "Kayla_Harrison",
+   "cc": "US",
+   "born": "1990-07-02",
+   "h": 173
   },
   "Natália Silva": {
-   "wp": "Brazil"
+   "wp": "Natália_Silva_(fighter)",
+   "cc": "BR",
+   "born": "1997-02-03"
   },
   "Mackenzie Dern": {
-   "wp": "Brazil"
+   "wp": "Mackenzie_Dern",
+   "cc": "US",
+   "born": "1993-03-24",
+   "h": 163
   }
  },
  "tickets": []
