@@ -1,0 +1,17 @@
+name: Onderhoud (tabellen bekijken)
+on:
+  workflow_dispatch:
+    inputs:
+      paginas:
+        description: 'Wikipedia-pagina''s, gescheiden door |'
+        required: true
+jobs:
+  bekijk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bekijken
+        env:
+          P: ${{ inputs.paginas }}
+        run: cd scripts && IFS='|' read -ra A <<< "$P" && python3 debug.py "${A[@]}"
