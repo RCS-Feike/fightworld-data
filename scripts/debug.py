@@ -1,7 +1,11 @@
 """Hulp bij onderhoud: toont koppen en eerste rijen van tabellen op Wikipedia-pagina's (python3 scripts/debug.py 'Pagina' ...)."""
 import sys
-from common import tables, wiki_html
+from common import WIKI, api, tables, wiki_html
 for p in sys.argv[1:]:
+    if p.startswith('?'):
+        j = api(WIKI, action='query', list='search', srsearch=p[1:], srlimit='8')
+        print('ZOEK', p, [r['title'] for r in j['query']['search']])
+        continue
     t, h = wiki_html(p)
     print('=====', p, '->', t, len(h))
     for i, tb in enumerate(tables(h)):

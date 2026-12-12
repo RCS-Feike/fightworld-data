@@ -43,7 +43,7 @@ def champions(log):
                     continue
                 # alleen 'huidige' kampioenen: kop van de sectie of tabelkop moet 'current' bevatten
                 head = (t.get('heading') or '').lower()
-                if 'current' not in head and 'current' not in j:
+                if 'current' not in head and 'current' not in j and 'since' not in j:
                     continue
                 if 'history' in head or 'former' in head:
                     continue
@@ -63,7 +63,7 @@ def champions(log):
                     champ = clean(re.sub(r'\(.*?\)', '', r[ich]['text']))
                     vac = not champ or champ.lower().startswith('vacant')
                     wp = r[ich]['links'][0]['title'] if r[ich]['links'] and not vac else ''
-                    rows_out.append({'c': c, 'w': 'women' in div.lower(), 'i': 'interim' in div.lower() or 'interim' in r[ich]['text'].lower(),
+                    rows_out.append({'c': c, 'w': 'women' in div.lower() or head.startswith('women'), 'i': 'interim' in div.lower() or 'interim' in r[ich]['text'].lower(),
                                      'd': d, 'name': None if vac else champ, 'wp': wp,
                                      'since': parse_date(r[isn]['text']) if 0 <= isn < len(r) else None})
             if rows_out:
