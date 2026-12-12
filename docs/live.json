@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-12T23:03:28+00:00",
+ "at": "2026-12-12T23:36:25+00:00",
  "changed": {
   "fighters": "2026-12-12T22:52:52+00:00",
   "champions": "2026-12-12T23:03:28+00:00",
-  "news": "2026-12-12T22:52:52+00:00",
-  "cards": "2026-12-12T23:03:28+00:00",
+  "news": "2026-12-12T23:36:25+00:00",
+  "cards": "2026-12-12T23:36:25+00:00",
   "events": "2026-12-12T22:52:52+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -832,7 +832,7 @@
    ],
    "done": true,
    "page": "2026 in Professional Fighters League",
-   "at": "2026-12-12T23:03:21+00:00"
+   "at": "2026-12-12T23:36:21+00:00"
   },
   "w-pfl-africa-4-1212": {
    "fights": [
@@ -961,7 +961,7 @@
    ],
    "done": false,
    "page": "PFL Africa 4 (2026)",
-   "at": "2026-12-12T23:03:21+00:00"
+   "at": "2026-12-12T23:36:22+00:00"
   },
   "w-ufc-335-1212": {
    "fights": [
@@ -1094,7 +1094,12 @@
      },
      "a": "Angela Hill",
      "b": "Shanelle Dyer",
-     "awp": "Angela Hill"
+     "awp": "Angela Hill",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
     },
     {
      "sec": "pre",
@@ -1113,7 +1118,7 @@
    ],
    "done": true,
    "page": "UFC 335",
-   "at": "2026-12-12T23:03:22+00:00"
+   "at": "2026-12-12T23:36:22+00:00"
   },
   "w-bkfc-fight-night-hershey-1204": {
    "fights": [
@@ -1256,7 +1261,7 @@
    ],
    "done": false,
    "page": "2026 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-12T23:03:21+00:00"
+   "at": "2026-12-12T23:36:21+00:00"
   },
   "w-bkfc-97-hollywood-fl-1211": {
    "fights": [
@@ -1354,7 +1359,7 @@
    ],
    "done": false,
    "page": "2026 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-12T23:03:21+00:00"
+   "at": "2026-12-12T23:36:21+00:00"
   },
   "w-glory-collision-10-1212": {
    "fights": [
@@ -1570,7 +1575,7 @@
    ],
    "done": true,
    "page": "2026 in Glory",
-   "at": "2026-12-12T23:03:21+00:00"
+   "at": "2026-12-12T23:36:21+00:00"
   },
   "w-glory-rivals-7-0116": {
    "fights": [
@@ -1645,7 +1650,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-12T23:03:22+00:00"
+   "at": "2026-12-12T23:36:22+00:00"
   },
   "w-bkfsea-bruise-cruise-0123": {
    "fights": [
@@ -1743,7 +1748,7 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-12T23:03:22+00:00"
+   "at": "2026-12-12T23:36:22+00:00"
   }
  },
  "champions": {
@@ -2297,18 +2302,38 @@
    "lang": "en",
    "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-results",
    "title": "Main Card Results | UFC 335: Oliveira vs Lopes",
-   "spoiler": true
+   "spoiler": true,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "r1cff1e19aa",
+   "org": "UFC",
+   "date": "2026-12-12",
+   "ts": 1797117098.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/12/ufc-335-vet-angela-hill-shows-shes-still-sharp-turns-back-shanelle-dyer/",
+   "title": "UFC 335: Vet Angela Hill Shows She’s Still Sharp, Turns Back Shanelle Dyer",
+   "spoiler": false,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "raf6b0619bd",
    "org": "UFC",
    "date": "2026-12-12",
-   "ts": 1797115200.0,
+   "ts": 1797117060.0,
    "src": "UFC.com",
    "lang": "en",
    "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-prelim-results",
    "title": "Prelim Results | UFC 335: Oliveira vs Lopes",
-   "spoiler": true
+   "spoiler": true,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "r22062ce333",
@@ -2319,7 +2344,10 @@
    "lang": "en",
    "url": "https://cagesidepress.com/2026/12/12/ufc-335-roque-conceicao-nilson-rojas/",
    "title": "UFC 335: Roque Conceicao Overcomes Early Jitters, Shines Against Nilson Rojas",
-   "spoiler": false
+   "spoiler": true,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "rc499e71f20",
@@ -2330,7 +2358,10 @@
    "lang": "en",
    "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
    "title": "Official Scorecards | UFC 335: Oliveira vs Lopes",
-   "spoiler": false
+   "spoiler": true,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "r3c84534e73",
@@ -2352,7 +2383,10 @@
    "lang": "en",
    "url": "https://www.ufc.com/news/ufc-tonight-fight-fight-preview-ufc-335-oliveira-vs-lopes",
    "title": "UFC TONIGHT: Fight By Fight Preview | UFC 335: Oliveira vs Lopes",
-   "spoiler": false
+   "spoiler": false,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "r72c2cf4c83",
@@ -2484,7 +2518,10 @@
    "lang": "en",
    "url": "https://www.ufc.com/news/charles-oliveira-eyes-bmf-title-defense-and-opportunity-lightweight-gold-ufc-335",
    "title": "Charles Oliveira Eyes BMF Title Defense, Opportunity For Lightweight Gold",
-   "spoiler": false
+   "spoiler": false,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "rb1d7861553",
@@ -2506,7 +2543,10 @@
    "lang": "en",
    "url": "https://www.ufc.com/news/diego-lopes-is-inspired-to-deliver-ufc-335",
    "title": "Diego Lopes Is Inspired To Deliver",
-   "spoiler": false
+   "spoiler": false,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "rc96f607522",
@@ -2583,7 +2623,10 @@
    "lang": "en",
    "url": "https://cagesidepress.com/2026/12/11/ufc-335-oliveira-vs-lopes-weigh-in-results/",
    "title": "UFC 335: Oliveira vs. Lopes Weigh-In Results",
-   "spoiler": true
+   "spoiler": true,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "rc81e7be6d4",
@@ -2616,18 +2659,10 @@
    "lang": "en",
    "url": "https://cagesidepress.com/2026/12/10/ufc-335-ethyn-ewing-title-run/",
    "title": "UFC 335: Ethyn Ewing Expects to Be on Title Run Soon",
-   "spoiler": false
-  },
-  {
-   "id": "re68caf9ef6",
-   "org": "UFC",
-   "date": "2026-12-10",
-   "ts": 1796938291.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/10/ufc-335-damian-pinas-fighter-like/",
-   "title": "UFC 335: Damian Pinas Reveals Fighter He Wanted to Be Like",
-   "spoiler": false
+   "spoiler": false,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "r3d655dbd8f",
