@@ -1,7 +1,10 @@
 """Hulp bij onderhoud: toont koppen en eerste rijen van tabellen op Wikipedia-pagina's (python3 scripts/debug.py 'Pagina' ...)."""
 import sys
 from common import WIKI, api, tables, wiki_html
-for p in sys.argv[1:]:
+args = sys.argv[1:]
+if args == ['rssfile']:
+    args = ['rss:' + u.strip() for u in open('feeds-test.txt') if u.strip()]
+for p in args:
     if p.startswith('rss:'):
         import news
         try:
