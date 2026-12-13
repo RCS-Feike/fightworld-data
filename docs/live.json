@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-12T23:40:59+00:00",
+ "at": "2026-12-13T09:48:52+00:00",
  "changed": {
   "fighters": "2026-12-12T23:40:59+00:00",
   "champions": "2026-12-12T23:03:28+00:00",
-  "news": "2026-12-12T23:36:25+00:00",
-  "cards": "2026-12-12T23:40:59+00:00",
+  "news": "2026-12-13T09:48:52+00:00",
+  "cards": "2026-12-13T09:48:52+00:00",
   "events": "2026-12-12T23:40:59+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -2012,9 +2012,13 @@
       "c": "W",
       "w": false
      },
-     "a": "Shido Boris Esperança",
-     "b": "David Samuel",
-     "role": "main"
+     "a": "David Samuel",
+     "b": "Shido Boris Esperança",
+     "role": "main",
+     "m": "TKO",
+     "r": 1,
+     "tm": "4:11",
+     "win": "a"
     },
     {
      "sec": "main",
@@ -2024,7 +2028,11 @@
      },
      "a": "Patrick Ocheme",
      "b": "Hussain Al Kurdi",
-     "role": "co"
+     "role": "co",
+     "m": "TKO",
+     "r": 2,
+     "tm": "2:30",
+     "win": "a"
     },
     {
      "sec": "main",
@@ -2032,18 +2040,24 @@
       "c": "B",
       "w": false
      },
-     "a": "Dwight Joseph",
-     "b": "Raphael Uchegbu",
-     "role": ""
+     "a": "Raphael Uchegbu",
+     "b": "Dwight Joseph",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "5:00",
+     "win": "a"
     },
     {
      "sec": "main",
      "cls": {
-      "c": "S",
-      "w": true
+      "c": "CW",
+      "w": false,
+      "lb": 123
      },
-     "a": "Juliet Ukah",
-     "b": "Benita van Rooij",
+     "a": "Benita van Rooij",
+     "b": "Juliet Ukah",
      "role": ""
     },
     {
@@ -2054,7 +2068,11 @@
      },
      "a": "Justin Clarke",
      "b": "Kevin Odongo",
-     "role": ""
+     "role": "",
+     "m": "TKO",
+     "r": 1,
+     "tm": "5:00",
+     "win": "a"
     },
     {
      "sec": "pre",
@@ -2062,8 +2080,12 @@
       "c": "M",
       "w": false
      },
-     "a": "Emmanuel Lamptey",
-     "b": "Jordan Cabrel Fongno"
+     "a": "Jordan Cabrel Fongno",
+     "b": "Emmanuel Lamptey",
+     "m": "TKO",
+     "r": 2,
+     "tm": "2:18",
+     "win": "a"
     },
     {
      "sec": "pre",
@@ -2071,8 +2093,12 @@
       "c": "W",
       "w": false
      },
-     "a": "Mouhamed Ba",
-     "b": "Rivaldo Pereira"
+     "a": "Rivaldo Pereira",
+     "b": "Mouhamed Ba",
+     "m": "TKO",
+     "r": 3,
+     "tm": "1:19",
+     "win": "a"
     },
     {
      "sec": "pre",
@@ -2081,7 +2107,12 @@
       "w": true
      },
      "a": "Felista Mugo",
-     "b": "Sephora Kiala"
+     "b": "Sephora Kiala",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
     },
     {
      "sec": "pre",
@@ -2090,7 +2121,11 @@
       "w": false
      },
      "a": "Dona Salim Zigui",
-     "b": "Berci Noel Moufouha"
+     "b": "Berci Noel Moufouha",
+     "m": "SUB",
+     "r": 1,
+     "tm": "2:39",
+     "win": "a"
     },
     {
      "sec": "pre",
@@ -2099,7 +2134,12 @@
       "w": false
      },
      "a": "Boule Godogo",
-     "b": "Ridouan Errami"
+     "b": "Ridouan Errami",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
     },
     {
      "sec": "pre",
@@ -2107,8 +2147,13 @@
       "c": "M",
       "w": false
      },
-     "a": "Yahaya Yahuza",
-     "b": "Eslam Abdul Baset"
+     "a": "Eslam Abdul Baset",
+     "b": "Yahaya Yahuza",
+     "m": "DEC",
+     "dt": "S",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
     },
     {
      "sec": "pre",
@@ -2116,8 +2161,12 @@
       "c": "L",
       "w": false
      },
-     "a": "Cornel Thompson",
-     "b": "Mor Dieye"
+     "a": "Mor Dieye",
+     "b": "Cornel Thompson",
+     "m": "SUB",
+     "r": 1,
+     "tm": "1:02",
+     "win": "a"
     },
     {
      "sec": "pre",
@@ -2126,12 +2175,17 @@
       "w": false
      },
      "a": "Bilal Lamkhanat",
-     "b": "Isaac Omeda"
+     "b": "Isaac Omeda",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
     }
    ],
-   "done": false,
+   "done": true,
    "page": "PFL Africa 4 (2026)",
-   "at": "2026-12-12T23:40:42+00:00"
+   "at": "2026-12-13T09:48:51+00:00"
   },
   "w-ufc-335-1212": {
    "fights": [
@@ -2141,12 +2195,16 @@
       "c": "L",
       "w": false
      },
-     "a": "Charles Oliveira",
-     "b": "Diego Lopes",
-     "awp": "Charles Oliveira",
-     "bwp": "Diego Lopes (fighter)",
+     "a": "Diego Lopes",
+     "b": "Charles Oliveira",
+     "awp": "Diego Lopes (fighter)",
+     "bwp": "Charles Oliveira",
      "title": true,
-     "role": "main"
+     "role": "main",
+     "m": "KO",
+     "r": 1,
+     "tm": "0:58",
+     "win": "a"
     },
     {
      "sec": "main",
@@ -2158,7 +2216,11 @@
      "b": "Sergei Pavlovich",
      "awp": "Alex Pereira",
      "bwp": "Sergei Pavlovich",
-     "role": "co"
+     "role": "co",
+     "m": "KO",
+     "r": 2,
+     "tm": "2:28",
+     "win": "a"
     },
     {
      "sec": "main",
@@ -2170,7 +2232,12 @@
      "b": "Charles Johnson",
      "awp": "Brandon Moreno",
      "bwp": "Charles Johnson (fighter)",
-     "role": ""
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
     },
     {
      "sec": "main",
@@ -2179,11 +2246,16 @@
       "w": false,
       "lb": 165
      },
-     "a": "King Green",
-     "b": "Jared Gordon",
-     "awp": "King Green",
-     "bwp": "Jared Gordon",
-     "role": ""
+     "a": "Jared Gordon",
+     "b": "King Green",
+     "awp": "Jared Gordon",
+     "bwp": "King Green",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
     },
     {
      "sec": "main",
@@ -2194,7 +2266,11 @@
      "a": "Damian Pinas",
      "b": "Christopher Ewert",
      "awp": "Damian Pinas",
-     "role": ""
+     "role": "",
+     "m": "TKO",
+     "r": 1,
+     "tm": "2:31",
+     "win": "a"
     },
     {
      "sec": "pre",
@@ -2202,9 +2278,14 @@
       "c": "B",
       "w": false
      },
-     "a": "Kyler Phillips",
-     "b": "Ethyn Ewing",
-     "awp": "Kyler Phillips"
+     "a": "Ethyn Ewing",
+     "b": "Kyler Phillips",
+     "bwp": "Kyler Phillips",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "5:00",
+     "win": "a"
     },
     {
      "sec": "pre",
@@ -2214,7 +2295,11 @@
      },
      "a": "Chase Hooper",
      "b": "Chris Padilla",
-     "awp": "Chase Hooper"
+     "awp": "Chase Hooper",
+     "m": "NC",
+     "r": 2,
+     "tm": "1:28",
+     "win": ""
     },
     {
      "sec": "pre",
@@ -2222,9 +2307,13 @@
       "c": "B",
       "w": false
      },
-     "a": "Chris Gutiérrez",
-     "b": "Cody Haddon",
-     "awp": "Chris Gutiérrez"
+     "a": "Cody Haddon",
+     "b": "Chris Gutiérrez",
+     "bwp": "Chris Gutiérrez",
+     "m": "SUB",
+     "r": 2,
+     "tm": "1:36",
+     "win": "a"
     },
     {
      "sec": "pre",
@@ -2233,9 +2322,13 @@
       "w": false,
       "lb": 222
      },
-     "a": "Quentin Pasley",
-     "b": "Junior Tafa",
-     "bwp": "Junior Tafa"
+     "a": "Junior Tafa",
+     "b": "Quentin Pasley",
+     "awp": "Junior Tafa",
+     "m": "TKO",
+     "r": 1,
+     "tm": "3:54",
+     "win": "a"
     },
     {
      "sec": "pre",
@@ -2243,9 +2336,9 @@
       "c": "B",
       "w": true
      },
-     "a": "Jacqueline Cavalcanti",
-     "b": "Michelle Montague",
-     "awp": "Jacqueline Cavalcanti"
+     "a": "Michelle Montague",
+     "b": "Jacqueline Cavalcanti",
+     "bwp": "Jacqueline Cavalcanti"
     },
     {
      "sec": "pre",
@@ -2293,7 +2386,7 @@
    ],
    "done": true,
    "page": "UFC 335",
-   "at": "2026-12-12T23:40:42+00:00"
+   "at": "2026-12-13T09:48:51+00:00"
   },
   "w-bkfc-fight-night-hershey-1204": {
    "fights": [
@@ -2307,7 +2400,11 @@
      "a": "Dustin Pague",
      "b": "Mike Richman",
      "bwp": "Mike Richman",
-     "role": "main"
+     "role": "main",
+     "m": "TKO",
+     "r": 4,
+     "tm": "2:00",
+     "win": "a"
     },
     {
      "sec": "main",
@@ -2320,7 +2417,11 @@
      "a": "Sam Alvey",
      "b": "Jonathan Miller",
      "awp": "Sam Alvey",
-     "role": "co"
+     "role": "co",
+     "m": "TKO",
+     "r": 2,
+     "tm": "2:00",
+     "win": "a"
     },
     {
      "sec": "main",
@@ -2332,7 +2433,12 @@
      "a": "Matthew Semelsberger",
      "b": "Michael Manno",
      "awp": "Matthew Semelsberger",
-     "role": ""
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
     },
     {
      "sec": "main",
@@ -2343,7 +2449,11 @@
      },
      "a": "Benjamin Moser",
      "b": "Julian Valencia",
-     "role": ""
+     "role": "",
+     "m": "KO",
+     "r": 1,
+     "tm": "1:58",
+     "win": "a"
     },
     {
      "sec": "main",
@@ -2354,29 +2464,11 @@
      },
      "a": "Pat Carroll",
      "b": "Nelson Best",
-     "role": ""
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "F",
-      "w": false,
-      "kg": 66
-     },
-     "a": "Elijah Harris",
-     "b": "Stevo Morris",
-     "role": ""
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "F",
-      "w": false,
-      "kg": 66
-     },
-     "a": "Jay Haas",
-     "b": "Eduardo Peralta",
-     "role": ""
+     "role": "",
+     "m": "TKO",
+     "r": 1,
+     "tm": "1:46",
+     "win": "a"
     },
     {
      "sec": "main",
@@ -2385,31 +2477,13 @@
       "w": false,
       "kg": 61
      },
-     "a": "Hunter Starner",
-     "b": "Blaine Shutt",
-     "role": ""
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "CR",
-      "w": false,
-      "kg": 93
-     },
-     "a": "Lex Ludlow",
-     "b": "Mike Liberto",
-     "role": ""
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "L",
-      "w": false,
-      "kg": 70
-     },
-     "a": "Zach Pannell",
-     "b": "Zachary Shingara",
-     "role": ""
+     "a": "Blaine Shutt",
+     "b": "Hunter Starner",
+     "role": "",
+     "m": "TKO",
+     "r": 2,
+     "tm": "2:00",
+     "win": "a"
     },
     {
      "sec": "main",
@@ -2418,12 +2492,44 @@
       "w": false,
       "kg": 66
      },
-     "a": "Colin Reeser",
-     "b": "Fabricio Berrun",
-     "role": ""
+     "a": "Eduardo Peralta",
+     "b": "Jay Haas",
+     "role": "",
+     "m": "TKO",
+     "r": 2,
+     "tm": "2:00",
+     "win": "a"
     },
     {
-     "sec": "main",
+     "sec": "pre",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Elijah Harris",
+     "b": "Stevo Morris",
+     "m": "TKO",
+     "r": 1,
+     "tm": "0:25",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "CR",
+      "w": false,
+      "kg": 93
+     },
+     "a": "Lex Ludlow",
+     "b": "Mike Liberto",
+     "m": "TKO",
+     "r": 1,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
      "cls": {
       "c": "H",
       "w": false,
@@ -2431,12 +2537,15 @@
      },
      "a": "Brian Newman",
      "b": "Dale Reed",
-     "role": ""
+     "m": "DRAW",
+     "r": 3,
+     "tm": "2:00",
+     "win": ""
     }
    ],
-   "done": false,
+   "done": true,
    "page": "2026 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-12T23:40:40+00:00"
+   "at": "2026-12-13T09:48:50+00:00"
   },
   "w-bkfc-97-hollywood-fl-1211": {
    "fights": [
@@ -2450,7 +2559,11 @@
      "a": "Bryce Henry",
      "b": "Clay Collard",
      "bwp": "Clay Collard",
-     "role": "main"
+     "role": "main",
+     "m": "TKO",
+     "r": 3,
+     "tm": "2:00",
+     "win": "a"
     },
     {
      "sec": "main",
@@ -2461,7 +2574,11 @@
      },
      "a": "Gorjan Slaveski",
      "b": "Joe Elmore",
-     "role": "co"
+     "role": "co",
+     "m": "TKO",
+     "r": 2,
+     "tm": "0:59",
+     "win": "a"
     },
     {
      "sec": "main",
@@ -2471,9 +2588,29 @@
       "kg": 57
      },
      "a": "Jessica Eye",
-     "b": "Desiree Yanez",
+     "b": "Sofia Landi",
      "awp": "Jessica Eye",
-     "role": ""
+     "role": "",
+     "m": "DEC",
+     "dt": "S",
+     "r": 5,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Howard Davis",
+     "b": "Elvin Brito",
+     "role": "",
+     "m": "DRAW",
+     "r": 5,
+     "tm": "2:00",
+     "win": ""
     },
     {
      "sec": "main",
@@ -2484,7 +2621,11 @@
      },
      "a": "Francesco Ricchi",
      "b": "Zeb Vincent",
-     "role": ""
+     "role": "",
+     "m": "TKO",
+     "r": 4,
+     "tm": "1:38",
+     "win": "a"
     },
     {
      "sec": "main",
@@ -2496,7 +2637,11 @@
      },
      "a": "Brandon Alfano",
      "b": "Alex Davis",
-     "role": ""
+     "role": "",
+     "m": "KO",
+     "r": 1,
+     "tm": "0:44",
+     "win": "a"
     },
     {
      "sec": "main",
@@ -2507,18 +2652,11 @@
      },
      "a": "Murat Kazgan",
      "b": "Israel Rodriguez",
-     "role": ""
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "L",
-      "w": false,
-      "kg": 70
-     },
-     "a": "Howard Davis",
-     "b": "Elvin Brito",
-     "role": ""
+     "role": "",
+     "m": "KO",
+     "r": 1,
+     "tm": "1:41",
+     "win": "a"
     },
     {
      "sec": "main",
@@ -2529,12 +2667,74 @@
      },
      "a": "Leo Acanda",
      "b": "Justin Walters",
-     "role": ""
+     "role": "",
+     "m": "TKO",
+     "r": 2,
+     "tm": "1:09",
+     "win": "a"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Lazar Stojadinovic",
+     "b": "Rey Trujillo",
+     "role": "",
+     "m": "DEC",
+     "dt": "U",
+     "r": 3,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Romain Courcier",
+     "b": "Alex Castro",
+     "m": "TKO",
+     "r": 2,
+     "tm": "1:59",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Billy Gonzalez",
+     "b": "Angelo Colon",
+     "m": "TKO",
+     "r": 2,
+     "tm": "2:00",
+     "win": "a"
+    },
+    {
+     "sec": "pre",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 79
+     },
+     "a": "Rudoleh Cameron",
+     "b": "Carlo Ricci",
+     "m": "KO",
+     "r": 1,
+     "tm": "0:27",
+     "win": "a"
     }
    ],
-   "done": false,
+   "done": true,
    "page": "2026 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-12T23:40:41+00:00"
+   "at": "2026-12-13T09:48:51+00:00"
   },
   "w-glory-collision-10-1212": {
    "fights": [
@@ -2750,7 +2950,7 @@
    ],
    "done": true,
    "page": "2026 in Glory",
-   "at": "2026-12-12T23:40:41+00:00"
+   "at": "2026-12-13T09:48:51+00:00"
   },
   "w-glory-rivals-7-0116": {
    "fights": [
@@ -2825,7 +3025,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-12T23:40:43+00:00"
+   "at": "2026-12-13T09:48:51+00:00"
   },
   "w-bkfsea-bruise-cruise-0123": {
    "fights": [
@@ -2923,7 +3123,7 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-12T23:40:43+00:00"
+   "at": "2026-12-13T09:48:51+00:00"
   },
   "w-bkfc-91-naples-0718": {
    "fights": [
@@ -6182,7 +6382,7 @@
    ],
    "done": false,
    "page": "2026 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-12T23:40:37+00:00"
+   "at": "2026-12-13T09:48:49+00:00"
   },
   "w-bkfc-95-newark-1017": {
    "fights": [
@@ -8296,10 +8496,38 @@
  },
  "news": [
   {
+   "id": "r0516fa3da5",
+   "org": "ONE",
+   "date": "2026-12-13",
+   "ts": 1797141600.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/features/i-was-very-difficult-to-hit-antonio-cesar-looks-back-on-the-day-the-flash-was-born/",
+   "title": "‘I Was Very Difficult To Hit’ – Antonio Cesar Looks Back On The Day ‘The Flash’ Was Born",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "ra9ed6b6987",
+   "org": "ONE",
+   "date": "2026-12-13",
+   "ts": 1797140517.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/features/everything-in-my-life-changed-nabil-anane-recalls-the-night-that-made-him-a-superstar/",
+   "title": "‘Everything In My Life Changed’ – Nabil Anane Recalls The Night That Made Him A Superstar",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "r959cd40534",
    "org": "UFC",
    "date": "2026-12-13",
-   "ts": 1797127200.0,
+   "ts": 1797139980.0,
    "src": "UFC.com",
    "lang": "en",
    "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-results",
@@ -8310,14 +8538,98 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
-   "id": "r1cff1e19aa",
+   "id": "rb3363793ce",
    "org": "UFC",
-   "date": "2026-12-12",
-   "ts": 1797117098.0,
+   "date": "2026-12-13",
+   "ts": 1797138000.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/ufc-returns-japan-first-time-10-years",
+   "title": "UFC RETURNS TO JAPAN FOR THE FIRST TIME IN 10 YEARS",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "rc499e71f20",
+   "org": "UFC",
+   "date": "2026-12-13",
+   "ts": 1797138000.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
+   "title": "Official Scorecards | UFC 335: Oliveira vs Lopes",
+   "spoiler": true,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "raf9acc735a",
+   "org": "UFC",
+   "date": "2026-12-13",
+   "ts": 1797136454.0,
    "src": "Cageside Press",
    "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/12/ufc-335-vet-angela-hill-shows-shes-still-sharp-turns-back-shanelle-dyer/",
-   "title": "UFC 335: Vet Angela Hill Shows She’s Still Sharp, Turns Back Shanelle Dyer",
+   "url": "https://cagesidepress.com/2026/12/12/ufc-335-alex-pereira-cements-legacy-with-thunderous-ko-over-sergei-pavlovich-at-heavyweight/",
+   "title": "UFC 335: Alex Pereira Cements Legacy With Thunderous KO Over Sergei Pavlovich at Heavyweight",
+   "spoiler": false,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "rbe633de6f9",
+   "org": "UFC",
+   "date": "2026-12-13",
+   "ts": 1797134400.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/sean-strickland-defends-middleweight-title-against-nassourdine-imavov-orlando-jorge-masvidal-mike-perry",
+   "title": "Sean Strickland Defends Middleweight Title Against Nassourdine Imavov In Orlando, Jorge Masvidal And Mike Perry Return To Octagon",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "rc657748dd5",
+   "org": "UFC",
+   "date": "2026-12-13",
+   "ts": 1797132109.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/12/ufc-335-jared-gordon-survives-early-eye-poke-to-claim-rematch-over-king-green/",
+   "title": "UFC 335: Jared Gordon Survives Early Eye Poke to Claim Rematch Over King Green",
+   "spoiler": true,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "rc385199941",
+   "org": "UFC",
+   "date": "2026-12-13",
+   "ts": 1797129274.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/12/ufc-335-damian-pinas-shuts-down-chris-ewert-with-delayed-reaction-ko/",
+   "title": "UFC 335: Damian Pinas Shuts Down Chris Ewert with Delayed Reaction KO",
+   "spoiler": false,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "re0088e4ad7",
+   "org": "UFC",
+   "date": "2026-12-13",
+   "ts": 1797127525.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/12/ufc-335-ethyn-ewing-breaks-down-kyler-phillips-in-high-volume-showcase/",
+   "title": "UFC 335: Ethyn Ewing Breaks Down Kyler Phillips in High-Volume Showcase",
    "spoiler": false,
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
@@ -8326,8 +8638,8 @@
   {
    "id": "raf6b0619bd",
    "org": "UFC",
-   "date": "2026-12-12",
-   "ts": 1797117060.0,
+   "date": "2026-12-13",
+   "ts": 1797127200.0,
    "src": "UFC.com",
    "lang": "en",
    "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-prelim-results",
@@ -8338,29 +8650,57 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
-   "id": "r22062ce333",
+   "id": "r3b5ec60f3c",
+   "org": "ONE",
+   "date": "2026-12-13",
+   "ts": 1797127200.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/features/3-massive-reasons-to-watch-the-inner-circle-43-on-december-18/",
+   "title": "3 Massive Reasons To Watch The Inner Circle 43 On December 18",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "r3746a9c9a8",
    "org": "UFC",
-   "date": "2026-12-12",
-   "ts": 1797114935.0,
+   "date": "2026-12-13",
+   "ts": 1797125800.0,
    "src": "Cageside Press",
    "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/12/ufc-335-roque-conceicao-nilson-rojas/",
-   "title": "UFC 335: Roque Conceicao Overcomes Early Jitters, Shines Against Nilson Rojas",
-   "spoiler": true,
+   "url": "https://cagesidepress.com/2026/12/12/ufc-335-chase-hoopers-low-blow-renders-chris-padilla-unable-to-continue-with-no-contest/",
+   "title": "UFC 335: Chase Hooper’s Low Blow Renders Chris Padilla Unable to Continue With No-Contest",
+   "spoiler": false,
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
-   "id": "rc499e71f20",
+   "id": "r598cc7fac4",
    "org": "UFC",
-   "date": "2026-12-12",
-   "ts": 1797114900.0,
-   "src": "UFC.com",
+   "date": "2026-12-13",
+   "ts": 1797123609.0,
+   "src": "Cageside Press",
    "lang": "en",
-   "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
-   "title": "Official Scorecards | UFC 335: Oliveira vs Lopes",
-   "spoiler": true,
+   "url": "https://cagesidepress.com/2026/12/12/ufc-335-cody-haddon-builds-momentum-with-dominant-submission-over-ufc-veteran/",
+   "title": "UFC 335: Cody Haddon Builds Momentum With Dominant Submission Over UFC Veteran",
+   "spoiler": false,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "r8c284b242e",
+   "org": "UFC",
+   "date": "2026-12-13",
+   "ts": 1797121214.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/12/ufc-335-blown-up-junior-tafa-puts-down-quentin-pasley/",
+   "title": "UFC 335: Blown Up Junior Tafa Puts Down Quentin Pasley",
+   "spoiler": false,
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
@@ -8576,48 +8916,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "r20b54aa587",
-   "org": "UFC",
-   "date": "2026-12-12",
-   "ts": 1797040688.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/diego-lopes-is-inspired-to-deliver-ufc-335",
-   "title": "Diego Lopes Is Inspired To Deliver",
-   "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "rc96f607522",
-   "org": "UFC",
-   "date": "2026-12-12",
-   "ts": 1797040629.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/alex-pereira-bigger-faster-strong-ufc-335",
-   "title": "Alex Pereira | Bigger, Faster, Stronger",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r97d13890c4",
-   "org": "UFC",
-   "date": "2026-12-11",
-   "ts": 1797024862.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/11/ufc-responds-to-james-krause-fight-fixing-indictments/",
-   "title": "UFC Responds to James Krause, Fight Fixing Indictments",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
    "id": "r5383fa2acd",
    "org": "ONE",
    "date": "2026-12-11",
@@ -8632,102 +8930,32 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "r11da726cc0",
-   "org": "ONE",
-   "date": "2026-12-11",
-   "ts": 1797008771.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/one-friday-fights-182-main-event-result-dedduanglek-scores-round-three-stoppage-over-denis-dotsenko/",
-   "title": "ONE Friday Fights 182 Main Event Result: Dedduanglek Scores Round Three Stoppage Over Denis Dotsenko",
-   "spoiler": true,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "rb9a73437f7",
-   "org": "ONE",
-   "date": "2026-12-11",
-   "ts": 1797007667.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/one-friday-fights-182-co-main-event-result-korpai-twirls-to-fourth-straight-ko-against-sonrak/",
-   "title": "ONE Friday Fights 182 Co-Main Event Result: Korpai Twirls To Fourth Straight KO Against Sonrak",
-   "spoiler": true,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r61915e8903",
-   "org": "ONE",
-   "date": "2026-12-11",
-   "ts": 1796998132.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/the-inner-circle-42-main-event-result-tang-kai-grinds-out-decision-over-enkh-orgil-baatarkhuu/",
-   "title": "The Inner Circle 42 Main Event Result: Tang Kai Grinds Out Decision Over Enkh-Orgil Baatarkhuu",
-   "spoiler": true,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r1e3b6f1638",
-   "org": "UFC",
-   "date": "2026-12-11",
-   "ts": 1796990449.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/11/ufc-335-oliveira-vs-lopes-weigh-in-results/",
-   "title": "UFC 335: Oliveira vs. Lopes Weigh-In Results",
-   "spoiler": true,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "rc81e7be6d4",
-   "org": "ONE",
-   "date": "2026-12-11",
-   "ts": 1796983223.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/11/one-friday-fights-182-the-inner-circle-42-live-stream-and-results/",
-   "title": "ONE Friday Fights 182 & The Inner Circle 42 Live Stream and Results",
-   "spoiler": true,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r861716e0ae",
+   "id": "r44a3d309ab",
    "org": "Boksen",
-   "date": "2026-12-10",
-   "ts": 1796945503.0,
-   "src": "Cageside Press",
+   "date": "2026-12-13",
+   "ts": 0,
+   "src": "Bad Left Hook",
    "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/10/muhammad-ali-boxing-revival-act-signed-trump-becomes-law/",
-   "title": "Muhammad Ali Boxing Revival Act Signed by Trump, Becomes Law",
+   "url": "https://www.badlefthook.com/boxing-news/121186/erislandy-lara-still-packs-punch-but-are-his-days-numbered-boxing-news-2026",
+   "title": "Erislandy Lara proves he still packs a punch, but are his days numbered?",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r8dc705c43e",
-   "org": "UFC",
-   "date": "2026-12-10",
-   "ts": 1796943480.0,
-   "src": "Cageside Press",
+   "id": "r90537562eb",
+   "org": "Boksen",
+   "date": "2026-12-13",
+   "ts": 0,
+   "src": "Bad Left Hook",
    "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/10/ufc-335-ethyn-ewing-title-run/",
-   "title": "UFC 335: Ethyn Ewing Expects to Be on Title Run Soon",
-   "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+   "url": "https://www.badlefthook.com/live-boxing-updates/121085/erislandy-lara-vs-tim-tszyu-live-blog-round-by-round-results-boxing-news-2026",
+   "title": "Erislandy Lara vs Tim Tszyu: Live blog, round-by-round and results",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r3d655dbd8f",
@@ -8753,20 +8981,6 @@
    "url": "https://www.badlefthook.com/boxing-results/121105/dmitry-bivol-routs-callum-smith-watch-full-fight-video-highlights-boxing-news-2026",
    "title": "Dmitry Bivol routs Callum Smith, watch full fight video highlights",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r90537562eb",
-   "org": "Boksen",
-   "date": "2026-12-12",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/live-boxing-updates/121085/erislandy-lara-vs-tim-tszyu-live-blog-round-by-round-results-boxing-news-2026",
-   "title": "Erislandy Lara vs Tim Tszyu: Live blog, round-by-round and results",
-   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
@@ -8822,20 +9036,6 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-news/120949/takuma-inoue-vs-christian-medina-unification-reportedly-in-the-works",
    "title": "Takuma Inoue vs Christian Medina unification reportedly in the works",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rf052ab0343",
-   "org": "Boksen",
-   "date": "2026-12-10",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/120929/bob-arum-says-dana-white-between-rock-and-hard-place-boxing-news-2026",
-   "title": "‘He has to give serious consideration whether he wants to stay in boxing’: Bob Arum says Dana White between rock and hard place",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
