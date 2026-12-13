@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-13T13:36:48+00:00",
+ "at": "2026-12-13T14:47:41+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-13T13:36:48+00:00",
-  "cards": "2026-12-13T13:36:48+00:00",
+  "news": "2026-12-13T14:47:41+00:00",
+  "cards": "2026-12-13T14:47:41+00:00",
   "events": "2026-12-12T23:40:59+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -2185,7 +2185,7 @@
    ],
    "done": true,
    "page": "PFL Africa 4 (2026)",
-   "at": "2026-12-13T13:36:44+00:00"
+   "at": "2026-12-13T14:47:35+00:00"
   },
   "w-ufc-335-1212": {
    "fights": [
@@ -2386,7 +2386,7 @@
    ],
    "done": true,
    "page": "UFC 335",
-   "at": "2026-12-13T13:36:44+00:00"
+   "at": "2026-12-13T14:47:36+00:00"
   },
   "w-bkfc-fight-night-hershey-1204": {
    "fights": [
@@ -2950,7 +2950,7 @@
    ],
    "done": true,
    "page": "2026 in Glory",
-   "at": "2026-12-13T13:36:43+00:00"
+   "at": "2026-12-13T14:47:35+00:00"
   },
   "w-glory-rivals-7-0116": {
    "fights": [
@@ -8507,6 +8507,34 @@
  },
  "news": [
   {
+   "id": "r653e8135b4",
+   "org": "UFC",
+   "date": "2026-12-15",
+   "ts": 1797354000.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/inside-making-martial-war-aidan-whites-new-manga-inspired-by-mixed-martial-arts",
+   "title": "Inside The Making Of 'Martial War,' Aidan White's New Manga Inspired By MMA",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "r63314bb815",
+   "org": "UFC",
+   "date": "2026-12-13",
+   "ts": 1797170774.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/13/ufc-335-diego-lopes-open-to-undisputed-title-or-defending-bmf/",
+   "title": "UFC 335: Diego Lopes Open to Undisputed Title, Or Defending BMF",
+   "spoiler": false,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
    "id": "rf8fc634a29",
    "org": "UFC",
    "date": "2026-12-13",
@@ -8928,67 +8956,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
-   "id": "rc499e71f20",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797138000.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
-   "title": "Official Scorecards | UFC 335: Oliveira vs Lopes",
-   "spoiler": true,
-   "sum": "UFC.com publishes the official judges' scorecards for the bouts of UFC 335: Oliveira vs Lopes, held on 12 December 2026 at T-Mobile Arena in Las Vegas.",
-   "tr": {
-    "nl": {
-     "title": "Officiële jurykaarten | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com publiceert de officiële scorekaarten van de juryleden voor de gevechten van UFC 335: Oliveira vs Lopes, gehouden op 12 december 2026 in de T-Mobile Arena in Las Vegas."
-    },
-    "es": {
-     "title": "Tarjetas oficiales | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com publica las tarjetas oficiales de los jueces de los combates de UFC 335: Oliveira vs Lopes, celebrado el 12 de diciembre de 2026 en el T-Mobile Arena de Las Vegas."
-    },
-    "zh": {
-     "title": "官方裁判评分卡 | UFC 335：Oliveira vs Lopes",
-     "sum": "UFC.com公布了2026年12月12日在拉斯维加斯T-Mobile Arena举行的UFC 335：Oliveira vs Lopes各场比赛的官方裁判评分卡。"
-    },
-    "ar": {
-     "title": "بطاقات الحكام الرسمية | UFC 335: Oliveira ضد Lopes",
-     "sum": "ينشر UFC.com بطاقات التحكيم الرسمية لنزالات UFC 335: Oliveira ضد Lopes، الذي أقيم في 12 ديسمبر 2026 في T-Mobile Arena بلاس فيغاس."
-    },
-    "pt": {
-     "title": "Cartões oficiais | UFC 335: Oliveira vs Lopes",
-     "sum": "O UFC.com publica os cartões oficiais dos juízes das lutas do UFC 335: Oliveira vs Lopes, realizado em 12 de dezembro de 2026 na T-Mobile Arena, em Las Vegas."
-    },
-    "id": {
-     "title": "Kartu Skor Resmi | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com merilis kartu skor resmi juri untuk pertarungan di UFC 335: Oliveira vs Lopes, yang digelar pada 12 Desember 2026 di T-Mobile Arena, Las Vegas."
-    },
-    "fr": {
-     "title": "Feuilles de pointage officielles | UFC 335 : Oliveira vs Lopes",
-     "sum": "UFC.com publie les feuilles de pointage officielles des juges pour les combats de l'UFC 335 : Oliveira vs Lopes, disputé le 12 décembre 2026 à la T-Mobile Arena de Las Vegas."
-    },
-    "ja": {
-     "title": "公式ジャッジ採点表 | UFC 335：Oliveira vs Lopes",
-     "sum": "UFC.comが、2026年12月12日にラスベガスのT-Mobile Arenaで行われたUFC 335：Oliveira vs Lopes各試合の公式ジャッジ採点表を公開。"
-    },
-    "ru": {
-     "title": "Официальные записки судей | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com публикует официальные судейские записки боёв UFC 335: Oliveira vs Lopes, прошедшего 12 декабря 2026 года в T-Mobile Arena в Лас-Вегасе."
-    },
-    "th": {
-     "title": "ใบคะแนนกรรมการอย่างเป็นทางการ | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com เผยแพร่ใบคะแนนกรรมการอย่างเป็นทางการของไฟต์ต่างๆ ในศึก UFC 335: Oliveira vs Lopes ซึ่งจัดขึ้นวันที่ 12 ธันวาคม 2026 ที่ T-Mobile Arena ลาสเวกัส"
-    },
-    "de": {
-     "title": "Offizielle Punktzettel | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com veröffentlicht die offiziellen Punktzettel der Kampfrichter für die Kämpfe von UFC 335: Oliveira vs Lopes am 12. Dezember 2026 in der T-Mobile Arena in Las Vegas."
-    }
-   },
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
    "id": "rb3363793ce",
    "org": "UFC",
    "date": "2026-12-13",
@@ -9048,6 +9015,67 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "rc499e71f20",
+   "org": "UFC",
+   "date": "2026-12-13",
+   "ts": 1797138000.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
+   "title": "Official Scorecards | UFC 335: Oliveira vs Lopes",
+   "spoiler": true,
+   "sum": "UFC.com publishes the official judges' scorecards for the bouts of UFC 335: Oliveira vs Lopes, held on 12 December 2026 at T-Mobile Arena in Las Vegas.",
+   "tr": {
+    "nl": {
+     "title": "Officiële jurykaarten | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com publiceert de officiële scorekaarten van de juryleden voor de gevechten van UFC 335: Oliveira vs Lopes, gehouden op 12 december 2026 in de T-Mobile Arena in Las Vegas."
+    },
+    "es": {
+     "title": "Tarjetas oficiales | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com publica las tarjetas oficiales de los jueces de los combates de UFC 335: Oliveira vs Lopes, celebrado el 12 de diciembre de 2026 en el T-Mobile Arena de Las Vegas."
+    },
+    "zh": {
+     "title": "官方裁判评分卡 | UFC 335：Oliveira vs Lopes",
+     "sum": "UFC.com公布了2026年12月12日在拉斯维加斯T-Mobile Arena举行的UFC 335：Oliveira vs Lopes各场比赛的官方裁判评分卡。"
+    },
+    "ar": {
+     "title": "بطاقات الحكام الرسمية | UFC 335: Oliveira ضد Lopes",
+     "sum": "ينشر UFC.com بطاقات التحكيم الرسمية لنزالات UFC 335: Oliveira ضد Lopes، الذي أقيم في 12 ديسمبر 2026 في T-Mobile Arena بلاس فيغاس."
+    },
+    "pt": {
+     "title": "Cartões oficiais | UFC 335: Oliveira vs Lopes",
+     "sum": "O UFC.com publica os cartões oficiais dos juízes das lutas do UFC 335: Oliveira vs Lopes, realizado em 12 de dezembro de 2026 na T-Mobile Arena, em Las Vegas."
+    },
+    "id": {
+     "title": "Kartu Skor Resmi | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com merilis kartu skor resmi juri untuk pertarungan di UFC 335: Oliveira vs Lopes, yang digelar pada 12 Desember 2026 di T-Mobile Arena, Las Vegas."
+    },
+    "fr": {
+     "title": "Feuilles de pointage officielles | UFC 335 : Oliveira vs Lopes",
+     "sum": "UFC.com publie les feuilles de pointage officielles des juges pour les combats de l'UFC 335 : Oliveira vs Lopes, disputé le 12 décembre 2026 à la T-Mobile Arena de Las Vegas."
+    },
+    "ja": {
+     "title": "公式ジャッジ採点表 | UFC 335：Oliveira vs Lopes",
+     "sum": "UFC.comが、2026年12月12日にラスベガスのT-Mobile Arenaで行われたUFC 335：Oliveira vs Lopes各試合の公式ジャッジ採点表を公開。"
+    },
+    "ru": {
+     "title": "Официальные записки судей | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com публикует официальные судейские записки боёв UFC 335: Oliveira vs Lopes, прошедшего 12 декабря 2026 года в T-Mobile Arena в Лас-Вегасе."
+    },
+    "th": {
+     "title": "ใบคะแนนกรรมการอย่างเป็นทางการ | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com เผยแพร่ใบคะแนนกรรมการอย่างเป็นทางการของไฟต์ต่างๆ ในศึก UFC 335: Oliveira vs Lopes ซึ่งจัดขึ้นวันที่ 12 ธันวาคม 2026 ที่ T-Mobile Arena ลาสเวกัส"
+    },
+    "de": {
+     "title": "Offizielle Punktzettel | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com veröffentlicht die offiziellen Punktzettel der Kampfrichter für die Kämpfe von UFC 335: Oliveira vs Lopes am 12. Dezember 2026 in der T-Mobile Arena in Las Vegas."
+    }
+   },
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "rbe2dbaa7fa",
@@ -9392,67 +9420,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
-   "id": "re0088e4ad7",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797127525.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/12/ufc-335-ethyn-ewing-breaks-down-kyler-phillips-in-high-volume-showcase/",
-   "title": "UFC 335: Ethyn Ewing Breaks Down Kyler Phillips in High-Volume Showcase",
-   "spoiler": false,
-   "sum": "Ethyn Ewing outworked Kyler Phillips with a high-output performance to win at UFC 335 at T-Mobile Arena in Las Vegas on 12 December 2026.",
-   "tr": {
-    "nl": {
-     "title": "UFC 335: Ethyn Ewing slijt Kyler Phillips af met hoog tempo",
-     "sum": "Ethyn Ewing was Kyler Phillips de baas met een hoog werktempo en won bij UFC 335 in de T-Mobile Arena in Las Vegas op 12 december 2026."
-    },
-    "es": {
-     "title": "UFC 335: Ethyn Ewing desgasta a Kyler Phillips con una actuación de alto volumen",
-     "sum": "Ethyn Ewing superó a Kyler Phillips con un ritmo de trabajo muy alto y ganó en UFC 335, en el T-Mobile Arena de Las Vegas, el 12 de diciembre de 2026."
-    },
-    "zh": {
-     "title": "UFC 335：Ethyn Ewing以高输出表现拖垮Kyler Phillips",
-     "sum": "2026年12月12日，在拉斯维加斯T-Mobile Arena举行的UFC 335上，Ethyn Ewing以高强度的进攻压制Kyler Phillips并获胜。"
-    },
-    "ar": {
-     "title": "UFC 335: Ethyn Ewing يُنهك Kyler Phillips بأداء عالي الكثافة",
-     "sum": "تفوّق Ethyn Ewing على Kyler Phillips بإيقاع هجومي مرتفع وفاز في UFC 335 في T-Mobile Arena بلاس فيغاس يوم 12 ديسمبر 2026."
-    },
-    "pt": {
-     "title": "UFC 335: Ethyn Ewing desgasta Kyler Phillips com atuação de alto volume",
-     "sum": "Ethyn Ewing superou Kyler Phillips com um ritmo intenso e venceu no UFC 335, na T-Mobile Arena, em Las Vegas, em 12 de dezembro de 2026."
-    },
-    "id": {
-     "title": "UFC 335: Ethyn Ewing Taklukkan Kyler Phillips dengan Penampilan Bervolume Tinggi",
-     "sum": "Ethyn Ewing mengungguli Kyler Phillips dengan tempo serangan tinggi dan menang di UFC 335 di T-Mobile Arena, Las Vegas, pada 12 Desember 2026."
-    },
-    "fr": {
-     "title": "UFC 335 : Ethyn Ewing use Kyler Phillips grâce à un volume impressionnant",
-     "sum": "Ethyn Ewing a dominé Kyler Phillips grâce à un rythme élevé et s'est imposé à l'UFC 335, à la T-Mobile Arena de Las Vegas, le 12 décembre 2026."
-    },
-    "ja": {
-     "title": "UFC 335：Ethyn Ewingが手数でKyler Phillipsを圧倒",
-     "sum": "2026年12月12日、ラスベガスのT-Mobile Arenaで行われたUFC 335で、Ethyn Ewingが圧倒的な手数でKyler Phillipsを上回り勝利した。"
-    },
-    "ru": {
-     "title": "UFC 335: Ethyn Ewing измотал Kyler Phillips высоким темпом",
-     "sum": "Ethyn Ewing переработал Kyler Phillips за счёт высокого темпа и победил на UFC 335 в T-Mobile Arena в Лас-Вегасе 12 декабря 2026 года."
-    },
-    "th": {
-     "title": "UFC 335: Ethyn Ewing บดขยี้ Kyler Phillips ด้วยการออกอาวุธถี่ยิบ",
-     "sum": "Ethyn Ewing ออกอาวุธเหนือกว่า Kyler Phillips ด้วยจังหวะที่ถี่และหนัก คว้าชัยในศึก UFC 335 ที่ T-Mobile Arena ลาสเวกัส วันที่ 12 ธันวาคม 2026"
-    },
-    "de": {
-     "title": "UFC 335: Ethyn Ewing zermürbt Kyler Phillips mit hohem Volumen",
-     "sum": "Ethyn Ewing setzte sich mit hohem Arbeitstempo gegen Kyler Phillips durch und gewann bei UFC 335 in der T-Mobile Arena in Las Vegas am 12. Dezember 2026."
-    }
-   },
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
    "id": "raf6b0619bd",
    "org": "UFC",
    "date": "2026-12-13",
@@ -9687,67 +9654,6 @@
    "url": "https://combatpress.com/2026/12/ufc-335-oliveira-vs-lopes-results/?utm_source=rss&utm_medium=rss&utm_campaign=ufc-335-oliveira-vs-lopes-results",
    "title": "UFC 335 Results: Lopes Starches Oliveira; Pereira Crushes Pavlovich",
    "spoiler": true,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "rfc3861ab15",
-   "org": "UFC",
-   "date": "2026-12-12",
-   "ts": 1797105600.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/ufc-tonight-fight-fight-preview-ufc-335-oliveira-vs-lopes",
-   "title": "UFC TONIGHT: Fight By Fight Preview | UFC 335: Oliveira vs Lopes",
-   "spoiler": false,
-   "sum": "UFC Tonight previews every bout of UFC 335 at T-Mobile Arena in Las Vegas on 12 December 2026, headlined by Charles Oliveira vs Diego Lopes.",
-   "tr": {
-    "nl": {
-     "title": "UFC TONIGHT: Voorbeschouwing per gevecht | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC Tonight bespreekt elk gevecht van UFC 335 in de T-Mobile Arena in Las Vegas op 12 december 2026, met Charles Oliveira tegen Diego Lopes als hoofdgevecht."
-    },
-    "es": {
-     "title": "UFC TONIGHT: Análisis pelea por pelea | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC Tonight analiza cada combate de UFC 335, en el T-Mobile Arena de Las Vegas el 12 de diciembre de 2026, encabezado por Charles Oliveira contra Diego Lopes."
-    },
-    "zh": {
-     "title": "UFC TONIGHT：逐场前瞻 | UFC 335：Oliveira vs Lopes",
-     "sum": "UFC Tonight逐场前瞻2026年12月12日在拉斯维加斯T-Mobile Arena举行的UFC 335，主赛为Charles Oliveira对阵Diego Lopes。"
-    },
-    "ar": {
-     "title": "UFC TONIGHT: معاينة نزالًا بنزال | UFC 335: Oliveira ضد Lopes",
-     "sum": "يستعرض برنامج UFC Tonight كل نزالات UFC 335 في T-Mobile Arena بلاس فيغاس يوم 12 ديسمبر 2026، والذي يتصدره Charles Oliveira ضد Diego Lopes."
-    },
-    "pt": {
-     "title": "UFC TONIGHT: Prévia luta a luta | UFC 335: Oliveira vs Lopes",
-     "sum": "O UFC Tonight analisa cada luta do UFC 335, na T-Mobile Arena, em Las Vegas, em 12 de dezembro de 2026, com Charles Oliveira contra Diego Lopes na luta principal."
-    },
-    "id": {
-     "title": "UFC TONIGHT: Pratinjau Tiap Laga | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC Tonight mengulas setiap laga UFC 335 di T-Mobile Arena, Las Vegas, pada 12 Desember 2026, dengan laga utama Charles Oliveira melawan Diego Lopes."
-    },
-    "fr": {
-     "title": "UFC TONIGHT : Présentation combat par combat | UFC 335 : Oliveira vs Lopes",
-     "sum": "UFC Tonight présente chaque combat de l'UFC 335, à la T-Mobile Arena de Las Vegas le 12 décembre 2026, avec Charles Oliveira contre Diego Lopes en tête d'affiche."
-    },
-    "ja": {
-     "title": "UFC TONIGHT：全試合プレビュー | UFC 335：Oliveira vs Lopes",
-     "sum": "UFC Tonightが、2026年12月12日にラスベガスのT-Mobile Arenaで行われるUFC 335の全試合をプレビュー。メインはCharles Oliveira対Diego Lopes。"
-    },
-    "ru": {
-     "title": "UFC TONIGHT: превью каждого боя | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC Tonight разбирает каждый бой UFC 335 в T-Mobile Arena в Лас-Вегасе 12 декабря 2026 года с главным боем Charles Oliveira против Diego Lopes."
-    },
-    "th": {
-     "title": "UFC TONIGHT: พรีวิวทุกไฟต์ | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC Tonight พรีวิวทุกไฟต์ของศึก UFC 335 ที่ T-Mobile Arena ลาสเวกัส วันที่ 12 ธันวาคม 2026 ซึ่งมีคู่เอก Charles Oliveira พบ Diego Lopes"
-    },
-    "de": {
-     "title": "UFC TONIGHT: Vorschau Kampf für Kampf | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC Tonight blickt auf jeden Kampf von UFC 335 in der T-Mobile Arena in Las Vegas am 12. Dezember 2026 voraus, angeführt von Charles Oliveira gegen Diego Lopes."
-    }
-   },
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
