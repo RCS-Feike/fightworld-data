@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-13T20:42:50+00:00",
+ "at": "2026-12-13T21:39:49+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
   "news": "2026-12-13T20:42:50+00:00",
-  "cards": "2026-12-13T20:42:50+00:00",
+  "cards": "2026-12-13T21:39:49+00:00",
   "events": "2026-12-13T18:34:59+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -2200,7 +2200,7 @@
    ],
    "done": true,
    "page": "PFL Africa 4 (2026)",
-   "at": "2026-12-13T20:42:47+00:00"
+   "at": "2026-12-13T21:39:49+00:00"
   },
   "w-ufc-335-1212": {
    "fights": [
@@ -2401,7 +2401,7 @@
    ],
    "done": true,
    "page": "UFC 335",
-   "at": "2026-12-13T20:42:47+00:00"
+   "at": "2026-12-13T21:39:49+00:00"
   },
   "w-bkfc-fight-night-hershey-1204": {
    "fights": [
@@ -2965,7 +2965,7 @@
    ],
    "done": true,
    "page": "2026 in Glory",
-   "at": "2026-12-13T20:42:46+00:00"
+   "at": "2026-12-13T21:39:48+00:00"
   },
   "w-glory-rivals-7-0116": {
    "fights": [
@@ -3051,7 +3051,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-13T18:34:59+00:00"
+   "at": "2026-12-13T21:39:49+00:00"
   },
   "w-bkfsea-bruise-cruise-0123": {
    "fights": [
@@ -3149,7 +3149,7 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-13T18:34:59+00:00"
+   "at": "2026-12-13T21:39:49+00:00"
   },
   "w-bkfc-91-naples-0718": {
    "fights": [
@@ -8533,7 +8533,54 @@
    "spoiler": false,
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg",
+   "sum": "Aidan White and Will Carter created 'Martial War', a Dark Horse Comics manga about ninja in feudal Japan fighting in an Octagon tournament, made with Shaman King creator Hiroyuki Takei. Volume 1 comes out on 6 April 2027.",
+   "tr": {
+    "nl": {
+     "title": "Achter de schermen bij 'Martial War', de nieuwe manga van Aidan White geïnspireerd op MMA",
+     "sum": "Aidan White en Will Carter maakten 'Martial War', een manga van Dark Horse Comics over ninja's in feodaal Japan die vechten in een Octagon-toernooi, samen met Shaman King-maker Hiroyuki Takei. Deel 1 verschijnt op 6 april 2027."
+    },
+    "es": {
+     "title": "Así se creó 'Martial War', el nuevo manga de Aidan White inspirado en las MMA",
+     "sum": "Aidan White y Will Carter crearon 'Martial War', un manga de Dark Horse Comics sobre ninjas del Japón feudal que luchan en un torneo en el Octágono, junto a Hiroyuki Takei, creador de Shaman King. El volumen 1 sale el 6 de abril de 2027."
+    },
+    "zh": {
+     "title": "揭秘《Martial War》的创作：Aidan White受MMA启发的新漫画",
+     "sum": "Aidan White与Will Carter携手《Shaman King》作者Hiroyuki Takei创作了Dark Horse Comics漫画《Martial War》，讲述封建时代日本的忍者在八角笼锦标赛中格斗的故事。第1卷将于2027年4月6日发行。"
+    },
+    "ar": {
+     "title": "كواليس صناعة «Martial War»، مانغا Aidan White الجديدة المستوحاة من MMA",
+     "sum": "ابتكر Aidan White وWill Carter مانغا «Martial War» من Dark Horse Comics عن نينجا في اليابان الإقطاعية يتقاتلون في بطولة داخل الأوكتاغون، بمشاركة Hiroyuki Takei مبتكر Shaman King. يصدر المجلد الأول في 6 أبريل 2027."
+    },
+    "pt": {
+     "title": "Por dentro da criação de 'Martial War', o novo mangá de Aidan White inspirado no MMA",
+     "sum": "Aidan White e Will Carter criaram 'Martial War', mangá da Dark Horse Comics sobre ninjas no Japão feudal lutando num torneio no Octógono, com Hiroyuki Takei, criador de Shaman King. O volume 1 sai em 6 de abril de 2027."
+    },
+    "id": {
+     "title": "Di balik pembuatan 'Martial War', manga baru Aidan White yang terinspirasi MMA",
+     "sum": "Aidan White dan Will Carter membuat 'Martial War', manga Dark Horse Comics tentang ninja di Jepang feodal yang bertarung dalam turnamen Octagon, bersama pencipta Shaman King, Hiroyuki Takei. Volume 1 terbit 6 April 2027."
+    },
+    "fr": {
+     "title": "Dans les coulisses de 'Martial War', le nouveau manga d'Aidan White inspiré du MMA",
+     "sum": "Aidan White et Will Carter ont créé 'Martial War', un manga Dark Horse Comics sur des ninjas du Japon féodal combattant dans un tournoi dans l'Octogone, avec Hiroyuki Takei, créateur de Shaman King. Le tome 1 sort le 6 avril 2027."
+    },
+    "ja": {
+     "title": "MMAに着想を得たAidan Whiteの新作マンガ『Martial War』制作の舞台裏",
+     "sum": "Aidan WhiteとWill Carterは『Shaman King』の作者Hiroyuki Takeiと共に、封建時代の日本で忍者がオクタゴンのトーナメントで戦うDark Horse Comicsのマンガ『Martial War』を制作。第1巻は2027年4月6日発売。"
+    },
+    "ru": {
+     "title": "Как создавалась 'Martial War' — новая манга Aidan White, вдохновлённая ММА",
+     "sum": "Aidan White и Will Carter вместе с автором Shaman King Hiroyuki Takei создали мангу 'Martial War' от Dark Horse Comics о ниндзя феодальной Японии, сражающихся в турнире в октагоне. Первый том выйдет 6 апреля 2027 года."
+    },
+    "th": {
+     "title": "เบื้องหลัง 'Martial War' มังงะเรื่องใหม่ของ Aidan White ที่ได้แรงบันดาลใจจาก MMA",
+     "sum": "Aidan White และ Will Carter สร้าง 'Martial War' มังงะของ Dark Horse Comics เกี่ยวกับนินจาในญี่ปุ่นยุคศักดินาที่ต่อสู้ในทัวร์นาเมนต์ในกรงแปดเหลี่ยม ร่วมกับ Hiroyuki Takei ผู้สร้าง Shaman King เล่ม 1 วางจำหน่าย 6 เมษายน 2027"
+    },
+    "de": {
+     "title": "Hinter den Kulissen von 'Martial War', Aidan Whites neuem MMA-inspirierten Manga",
+     "sum": "Aidan White und Will Carter schufen mit Shaman-King-Schöpfer Hiroyuki Takei 'Martial War', einen Manga von Dark Horse Comics über Ninjas im feudalen Japan, die in einem Octagon-Turnier kämpfen. Band 1 erscheint am 6. April 2027."
+    }
+   }
   },
   {
    "id": "r4ff5dcc39c",
@@ -8547,7 +8594,54 @@
    "spoiler": false,
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg",
+   "sum": "Max Holloway has called out Diego Lopes for a BMF title fight in March, following UFC 335 at T-Mobile Arena in Las Vegas on 12 December.",
+   "tr": {
+    "nl": {
+     "title": "Max Holloway daagt Diego Lopes uit voor BMF-gevecht in maart na UFC 335: 'Zullen we?'",
+     "sum": "Max Holloway daagt Diego Lopes uit voor een BMF-titelgevecht in maart, na UFC 335 in de T-Mobile Arena in Las Vegas op 12 december."
+    },
+    "es": {
+     "title": "Max Holloway reta a Diego Lopes a un choque por el BMF en marzo tras UFC 335: '¿Lo hacemos?'",
+     "sum": "Max Holloway retó a Diego Lopes a una pelea por el título BMF en marzo, tras UFC 335 en el T-Mobile Arena de Las Vegas el 12 de diciembre."
+    },
+    "zh": {
+     "title": "UFC 335后Max Holloway向Diego Lopes发起挑战，欲于3月争夺BMF：“来一场？”",
+     "sum": "12月12日在拉斯维加斯T-Mobile Arena举行的UFC 335之后，Max Holloway向Diego Lopes发出挑战，希望在3月进行BMF头衔战。"
+    },
+    "ar": {
+     "title": "Max Holloway يتحدى Diego Lopes لنزال BMF في مارس بعد UFC 335: «هل نفعلها؟»",
+     "sum": "تحدى Max Holloway المقاتل Diego Lopes لنزال على لقب BMF في مارس، بعد UFC 335 في T-Mobile Arena بلاس فيغاس يوم 12 ديسمبر."
+    },
+    "pt": {
+     "title": "Max Holloway desafia Diego Lopes para duelo pelo BMF em março após o UFC 335: 'Vamos nessa?'",
+     "sum": "Max Holloway desafiou Diego Lopes para uma luta pelo cinturão BMF em março, após o UFC 335 na T-Mobile Arena, em Las Vegas, em 12 de dezembro."
+    },
+    "id": {
+     "title": "Max Holloway tantang Diego Lopes untuk duel BMF pada Maret usai UFC 335: 'Ayo kita lakukan?'",
+     "sum": "Max Holloway menantang Diego Lopes untuk laga gelar BMF pada Maret, setelah UFC 335 di T-Mobile Arena, Las Vegas, 12 Desember."
+    },
+    "fr": {
+     "title": "Max Holloway défie Diego Lopes pour un combat BMF en mars après l'UFC 335 : « On y va ? »",
+     "sum": "Max Holloway a défié Diego Lopes pour un combat pour le titre BMF en mars, après l'UFC 335 à la T-Mobile Arena de Las Vegas le 12 décembre."
+    },
+    "ja": {
+     "title": "UFC 335を受けMax HollowayがDiego Lopesに3月のBMF戦を要求「やろうか？」",
+     "sum": "12月12日にラスベガスのT-Mobile Arenaで行われたUFC 335の後、Max HollowayがDiego Lopesに3月のBMF王座戦を呼びかけた。"
+    },
+    "ru": {
+     "title": "Max Holloway вызвал Diego Lopes на бой за BMF в марте после UFC 335: «Сразимся?»",
+     "sum": "После UFC 335 на T-Mobile Arena в Лас-Вегасе 12 декабря Max Holloway вызвал Diego Lopes на бой за титул BMF в марте."
+    },
+    "th": {
+     "title": "Max Holloway ท้า Diego Lopes ชิง BMF ในเดือนมีนาคมหลัง UFC 335: 'มาสู้กันไหม?'",
+     "sum": "Max Holloway ท้า Diego Lopes ชิงเข็มขัด BMF ในเดือนมีนาคม หลังศึก UFC 335 ที่ T-Mobile Arena ลาสเวกัส เมื่อ 12 ธันวาคม"
+    },
+    "de": {
+     "title": "Max Holloway fordert Diego Lopes nach UFC 335 zum BMF-Kampf im März heraus: „Machen wir's?“",
+     "sum": "Max Holloway hat Diego Lopes nach UFC 335 in der T-Mobile Arena in Las Vegas am 12. Dezember zu einem BMF-Titelkampf im März herausgefordert."
+    }
+   }
   },
   {
    "id": "re229faaeba",
@@ -8561,7 +8655,54 @@
    "spoiler": false,
    "img": "img/5eba07c602c3.jpg",
    "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg",
+   "sum": "Mike Perry and Jorge Masvidal are booked to fight each other at UFC 337.",
+   "tr": {
+    "nl": {
+     "title": "Mike Perry neemt het bij zijn rentree op tegen Jorge Masvidal op UFC 337",
+     "sum": "Mike Perry en Jorge Masvidal staan tegenover elkaar op UFC 337."
+    },
+    "es": {
+     "title": "Mike Perry pacta su pelea de regreso ante Jorge Masvidal en UFC 337",
+     "sum": "Mike Perry y Jorge Masvidal se enfrentarán en UFC 337."
+    },
+    "zh": {
+     "title": "Mike Perry复出之战将在UFC 337对阵Jorge Masvidal",
+     "sum": "Mike Perry与Jorge Masvidal将在UFC 337上交手。"
+    },
+    "ar": {
+     "title": "Mike Perry يعود لمواجهة Jorge Masvidal في UFC 337",
+     "sum": "تقرر نزال بين Mike Perry وJorge Masvidal في UFC 337."
+    },
+    "pt": {
+     "title": "Mike Perry acerta luta de retorno contra Jorge Masvidal no UFC 337",
+     "sum": "Mike Perry e Jorge Masvidal vão se enfrentar no UFC 337."
+    },
+    "id": {
+     "title": "Mike Perry pastikan laga comeback melawan Jorge Masvidal di UFC 337",
+     "sum": "Mike Perry dan Jorge Masvidal dijadwalkan bertarung di UFC 337."
+    },
+    "fr": {
+     "title": "Mike Perry affrontera Jorge Masvidal pour son retour à l'UFC 337",
+     "sum": "Mike Perry et Jorge Masvidal s'affronteront à l'UFC 337."
+    },
+    "ja": {
+     "title": "Mike PerryがUFC 337での復帰戦でJorge Masvidalと対戦",
+     "sum": "Mike PerryとJorge MasvidalがUFC 337で対戦することが決まった。"
+    },
+    "ru": {
+     "title": "Mike Perry проведёт бой-возвращение против Jorge Masvidal на UFC 337",
+     "sum": "Mike Perry и Jorge Masvidal встретятся на UFC 337."
+    },
+    "th": {
+     "title": "Mike Perry คืนสังเวียนพบ Jorge Masvidal ที่ UFC 337",
+     "sum": "Mike Perry และ Jorge Masvidal มีกำหนดพบกันในศึก UFC 337"
+    },
+    "de": {
+     "title": "Mike Perry trifft bei seinem Comeback auf Jorge Masvidal bei UFC 337",
+     "sum": "Mike Perry und Jorge Masvidal treffen bei UFC 337 aufeinander."
+    }
+   }
   },
   {
    "id": "r86e820f1c8",
@@ -8575,7 +8716,54 @@
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
+   "sum": "USA Boxing named 20 men and 19 women for its 2027 elite team selection camp in Colorado Springs, from 3 January to 18 February 2027, after the national championships in Lafayette, Louisiana, ended on 12 December.",
+   "tr": {
+    "nl": {
+     "title": "USA Boxing maakt selectie bekend voor 2027 High Performance Elite-selectiekamp",
+     "sum": "USA Boxing selecteerde 20 mannen en 19 vrouwen voor het elite-selectiekamp 2027 in Colorado Springs, van 3 januari tot 18 februari 2027, na de nationale kampioenschappen in Lafayette, Louisiana, die op 12 december eindigden."
+    },
+    "es": {
+     "title": "USA Boxing anuncia la lista del campamento de selección del equipo élite de alto rendimiento 2027",
+     "sum": "USA Boxing convocó a 20 hombres y 19 mujeres para su campamento de selección del equipo élite 2027 en Colorado Springs, del 3 de enero al 18 de febrero de 2027, tras el campeonato nacional en Lafayette, Luisiana, que terminó el 12 de diciembre."
+    },
+    "zh": {
+     "title": "USA Boxing公布2027年高水平精英队选拔营名单",
+     "sum": "USA Boxing在12月12日于路易斯安那州Lafayette结束的全国锦标赛后，公布了2027年精英队选拔营名单，共20名男选手和19名女选手，集训于2027年1月3日至2月18日在Colorado Springs举行。"
+    },
+    "ar": {
+     "title": "USA Boxing تعلن قائمة معسكر اختيار فريق النخبة عالي الأداء لعام 2027",
+     "sum": "أعلنت USA Boxing أسماء 20 رجلاً و19 امرأة لمعسكر اختيار فريق النخبة 2027 في Colorado Springs من 3 يناير إلى 18 فبراير 2027، بعد البطولة الوطنية في Lafayette بولاية لويزيانا التي انتهت في 12 ديسمبر."
+    },
+    "pt": {
+     "title": "USA Boxing anuncia lista do camp de seleção da equipe elite de alto rendimento 2027",
+     "sum": "A USA Boxing convocou 20 homens e 19 mulheres para o camp de seleção da equipe elite 2027 em Colorado Springs, de 3 de janeiro a 18 de fevereiro de 2027, após o campeonato nacional em Lafayette, Louisiana, encerrado em 12 de dezembro."
+    },
+    "id": {
+     "title": "USA Boxing umumkan daftar kamp seleksi tim elite High Performance 2027",
+     "sum": "USA Boxing memanggil 20 petinju putra dan 19 putri ke kamp seleksi tim elite 2027 di Colorado Springs, 3 Januari hingga 18 Februari 2027, setelah kejuaraan nasional di Lafayette, Louisiana, berakhir 12 Desember."
+    },
+    "fr": {
+     "title": "USA Boxing dévoile la liste du camp de sélection de l'équipe élite haute performance 2027",
+     "sum": "USA Boxing a retenu 20 hommes et 19 femmes pour son camp de sélection de l'équipe élite 2027 à Colorado Springs, du 3 janvier au 18 février 2027, après les championnats nationaux de Lafayette, en Louisiane, terminés le 12 décembre."
+    },
+    "ja": {
+     "title": "USA Boxingが2027年ハイパフォーマンス・エリートチーム選考合宿のメンバーを発表",
+     "sum": "USA Boxingは12月12日にルイジアナ州Lafayetteで終了した全米選手権を受け、2027年1月3日から2月18日までColorado Springsで行うエリートチーム選考合宿に男子20人、女子19人を選んだ。"
+    },
+    "ru": {
+     "title": "USA Boxing объявила состав сбора по отбору в элитную сборную 2027 года",
+     "sum": "USA Boxing назвала 20 мужчин и 19 женщин для отборочного сбора элитной команды 2027 года в Колорадо-Спрингс с 3 января по 18 февраля 2027 года после национального чемпионата в Лафайетте (Луизиана), завершившегося 12 декабря."
+    },
+    "th": {
+     "title": "USA Boxing ประกาศรายชื่อแคมป์คัดเลือกทีมชุดใหญ่ High Performance ปี 2027",
+     "sum": "USA Boxing เรียกนักมวยชาย 20 คนและหญิง 19 คนเข้าแคมป์คัดเลือกทีมชุดใหญ่ 2027 ที่ Colorado Springs ระหว่าง 3 มกราคมถึง 18 กุมภาพันธ์ 2027 หลังการชิงแชมป์ประเทศที่ Lafayette รัฐลุยเซียนาจบลงเมื่อ 12 ธันวาคม"
+    },
+    "de": {
+     "title": "USA Boxing gibt Kader für das Auswahlcamp des Elite-Teams 2027 bekannt",
+     "sum": "USA Boxing hat 20 Männer und 19 Frauen für das Auswahlcamp des Elite-Teams 2027 in Colorado Springs vom 3. Januar bis 18. Februar 2027 nominiert, nach den nationalen Meisterschaften in Lafayette, Louisiana, die am 12. Dezember endeten."
+    }
+   }
   },
   {
    "id": "rebaaf3b900",
@@ -8589,7 +8777,54 @@
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
+   "sum": "Robert McInnes, Tyson Fury's trainer in Thailand, says a long training camp contributed to Fury's flat display in his majority-decision loss to Anthony Joshua at Cardiff's Principality Stadium on 11 December.",
+   "tr": {
+    "nl": {
+     "title": "Trainer van Tyson Fury wijt matte prestatie tegen Anthony Joshua aan lang trainingskamp",
+     "sum": "Robert McInnes, de trainer van Tyson Fury in Thailand, zegt dat het lange trainingskamp bijdroeg aan Fury's matte optreden bij zijn verlies op meerderheidsbeslissing tegen Anthony Joshua in het Principality Stadium in Cardiff op 11 december."
+    },
+    "es": {
+     "title": "El entrenador de Tyson Fury culpa al largo campamento de su actuación apagada ante Anthony Joshua",
+     "sum": "Robert McInnes, entrenador de Tyson Fury en Tailandia, afirma que el largo campamento influyó en la apagada actuación de Fury en su derrota por decisión mayoritaria ante Anthony Joshua en el Principality Stadium de Cardiff el 11 de diciembre."
+    },
+    "zh": {
+     "title": "Tyson Fury的教练将对阵Anthony Joshua的低迷表现归咎于漫长的训练营",
+     "sum": "Tyson Fury在泰国的教练Robert McInnes表示，漫长的训练营导致Fury在12月11日于加的夫Principality Stadium以多数判定输给Anthony Joshua的比赛中表现平淡。"
+    },
+    "ar": {
+     "title": "مدرب Tyson Fury يُرجع أداءه الباهت أمام Anthony Joshua إلى المعسكر الطويل",
+     "sum": "يقول Robert McInnes، مدرب Tyson Fury في تايلاند، إن معسكر التدريب الطويل ساهم في أداء Fury الباهت في خسارته بقرار الأغلبية أمام Anthony Joshua على ملعب Principality في كارديف يوم 11 ديسمبر."
+    },
+    "pt": {
+     "title": "Treinador de Tyson Fury culpa camp longo por atuação apagada contra Anthony Joshua",
+     "sum": "Robert McInnes, treinador de Tyson Fury na Tailândia, diz que o camp longo contribuiu para a atuação apagada de Fury na derrota por decisão majoritária para Anthony Joshua no Principality Stadium, em Cardiff, em 11 de dezembro."
+    },
+    "id": {
+     "title": "Pelatih Tyson Fury salahkan kamp panjang atas penampilan datar melawan Anthony Joshua",
+     "sum": "Robert McInnes, pelatih Tyson Fury di Thailand, mengatakan kamp latihan yang panjang ikut menyebabkan penampilan datar Fury saat kalah angka mayoritas dari Anthony Joshua di Principality Stadium, Cardiff, 11 Desember."
+    },
+    "fr": {
+     "title": "L'entraîneur de Tyson Fury accuse le long camp de sa prestation terne face à Anthony Joshua",
+     "sum": "Robert McInnes, entraîneur de Tyson Fury en Thaïlande, estime que le long camp a contribué à la prestation terne de Fury lors de sa défaite par décision majoritaire face à Anthony Joshua au Principality Stadium de Cardiff le 11 décembre."
+    },
+    "ja": {
+     "title": "Tyson Furyのトレーナー、Anthony Joshua戦の精彩を欠いた内容は長いキャンプが原因と指摘",
+     "sum": "Tyson Furyのタイでのトレーナー、Robert McInnesは、12月11日にカーディフのPrincipality StadiumでAnthony Joshuaに判定2-0で敗れた試合でFuryが精彩を欠いたのは長いキャンプが一因だと語った。"
+    },
+    "ru": {
+     "title": "Тренер Tyson Fury винит долгий лагерь в блеклом выступлении против Anthony Joshua",
+     "sum": "Robert McInnes, тренер Tyson Fury в Таиланде, считает, что долгий тренировочный лагерь повлиял на блеклое выступление Fury в поражении решением большинства от Anthony Joshua на Principality Stadium в Кардиффе 11 декабря."
+    },
+    "th": {
+     "title": "เทรนเนอร์ของ Tyson Fury โทษแคมป์ที่ยาวนานทำให้ฟอร์มจืดเจอ Anthony Joshua",
+     "sum": "Robert McInnes เทรนเนอร์ของ Tyson Fury ในไทย กล่าวว่าแคมป์ซ้อมที่ยาวนานมีส่วนทำให้ Fury ฟอร์มจืดในไฟต์ที่แพ้คะแนนเสียงข้างมากให้ Anthony Joshua ที่ Principality Stadium คาร์ดิฟฟ์ เมื่อ 11 ธันวาคม"
+    },
+    "de": {
+     "title": "Tyson Furys Trainer macht langes Camp für flachen Auftritt gegen Anthony Joshua verantwortlich",
+     "sum": "Robert McInnes, Tyson Furys Trainer in Thailand, sagt, das lange Trainingscamp habe zu Furys blassem Auftritt bei der Mehrheitsentscheidungs-Niederlage gegen Anthony Joshua im Principality Stadium in Cardiff am 11. Dezember beigetragen."
+    }
+   }
   },
   {
    "id": "r8c0ba51e92",
@@ -8603,7 +8838,54 @@
    "spoiler": false,
    "img": "img/2e8ddd576c75.jpg",
    "cred": "Dmoore5556 · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Seminole_Hard_Rock_Hotel_%26_Casino_Hollywood_2_(June_2019).jpg"
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Seminole_Hard_Rock_Hotel_%26_Casino_Hollywood_2_(June_2019).jpg",
+   "sum": "Dustin Poirier and Quinton 'Rampage' Jackson join the broadcast team for IBA Bare Knuckle 7 at the James L. Knight Center in Miami on 14 December. Diego Brandao vs John Lineker headlines the card.",
+   "tr": {
+    "nl": {
+     "title": "Poirier en Rampage Jackson leiden sterk commentaarteam bij IBA Bare Knuckle in Miami",
+     "sum": "Dustin Poirier en Quinton 'Rampage' Jackson zitten in het uitzendteam van IBA Bare Knuckle 7 in het James L. Knight Center in Miami op 14 december. Diego Brandao tegen John Lineker is het hoofdgevecht."
+    },
+    "es": {
+     "title": "Poirier y Rampage Jackson encabezan un equipo de transmisión estelar para IBA Bare Knuckle en Miami",
+     "sum": "Dustin Poirier y Quinton 'Rampage' Jackson se suman a la transmisión de IBA Bare Knuckle 7 en el James L. Knight Center de Miami el 14 de diciembre. Diego Brandao vs John Lineker es la pelea estelar."
+    },
+    "zh": {
+     "title": "Poirier和Rampage Jackson领衔IBA Bare Knuckle迈阿密赛事明星解说团队",
+     "sum": "Dustin Poirier和Quinton 'Rampage' Jackson加入12月14日在迈阿密James L. Knight Center举行的IBA Bare Knuckle 7解说团队。主赛为Diego Brandao对阵John Lineker。"
+    },
+    "ar": {
+     "title": "Poirier وRampage Jackson يتصدران فريق بث نجومي لـ IBA Bare Knuckle في ميامي",
+     "sum": "ينضم Dustin Poirier وQuinton 'Rampage' Jackson إلى فريق بث IBA Bare Knuckle 7 في James L. Knight Center بميامي يوم 14 ديسمبر. النزال الرئيسي بين Diego Brandao وJohn Lineker."
+    },
+    "pt": {
+     "title": "Poirier e Rampage Jackson lideram equipe de transmissão estrelada do IBA Bare Knuckle em Miami",
+     "sum": "Dustin Poirier e Quinton 'Rampage' Jackson integram a transmissão do IBA Bare Knuckle 7 no James L. Knight Center, em Miami, em 14 de dezembro. Diego Brandao x John Lineker é a luta principal."
+    },
+    "id": {
+     "title": "Poirier dan Rampage Jackson pimpin tim siaran bintang IBA Bare Knuckle di Miami",
+     "sum": "Dustin Poirier dan Quinton 'Rampage' Jackson bergabung dengan tim siaran IBA Bare Knuckle 7 di James L. Knight Center, Miami, 14 Desember. Diego Brandao vs John Lineker menjadi laga utama."
+    },
+    "fr": {
+     "title": "Poirier et Rampage Jackson en tête d'une équipe de diffusion étoilée pour l'IBA Bare Knuckle à Miami",
+     "sum": "Dustin Poirier et Quinton 'Rampage' Jackson rejoignent l'équipe de diffusion de l'IBA Bare Knuckle 7 au James L. Knight Center de Miami le 14 décembre. Diego Brandao contre John Lineker est en tête d'affiche."
+    },
+    "ja": {
+     "title": "PoirierとRampage JacksonがマイアミのIBA Bare Knuckle豪華中継陣に",
+     "sum": "Dustin PoirierとQuinton 'Rampage' Jacksonが、12月14日にマイアミのJames L. Knight Centerで開催されるIBA Bare Knuckle 7の中継に参加。メインはDiego Brandao対John Lineker。"
+    },
+    "ru": {
+     "title": "Poirier и Rampage Jackson возглавят звёздную команду трансляции IBA Bare Knuckle в Майами",
+     "sum": "Dustin Poirier и Quinton 'Rampage' Jackson войдут в команду трансляции IBA Bare Knuckle 7 в James L. Knight Center в Майами 14 декабря. Главный бой — Diego Brandao против John Lineker."
+    },
+    "th": {
+     "title": "Poirier และ Rampage Jackson นำทีมพากย์ระดับดาราศึก IBA Bare Knuckle ที่ไมอามี",
+     "sum": "Dustin Poirier และ Quinton 'Rampage' Jackson ร่วมทีมถ่ายทอดสด IBA Bare Knuckle 7 ที่ James L. Knight Center ไมอามี 14 ธันวาคม คู่เอกคือ Diego Brandao พบ John Lineker"
+    },
+    "de": {
+     "title": "Poirier und Rampage Jackson führen Star-Kommentatorenteam bei IBA Bare Knuckle in Miami an",
+     "sum": "Dustin Poirier und Quinton 'Rampage' Jackson gehören zum Übertragungsteam von IBA Bare Knuckle 7 im James L. Knight Center in Miami am 14. Dezember. Hauptkampf ist Diego Brandao gegen John Lineker."
+    }
+   }
   },
   {
    "id": "rb823f85dd2",
@@ -8617,7 +8899,54 @@
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
+   "sum": "Promoter Frank Warren mentioned two pre-fight incidents before Tyson Fury's majority-decision loss to Anthony Joshua in Cardiff, but said he did not think they affected the result. The fight drew over 74,000 fans to the Principality Stadium.",
+   "tr": {
+    "nl": {
+     "title": "Slechte voortekenen de schuld van zwakke prestatie Tyson Fury tegen Anthony Joshua in Cardiff",
+     "sum": "Promotor Frank Warren noemde twee voorvallen vóór Tyson Fury's verlies op meerderheidsbeslissing tegen Anthony Joshua in Cardiff, maar denkt niet dat ze de uitslag beïnvloedden. Ruim 74.000 fans kwamen naar het Principality Stadium."
+    },
+    "es": {
+     "title": "Culpan a los malos presagios de la pobre actuación de Tyson Fury ante Anthony Joshua en Cardiff",
+     "sum": "El promotor Frank Warren mencionó dos incidentes previos a la derrota por decisión mayoritaria de Tyson Fury ante Anthony Joshua en Cardiff, aunque no cree que influyeran. Más de 74.000 aficionados acudieron al Principality Stadium."
+    },
+    "zh": {
+     "title": "Tyson Fury在加的夫对阵Anthony Joshua表现不佳被归咎于不祥之兆",
+     "sum": "推广人Frank Warren提到了Tyson Fury在加的夫以多数判定输给Anthony Joshua之前的两起赛前事件，但他认为这些并未影响结果。超过74,000名观众来到Principality Stadium观赛。"
+    },
+    "ar": {
+     "title": "نُذر سيئة تُحمَّل مسؤولية أداء Tyson Fury الضعيف أمام Anthony Joshua في كارديف",
+     "sum": "ذكر المروّج Frank Warren حادثتين قبل خسارة Tyson Fury بقرار الأغلبية أمام Anthony Joshua في كارديف، لكنه لا يعتقد أنهما أثّرتا في النتيجة. حضر أكثر من 74 ألف مشجع على ملعب Principality."
+    },
+    "pt": {
+     "title": "Maus presságios são apontados pela atuação fraca de Tyson Fury contra Anthony Joshua em Cardiff",
+     "sum": "O promotor Frank Warren citou dois incidentes antes da derrota de Tyson Fury por decisão majoritária para Anthony Joshua em Cardiff, mas acha que não afetaram o resultado. Mais de 74 mil fãs foram ao Principality Stadium."
+    },
+    "id": {
+     "title": "Pertanda buruk disalahkan atas penampilan buruk Tyson Fury melawan Anthony Joshua di Cardiff",
+     "sum": "Promotor Frank Warren menyebut dua kejadian sebelum kekalahan angka mayoritas Tyson Fury dari Anthony Joshua di Cardiff, tetapi menurutnya tidak memengaruhi hasil. Lebih dari 74.000 penggemar hadir di Principality Stadium."
+    },
+    "fr": {
+     "title": "De mauvais présages accusés de la piètre prestation de Tyson Fury face à Anthony Joshua à Cardiff",
+     "sum": "Le promoteur Frank Warren a évoqué deux incidents d'avant-combat avant la défaite de Tyson Fury par décision majoritaire face à Anthony Joshua à Cardiff, sans penser qu'ils aient influé sur le résultat. Plus de 74 000 fans étaient au Principality Stadium."
+    },
+    "ja": {
+     "title": "カーディフでのAnthony Joshua戦、Tyson Furyの不調は「不吉な前兆」のせい？",
+     "sum": "プロモーターのFrank Warrenは、カーディフでTyson FuryがAnthony Joshuaに判定2-0で敗れる前の2つの出来事に触れたが、結果には影響しなかったとの見方を示した。Principality Stadiumには7万4千人超が来場した。"
+    },
+    "ru": {
+     "title": "Плохие предзнаменования назвали причиной слабого выступления Tyson Fury против Anthony Joshua в Кардиффе",
+     "sum": "Промоутер Frank Warren упомянул два случая перед поражением Tyson Fury решением большинства от Anthony Joshua в Кардиффе, но не считает, что они повлияли на итог. На Principality Stadium пришли более 74 000 зрителей."
+    },
+    "th": {
+     "title": "ลางร้ายถูกโทษว่าทำให้ Tyson Fury ฟอร์มแย่เจอ Anthony Joshua ที่คาร์ดิฟฟ์",
+     "sum": "โปรโมเตอร์ Frank Warren กล่าวถึงเหตุการณ์สองเรื่องก่อนที่ Tyson Fury แพ้คะแนนเสียงข้างมากให้ Anthony Joshua ที่คาร์ดิฟฟ์ แต่เชื่อว่าไม่ได้ส่งผลต่อผล แฟนมวยกว่า 74,000 คนเข้าชมที่ Principality Stadium"
+    },
+    "de": {
+     "title": "Schlechte Omen für Tyson Furys schwache Leistung gegen Anthony Joshua in Cardiff verantwortlich gemacht",
+     "sum": "Promoter Frank Warren nannte zwei Vorfälle vor Tyson Furys Niederlage nach Mehrheitsentscheidung gegen Anthony Joshua in Cardiff, glaubt aber nicht, dass sie das Ergebnis beeinflussten. Über 74.000 Fans kamen ins Principality Stadium."
+    }
+   }
   },
   {
    "id": "rff20865bcd",
@@ -8631,7 +8960,54 @@
    "spoiler": false,
    "img": "img/5eba07c602c3.jpg",
    "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg",
+   "sum": "Sean Strickland will defend the UFC middleweight title against Nassourdine Imavov in a rematch that headlines UFC 337.",
+   "tr": {
+    "nl": {
+     "title": "Strickland vs. Imavov 2 wordt hoofdgevecht van UFC 337",
+     "sum": "Sean Strickland verdedigt de UFC-middengewichttitel tegen Nassourdine Imavov in een rematch die het hoofdgevecht van UFC 337 is."
+    },
+    "es": {
+     "title": "Strickland vs. Imavov 2 encabezará UFC 337",
+     "sum": "Sean Strickland defenderá el título de peso medio de UFC ante Nassourdine Imavov en una revancha que encabeza UFC 337."
+    },
+    "zh": {
+     "title": "Strickland对Imavov二番战将成为UFC 337主赛",
+     "sum": "Sean Strickland将在UFC 337主赛的复仇战中对阵Nassourdine Imavov，卫冕UFC中量级金腰带。"
+    },
+    "ar": {
+     "title": "Strickland ضد Imavov 2 يتصدر UFC 337",
+     "sum": "يدافع Sean Strickland عن لقب الوزن المتوسط في UFC أمام Nassourdine Imavov في نزال ثأري يتصدر UFC 337."
+    },
+    "pt": {
+     "title": "Strickland x Imavov 2 será a luta principal do UFC 337",
+     "sum": "Sean Strickland defenderá o cinturão peso-médio do UFC contra Nassourdine Imavov numa revanche que encabeça o UFC 337."
+    },
+    "id": {
+     "title": "Strickland vs. Imavov 2 jadi laga utama UFC 337",
+     "sum": "Sean Strickland akan mempertahankan gelar kelas menengah UFC melawan Nassourdine Imavov dalam laga ulang yang menjadi laga utama UFC 337."
+    },
+    "fr": {
+     "title": "Strickland contre Imavov 2 en tête d'affiche de l'UFC 337",
+     "sum": "Sean Strickland défendra le titre des poids moyens de l'UFC face à Nassourdine Imavov lors d'une revanche en tête d'affiche de l'UFC 337."
+    },
+    "ja": {
+     "title": "Strickland対Imavov 2がUFC 337のメインに",
+     "sum": "Sean StricklandがUFC 337のメインイベントとなる再戦でNassourdine Imavovを相手にUFCミドル級王座を防衛する。"
+    },
+    "ru": {
+     "title": "Strickland против Imavov 2 возглавит UFC 337",
+     "sum": "Sean Strickland будет защищать титул UFC в среднем весе в реванше с Nassourdine Imavov, который возглавит UFC 337."
+    },
+    "th": {
+     "title": "Strickland vs. Imavov 2 เป็นคู่เอก UFC 337",
+     "sum": "Sean Strickland จะป้องกันเข็มขัดรุ่นมิดเดิลเวต UFC พบ Nassourdine Imavov ในไฟต์รีแมตช์ซึ่งเป็นคู่เอกของ UFC 337"
+    },
+    "de": {
+     "title": "Strickland vs. Imavov 2 als Hauptkampf von UFC 337",
+     "sum": "Sean Strickland verteidigt den UFC-Mittelgewichtstitel in einem Rückkampf gegen Nassourdine Imavov, dem Hauptkampf von UFC 337."
+    }
+   }
   },
   {
    "id": "r525b656862",
@@ -8645,7 +9021,54 @@
    "spoiler": false,
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg",
+   "sum": "UFC.com's photo recap of UFC 335 at T-Mobile Arena in Las Vegas on 12 December, headlined by Charles Oliveira vs Diego Lopes, with Alex Pereira vs Sergei Pavlovich as the co-main event.",
+   "tr": {
+    "nl": {
+     "title": "Het grotere plaatje | UFC 335: Oliveira vs Lopes",
+     "sum": "Fotoverslag van UFC.com van UFC 335 in de T-Mobile Arena in Las Vegas op 12 december, met Charles Oliveira tegen Diego Lopes als hoofdgevecht en Alex Pereira tegen Sergei Pavlovich als co-main event."
+    },
+    "es": {
+     "title": "La imagen completa | UFC 335: Oliveira vs Lopes",
+     "sum": "Resumen fotográfico de UFC.com de UFC 335 en el T-Mobile Arena de Las Vegas el 12 de diciembre, con Charles Oliveira vs Diego Lopes como estelar y Alex Pereira vs Sergei Pavlovich como coestelar."
+    },
+    "zh": {
+     "title": "全景回顾 | UFC 335：Oliveira对Lopes",
+     "sum": "UFC.com对12月12日在拉斯维加斯T-Mobile Arena举行的UFC 335的图片回顾，主赛为Charles Oliveira对Diego Lopes，联合主赛为Alex Pereira对Sergei Pavlovich。"
+    },
+    "ar": {
+     "title": "الصورة الأكبر | UFC 335: Oliveira ضد Lopes",
+     "sum": "ملخص مصور من UFC.com لحدث UFC 335 في T-Mobile Arena بلاس فيغاس يوم 12 ديسمبر، بنزال رئيسي بين Charles Oliveira وDiego Lopes ونزال مشارك بين Alex Pereira وSergei Pavlovich."
+    },
+    "pt": {
+     "title": "O panorama completo | UFC 335: Oliveira x Lopes",
+     "sum": "Resumo em fotos do UFC.com do UFC 335 na T-Mobile Arena, em Las Vegas, em 12 de dezembro, com Charles Oliveira x Diego Lopes na luta principal e Alex Pereira x Sergei Pavlovich na co-principal."
+    },
+    "id": {
+     "title": "Gambaran besar | UFC 335: Oliveira vs Lopes",
+     "sum": "Rangkuman foto UFC.com dari UFC 335 di T-Mobile Arena, Las Vegas, 12 Desember, dengan laga utama Charles Oliveira vs Diego Lopes dan laga co-main Alex Pereira vs Sergei Pavlovich."
+    },
+    "fr": {
+     "title": "Vue d'ensemble | UFC 335 : Oliveira contre Lopes",
+     "sum": "Récap photo d'UFC.com de l'UFC 335 à la T-Mobile Arena de Las Vegas le 12 décembre, avec Charles Oliveira contre Diego Lopes en tête d'affiche et Alex Pereira contre Sergei Pavlovich en co-main event."
+    },
+    "ja": {
+     "title": "ビガー・ピクチャー | UFC 335：Oliveira対Lopes",
+     "sum": "12月12日にラスベガスのT-Mobile Arenaで行われたUFC 335のUFC.comによる写真リポート。メインはCharles Oliveira対Diego Lopes、セミメインはAlex Pereira対Sergei Pavlovich。"
+    },
+    "ru": {
+     "title": "Общая картина | UFC 335: Oliveira против Lopes",
+     "sum": "Фоторепортаж UFC.com с UFC 335 на T-Mobile Arena в Лас-Вегасе 12 декабря: главный бой Charles Oliveira против Diego Lopes, со-главный — Alex Pereira против Sergei Pavlovich."
+    },
+    "th": {
+     "title": "ภาพรวม | UFC 335: Oliveira vs Lopes",
+     "sum": "ภาพสรุปจาก UFC.com ของศึก UFC 335 ที่ T-Mobile Arena ลาสเวกัส 12 ธันวาคม คู่เอก Charles Oliveira พบ Diego Lopes และคู่รอง Alex Pereira พบ Sergei Pavlovich"
+    },
+    "de": {
+     "title": "Das große Ganze | UFC 335: Oliveira vs Lopes",
+     "sum": "Fotorückblick von UFC.com auf UFC 335 in der T-Mobile Arena in Las Vegas am 12. Dezember, mit Charles Oliveira gegen Diego Lopes als Hauptkampf und Alex Pereira gegen Sergei Pavlovich als Co-Main-Event."
+    }
+   }
   },
   {
    "id": "r5ebcfffc83",
@@ -8659,7 +9082,54 @@
    "spoiler": false,
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg",
+   "sum": "Alex Pereira says his win over Sergei Pavlovich at UFC 335 in Las Vegas on 12 December has earned him another UFC title fight.",
+   "tr": {
+    "nl": {
+     "title": "Alex Pereira zegt dat hij na de knock-out op Sergei Pavlovich weer een UFC-titelgevecht heeft verdiend",
+     "sum": "Alex Pereira zegt dat zijn zege op Sergei Pavlovich op UFC 335 in Las Vegas op 12 december hem een nieuw UFC-titelgevecht oplevert."
+    },
+    "es": {
+     "title": "Alex Pereira asegura que se ganó otra pelea por el título de UFC tras noquear a Sergei Pavlovich",
+     "sum": "Alex Pereira afirma que su victoria sobre Sergei Pavlovich en UFC 335, en Las Vegas el 12 de diciembre, le ha valido otra pelea por un título de UFC."
+    },
+    "zh": {
+     "title": "Alex Pereira称击倒Sergei Pavlovich后已锁定又一场UFC头衔战",
+     "sum": "Alex Pereira表示，他12月12日在拉斯维加斯UFC 335上战胜Sergei Pavlovich，为自己赢得了又一场UFC头衔战。"
+    },
+    "ar": {
+     "title": "Alex Pereira: ضمنت نزالًا آخر على لقب UFC بعد إسقاط Sergei Pavlovich",
+     "sum": "يقول Alex Pereira إن فوزه على Sergei Pavlovich في UFC 335 بلاس فيغاس يوم 12 ديسمبر منحه نزالًا جديدًا على لقب UFC."
+    },
+    "pt": {
+     "title": "Alex Pereira diz que garantiu outra disputa de cinturão do UFC após nocautear Sergei Pavlovich",
+     "sum": "Alex Pereira diz que a vitória sobre Sergei Pavlovich no UFC 335, em Las Vegas, em 12 de dezembro, lhe garantiu outra disputa de cinturão do UFC."
+    },
+    "id": {
+     "title": "Alex Pereira klaim kunci laga gelar UFC lagi usai menumbangkan Sergei Pavlovich",
+     "sum": "Alex Pereira mengatakan kemenangannya atas Sergei Pavlovich di UFC 335, Las Vegas, 12 Desember, memberinya laga perebutan gelar UFC lagi."
+    },
+    "fr": {
+     "title": "Alex Pereira affirme avoir décroché un nouveau combat pour un titre UFC après avoir mis KO Sergei Pavlovich",
+     "sum": "Alex Pereira estime que sa victoire sur Sergei Pavlovich à l'UFC 335 à Las Vegas le 12 décembre lui vaut un nouveau combat pour un titre UFC."
+    },
+    "ja": {
+     "title": "Alex Pereira、Sergei PavlovichをKOし再びUFCタイトル戦を確実にしたと主張",
+     "sum": "Alex Pereiraは、12月12日にラスベガスで行われたUFC 335でのSergei Pavlovich戦の勝利で、再びUFCタイトル戦の権利を得たと語った。"
+    },
+    "ru": {
+     "title": "Alex Pereira заявил, что после нокаута Sergei Pavlovich обеспечил себе ещё один титульный бой в UFC",
+     "sum": "Alex Pereira говорит, что победа над Sergei Pavlovich на UFC 335 в Лас-Вегасе 12 декабря принесла ему очередной титульный бой в UFC."
+    },
+    "th": {
+     "title": "Alex Pereira อ้างว่าได้ไฟต์ชิงแชมป์ UFC อีกครั้งหลังน็อก Sergei Pavlovich",
+     "sum": "Alex Pereira กล่าวว่าชัยชนะเหนือ Sergei Pavlovich ในศึก UFC 335 ที่ลาสเวกัสเมื่อ 12 ธันวาคม ทำให้เขาได้ไฟต์ชิงแชมป์ UFC อีกครั้ง"
+    },
+    "de": {
+     "title": "Alex Pereira: Nach dem K.o. gegen Sergei Pavlovich ist mir ein weiterer UFC-Titelkampf sicher",
+     "sum": "Alex Pereira sagt, sein Sieg über Sergei Pavlovich bei UFC 335 in Las Vegas am 12. Dezember habe ihm einen weiteren UFC-Titelkampf eingebracht."
+    }
+   }
   },
   {
    "id": "r57b90d1e86",
@@ -8673,7 +9143,54 @@
    "spoiler": false,
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg",
+   "sum": "Unbeaten flyweight Ben Willeford (7-0), who trains at Strong Style in Cleveland, wants to make his UFC debut at UFC Cleveland at Rocket Arena on 13 February 2027. He has no bout booked yet.",
+   "tr": {
+    "nl": {
+     "title": "Ben Willeford zet alles op UFC Cleveland",
+     "sum": "De ongeslagen vlieggewicht Ben Willeford (7-0), die traint bij Strong Style in Cleveland, wil zijn UFC-debuut maken op UFC Cleveland in de Rocket Arena op 13 februari 2027. Hij heeft nog geen gevecht."
+    },
+    "es": {
+     "title": "Ben Willeford lo apuesta todo a UFC Cleveland",
+     "sum": "El peso mosca invicto Ben Willeford (7-0), que entrena en Strong Style en Cleveland, quiere debutar en UFC en UFC Cleveland, en el Rocket Arena, el 13 de febrero de 2027. Aún no tiene pelea pactada."
+    },
+    "zh": {
+     "title": "Ben Willeford全力争取UFC克利夫兰站",
+     "sum": "在克利夫兰Strong Style训练的不败蝇量级选手Ben Willeford（7-0）希望于2027年2月13日在Rocket Arena举行的UFC克利夫兰站完成UFC首秀。他目前尚无对手。"
+    },
+    "ar": {
+     "title": "Ben Willeford يضع كل شيء في UFC Cleveland",
+     "sum": "يريد مقاتل وزن الذبابة غير المهزوم Ben Willeford (7-0)، الذي يتدرب في Strong Style بكليفلاند، خوض أول نزال له في UFC ضمن UFC Cleveland في Rocket Arena يوم 13 فبراير 2027. لم يُحدَّد له نزال بعد."
+    },
+    "pt": {
+     "title": "Ben Willeford aposta tudo no UFC Cleveland",
+     "sum": "O peso-mosca invicto Ben Willeford (7-0), que treina na Strong Style, em Cleveland, quer estrear no UFC no UFC Cleveland, na Rocket Arena, em 13 de fevereiro de 2027. Ele ainda não tem luta marcada."
+    },
+    "id": {
+     "title": "Ben Willeford curahkan segalanya untuk UFC Cleveland",
+     "sum": "Petarung kelas terbang tak terkalahkan Ben Willeford (7-0), yang berlatih di Strong Style Cleveland, ingin debut UFC di UFC Cleveland, Rocket Arena, 13 Februari 2027. Ia belum punya lawan."
+    },
+    "fr": {
+     "title": "Ben Willeford mise tout sur l'UFC Cleveland",
+     "sum": "Le poids mouche invaincu Ben Willeford (7-0), qui s'entraîne chez Strong Style à Cleveland, veut faire ses débuts à l'UFC Cleveland, à la Rocket Arena, le 13 février 2027. Il n'a pas encore de combat."
+    },
+    "ja": {
+     "title": "Ben WillefordがUFCクリーブランド大会にすべてを懸ける",
+     "sum": "クリーブランドのStrong Styleで練習する無敗のフライ級Ben Willeford（7-0）は、2027年2月13日にRocket Arenaで開催されるUFCクリーブランド大会でのUFCデビューを目指している。対戦はまだ決まっていない。"
+    },
+    "ru": {
+     "title": "Ben Willeford делает всё ради UFC Cleveland",
+     "sum": "Непобеждённый боец наилегчайшего веса Ben Willeford (7-0), тренирующийся в Strong Style в Кливленде, хочет дебютировать в UFC на турнире UFC Cleveland в Rocket Arena 13 февраля 2027 года. Боя у него пока нет."
+    },
+    "th": {
+     "title": "Ben Willeford ทุ่มสุดตัวเพื่อ UFC Cleveland",
+     "sum": "Ben Willeford นักสู้รุ่นฟลายเวตไร้พ่าย (7-0) ที่ซ้อมกับ Strong Style ในคลีฟแลนด์ ต้องการเปิดตัวใน UFC ที่ศึก UFC Cleveland ณ Rocket Arena 13 กุมภาพันธ์ 2027 ยังไม่มีคู่ชก"
+    },
+    "de": {
+     "title": "Ben Willeford setzt alles auf UFC Cleveland",
+     "sum": "Der ungeschlagene Fliegengewichtler Ben Willeford (7-0), der bei Strong Style in Cleveland trainiert, will bei UFC Cleveland in der Rocket Arena am 13. Februar 2027 sein UFC-Debüt geben. Einen Gegner hat er noch nicht."
+    }
+   }
   },
   {
    "id": "r6e762f3c4d",
@@ -8687,7 +9204,54 @@
    "spoiler": false,
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg",
+   "sum": "Michelle Montague spoke about her second-round submission win over Jacqueline Cavalcanti at UFC 335 in Las Vegas on 12 December.",
+   "tr": {
+    "nl": {
+     "title": "Michelle Montague reageert op het moment met Cavalcanti's arm op UFC 335",
+     "sum": "Michelle Montague vertelde over haar zege via submissie in de tweede ronde op Jacqueline Cavalcanti op UFC 335 in Las Vegas op 12 december."
+    },
+    "es": {
+     "title": "Michelle Montague reacciona a la lesión de brazo de Cavalcanti en UFC 335",
+     "sum": "Michelle Montague habló de su victoria por sumisión en el segundo asalto sobre Jacqueline Cavalcanti en UFC 335, en Las Vegas, el 12 de diciembre."
+    },
+    "zh": {
+     "title": "Michelle Montague回应UFC 335上Cavalcanti手臂受伤一幕",
+     "sum": "Michelle Montague谈到了她12月12日在拉斯维加斯UFC 335上第二回合降服Jacqueline Cavalcanti的胜利。"
+    },
+    "ar": {
+     "title": "Michelle Montague تعلّق على إصابة ذراع Cavalcanti في UFC 335",
+     "sum": "تحدثت Michelle Montague عن فوزها بالاستسلام في الجولة الثانية على Jacqueline Cavalcanti في UFC 335 بلاس فيغاس يوم 12 ديسمبر."
+    },
+    "pt": {
+     "title": "Michelle Montague reage à lesão no braço de Cavalcanti no UFC 335",
+     "sum": "Michelle Montague falou sobre a vitória por finalização no segundo round sobre Jacqueline Cavalcanti no UFC 335, em Las Vegas, em 12 de dezembro."
+    },
+    "id": {
+     "title": "Michelle Montague tanggapi insiden lengan Cavalcanti di UFC 335",
+     "sum": "Michelle Montague berbicara tentang kemenangan submission ronde kedua atas Jacqueline Cavalcanti di UFC 335, Las Vegas, 12 Desember."
+    },
+    "fr": {
+     "title": "Michelle Montague réagit à la blessure au bras de Cavalcanti à l'UFC 335",
+     "sum": "Michelle Montague a évoqué sa victoire par soumission au deuxième round face à Jacqueline Cavalcanti à l'UFC 335 à Las Vegas le 12 décembre."
+    },
+    "ja": {
+     "title": "Michelle Montague、UFC 335でのCavalcantiの腕の負傷について語る",
+     "sum": "Michelle Montagueが、12月12日にラスベガスで行われたUFC 335でJacqueline Cavalcantiに2ラウンド一本勝ちした試合について語った。"
+    },
+    "ru": {
+     "title": "Michelle Montague отреагировала на травму руки Cavalcanti на UFC 335",
+     "sum": "Michelle Montague рассказала о победе сдачей во втором раунде над Jacqueline Cavalcanti на UFC 335 в Лас-Вегасе 12 декабря."
+    },
+    "th": {
+     "title": "Michelle Montague เผยความรู้สึกต่อเหตุการณ์แขนของ Cavalcanti ที่ UFC 335",
+     "sum": "Michelle Montague พูดถึงชัยชนะด้วยการซับมิชชันในยกที่สองเหนือ Jacqueline Cavalcanti ในศึก UFC 335 ที่ลาสเวกัส 12 ธันวาคม"
+    },
+    "de": {
+     "title": "Michelle Montague reagiert auf Cavalcantis Armverletzung bei UFC 335",
+     "sum": "Michelle Montague sprach über ihren Aufgabesieg in der zweiten Runde gegen Jacqueline Cavalcanti bei UFC 335 in Las Vegas am 12. Dezember."
+    }
+   }
   },
   {
    "id": "rb7838f9f70",
@@ -8701,7 +9265,54 @@
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
+   "sum": "Derek Chisora commented on Deontay Wilder's third-round stoppage loss to Martin Bakole on the Fury-Joshua undercard in Cardiff. Chisora beat Wilder by split decision in April; Bakole had replaced Jai Opetaia.",
+   "tr": {
+    "nl": {
+     "title": "Derek Chisora vat prestatie van Deontay Wilder samen na knock-outnederlaag tegen Martin Bakole",
+     "sum": "Derek Chisora gaf commentaar op Deontay Wilders nederlaag door stopzetting in de derde ronde tegen Martin Bakole in het voorprogramma van Fury-Joshua in Cardiff. Chisora versloeg Wilder in april op verdeelde beslissing; Bakole verving Jai Opetaia."
+    },
+    "es": {
+     "title": "Derek Chisora resume la actuación de Deontay Wilder tras su derrota por KO ante Martin Bakole",
+     "sum": "Derek Chisora opinó sobre la derrota de Deontay Wilder por detención en el tercer asalto ante Martin Bakole en la cartelera de Fury-Joshua en Cardiff. Chisora venció a Wilder por decisión dividida en abril; Bakole sustituyó a Jai Opetaia."
+    },
+    "zh": {
+     "title": "Derek Chisora评价Deontay Wilder被Martin Bakole击倒落败",
+     "sum": "Derek Chisora评论了Deontay Wilder在加的夫Fury对Joshua垫赛中第三回合被Martin Bakole终止比赛落败。Chisora曾在4月以分歧判定击败Wilder；Bakole是替代Jai Opetaia出战。"
+    },
+    "ar": {
+     "title": "Derek Chisora يلخّص أداء Deontay Wilder بعد خسارته بالضربة القاضية أمام Martin Bakole",
+     "sum": "علّق Derek Chisora على خسارة Deontay Wilder بالإيقاف في الجولة الثالثة أمام Martin Bakole ضمن البطاقة الثانوية لنزال Fury وJoshua في كارديف. فاز Chisora على Wilder بقرار منقسم في أبريل، وحلّ Bakole بدلًا من Jai Opetaia."
+    },
+    "pt": {
+     "title": "Derek Chisora resume atuação de Deontay Wilder após derrota por nocaute para Martin Bakole",
+     "sum": "Derek Chisora comentou a derrota de Deontay Wilder por interrupção no terceiro round para Martin Bakole no card de Fury x Joshua, em Cardiff. Chisora venceu Wilder por decisão dividida em abril; Bakole substituiu Jai Opetaia."
+    },
+    "id": {
+     "title": "Derek Chisora ulas penampilan Deontay Wilder usai kalah KO dari Martin Bakole",
+     "sum": "Derek Chisora mengomentari kekalahan Deontay Wilder lewat penghentian ronde ketiga dari Martin Bakole di partai pendukung Fury-Joshua di Cardiff. Chisora mengalahkan Wilder dengan angka terbelah pada April; Bakole menggantikan Jai Opetaia."
+    },
+    "fr": {
+     "title": "Derek Chisora résume la prestation de Deontay Wilder après sa défaite par KO contre Martin Bakole",
+     "sum": "Derek Chisora a commenté la défaite de Deontay Wilder par arrêt au troisième round face à Martin Bakole en sous-carte de Fury-Joshua à Cardiff. Chisora avait battu Wilder par décision partagée en avril ; Bakole remplaçait Jai Opetaia."
+    },
+    "ja": {
+     "title": "Derek Chisora、Martin BakoleにKO負けしたDeontay Wilderの内容を総括",
+     "sum": "Derek Chisoraは、カーディフでのFury対Joshuaのアンダーカードで、Deontay WilderがMartin Bakoleに3ラウンドでストップ負けした試合についてコメント。Chisoraは4月にWilderに判定2-1で勝っており、BakoleはJai Opetaiaの代役だった。"
+    },
+    "ru": {
+     "title": "Derek Chisora оценил выступление Deontay Wilder после поражения нокаутом от Martin Bakole",
+     "sum": "Derek Chisora прокомментировал поражение Deontay Wilder остановкой в третьем раунде от Martin Bakole в андеркарте боя Fury — Joshua в Кардиффе. Chisora победил Wilder раздельным решением в апреле; Bakole заменил Jai Opetaia."
+    },
+    "th": {
+     "title": "Derek Chisora สรุปฟอร์มของ Deontay Wilder หลังแพ้น็อก Martin Bakole",
+     "sum": "Derek Chisora วิจารณ์การแพ้ถูกหยุดยกสามของ Deontay Wilder ต่อ Martin Bakole ในรายการรองของศึก Fury-Joshua ที่คาร์ดิฟฟ์ Chisora ชนะคะแนนแตก Wilder เมื่อเดือนเมษายน ส่วน Bakole ลงชกแทน Jai Opetaia"
+    },
+    "de": {
+     "title": "Derek Chisora fasst Deontay Wilders Leistung nach K.o.-Niederlage gegen Martin Bakole zusammen",
+     "sum": "Derek Chisora äußerte sich zu Deontay Wilders Abbruchniederlage in Runde drei gegen Martin Bakole im Vorprogramm von Fury-Joshua in Cardiff. Chisora hatte Wilder im April nach geteilter Entscheidung besiegt; Bakole ersetzte Jai Opetaia."
+    }
+   }
   },
   {
    "id": "r61d7d5296f",
@@ -8715,7 +9326,54 @@
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
+   "sum": "Unbeaten heavyweight George Foreman III (18-0) fights for the first time since his father's death, in a six-round bout at Gulfstream Park in Hallandale, Florida, on 16 January 2027. His opponent has not been named.",
+   "tr": {
+    "nl": {
+     "title": "Ongeslagen zoon (18-0) van George Foreman jaagt op eerste KO sinds overlijden vader",
+     "sum": "De ongeslagen zwaargewicht George Foreman III (18-0) bokst voor het eerst sinds de dood van zijn vader, over zes ronden in Gulfstream Park in Hallandale, Florida, op 16 januari 2027. Zijn tegenstander is nog niet bekend."
+    },
+    "es": {
+     "title": "El hijo invicto (18-0) de George Foreman busca su primer KO desde la muerte de su padre",
+     "sum": "El peso pesado invicto George Foreman III (18-0) pelea por primera vez desde la muerte de su padre, a seis asaltos, en Gulfstream Park, Hallandale (Florida), el 16 de enero de 2027. Su rival aún no se ha anunciado."
+    },
+    "zh": {
+     "title": "George Foreman 18战全胜的儿子瞄准父亲去世后首场KO",
+     "sum": "不败重量级拳手George Foreman III（18-0）将于2027年1月16日在佛罗里达州Hallandale的Gulfstream Park进行父亲去世后的首战，为六回合比赛。对手尚未公布。"
+    },
+    "ar": {
+     "title": "ابن George Foreman غير المهزوم (18-0) يسعى لأول ضربة قاضية منذ وفاة والده",
+     "sum": "يخوض الملاكم غير المهزوم في الوزن الثقيل George Foreman III (18-0) أول نزال له منذ وفاة والده، من ست جولات في Gulfstream Park بمدينة Hallandale في فلوريدا يوم 16 يناير 2027. لم يُعلن خصمه بعد."
+    },
+    "pt": {
+     "title": "Filho invicto (18-0) de George Foreman busca primeiro nocaute desde a morte do pai",
+     "sum": "O peso-pesado invicto George Foreman III (18-0) luta pela primeira vez desde a morte do pai, em seis rounds, no Gulfstream Park, em Hallandale, Flórida, em 16 de janeiro de 2027. O adversário ainda não foi anunciado."
+    },
+    "id": {
+     "title": "Putra George Foreman yang 18-0 incar KO pertama sejak ayahnya wafat",
+     "sum": "Petinju kelas berat tak terkalahkan George Foreman III (18-0) bertanding pertama kali sejak ayahnya wafat, laga enam ronde di Gulfstream Park, Hallandale, Florida, 16 Januari 2027. Lawannya belum diumumkan."
+    },
+    "fr": {
+     "title": "Le fils invaincu (18-0) de George Foreman vise son premier KO depuis la mort de son père",
+     "sum": "Le poids lourd invaincu George Foreman III (18-0) combat pour la première fois depuis la mort de son père, en six rounds, au Gulfstream Park de Hallandale, en Floride, le 16 janvier 2027. Son adversaire n'est pas encore connu."
+    },
+    "ja": {
+     "title": "George Foremanの18戦全勝の息子、父の死後初のKOを狙う",
+     "sum": "無敗のヘビー級George Foreman III（18-0）が、2027年1月16日にフロリダ州HallandaleのGulfstream Parkで父の死後初となる6回戦に臨む。対戦相手は未発表。"
+    },
+    "ru": {
+     "title": "Непобеждённый сын George Foreman (18-0) нацелен на первый нокаут после смерти отца",
+     "sum": "Непобеждённый супертяжеловес George Foreman III (18-0) проведёт первый бой после смерти отца — шестираундовый поединок в Gulfstream Park в Халландейле (Флорида) 16 января 2027 года. Соперник пока не назван."
+    },
+    "th": {
+     "title": "ลูกชายไร้พ่าย (18-0) ของ George Foreman เล็งน็อกครั้งแรกนับตั้งแต่พ่อเสียชีวิต",
+     "sum": "George Foreman III นักมวยรุ่นเฮฟวีเวตไร้พ่าย (18-0) จะขึ้นชกครั้งแรกนับตั้งแต่พ่อเสียชีวิต ไฟต์หกยกที่ Gulfstream Park เมือง Hallandale รัฐฟลอริดา 16 มกราคม 2027 ยังไม่ประกาศคู่ชก"
+    },
+    "de": {
+     "title": "George Foremans ungeschlagener Sohn (18-0) will ersten K.o. seit dem Tod des Vaters",
+     "sum": "Schwergewichtler George Foreman III (18-0) boxt erstmals seit dem Tod seines Vaters, über sechs Runden im Gulfstream Park in Hallandale, Florida, am 16. Januar 2027. Sein Gegner steht noch nicht fest."
+    }
+   }
   },
   {
    "id": "r7255e379ac",
@@ -8729,7 +9387,54 @@
    "spoiler": true,
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg",
+   "sum": "Diego Lopes, who knocked out Charles Oliveira at UFC 335 in Las Vegas on 12 December, says a return to featherweight remains possible.",
+   "tr": {
+    "nl": {
+     "title": "Diego Lopes sluit terugkeer naar vedergewicht niet uit na KO-zege op Charles Oliveira op UFC 335: 'De deur staat nog open'",
+     "sum": "Diego Lopes, die Charles Oliveira knock-out sloeg op UFC 335 in Las Vegas op 12 december, zegt dat een terugkeer naar het vedergewicht nog mogelijk is."
+    },
+    "es": {
+     "title": "Diego Lopes no descarta volver al peso pluma tras su KO a Charles Oliveira en UFC 335: 'Las puertas siguen abiertas'",
+     "sum": "Diego Lopes, que noqueó a Charles Oliveira en UFC 335 en Las Vegas el 12 de diciembre, dice que sigue siendo posible volver al peso pluma."
+    },
+    "zh": {
+     "title": "Diego Lopes在UFC 335击倒Charles Oliveira后不排除重返羽量级：“大门仍然敞开”",
+     "sum": "12月12日在拉斯维加斯UFC 335上击倒Charles Oliveira的Diego Lopes表示，重返羽量级仍有可能。"
+    },
+    "ar": {
+     "title": "Diego Lopes لا يستبعد العودة إلى وزن الريشة بعد فوزه بالضربة القاضية على Charles Oliveira في UFC 335: «الأبواب ما زالت مفتوحة»",
+     "sum": "يقول Diego Lopes، الذي أسقط Charles Oliveira بالضربة القاضية في UFC 335 بلاس فيغاس يوم 12 ديسمبر، إن العودة إلى وزن الريشة لا تزال ممكنة."
+    },
+    "pt": {
+     "title": "Diego Lopes não descarta volta ao peso-pena após nocautear Charles Oliveira no UFC 335: 'As portas continuam abertas'",
+     "sum": "Diego Lopes, que nocauteou Charles Oliveira no UFC 335, em Las Vegas, em 12 de dezembro, diz que voltar ao peso-pena ainda é possível."
+    },
+    "id": {
+     "title": "Diego Lopes tak menutup kemungkinan kembali ke kelas bulu usai KO Charles Oliveira di UFC 335: 'Pintunya masih terbuka'",
+     "sum": "Diego Lopes, yang meng-KO Charles Oliveira di UFC 335, Las Vegas, 12 Desember, mengatakan kembali ke kelas bulu masih mungkin."
+    },
+    "fr": {
+     "title": "Diego Lopes n'exclut pas un retour chez les poids plumes après son KO sur Charles Oliveira à l'UFC 335 : « Les portes restent ouvertes »",
+     "sum": "Diego Lopes, qui a mis KO Charles Oliveira à l'UFC 335 à Las Vegas le 12 décembre, affirme qu'un retour chez les poids plumes reste possible."
+    },
+    "ja": {
+     "title": "UFC 335でCharles OliveiraをKOしたDiego Lopes、フェザー級復帰も否定せず「扉はまだ開いている」",
+     "sum": "12月12日にラスベガスで行われたUFC 335でCharles OliveiraをKOしたDiego Lopesは、フェザー級への復帰もまだあり得ると語った。"
+    },
+    "ru": {
+     "title": "Diego Lopes не исключает возвращения в полулёгкий вес после нокаута Charles Oliveira на UFC 335: «Двери всё ещё открыты»",
+     "sum": "Diego Lopes, нокаутировавший Charles Oliveira на UFC 335 в Лас-Вегасе 12 декабря, говорит, что возвращение в полулёгкий вес остаётся возможным."
+    },
+    "th": {
+     "title": "Diego Lopes ไม่ปิดทางกลับรุ่นเฟเธอร์เวตหลังน็อก Charles Oliveira ที่ UFC 335: 'ประตูยังเปิดอยู่'",
+     "sum": "Diego Lopes ผู้น็อก Charles Oliveira ในศึก UFC 335 ที่ลาสเวกัสเมื่อ 12 ธันวาคม กล่าวว่ายังมีโอกาสกลับไปชกรุ่นเฟเธอร์เวต"
+    },
+    "de": {
+     "title": "Diego Lopes schließt nach K.o.-Sieg über Charles Oliveira bei UFC 335 Rückkehr ins Federgewicht nicht aus: „Die Türen sind noch offen“",
+     "sum": "Diego Lopes, der Charles Oliveira bei UFC 335 in Las Vegas am 12. Dezember k.o. schlug, sagt, eine Rückkehr ins Federgewicht sei weiterhin möglich."
+    }
+   }
   },
   {
    "id": "r0c777bc7b8",
@@ -8743,7 +9448,54 @@
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
+   "sum": "IBF heavyweight champion Filip Hrgovic says he would defend his title against David Benavidez if Benavidez moves up to heavyweight. Hrgovic is first set to face mandatory challenger Frank Sanchez in early 2027.",
+   "tr": {
+    "nl": {
+     "title": "Zwaargewichtkampioen daagt David Benavidez uit voor wereldtitelgevecht",
+     "sum": "IBF-zwaargewichtkampioen Filip Hrgovic zegt dat hij zijn titel wil verdedigen tegen David Benavidez als die naar het zwaargewicht gaat. Hrgovic treft eerst verplichte uitdager Frank Sanchez begin 2027."
+    },
+    "es": {
+     "title": "Campeón de peso pesado reta a David Benavidez a una pelea por el título mundial",
+     "sum": "El campeón de peso pesado de la IBF Filip Hrgovic dice que defendería su título ante David Benavidez si este sube al peso pesado. Antes, Hrgovic se medirá al retador obligatorio Frank Sanchez a principios de 2027."
+    },
+    "zh": {
+     "title": "重量级拳王向David Benavidez发起世界拳王争霸战挑战",
+     "sum": "IBF重量级拳王Filip Hrgovic表示，如果David Benavidez升至重量级，他愿意与其进行卫冕战。Hrgovic将先在2027年初对阵强制挑战者Frank Sanchez。"
+    },
+    "ar": {
+     "title": "بطل الوزن الثقيل يتحدى David Benavidez لنزال على اللقب العالمي",
+     "sum": "يقول بطل IBF للوزن الثقيل Filip Hrgovic إنه سيدافع عن لقبه أمام David Benavidez إذا صعد الأخير إلى الوزن الثقيل. يواجه Hrgovic أولًا المنافس الإلزامي Frank Sanchez في أوائل 2027."
+    },
+    "pt": {
+     "title": "Campeão dos pesados desafia David Benavidez para luta pelo título mundial",
+     "sum": "O campeão peso-pesado da IBF Filip Hrgovic diz que defenderia o título contra David Benavidez se ele subir para os pesados. Antes, Hrgovic enfrenta o desafiante obrigatório Frank Sanchez no início de 2027."
+    },
+    "id": {
+     "title": "Juara kelas berat tantang David Benavidez untuk laga gelar dunia",
+     "sum": "Juara kelas berat IBF Filip Hrgovic mengatakan siap mempertahankan gelarnya melawan David Benavidez jika Benavidez naik ke kelas berat. Hrgovic lebih dulu menghadapi penantang wajib Frank Sanchez awal 2027."
+    },
+    "fr": {
+     "title": "Le champion des lourds défie David Benavidez pour un combat de championnat du monde",
+     "sum": "Le champion IBF des poids lourds Filip Hrgovic se dit prêt à défendre son titre contre David Benavidez si celui-ci monte chez les lourds. Hrgovic doit d'abord affronter le challenger obligatoire Frank Sanchez début 2027."
+    },
+    "ja": {
+     "title": "ヘビー級王者がDavid Benavidezに世界タイトル戦を要求",
+     "sum": "IBFヘビー級王者Filip Hrgovicは、David Benavidezがヘビー級に上げるなら王座防衛戦を行うと語った。Hrgovicはまず2027年初めに指名挑戦者Frank Sanchezと対戦する予定。"
+    },
+    "ru": {
+     "title": "Чемпион в супертяжёлом весе вызвал David Benavidez на бой за титул чемпиона мира",
+     "sum": "Чемпион IBF в супертяжёлом весе Filip Hrgovic готов защитить титул против David Benavidez, если тот поднимется в супертяжёлый вес. Сначала Hrgovic встретится с обязательным претендентом Frank Sanchez в начале 2027 года."
+    },
+    "th": {
+     "title": "แชมป์เฮฟวีเวตท้า David Benavidez ชิงแชมป์โลก",
+     "sum": "Filip Hrgovic แชมป์รุ่นเฮฟวีเวต IBF กล่าวว่าพร้อมป้องกันแชมป์กับ David Benavidez หากเขาขยับขึ้นมารุ่นเฮฟวีเวต ก่อนหน้านั้น Hrgovic จะเจอผู้ท้าชิงบังคับ Frank Sanchez ต้นปี 2027"
+    },
+    "de": {
+     "title": "Schwergewichts-Champion fordert David Benavidez zum WM-Kampf heraus",
+     "sum": "IBF-Schwergewichtsweltmeister Filip Hrgovic würde seinen Titel gegen David Benavidez verteidigen, falls dieser ins Schwergewicht aufsteigt. Zunächst trifft Hrgovic Anfang 2027 auf Pflichtherausforderer Frank Sanchez."
+    }
+   }
   },
   {
    "id": "re1993a2526",
@@ -8757,7 +9509,54 @@
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
+   "sum": "The WBO-IBF Unified Convention in Orlando closed on 13 December with committee reports, a BoxRec presentation, the WBO president's report and a gala dinner. The 2027 WBO convention is planned for Budapest, Hungary.",
+   "tr": {
+    "nl": {
+     "title": "Verslag van de slotdag van de gezamenlijke WBO-IBF-conventie",
+     "sum": "De gezamenlijke WBO-IBF-conventie in Orlando sloot op 13 december af met commissierapporten, een presentatie van BoxRec, het verslag van de WBO-voorzitter en een galadiner. De WBO-conventie van 2027 staat gepland in Boedapest."
+    },
+    "es": {
+     "title": "Informe del último día de la convención unificada WBO-IBF",
+     "sum": "La convención unificada WBO-IBF en Orlando cerró el 13 de diciembre con informes de comités, una presentación de BoxRec, el informe del presidente de la WBO y una cena de gala. La convención WBO 2027 está prevista en Budapest."
+    },
+    "zh": {
+     "title": "WBO-IBF联合大会最后一天报道",
+     "sum": "在奥兰多举行的WBO-IBF联合大会于12月13日闭幕，当天有各委员会报告、BoxRec介绍、WBO主席报告和晚宴。2027年WBO大会计划在匈牙利布达佩斯举行。"
+    },
+    "ar": {
+     "title": "تقرير اليوم الأخير من المؤتمر الموحّد لـ WBO وIBF",
+     "sum": "اختُتم المؤتمر الموحّد لـ WBO وIBF في أورلاندو يوم 13 ديسمبر بتقارير اللجان وعرض من BoxRec وتقرير رئيس WBO وعشاء احتفالي. ومن المقرر عقد مؤتمر WBO لعام 2027 في بودابست بالمجر."
+    },
+    "pt": {
+     "title": "Relato do último dia da convenção unificada WBO-IBF",
+     "sum": "A convenção unificada WBO-IBF em Orlando terminou em 13 de dezembro com relatórios de comitês, apresentação da BoxRec, relatório do presidente da WBO e jantar de gala. A convenção da WBO de 2027 está prevista para Budapeste, Hungria."
+    },
+    "id": {
+     "title": "Laporan hari terakhir konvensi gabungan WBO-IBF",
+     "sum": "Konvensi gabungan WBO-IBF di Orlando ditutup 13 Desember dengan laporan komite, presentasi BoxRec, laporan presiden WBO, dan makan malam gala. Konvensi WBO 2027 direncanakan di Budapest, Hungaria."
+    },
+    "fr": {
+     "title": "Compte rendu de la dernière journée de la convention unifiée WBO-IBF",
+     "sum": "La convention unifiée WBO-IBF à Orlando s'est achevée le 13 décembre avec des rapports de commissions, une présentation de BoxRec, le rapport du président de la WBO et un dîner de gala. La convention WBO 2027 est prévue à Budapest."
+    },
+    "ja": {
+     "title": "WBO-IBF合同総会 最終日リポート",
+     "sum": "オーランドで開かれたWBO-IBF合同総会は12月13日、各委員会の報告、BoxRecのプレゼンテーション、WBO会長の報告、ガラディナーで閉幕した。2027年のWBO総会はハンガリーのブダペストで開催予定。"
+    },
+    "ru": {
+     "title": "Отчёт о заключительном дне объединённого конвента WBO-IBF",
+     "sum": "Объединённый конвент WBO-IBF в Орландо завершился 13 декабря докладами комитетов, презентацией BoxRec, отчётом президента WBO и гала-ужином. Конвент WBO 2027 года планируется провести в Будапеште."
+    },
+    "th": {
+     "title": "รายงานวันสุดท้ายของการประชุมร่วม WBO-IBF",
+     "sum": "การประชุมร่วม WBO-IBF ที่ออร์แลนโดปิดฉากเมื่อ 13 ธันวาคม ด้วยรายงานของคณะกรรมการ การนำเสนอของ BoxRec รายงานของประธาน WBO และงานเลี้ยงกาลาดินเนอร์ การประชุม WBO ปี 2027 มีแผนจัดที่บูดาเปสต์ ฮังการี"
+    },
+    "de": {
+     "title": "Bericht vom letzten Tag der gemeinsamen WBO-IBF-Convention",
+     "sum": "Die gemeinsame WBO-IBF-Convention in Orlando endete am 13. Dezember mit Ausschussberichten, einer BoxRec-Präsentation, dem Bericht des WBO-Präsidenten und einem Galadinner. Die WBO-Convention 2027 ist in Budapest geplant."
+    }
+   }
   },
   {
    "id": "r611958882d",
@@ -8771,7 +9570,54 @@
    "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
+   "sum": "Murat Gassiev, who holds a WBA heavyweight title, wants Anthony Joshua to face him next after Joshua beat Tyson Fury by majority decision in Cardiff. Gassiev is willing to move his planned March return to April or May.",
+   "tr": {
+    "nl": {
+     "title": "Murat Gassiev waarschuwt Anthony Joshua zich aan zijn woord te houden na zege op Tyson Fury",
+     "sum": "Murat Gassiev, houder van een WBA-zwaargewichttitel, wil dat Anthony Joshua hem als volgende treft nu Joshua Tyson Fury op meerderheidsbeslissing versloeg in Cardiff. Gassiev wil zijn geplande rentree van maart naar april of mei schuiven."
+    },
+    "es": {
+     "title": "Murat Gassiev advierte a Anthony Joshua que cumpla su palabra tras vencer a Tyson Fury",
+     "sum": "Murat Gassiev, poseedor de un título pesado de la WBA, quiere que Anthony Joshua sea su próximo rival tras vencer a Tyson Fury por decisión mayoritaria en Cardiff. Gassiev está dispuesto a mover su regreso de marzo a abril o mayo."
+    },
+    "zh": {
+     "title": "Murat Gassiev警告Anthony Joshua在击败Tyson Fury后信守承诺",
+     "sum": "持有WBA重量级头衔的Murat Gassiev希望Anthony Joshua在加的夫以多数判定击败Tyson Fury后下一战对阵自己。Gassiev愿意把原定3月的复出推迟到4月或5月。"
+    },
+    "ar": {
+     "title": "Murat Gassiev يحذّر Anthony Joshua من الإخلال بوعده بعد فوزه على Tyson Fury",
+     "sum": "يريد Murat Gassiev، حامل أحد ألقاب WBA للوزن الثقيل، أن يواجهه Anthony Joshua في نزاله القادم بعد فوز Joshua على Tyson Fury بقرار الأغلبية في كارديف. ومستعد لتأجيل عودته المقررة في مارس إلى أبريل أو مايو."
+    },
+    "pt": {
+     "title": "Murat Gassiev avisa Anthony Joshua para cumprir a palavra após vitória sobre Tyson Fury",
+     "sum": "Murat Gassiev, dono de um título peso-pesado da WBA, quer que Anthony Joshua o enfrente a seguir, depois de vencer Tyson Fury por decisão majoritária em Cardiff. Gassiev aceita adiar a volta prevista para março para abril ou maio."
+    },
+    "id": {
+     "title": "Murat Gassiev ingatkan Anthony Joshua tepati janji usai menang atas Tyson Fury",
+     "sum": "Murat Gassiev, pemegang gelar kelas berat WBA, ingin Anthony Joshua menghadapinya berikutnya setelah Joshua mengalahkan Tyson Fury dengan angka mayoritas di Cardiff. Gassiev siap menunda comeback Maret ke April atau Mei."
+    },
+    "fr": {
+     "title": "Murat Gassiev prévient Anthony Joshua de tenir parole après sa victoire sur Tyson Fury",
+     "sum": "Murat Gassiev, détenteur d'un titre WBA des lourds, veut affronter Anthony Joshua ensuite, après la victoire de Joshua sur Tyson Fury par décision majoritaire à Cardiff. Gassiev est prêt à décaler son retour de mars à avril ou mai."
+    },
+    "ja": {
+     "title": "Murat Gassiev、Tyson Furyに勝ったAnthony Joshuaに約束を守るよう警告",
+     "sum": "WBAヘビー級王座を持つMurat Gassievは、カーディフでTyson Furyに判定2-0で勝ったAnthony Joshuaに次戦で自分と戦うよう求めている。3月予定の復帰戦を4月か5月にずらす用意もあるという。"
+    },
+    "ru": {
+     "title": "Murat Gassiev предупредил Anthony Joshua сдержать слово после победы над Tyson Fury",
+     "sum": "Murat Gassiev, владеющий титулом WBA в супертяжёлом весе, хочет, чтобы Anthony Joshua следующим встретился с ним после победы над Tyson Fury решением большинства в Кардиффе. Gassiev готов перенести возвращение с марта на апрель или май."
+    },
+    "th": {
+     "title": "Murat Gassiev เตือน Anthony Joshua ให้รักษาคำพูดหลังชนะ Tyson Fury",
+     "sum": "Murat Gassiev ผู้ครองแชมป์เฮฟวีเวต WBA ต้องการให้ Anthony Joshua เจอกับเขาเป็นไฟต์ต่อไป หลัง Joshua ชนะคะแนนเสียงข้างมาก Tyson Fury ที่คาร์ดิฟฟ์ Gassiev พร้อมเลื่อนการกลับมาจากมีนาคมเป็นเมษายนหรือพฤษภาคม"
+    },
+    "de": {
+     "title": "Murat Gassiev ermahnt Anthony Joshua nach Sieg über Tyson Fury, sein Wort zu halten",
+     "sum": "Murat Gassiev, Inhaber eines WBA-Schwergewichtstitels, will als Nächstes gegen Anthony Joshua boxen, nachdem dieser Tyson Fury in Cardiff nach Mehrheitsentscheidung besiegte. Gassiev würde sein für März geplantes Comeback auf April oder Mai verschieben."
+    }
+   }
   },
   {
    "id": "r5ae9b4e450",
@@ -8785,7 +9631,54 @@
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
+   "sum": "Promoter Frank Warren says Tyson Fury (36-3-1), 38, may need to consider retirement after his loss to Anthony Joshua at Cardiff's Principality Stadium on 11 December. He says a serious talk is planned.",
+   "tr": {
+    "nl": {
+     "title": "Frank Warren over Tyson Fury: 'Misschien is het tijd om te stoppen'",
+     "sum": "Promotor Frank Warren zegt dat Tyson Fury (36-3-1), 38 jaar, misschien moet stoppen na zijn nederlaag tegen Anthony Joshua in het Principality Stadium in Cardiff op 11 december. Er komt een serieus gesprek."
+    },
+    "es": {
+     "title": "Frank Warren sobre Tyson Fury: 'Quizás es hora de retirarse'",
+     "sum": "El promotor Frank Warren dice que Tyson Fury (36-3-1), de 38 años, quizá deba plantearse la retirada tras su derrota ante Anthony Joshua en el Principality Stadium de Cardiff el 11 de diciembre. Habrá una conversación seria."
+    },
+    "zh": {
+     "title": "Frank Warren谈Tyson Fury：“也许是时候退役了”",
+     "sum": "推广人Frank Warren表示，38岁的Tyson Fury（36-3-1）在12月11日于加的夫Principality Stadium输给Anthony Joshua后，或许该考虑退役。双方计划进行一次认真的谈话。"
+    },
+    "ar": {
+     "title": "Frank Warren عن Tyson Fury: «ربما حان وقت الاعتزال»",
+     "sum": "يقول المروّج Frank Warren إن Tyson Fury (36-3-1) البالغ 38 عامًا قد يحتاج إلى التفكير في الاعتزال بعد خسارته أمام Anthony Joshua على ملعب Principality في كارديف يوم 11 ديسمبر، وإن حديثًا جادًا مخطط له."
+    },
+    "pt": {
+     "title": "Frank Warren sobre Tyson Fury: 'Talvez seja hora de parar'",
+     "sum": "O promotor Frank Warren diz que Tyson Fury (36-3-1), de 38 anos, talvez precise pensar na aposentadoria após a derrota para Anthony Joshua no Principality Stadium, em Cardiff, em 11 de dezembro. Uma conversa séria está prevista."
+    },
+    "id": {
+     "title": "Frank Warren soal Tyson Fury: 'Mungkin sudah waktunya pensiun'",
+     "sum": "Promotor Frank Warren mengatakan Tyson Fury (36-3-1), 38 tahun, mungkin perlu mempertimbangkan pensiun setelah kalah dari Anthony Joshua di Principality Stadium, Cardiff, 11 Desember. Pembicaraan serius sudah direncanakan."
+    },
+    "fr": {
+     "title": "Frank Warren sur Tyson Fury : « Il est peut-être temps d'arrêter »",
+     "sum": "Le promoteur Frank Warren estime que Tyson Fury (36-3-1), 38 ans, devrait peut-être envisager la retraite après sa défaite face à Anthony Joshua au Principality Stadium de Cardiff le 11 décembre. Une discussion sérieuse est prévue."
+    },
+    "ja": {
+     "title": "Frank WarrenがTyson Furyについて「引退の時かもしれない」",
+     "sum": "プロモーターのFrank Warrenは、12月11日にカーディフのPrincipality StadiumでAnthony Joshuaに敗れた38歳のTyson Fury（36-3-1）について、引退を考える時かもしれないと語った。真剣な話し合いを予定しているという。"
+    },
+    "ru": {
+     "title": "Frank Warren о Tyson Fury: «Возможно, пора завершать»",
+     "sum": "Промоутер Frank Warren считает, что 38-летнему Tyson Fury (36-3-1), возможно, стоит подумать о завершении карьеры после поражения от Anthony Joshua на Principality Stadium в Кардиффе 11 декабря. Запланирован серьёзный разговор."
+    },
+    "th": {
+     "title": "Frank Warren พูดถึง Tyson Fury: 'บางทีอาจถึงเวลาแขวนนวม'",
+     "sum": "โปรโมเตอร์ Frank Warren กล่าวว่า Tyson Fury (36-3-1) วัย 38 ปี อาจต้องพิจารณาเลิกชกหลังแพ้ Anthony Joshua ที่ Principality Stadium คาร์ดิฟฟ์ เมื่อ 11 ธันวาคม และจะมีการพูดคุยกันอย่างจริงจัง"
+    },
+    "de": {
+     "title": "Frank Warren über Tyson Fury: „Vielleicht ist es Zeit aufzuhören“",
+     "sum": "Promoter Frank Warren meint, Tyson Fury (36-3-1), 38, sollte nach seiner Niederlage gegen Anthony Joshua im Principality Stadium in Cardiff am 11. Dezember vielleicht ans Karriereende denken. Ein ernstes Gespräch ist geplant."
+    }
+   }
   },
   {
    "id": "r5635aadd02",
@@ -8799,7 +9692,54 @@
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
+   "sum": "Former world champion Tony Bellew said on IFL TV that he expects Tyson Fury to fight again after his majority-decision loss to Anthony Joshua in Cardiff, where Joshua won the WBA 'super' heavyweight title.",
+   "tr": {
+    "nl": {
+     "title": "Tony Bellew beoordeelt of Tyson Fury ooit nog vecht na verlies tegen Anthony Joshua",
+     "sum": "Oud-wereldkampioen Tony Bellew zei bij IFL TV dat hij verwacht dat Tyson Fury nog eens bokst na zijn verlies op meerderheidsbeslissing tegen Anthony Joshua in Cardiff, waar Joshua de WBA 'super'-zwaargewichttitel won."
+    },
+    "es": {
+     "title": "Tony Bellew analiza si Tyson Fury volverá a pelear tras perder con Anthony Joshua",
+     "sum": "El excampeón mundial Tony Bellew dijo en IFL TV que espera que Tyson Fury vuelva a pelear tras su derrota por decisión mayoritaria ante Anthony Joshua en Cardiff, donde Joshua ganó el título pesado 'super' de la WBA."
+    },
+    "zh": {
+     "title": "Tony Bellew评估Tyson Fury输给Anthony Joshua后是否还会再战",
+     "sum": "前世界拳王Tony Bellew在IFL TV上表示，他预计Tyson Fury在加的夫以多数判定输给Anthony Joshua后还会复出。Joshua在该战中赢得WBA“超级”重量级头衔。"
+    },
+    "ar": {
+     "title": "Tony Bellew يقيّم ما إذا كان Tyson Fury سيعود للنزال بعد خسارته أمام Anthony Joshua",
+     "sum": "قال بطل العالم السابق Tony Bellew عبر IFL TV إنه يتوقع عودة Tyson Fury للنزال بعد خسارته بقرار الأغلبية أمام Anthony Joshua في كارديف، حيث فاز Joshua بلقب WBA «سوبر» للوزن الثقيل."
+    },
+    "pt": {
+     "title": "Tony Bellew avalia se Tyson Fury voltará a lutar após derrota para Anthony Joshua",
+     "sum": "O ex-campeão mundial Tony Bellew disse à IFL TV que espera que Tyson Fury volte a lutar após a derrota por decisão majoritária para Anthony Joshua em Cardiff, onde Joshua conquistou o título 'super' dos pesados da WBA."
+    },
+    "id": {
+     "title": "Tony Bellew menilai apakah Tyson Fury akan bertanding lagi usai kalah dari Anthony Joshua",
+     "sum": "Mantan juara dunia Tony Bellew mengatakan di IFL TV bahwa ia yakin Tyson Fury akan bertanding lagi setelah kalah angka mayoritas dari Anthony Joshua di Cardiff, tempat Joshua meraih gelar kelas berat 'super' WBA."
+    },
+    "fr": {
+     "title": "Tony Bellew se demande si Tyson Fury combattra de nouveau après sa défaite contre Anthony Joshua",
+     "sum": "L'ancien champion du monde Tony Bellew a déclaré sur IFL TV qu'il s'attend à revoir Tyson Fury combattre après sa défaite par décision majoritaire face à Anthony Joshua à Cardiff, où Joshua a remporté le titre « super » WBA des lourds."
+    },
+    "ja": {
+     "title": "Tony Bellew、Anthony Joshuaに敗れたTyson Furyが再び戦うかを分析",
+     "sum": "元世界王者Tony BellewはIFL TVで、カーディフでAnthony Joshuaに判定2-0で敗れたTyson Furyは再び戦うだろうと述べた。Joshuaはこの試合でWBA「スーパー」ヘビー級王座を獲得した。"
+    },
+    "ru": {
+     "title": "Tony Bellew оценил, выйдет ли Tyson Fury снова на ринг после поражения от Anthony Joshua",
+     "sum": "Бывший чемпион мира Tony Bellew заявил на IFL TV, что ожидает возвращения Tyson Fury после поражения решением большинства от Anthony Joshua в Кардиффе, где Joshua завоевал «суперский» титул WBA в супертяжёлом весе."
+    },
+    "th": {
+     "title": "Tony Bellew ประเมินว่า Tyson Fury จะกลับมาชกอีกหรือไม่หลังแพ้ Anthony Joshua",
+     "sum": "อดีตแชมป์โลก Tony Bellew กล่าวทาง IFL TV ว่าเขาคาดว่า Tyson Fury จะกลับมาชกอีก หลังแพ้คะแนนเสียงข้างมากให้ Anthony Joshua ที่คาร์ดิฟฟ์ ซึ่ง Joshua คว้าเข็มขัด WBA 'ซูเปอร์' รุ่นเฮฟวีเวต"
+    },
+    "de": {
+     "title": "Tony Bellew schätzt ein, ob Tyson Fury nach der Niederlage gegen Anthony Joshua noch einmal boxt",
+     "sum": "Ex-Weltmeister Tony Bellew sagte bei IFL TV, er erwarte, dass Tyson Fury nach seiner Mehrheitsentscheidungs-Niederlage gegen Anthony Joshua in Cardiff wieder boxt. Joshua gewann dort den WBA-'Super'-Titel im Schwergewicht."
+    }
+   }
   },
   {
    "id": "r54aead0a51",
@@ -8813,7 +9753,54 @@
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
+   "sum": "Martin Bakole knocked out former WBC heavyweight champion Deontay Wilder at the Principality Stadium in Cardiff on 11 December. It was the fourth stoppage defeat of Wilder's professional career.",
+   "tr": {
+    "nl": {
+     "title": "Zorgen om Deontay Wilder na knock-out",
+     "sum": "Martin Bakole sloeg voormalig WBC-zwaargewichtkampioen Deontay Wilder knock-out in het Principality Stadium in Cardiff op 11 december. Het was de vierde nederlaag door stopzetting in Wilders profcarrière."
+    },
+    "es": {
+     "title": "Preocupación por Deontay Wilder tras su derrota por KO",
+     "sum": "Martin Bakole noqueó al excampeón pesado del CMB Deontay Wilder en el Principality Stadium de Cardiff el 11 de diciembre. Fue la cuarta derrota por detención en la carrera profesional de Wilder."
+    },
+    "zh": {
+     "title": "Deontay Wilder被KO后引发担忧",
+     "sum": "12月11日在加的夫Principality Stadium，Martin Bakole击倒了前WBC重量级拳王Deontay Wilder。这是Wilder职业生涯第四次被终止比赛落败。"
+    },
+    "ar": {
+     "title": "مخاوف على Deontay Wilder بعد خسارته بالضربة القاضية",
+     "sum": "أسقط Martin Bakole بطل WBC السابق للوزن الثقيل Deontay Wilder بالضربة القاضية على ملعب Principality في كارديف يوم 11 ديسمبر، في رابع خسارة بالإيقاف في مسيرة Wilder الاحترافية."
+    },
+    "pt": {
+     "title": "Preocupação com Deontay Wilder após nocaute",
+     "sum": "Martin Bakole nocauteou o ex-campeão peso-pesado do CMB Deontay Wilder no Principality Stadium, em Cardiff, em 11 de dezembro. Foi a quarta derrota por interrupção da carreira profissional de Wilder."
+    },
+    "id": {
+     "title": "Kekhawatiran untuk Deontay Wilder usai kalah KO",
+     "sum": "Martin Bakole meng-KO mantan juara kelas berat WBC Deontay Wilder di Principality Stadium, Cardiff, 11 Desember. Itu kekalahan keempat lewat penghentian dalam karier profesional Wilder."
+    },
+    "fr": {
+     "title": "Inquiétudes pour Deontay Wilder après son KO",
+     "sum": "Martin Bakole a mis KO l'ancien champion WBC des lourds Deontay Wilder au Principality Stadium de Cardiff le 11 décembre. C'est la quatrième défaite avant la limite de la carrière professionnelle de Wilder."
+    },
+    "ja": {
+     "title": "KO負けのDeontay Wilderを心配する声",
+     "sum": "12月11日、カーディフのPrincipality StadiumでMartin Bakoleが元WBCヘビー級王者Deontay WilderをKOした。Wilderにとってプロ4度目のストップ負けとなった。"
+    },
+    "ru": {
+     "title": "Опасения за Deontay Wilder после нокаута",
+     "sum": "Martin Bakole нокаутировал бывшего чемпиона WBC в супертяжёлом весе Deontay Wilder на Principality Stadium в Кардиффе 11 декабря. Это четвёртое досрочное поражение в профессиональной карьере Wilder."
+    },
+    "th": {
+     "title": "ความกังวลต่อ Deontay Wilder หลังแพ้น็อก",
+     "sum": "Martin Bakole น็อกอดีตแชมป์เฮฟวีเวต WBC Deontay Wilder ที่ Principality Stadium คาร์ดิฟฟ์ เมื่อ 11 ธันวาคม นับเป็นการแพ้ถูกหยุดครั้งที่สี่ในอาชีพนักมวยอาชีพของ Wilder"
+    },
+    "de": {
+     "title": "Sorge um Deontay Wilder nach K.o.",
+     "sum": "Martin Bakole schlug den früheren WBC-Schwergewichtsweltmeister Deontay Wilder am 11. Dezember im Principality Stadium in Cardiff k.o. Es war die vierte vorzeitige Niederlage in Wilders Profikarriere."
+    }
+   }
   },
   {
    "id": "r63314bb815",
@@ -8827,7 +9814,54 @@
    "spoiler": false,
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg",
+   "sum": "After UFC 335 in Las Vegas on 12 December, Diego Lopes says he is open to fighting for an undisputed UFC title or to defending his BMF title.",
+   "tr": {
+    "nl": {
+     "title": "UFC 335: Diego Lopes staat open voor onbetwiste titel of verdediging van BMF",
+     "sum": "Na UFC 335 in Las Vegas op 12 december zegt Diego Lopes open te staan voor een gevecht om een onbetwiste UFC-titel of een verdediging van zijn BMF-titel."
+    },
+    "es": {
+     "title": "UFC 335: Diego Lopes, abierto al título indiscutido o a defender el BMF",
+     "sum": "Tras UFC 335 en Las Vegas el 12 de diciembre, Diego Lopes dice estar abierto a pelear por un título indiscutido de UFC o a defender su título BMF."
+    },
+    "zh": {
+     "title": "UFC 335：Diego Lopes愿争夺无可争议头衔或卫冕BMF",
+     "sum": "12月12日拉斯维加斯UFC 335之后，Diego Lopes表示愿意争夺UFC无可争议头衔，或卫冕他的BMF头衔。"
+    },
+    "ar": {
+     "title": "UFC 335: Diego Lopes منفتح على اللقب الموحّد أو الدفاع عن BMF",
+     "sum": "بعد UFC 335 في لاس فيغاس يوم 12 ديسمبر، يقول Diego Lopes إنه منفتح على القتال على لقب UFC موحّد أو الدفاع عن لقب BMF."
+    },
+    "pt": {
+     "title": "UFC 335: Diego Lopes aberto a cinturão linear ou a defender o BMF",
+     "sum": "Após o UFC 335 em Las Vegas, em 12 de dezembro, Diego Lopes diz estar aberto a disputar um cinturão linear do UFC ou a defender seu título BMF."
+    },
+    "id": {
+     "title": "UFC 335: Diego Lopes terbuka untuk gelar tak terbantahkan atau mempertahankan BMF",
+     "sum": "Usai UFC 335 di Las Vegas, 12 Desember, Diego Lopes mengatakan terbuka untuk merebut gelar UFC tak terbantahkan atau mempertahankan gelar BMF."
+    },
+    "fr": {
+     "title": "UFC 335 : Diego Lopes ouvert à un titre incontesté ou à défendre le BMF",
+     "sum": "Après l'UFC 335 à Las Vegas le 12 décembre, Diego Lopes se dit ouvert à un combat pour un titre UFC incontesté ou à une défense de son titre BMF."
+    },
+    "ja": {
+     "title": "UFC 335：Diego Lopes、統一王座挑戦もBMF防衛も視野",
+     "sum": "12月12日のラスベガスでのUFC 335の後、Diego LopesはUFC統一王座への挑戦にもBMF王座の防衛にも前向きだと語った。"
+    },
+    "ru": {
+     "title": "UFC 335: Diego Lopes открыт для боя за бесспорный титул или защиты BMF",
+     "sum": "После UFC 335 в Лас-Вегасе 12 декабря Diego Lopes заявил, что готов драться за бесспорный титул UFC или защищать титул BMF."
+    },
+    "th": {
+     "title": "UFC 335: Diego Lopes เปิดรับทั้งชิงแชมป์ไร้ข้อกังขาหรือป้องกัน BMF",
+     "sum": "หลังศึก UFC 335 ที่ลาสเวกัสเมื่อ 12 ธันวาคม Diego Lopes กล่าวว่าพร้อมชิงแชมป์ UFC แบบไร้ข้อกังขาหรือป้องกันเข็มขัด BMF"
+    },
+    "de": {
+     "title": "UFC 335: Diego Lopes offen für unumstrittenen Titel oder BMF-Verteidigung",
+     "sum": "Nach UFC 335 in Las Vegas am 12. Dezember zeigt sich Diego Lopes offen für einen Kampf um einen unumstrittenen UFC-Titel oder eine Verteidigung seines BMF-Titels."
+    }
+   }
   },
   {
    "id": "rf8fc634a29",
@@ -8841,7 +9875,54 @@
    "spoiler": true,
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg",
+   "sum": "Alex Pereira, who knocked out Sergei Pavlovich in round two at UFC 335 in Las Vegas on 12 December, wants to fight again very soon.",
+   "tr": {
+    "nl": {
+     "title": "Alex Pereira wil razendsnel weer vechten na grote zege op UFC 335",
+     "sum": "Alex Pereira, die Sergei Pavlovich in de tweede ronde knock-out sloeg op UFC 335 in Las Vegas op 12 december, wil heel snel weer vechten."
+    },
+    "es": {
+     "title": "Alex Pereira quiere volver rapidísimo tras su gran victoria en UFC 335",
+     "sum": "Alex Pereira, que noqueó a Sergei Pavlovich en el segundo asalto en UFC 335 en Las Vegas el 12 de diciembre, quiere volver a pelear muy pronto."
+    },
+    "zh": {
+     "title": "Alex Pereira在UFC 335大胜后希望极速再战",
+     "sum": "12月12日在拉斯维加斯UFC 335上第二回合击倒Sergei Pavlovich的Alex Pereira希望尽快再次出战。"
+    },
+    "ar": {
+     "title": "Alex Pereira يريد العودة بسرعة كبيرة بعد فوزه الكبير في UFC 335",
+     "sum": "يريد Alex Pereira، الذي أسقط Sergei Pavlovich بالضربة القاضية في الجولة الثانية في UFC 335 بلاس فيغاس يوم 12 ديسمبر، العودة للنزال قريبًا جدًا."
+    },
+    "pt": {
+     "title": "Alex Pereira quer voltar rapidíssimo após grande vitória no UFC 335",
+     "sum": "Alex Pereira, que nocauteou Sergei Pavlovich no segundo round do UFC 335, em Las Vegas, em 12 de dezembro, quer lutar de novo muito em breve."
+    },
+    "id": {
+     "title": "Alex Pereira ingin segera bertarung lagi usai kemenangan besar di UFC 335",
+     "sum": "Alex Pereira, yang meng-KO Sergei Pavlovich di ronde kedua UFC 335, Las Vegas, 12 Desember, ingin segera bertarung lagi."
+    },
+    "fr": {
+     "title": "Alex Pereira veut revenir très vite après sa grande victoire à l'UFC 335",
+     "sum": "Alex Pereira, qui a mis KO Sergei Pavlovich au deuxième round de l'UFC 335 à Las Vegas le 12 décembre, veut combattre de nouveau très rapidement."
+    },
+    "ja": {
+     "title": "Alex Pereira、UFC 335での大勝後に超短期間での再出場を希望",
+     "sum": "12月12日にラスベガスで行われたUFC 335でSergei Pavlovichを2ラウンドKOしたAlex Pereiraは、すぐにでも再び戦いたいと考えている。"
+    },
+    "ru": {
+     "title": "Alex Pereira хочет очень быстро вернуться после крупной победы на UFC 335",
+     "sum": "Alex Pereira, нокаутировавший Sergei Pavlovich во втором раунде на UFC 335 в Лас-Вегасе 12 декабря, хочет снова драться в ближайшее время."
+    },
+    "th": {
+     "title": "Alex Pereira อยากกลับมาชกเร็วสุดๆ หลังชัยชนะครั้งใหญ่ที่ UFC 335",
+     "sum": "Alex Pereira ผู้น็อก Sergei Pavlovich ในยกที่สองของศึก UFC 335 ที่ลาสเวกัสเมื่อ 12 ธันวาคม ต้องการกลับมาชกอีกครั้งในเร็วๆ นี้"
+    },
+    "de": {
+     "title": "Alex Pereira will nach großem Sieg bei UFC 335 extrem schnell wieder kämpfen",
+     "sum": "Alex Pereira, der Sergei Pavlovich bei UFC 335 in Las Vegas am 12. Dezember in Runde zwei k.o. schlug, will sehr bald wieder kämpfen."
+    }
+   }
   },
   {
    "id": "rff68705196",
@@ -8855,7 +9936,54 @@
    "spoiler": false,
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg",
+   "sum": "The UFC is holding an event in Nagoya, its first show in Japan in nearly a decade.",
+   "tr": {
+    "nl": {
+     "title": "UFC Nagoya is eerste Japanse evenement van de organisatie in bijna tien jaar",
+     "sum": "De UFC houdt een evenement in Nagoya, de eerste show in Japan in bijna tien jaar."
+    },
+    "es": {
+     "title": "UFC Nagoya marca el primer evento de la empresa en Japón en casi una década",
+     "sum": "UFC celebra un evento en Nagoya, su primera velada en Japón en casi diez años."
+    },
+    "zh": {
+     "title": "UFC名古屋站是该组织近十年来首次在日本办赛",
+     "sum": "UFC将在名古屋举办赛事，这是其近十年来首次在日本办赛。"
+    },
+    "ar": {
+     "title": "UFC Nagoya أول حدث للمنظمة في اليابان منذ نحو عقد",
+     "sum": "تقيم UFC حدثًا في ناغويا، وهو أول عرض لها في اليابان منذ ما يقرب من عشر سنوات."
+    },
+    "pt": {
+     "title": "UFC Nagoya marca o primeiro evento da organização no Japão em quase uma década",
+     "sum": "O UFC realiza um evento em Nagoya, o primeiro no Japão em quase dez anos."
+    },
+    "id": {
+     "title": "UFC Nagoya jadi ajang pertama promotor itu di Jepang dalam hampir satu dekade",
+     "sum": "UFC menggelar ajang di Nagoya, acara pertamanya di Jepang dalam hampir sepuluh tahun."
+    },
+    "fr": {
+     "title": "L'UFC Nagoya, premier événement de l'organisation au Japon depuis près de dix ans",
+     "sum": "L'UFC organise un événement à Nagoya, son premier au Japon depuis près d'une décennie."
+    },
+    "ja": {
+     "title": "UFC名古屋大会、約10年ぶりの日本開催に",
+     "sum": "UFCが名古屋で大会を開催する。日本での開催は約10年ぶりとなる。"
+    },
+    "ru": {
+     "title": "UFC Nagoya станет первым турниром организации в Японии почти за десятилетие",
+     "sum": "UFC проведёт турнир в Нагое — первый в Японии почти за десять лет."
+    },
+    "th": {
+     "title": "UFC Nagoya เป็นศึกแรกของ UFC ในญี่ปุ่นในรอบเกือบทศวรรษ",
+     "sum": "UFC จัดศึกที่นาโกย่า ซึ่งเป็นรายการแรกในญี่ปุ่นในรอบเกือบสิบปี"
+    },
+    "de": {
+     "title": "UFC Nagoya ist das erste Japan-Event der Organisation seit fast zehn Jahren",
+     "sum": "Die UFC veranstaltet ein Event in Nagoya, ihre erste Show in Japan seit fast einem Jahrzehnt."
+    }
+   }
   },
   {
    "id": "rae98905159",
@@ -8869,7 +9997,54 @@
    "spoiler": false,
    "img": "img/130e0fb8458c.jpg",
    "cred": "Paperfire · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Scotiabank_Arena_-_2018_(cropped).jpg"
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Scotiabank_Arena_-_2018_(cropped).jpg",
+   "sum": "The full main card for UFC 336, headlined by Joshua Van vs Manel Kape, has been officially confirmed.",
+   "tr": {
+    "nl": {
+     "title": "Volledige main card van UFC 336: Van vs Kape officieel bevestigd",
+     "sum": "De volledige main card van UFC 336, met Joshua Van tegen Manel Kape als hoofdgevecht, is officieel bevestigd."
+    },
+    "es": {
+     "title": "Confirmada oficialmente la cartelera estelar completa de UFC 336: Van vs Kape",
+     "sum": "La cartelera estelar completa de UFC 336, encabezada por Joshua Van vs Manel Kape, ya está confirmada oficialmente."
+    },
+    "zh": {
+     "title": "UFC 336：Van对Kape完整主赛卡正式确定",
+     "sum": "以Joshua Van对Manel Kape为主赛的UFC 336完整主赛卡已正式确定。"
+    },
+    "ar": {
+     "title": "تأكيد البطاقة الرئيسية الكاملة لـ UFC 336: Van ضد Kape رسميًا",
+     "sum": "تأكدت رسميًا البطاقة الرئيسية الكاملة لـ UFC 336، ويتصدرها نزال Joshua Van ضد Manel Kape."
+    },
+    "pt": {
+     "title": "Card principal completo do UFC 336: Van x Kape é confirmado oficialmente",
+     "sum": "O card principal completo do UFC 336, encabeçado por Joshua Van x Manel Kape, foi confirmado oficialmente."
+    },
+    "id": {
+     "title": "Kartu utama lengkap UFC 336: Van vs Kape resmi dikonfirmasi",
+     "sum": "Kartu utama lengkap UFC 336, dengan laga utama Joshua Van vs Manel Kape, telah resmi dikonfirmasi."
+    },
+    "fr": {
+     "title": "La carte principale complète de l'UFC 336 : Van contre Kape officiellement confirmée",
+     "sum": "La carte principale complète de l'UFC 336, avec Joshua Van contre Manel Kape en tête d'affiche, est officiellement confirmée."
+    },
+    "ja": {
+     "title": "UFC 336：Van対Kapeのメインカード全容が正式決定",
+     "sum": "Joshua Van対Manel KapeをメインとするUFC 336のメインカード全容が正式に決まった。"
+    },
+    "ru": {
+     "title": "Полный основной кард UFC 336: Van против Kape официально подтверждён",
+     "sum": "Полный основной кард UFC 336 с главным боем Joshua Van против Manel Kape официально подтверждён."
+    },
+    "th": {
+     "title": "ยืนยันอย่างเป็นทางการ การ์ดหลักครบชุดของ UFC 336: Van vs Kape",
+     "sum": "การ์ดหลักครบชุดของ UFC 336 ที่มีคู่เอก Joshua Van พบ Manel Kape ได้รับการยืนยันอย่างเป็นทางการแล้ว"
+    },
+    "de": {
+     "title": "Komplette Main Card von UFC 336: Van vs Kape offiziell bestätigt",
+     "sum": "Die komplette Main Card von UFC 336 mit Joshua Van gegen Manel Kape als Hauptkampf ist offiziell bestätigt."
+    }
+   }
   },
   {
    "id": "rf373ecb677",
