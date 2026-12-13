@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-13T19:31:53+00:00",
+ "at": "2026-12-13T20:42:50+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-13T19:31:53+00:00",
-  "cards": "2026-12-13T19:31:53+00:00",
+  "news": "2026-12-13T20:42:50+00:00",
+  "cards": "2026-12-13T20:42:50+00:00",
   "events": "2026-12-13T18:34:59+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -2200,7 +2200,7 @@
    ],
    "done": true,
    "page": "PFL Africa 4 (2026)",
-   "at": "2026-12-13T19:31:48+00:00"
+   "at": "2026-12-13T20:42:47+00:00"
   },
   "w-ufc-335-1212": {
    "fights": [
@@ -2401,7 +2401,7 @@
    ],
    "done": true,
    "page": "UFC 335",
-   "at": "2026-12-13T19:31:49+00:00"
+   "at": "2026-12-13T20:42:47+00:00"
   },
   "w-bkfc-fight-night-hershey-1204": {
    "fights": [
@@ -2965,7 +2965,7 @@
    ],
    "done": true,
    "page": "2026 in Glory",
-   "at": "2026-12-13T19:31:48+00:00"
+   "at": "2026-12-13T20:42:46+00:00"
   },
   "w-glory-rivals-7-0116": {
    "fights": [
@@ -8536,6 +8536,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "r4ff5dcc39c",
+   "org": "UFC",
+   "date": "2026-12-13",
+   "ts": 1797191907.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/ufc/max-holloway-calls-out-diego-lopes-for-bmf-clash-in-march-after-ufc-335-outcome-lets-run-it/?utm_source=rss&utm_medium=rss&utm_campaign=max-holloway-calls-out-diego-lopes-for-bmf-clash-in-march-after-ufc-335-outcome-lets-run-it",
+   "title": "Max Holloway calls out Diego Lopes for BMF clash in March after UFC 335 outcome: “Let’s run it?”",
+   "spoiler": false,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
    "id": "re229faaeba",
    "org": "UFC",
    "date": "2026-12-13",
@@ -9218,20 +9232,6 @@
    "url": "https://www.bjpenn.com/mma-news/diego-lopes/pros-react-after-diego-lopes-kos-charles-oliveira-at-ufc-335/?utm_source=rss&utm_medium=rss&utm_campaign=pros-react-after-diego-lopes-kos-charles-oliveira-at-ufc-335",
    "title": "Pros react after Diego Lopes KO’s Charles Oliveira at UFC 335",
    "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "r09340e2533",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797138131.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/diego-lopes/ufc-335-results-diego-lopes-kos-charles-oliveira-video/?utm_source=rss&utm_medium=rss&utm_campaign=ufc-335-results-diego-lopes-kos-charles-oliveira-video",
-   "title": "UFC 335 Results: Diego Lopes KO’s Charles Oliveira (Video)",
-   "spoiler": true,
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
