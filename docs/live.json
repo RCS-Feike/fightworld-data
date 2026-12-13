@@ -1,12 +1,12 @@
 {
  "v": 1,
- "at": "2026-12-13T14:47:41+00:00",
+ "at": "2026-12-13T15:30:17+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
   "news": "2026-12-13T14:47:41+00:00",
-  "cards": "2026-12-13T14:47:41+00:00",
-  "events": "2026-12-12T23:40:59+00:00"
+  "cards": "2026-12-13T15:30:17+00:00",
+  "events": "2026-12-13T15:30:17+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
  "events": [
@@ -1636,7 +1636,7 @@
    "org": "UFC",
    "orgLabel": "UFC",
    "disc": "MMA",
-   "title": "UFC 337",
+   "title": "UFC 337: Strickland vs. Imavov 2",
    "est": "19:00",
    "venue": "Kia Center",
    "city": "Orlando",
@@ -1704,6 +1704,21 @@
    "tz": "Europe/Amsterdam",
    "wiki": "2027 in Glory#Glory Rivals 8",
    "src": "2027 in Glory"
+  },
+  {
+   "id": "w-ufc-fight-night-0327",
+   "date": "2027-03-27",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC Fight Night",
+   "est": "19:00",
+   "venue": "IG Arena",
+   "city": "Nagoya",
+   "cc": "JP",
+   "tz": "Asia/Tokyo",
+   "wiki": "",
+   "src": "List of UFC events"
   },
   {
    "id": "w-oktagon-106-0501",
@@ -2185,7 +2200,7 @@
    ],
    "done": true,
    "page": "PFL Africa 4 (2026)",
-   "at": "2026-12-13T14:47:35+00:00"
+   "at": "2026-12-13T15:30:16+00:00"
   },
   "w-ufc-335-1212": {
    "fights": [
@@ -2386,7 +2401,7 @@
    ],
    "done": true,
    "page": "UFC 335",
-   "at": "2026-12-13T14:47:36+00:00"
+   "at": "2026-12-13T15:30:16+00:00"
   },
   "w-bkfc-fight-night-hershey-1204": {
    "fights": [
@@ -2950,7 +2965,7 @@
    ],
    "done": true,
    "page": "2026 in Glory",
-   "at": "2026-12-13T14:47:35+00:00"
+   "at": "2026-12-13T15:30:15+00:00"
   },
   "w-glory-rivals-7-0116": {
    "fights": [
@@ -3036,7 +3051,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-13T12:25:57+00:00"
+   "at": "2026-12-13T15:30:16+00:00"
   },
   "w-bkfsea-bruise-cruise-0123": {
    "fights": [
@@ -3134,7 +3149,7 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-13T12:25:57+00:00"
+   "at": "2026-12-13T15:30:16+00:00"
   },
   "w-bkfc-91-naples-0718": {
    "fights": [
@@ -9293,9 +9308,9 @@
      "sum": "Mittelgewichts-Champion Sean Strickland verteidigt seinen Titel am 20. Februar bei UFC 337 im Kia Center in Orlando in einem Rückkampf gegen Nassourdine Imavov. Im Co-Main-Event trifft Jorge Masvidal auf Mike Perry."
     }
    },
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+   "img": "img/5eba07c602c3.jpg",
+   "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
   },
   {
    "id": "rc657748dd5",
