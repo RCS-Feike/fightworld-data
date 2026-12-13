@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-13T18:34:59+00:00",
+ "at": "2026-12-13T19:31:53+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-13T18:20:49+00:00",
-  "cards": "2026-12-13T18:34:59+00:00",
+  "news": "2026-12-13T19:31:53+00:00",
+  "cards": "2026-12-13T19:31:53+00:00",
   "events": "2026-12-13T18:34:59+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -2200,7 +2200,7 @@
    ],
    "done": true,
    "page": "PFL Africa 4 (2026)",
-   "at": "2026-12-13T18:34:58+00:00"
+   "at": "2026-12-13T19:31:48+00:00"
   },
   "w-ufc-335-1212": {
    "fights": [
@@ -2401,7 +2401,7 @@
    ],
    "done": true,
    "page": "UFC 335",
-   "at": "2026-12-13T18:34:58+00:00"
+   "at": "2026-12-13T19:31:49+00:00"
   },
   "w-bkfc-fight-night-hershey-1204": {
    "fights": [
@@ -2965,7 +2965,7 @@
    ],
    "done": true,
    "page": "2026 in Glory",
-   "at": "2026-12-13T18:34:58+00:00"
+   "at": "2026-12-13T19:31:48+00:00"
   },
   "w-glory-rivals-7-0116": {
    "fights": [
@@ -8536,6 +8536,132 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "re229faaeba",
+   "org": "UFC",
+   "date": "2026-12-13",
+   "ts": 1797190270.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/13/mike-perry-books-jorge-masvidal-at-ufc-337/",
+   "title": "Mike Perry Books Return Fight Against Jorge Masvidal at UFC 337",
+   "spoiler": false,
+   "img": "img/5eba07c602c3.jpg",
+   "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
+  },
+  {
+   "id": "r86e820f1c8",
+   "org": "Boksen",
+   "date": "2026-12-13",
+   "ts": 1797188844.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/usa-boxing-announces-2027-high-performance-elite-team-selection-camp-roster/202650",
+   "title": "USA Boxing Announces 2027 High Performance Elite Team Selection Camp Roster",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rebaaf3b900",
+   "org": "Boksen",
+   "date": "2026-12-13",
+   "ts": 1797188620.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/tyson-furys-trainer-blames-long-camp-for-flat-performance-against-anthony-joshua",
+   "title": "Tyson Fury's trainer blames long camp for flat performance against Anthony Joshua",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r8c0ba51e92",
+   "org": "BKFC",
+   "date": "2026-12-13",
+   "ts": 1797188501.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/poirier-and-rampage-jackson-headline-star-broadcast-team-for-iba-bare-knuckle-in-miami/202647",
+   "title": "Poirier And Rampage Jackson Headline Star Broadcast Team For IBA Bare Knuckle In Miami",
+   "spoiler": false,
+   "img": "img/2e8ddd576c75.jpg",
+   "cred": "Dmoore5556 · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Seminole_Hard_Rock_Hotel_%26_Casino_Hollywood_2_(June_2019).jpg"
+  },
+  {
+   "id": "rb823f85dd2",
+   "org": "Boksen",
+   "date": "2026-12-13",
+   "ts": 1797187564.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/bad-omens-blamed-for-tyson-furys-poor-performance-against-anthony-joshua-in-cardiff/",
+   "title": "Bad Omens Blamed for Tyson Fury’s Poor Performance Against Anthony Joshua in Cardiff",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rff20865bcd",
+   "org": "UFC",
+   "date": "2026-12-13",
+   "ts": 1797187007.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/13/strickland-vs-imavov-2-to-headline-ufc-337/",
+   "title": "Strickland vs. Imavov 2 to Headline UFC 337",
+   "spoiler": false,
+   "img": "img/5eba07c602c3.jpg",
+   "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
+  },
+  {
+   "id": "r525b656862",
+   "org": "UFC",
+   "date": "2026-12-13",
+   "ts": 1797186780.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/the-bigger-picture-ufc-335-oliveira-vs-lopes",
+   "title": "The Bigger Picture | UFC 335: Oliveira vs Lopes",
+   "spoiler": false,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "r5ebcfffc83",
+   "org": "UFC",
+   "date": "2026-12-13",
+   "ts": 1797186741.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/ufc/alex-pereira-claims-he-locked-up-another-ufc-title-fight-after-putting-sergei-pavlovich-to-sleep/?utm_source=rss&utm_medium=rss&utm_campaign=alex-pereira-claims-he-locked-up-another-ufc-title-fight-after-putting-sergei-pavlovich-to-sleep",
+   "title": "Alex Pereira claims he locked up another UFC title fight after putting Sergei Pavlovich to sleep",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "r57b90d1e86",
+   "org": "UFC",
+   "date": "2026-12-13",
+   "ts": 1797186350.0,
+   "src": "Combat Press",
+   "lang": "en",
+   "url": "https://combatpress.com/2026/12/ben-willeford-is-putting-everything-into-ufc-cleveland/?utm_source=rss&utm_medium=rss&utm_campaign=ben-willeford-is-putting-everything-into-ufc-cleveland",
+   "title": "Ben Willeford Is Putting Everything Into UFC Cleveland",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
    "id": "r6e762f3c4d",
    "org": "UFC",
    "date": "2026-12-13",
@@ -9111,67 +9237,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
-   "id": "rc499e71f20",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797138000.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
-   "title": "Official Scorecards | UFC 335: Oliveira vs Lopes",
-   "spoiler": true,
-   "sum": "UFC.com publishes the official judges' scorecards for the bouts of UFC 335: Oliveira vs Lopes, held on 12 December 2026 at T-Mobile Arena in Las Vegas.",
-   "tr": {
-    "nl": {
-     "title": "Officiële jurykaarten | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com publiceert de officiële scorekaarten van de juryleden voor de gevechten van UFC 335: Oliveira vs Lopes, gehouden op 12 december 2026 in de T-Mobile Arena in Las Vegas."
-    },
-    "es": {
-     "title": "Tarjetas oficiales | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com publica las tarjetas oficiales de los jueces de los combates de UFC 335: Oliveira vs Lopes, celebrado el 12 de diciembre de 2026 en el T-Mobile Arena de Las Vegas."
-    },
-    "zh": {
-     "title": "官方裁判评分卡 | UFC 335：Oliveira vs Lopes",
-     "sum": "UFC.com公布了2026年12月12日在拉斯维加斯T-Mobile Arena举行的UFC 335：Oliveira vs Lopes各场比赛的官方裁判评分卡。"
-    },
-    "ar": {
-     "title": "بطاقات الحكام الرسمية | UFC 335: Oliveira ضد Lopes",
-     "sum": "ينشر UFC.com بطاقات التحكيم الرسمية لنزالات UFC 335: Oliveira ضد Lopes، الذي أقيم في 12 ديسمبر 2026 في T-Mobile Arena بلاس فيغاس."
-    },
-    "pt": {
-     "title": "Cartões oficiais | UFC 335: Oliveira vs Lopes",
-     "sum": "O UFC.com publica os cartões oficiais dos juízes das lutas do UFC 335: Oliveira vs Lopes, realizado em 12 de dezembro de 2026 na T-Mobile Arena, em Las Vegas."
-    },
-    "id": {
-     "title": "Kartu Skor Resmi | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com merilis kartu skor resmi juri untuk pertarungan di UFC 335: Oliveira vs Lopes, yang digelar pada 12 Desember 2026 di T-Mobile Arena, Las Vegas."
-    },
-    "fr": {
-     "title": "Feuilles de pointage officielles | UFC 335 : Oliveira vs Lopes",
-     "sum": "UFC.com publie les feuilles de pointage officielles des juges pour les combats de l'UFC 335 : Oliveira vs Lopes, disputé le 12 décembre 2026 à la T-Mobile Arena de Las Vegas."
-    },
-    "ja": {
-     "title": "公式ジャッジ採点表 | UFC 335：Oliveira vs Lopes",
-     "sum": "UFC.comが、2026年12月12日にラスベガスのT-Mobile Arenaで行われたUFC 335：Oliveira vs Lopes各試合の公式ジャッジ採点表を公開。"
-    },
-    "ru": {
-     "title": "Официальные записки судей | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com публикует официальные судейские записки боёв UFC 335: Oliveira vs Lopes, прошедшего 12 декабря 2026 года в T-Mobile Arena в Лас-Вегасе."
-    },
-    "th": {
-     "title": "ใบคะแนนกรรมการอย่างเป็นทางการ | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com เผยแพร่ใบคะแนนกรรมการอย่างเป็นทางการของไฟต์ต่างๆ ในศึก UFC 335: Oliveira vs Lopes ซึ่งจัดขึ้นวันที่ 12 ธันวาคม 2026 ที่ T-Mobile Arena ลาสเวกัส"
-    },
-    "de": {
-     "title": "Offizielle Punktzettel | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com veröffentlicht die offiziellen Punktzettel der Kampfrichter für die Kämpfe von UFC 335: Oliveira vs Lopes am 12. Dezember 2026 in der T-Mobile Arena in Las Vegas."
-    }
-   },
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
    "id": "rb3363793ce",
    "org": "UFC",
    "date": "2026-12-13",
@@ -9233,6 +9298,67 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "rc499e71f20",
+   "org": "UFC",
+   "date": "2026-12-13",
+   "ts": 1797138000.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
+   "title": "Official Scorecards | UFC 335: Oliveira vs Lopes",
+   "spoiler": true,
+   "sum": "UFC.com publishes the official judges' scorecards for the bouts of UFC 335: Oliveira vs Lopes, held on 12 December 2026 at T-Mobile Arena in Las Vegas.",
+   "tr": {
+    "nl": {
+     "title": "Officiële jurykaarten | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com publiceert de officiële scorekaarten van de juryleden voor de gevechten van UFC 335: Oliveira vs Lopes, gehouden op 12 december 2026 in de T-Mobile Arena in Las Vegas."
+    },
+    "es": {
+     "title": "Tarjetas oficiales | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com publica las tarjetas oficiales de los jueces de los combates de UFC 335: Oliveira vs Lopes, celebrado el 12 de diciembre de 2026 en el T-Mobile Arena de Las Vegas."
+    },
+    "zh": {
+     "title": "官方裁判评分卡 | UFC 335：Oliveira vs Lopes",
+     "sum": "UFC.com公布了2026年12月12日在拉斯维加斯T-Mobile Arena举行的UFC 335：Oliveira vs Lopes各场比赛的官方裁判评分卡。"
+    },
+    "ar": {
+     "title": "بطاقات الحكام الرسمية | UFC 335: Oliveira ضد Lopes",
+     "sum": "ينشر UFC.com بطاقات التحكيم الرسمية لنزالات UFC 335: Oliveira ضد Lopes، الذي أقيم في 12 ديسمبر 2026 في T-Mobile Arena بلاس فيغاس."
+    },
+    "pt": {
+     "title": "Cartões oficiais | UFC 335: Oliveira vs Lopes",
+     "sum": "O UFC.com publica os cartões oficiais dos juízes das lutas do UFC 335: Oliveira vs Lopes, realizado em 12 de dezembro de 2026 na T-Mobile Arena, em Las Vegas."
+    },
+    "id": {
+     "title": "Kartu Skor Resmi | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com merilis kartu skor resmi juri untuk pertarungan di UFC 335: Oliveira vs Lopes, yang digelar pada 12 Desember 2026 di T-Mobile Arena, Las Vegas."
+    },
+    "fr": {
+     "title": "Feuilles de pointage officielles | UFC 335 : Oliveira vs Lopes",
+     "sum": "UFC.com publie les feuilles de pointage officielles des juges pour les combats de l'UFC 335 : Oliveira vs Lopes, disputé le 12 décembre 2026 à la T-Mobile Arena de Las Vegas."
+    },
+    "ja": {
+     "title": "公式ジャッジ採点表 | UFC 335：Oliveira vs Lopes",
+     "sum": "UFC.comが、2026年12月12日にラスベガスのT-Mobile Arenaで行われたUFC 335：Oliveira vs Lopes各試合の公式ジャッジ採点表を公開。"
+    },
+    "ru": {
+     "title": "Официальные записки судей | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com публикует официальные судейские записки боёв UFC 335: Oliveira vs Lopes, прошедшего 12 декабря 2026 года в T-Mobile Arena в Лас-Вегасе."
+    },
+    "th": {
+     "title": "ใบคะแนนกรรมการอย่างเป็นทางการ | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com เผยแพร่ใบคะแนนกรรมการอย่างเป็นทางการของไฟต์ต่างๆ ในศึก UFC 335: Oliveira vs Lopes ซึ่งจัดขึ้นวันที่ 12 ธันวาคม 2026 ที่ T-Mobile Arena ลาสเวกัส"
+    },
+    "de": {
+     "title": "Offizielle Punktzettel | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com veröffentlicht die offiziellen Punktzettel der Kampfrichter für die Kämpfe von UFC 335: Oliveira vs Lopes am 12. Dezember 2026 in der T-Mobile Arena in Las Vegas."
+    }
+   },
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
    "id": "rbe2dbaa7fa",
    "org": "Boksen",
    "date": "2026-12-13",
@@ -9273,95 +9399,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r19b2bea8c5",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797136853.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/alex-pereira/pros-react-after-alex-pereira-kos-sergei-pavlovich-at-ufc-335/?utm_source=rss&utm_medium=rss&utm_campaign=pros-react-after-alex-pereira-kos-sergei-pavlovich-at-ufc-335",
-   "title": "Pros react after Alex Pereira KO’s Sergei Pavlovich at UFC 335",
-   "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "r773d54e89c",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797136670.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/erislandy-lara-tim-tszyu-fight-week-diary-day-four",
-   "title": "Erislandy Lara-Tim Tszyu Fight Week Diary: Day Four",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "raf9acc735a",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797136454.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/12/ufc-335-alex-pereira-cements-legacy-with-thunderous-ko-over-sergei-pavlovich-at-heavyweight/",
-   "title": "UFC 335: Alex Pereira Cements Legacy With Thunderous KO Over Sergei Pavlovich at Heavyweight",
-   "spoiler": false,
-   "sum": "Alex Pereira beat Sergei Pavlovich by knockout in a heavyweight bout at UFC 335 at T-Mobile Arena in Las Vegas on 12 December 2026.",
-   "tr": {
-    "nl": {
-     "title": "UFC 335: Alex Pereira bevestigt zijn status met harde knock-out op Sergei Pavlovich in het zwaargewicht",
-     "sum": "Alex Pereira versloeg Sergei Pavlovich op knock-out in een zwaargewichtgevecht bij UFC 335 in de T-Mobile Arena in Las Vegas op 12 december 2026."
-    },
-    "es": {
-     "title": "UFC 335: Alex Pereira consolida su legado con un contundente KO a Sergei Pavlovich en peso pesado",
-     "sum": "Alex Pereira venció a Sergei Pavlovich por nocaut en un combate de peso pesado en UFC 335, en el T-Mobile Arena de Las Vegas, el 12 de diciembre de 2026."
-    },
-    "zh": {
-     "title": "UFC 335：Alex Pereira重量级重拳KO Sergei Pavlovich，巩固传奇地位",
-     "sum": "2026年12月12日，在拉斯维加斯T-Mobile Arena举行的UFC 335重量级比赛中，Alex Pereira以KO击败Sergei Pavlovich。"
-    },
-    "ar": {
-     "title": "UFC 335: Alex Pereira يرسّخ إرثه بضربة قاضية مدوية على Sergei Pavlovich في الوزن الثقيل",
-     "sum": "فاز Alex Pereira على Sergei Pavlovich بالضربة القاضية في نزال بالوزن الثقيل ضمن UFC 335 في T-Mobile Arena بلاس فيغاس يوم 12 ديسمبر 2026."
-    },
-    "pt": {
-     "title": "UFC 335: Alex Pereira consolida legado com nocaute arrasador sobre Sergei Pavlovich nos pesados",
-     "sum": "Alex Pereira venceu Sergei Pavlovich por nocaute em uma luta de peso-pesado no UFC 335, na T-Mobile Arena, em Las Vegas, em 12 de dezembro de 2026."
-    },
-    "id": {
-     "title": "UFC 335: Alex Pereira Kukuhkan Warisannya dengan KO Telak atas Sergei Pavlovich di Kelas Berat",
-     "sum": "Alex Pereira mengalahkan Sergei Pavlovich lewat KO dalam laga kelas berat di UFC 335 di T-Mobile Arena, Las Vegas, pada 12 Desember 2026."
-    },
-    "fr": {
-     "title": "UFC 335 : Alex Pereira consolide son héritage avec un KO fracassant sur Sergei Pavlovich chez les lourds",
-     "sum": "Alex Pereira a battu Sergei Pavlovich par KO dans un combat des poids lourds à l'UFC 335, à la T-Mobile Arena de Las Vegas, le 12 décembre 2026."
-    },
-    "ja": {
-     "title": "UFC 335：Alex Pereiraがヘビー級でSergei Pavlovichを豪快KO、レガシーを確固たるものに",
-     "sum": "2026年12月12日、ラスベガスのT-Mobile Arenaで行われたUFC 335のヘビー級戦で、Alex PereiraがSergei PavlovichにKO勝ちした。"
-    },
-    "ru": {
-     "title": "UFC 335: Alex Pereira укрепил наследие мощным нокаутом Sergei Pavlovich в тяжёлом весе",
-     "sum": "Alex Pereira победил Sergei Pavlovich нокаутом в бою тяжеловесов на UFC 335 в T-Mobile Arena в Лас-Вегасе 12 декабря 2026 года."
-    },
-    "th": {
-     "title": "UFC 335: Alex Pereira ตอกย้ำตำนานด้วยการน็อก Sergei Pavlovich อย่างสนั่นในรุ่นเฮฟวีเวท",
-     "sum": "Alex Pereira เอาชนะ Sergei Pavlovich ด้วยการน็อกเอาต์ในไฟต์รุ่นเฮฟวีเวทของศึก UFC 335 ที่ T-Mobile Arena ลาสเวกัส วันที่ 12 ธันวาคม 2026"
-    },
-    "de": {
-     "title": "UFC 335: Alex Pereira festigt sein Vermächtnis mit krachendem K.o. gegen Sergei Pavlovich im Schwergewicht",
-     "sum": "Alex Pereira besiegte Sergei Pavlovich in einem Schwergewichtskampf bei UFC 335 in der T-Mobile Arena in Las Vegas am 12. Dezember 2026 per K.o."
-    }
-   },
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "rbe633de6f9",
@@ -9423,128 +9460,6 @@
    "img": "img/5eba07c602c3.jpg",
    "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
-  },
-  {
-   "id": "rc657748dd5",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797132109.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/12/ufc-335-jared-gordon-survives-early-eye-poke-to-claim-rematch-over-king-green/",
-   "title": "UFC 335: Jared Gordon Survives Early Eye Poke to Claim Rematch Over King Green",
-   "spoiler": true,
-   "sum": "Jared Gordon won his rematch with King Green at UFC 335 at T-Mobile Arena in Las Vegas on 12 December 2026.",
-   "tr": {
-    "nl": {
-     "title": "UFC 335: Jared Gordon overleeft vroege vinger in het oog en wint rematch tegen King Green",
-     "sum": "Jared Gordon won zijn rematch tegen King Green bij UFC 335 in de T-Mobile Arena in Las Vegas op 12 december 2026."
-    },
-    "es": {
-     "title": "UFC 335: Jared Gordon supera un piquete de ojo temprano y gana la revancha ante King Green",
-     "sum": "Jared Gordon ganó su revancha ante King Green en UFC 335, en el T-Mobile Arena de Las Vegas, el 12 de diciembre de 2026."
-    },
-    "zh": {
-     "title": "UFC 335：Jared Gordon挺过开局戳眼，二番战击败King Green",
-     "sum": "2026年12月12日，在拉斯维加斯T-Mobile Arena举行的UFC 335上，Jared Gordon在与King Green的二番战中获胜。"
-    },
-    "ar": {
-     "title": "UFC 335: Jared Gordon يتجاوز إصبعًا في العين مبكرًا ويفوز في نزال الإعادة على King Green",
-     "sum": "فاز Jared Gordon في نزال الإعادة أمام King Green ضمن UFC 335 في T-Mobile Arena بلاس فيغاس يوم 12 ديسمبر 2026."
-    },
-    "pt": {
-     "title": "UFC 335: Jared Gordon supera dedada no olho no início e vence revanche contra King Green",
-     "sum": "Jared Gordon venceu a revanche contra King Green no UFC 335, na T-Mobile Arena, em Las Vegas, em 12 de dezembro de 2026."
-    },
-    "id": {
-     "title": "UFC 335: Jared Gordon Bertahan dari Colokan Mata Awal dan Menangi Laga Ulang atas King Green",
-     "sum": "Jared Gordon memenangi laga ulang melawan King Green di UFC 335 di T-Mobile Arena, Las Vegas, pada 12 Desember 2026."
-    },
-    "fr": {
-     "title": "UFC 335 : Jared Gordon surmonte un doigt dans l'œil précoce et remporte la revanche contre King Green",
-     "sum": "Jared Gordon a remporté sa revanche face à King Green à l'UFC 335, à la T-Mobile Arena de Las Vegas, le 12 décembre 2026."
-    },
-    "ja": {
-     "title": "UFC 335：Jared Gordonが序盤のアイポークを乗り越え、King Greenとの再戦を制す",
-     "sum": "2026年12月12日、ラスベガスのT-Mobile Arenaで行われたUFC 335で、Jared GordonがKing Greenとの再戦に勝利した。"
-    },
-    "ru": {
-     "title": "UFC 335: Jared Gordon пережил ранний тычок в глаз и выиграл реванш у King Green",
-     "sum": "Jared Gordon выиграл реванш у King Green на UFC 335 в T-Mobile Arena в Лас-Вегасе 12 декабря 2026 года."
-    },
-    "th": {
-     "title": "UFC 335: Jared Gordon รอดจากการโดนจิ้มตาช่วงต้น คว้าชัยรีแมตช์เหนือ King Green",
-     "sum": "Jared Gordon ชนะไฟต์รีแมตช์กับ King Green ในศึก UFC 335 ที่ T-Mobile Arena ลาสเวกัส วันที่ 12 ธันวาคม 2026"
-    },
-    "de": {
-     "title": "UFC 335: Jared Gordon übersteht frühen Augenstich und gewinnt Rückkampf gegen King Green",
-     "sum": "Jared Gordon gewann bei UFC 335 in der T-Mobile Arena in Las Vegas am 12. Dezember 2026 seinen Rückkampf gegen King Green."
-    }
-   },
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "raf6b0619bd",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797127200.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-prelim-results",
-   "title": "Prelim Results | UFC 335: Oliveira vs Lopes",
-   "spoiler": true,
-   "sum": "UFC.com overview of the preliminary card results of UFC 335: Oliveira vs Lopes at T-Mobile Arena in Las Vegas on 12 December 2026.",
-   "tr": {
-    "nl": {
-     "title": "Uitslagen voorprogramma | UFC 335: Oliveira vs Lopes",
-     "sum": "Overzicht van UFC.com met de uitslagen van het voorprogramma van UFC 335: Oliveira vs Lopes in de T-Mobile Arena in Las Vegas op 12 december 2026."
-    },
-    "es": {
-     "title": "Resultados de los preliminares | UFC 335: Oliveira vs Lopes",
-     "sum": "Resumen de UFC.com con los resultados de los combates preliminares de UFC 335: Oliveira vs Lopes, en el T-Mobile Arena de Las Vegas, el 12 de diciembre de 2026."
-    },
-    "zh": {
-     "title": "副赛结果 | UFC 335：Oliveira vs Lopes",
-     "sum": "UFC.com汇总2026年12月12日在拉斯维加斯T-Mobile Arena举行的UFC 335：Oliveira vs Lopes副赛结果。"
-    },
-    "ar": {
-     "title": "نتائج النزالات التمهيدية | UFC 335: Oliveira ضد Lopes",
-     "sum": "ملخص من UFC.com لنتائج النزالات التمهيدية في UFC 335: Oliveira ضد Lopes في T-Mobile Arena بلاس فيغاس يوم 12 ديسمبر 2026."
-    },
-    "pt": {
-     "title": "Resultados do card preliminar | UFC 335: Oliveira vs Lopes",
-     "sum": "Resumo do UFC.com com os resultados do card preliminar do UFC 335: Oliveira vs Lopes, na T-Mobile Arena, em Las Vegas, em 12 de dezembro de 2026."
-    },
-    "id": {
-     "title": "Hasil Prelim | UFC 335: Oliveira vs Lopes",
-     "sum": "Ringkasan UFC.com tentang hasil laga pendahuluan UFC 335: Oliveira vs Lopes di T-Mobile Arena, Las Vegas, pada 12 Desember 2026."
-    },
-    "fr": {
-     "title": "Résultats des préliminaires | UFC 335 : Oliveira vs Lopes",
-     "sum": "Récapitulatif d'UFC.com des résultats de la carte préliminaire de l'UFC 335 : Oliveira vs Lopes, à la T-Mobile Arena de Las Vegas le 12 décembre 2026."
-    },
-    "ja": {
-     "title": "プレリム結果 | UFC 335：Oliveira vs Lopes",
-     "sum": "UFC.comによる、2026年12月12日にラスベガスのT-Mobile Arenaで行われたUFC 335：Oliveira vs Lopesのプレリム結果まとめ。"
-    },
-    "ru": {
-     "title": "Результаты предварительного карда | UFC 335: Oliveira vs Lopes",
-     "sum": "Обзор UFC.com с результатами предварительного карда UFC 335: Oliveira vs Lopes в T-Mobile Arena в Лас-Вегасе 12 декабря 2026 года."
-    },
-    "th": {
-     "title": "ผลการแข่งขันคู่รอง | UFC 335: Oliveira vs Lopes",
-     "sum": "สรุปผลการแข่งขันคู่รอง (prelims) ของ UFC 335: Oliveira vs Lopes จาก UFC.com ที่ T-Mobile Arena ลาสเวกัส วันที่ 12 ธันวาคม 2026"
-    },
-    "de": {
-     "title": "Ergebnisse der Prelims | UFC 335: Oliveira vs Lopes",
-     "sum": "Überblick von UFC.com über die Ergebnisse der Vorkämpfe von UFC 335: Oliveira vs Lopes in der T-Mobile Arena in Las Vegas am 12. Dezember 2026."
-    }
-   },
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "r3b5ec60f3c",
@@ -9617,20 +9532,6 @@
    "url": "https://www.boxingnews24.com/2026/12/monte-carlo-results-george-liddard-stops-michel-soro-in-12th-round-gholam-finishes-padley/",
    "title": "Monte Carlo Results: George Liddard Stops Michel Soro in 12th Round, Gholam Finishes Padley",
    "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r8d7d9f0f18",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797122772.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/ekaterinburg-boxing-results-dmitry-bivol-routs-callum-smith-ataev-and-murtazaliev-score-stoppages/",
-   "title": "Dmitry Bivol Routs Callum Smith, Ataev and Murtazaliev Score Stoppages",
-   "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
@@ -9725,20 +9626,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "r6b64e6647e",
-   "org": "Boksen",
-   "date": "2026-12-12",
-   "ts": 1797100014.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/bivol-betters-mundo-smith-to-retain-wbo-wba-ibf-light-heavy-titles/202576",
-   "title": "Bivol Betters “Mundo” Smith To Retain WBO, WBA, IBF Light Heavy Titles",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r2b18e94eda",
    "org": "ONE",
    "date": "2026-12-12",
@@ -9751,20 +9638,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "rfbcb928fce",
-   "org": "Boksen",
-   "date": "2026-12-12",
-   "ts": 1797096754.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/junior-and-elite-non-olympic-weight-class-crowned-on-day-five-of-2026-usa-boxing-national-championships/202573",
-   "title": "Junior And Elite Non-Olympic Weight Class Crowned On Day Five Of 2026 USA Boxing National Championships",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r7aa5da8451",
@@ -9821,20 +9694,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r33e658c1b6",
-   "org": "OKTAGON",
-   "date": "2026-12-11",
-   "ts": 1796953494.0,
-   "src": "Combat Press",
-   "lang": "en",
-   "url": "https://combatpress.com/2026/12/oktagon-99-results-and-video-kasim-aras-earns-decision-over-ty-flores/?utm_source=rss&utm_medium=rss&utm_campaign=oktagon-99-results-and-video-kasim-aras-earns-decision-over-ty-flores",
-   "title": "OKTAGON 99 Results and Video: Kasim Aras Earns Decision Over Ty Flores",
-   "spoiler": true,
-   "img": "img/176cebef8f68.jpg",
-   "cred": "Lucas Kaufmann · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Dortmund_Skyline_by_Night.jpg"
   },
   {
    "id": "r44a3d309ab",

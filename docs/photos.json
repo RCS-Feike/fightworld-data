@@ -25,13 +25,6 @@
   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
  },
  "zaal:Westfalenhalle": null,
- "stad:Dortmund": {
-  "file": "File:Dortmund Skyline by Night.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Dortmund_Skyline_by_Night.jpg/960px-Dortmund_Skyline_by_Night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "cred": "Lucas Kaufmann · CC BY-SA 4.0",
-  "credUrl": "https://commons.wikimedia.org/wiki/File:Dortmund_Skyline_by_Night.jpg",
-  "img": "img/176cebef8f68.jpg"
- },
  "zaal:Scotiabank Arena": {
   "file": "File:Scotiabank Arena - 2018 (cropped).jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Scotiabank_Arena_-_2018_%28cropped%29.jpg/960px-Scotiabank_Arena_-_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -45,5 +38,11 @@
   "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
   "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg",
   "img": "img/5eba07c602c3.jpg"
+ },
+ "org:BKFC": {
+  "file": "File:Seminole Hard Rock Hotel & Casino Hollywood 2 (June 2019).jpg",
+  "img": "img/2e8ddd576c75.jpg",
+  "cred": "Dmoore5556 · CC BY-SA 4.0",
+  "credUrl": "https://commons.wikimedia.org/wiki/File:Seminole_Hard_Rock_Hotel_%26_Casino_Hollywood_2_(June_2019).jpg"
  }
 }
