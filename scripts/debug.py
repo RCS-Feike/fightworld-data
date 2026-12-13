@@ -2,6 +2,14 @@
 import sys
 from common import WIKI, api, tables, wiki_html
 for p in sys.argv[1:]:
+    if p.startswith('rss:'):
+        import news
+        try:
+            raw = news.http(p[4:])
+            print('RSS', p[4:], 'OK', len(raw), raw[:120].replace('\n', ' '))
+        except Exception as e:  # noqa: BLE001
+            print('RSS', p[4:], 'FOUT', str(e)[:100])
+        continue
     if p.startswith('?'):
         j = api(WIKI, action='query', list='search', srsearch=p[1:], srlimit='8')
         print('ZOEK', p, [r['title'] for r in j['query']['search']])
