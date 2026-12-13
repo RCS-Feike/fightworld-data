@@ -1,12 +1,12 @@
 {
  "v": 1,
- "at": "2026-12-13T18:20:49+00:00",
+ "at": "2026-12-13T18:34:59+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
   "news": "2026-12-13T18:20:49+00:00",
-  "cards": "2026-12-13T18:20:49+00:00",
-  "events": "2026-12-13T15:30:17+00:00"
+  "cards": "2026-12-13T18:34:59+00:00",
+  "events": "2026-12-13T18:34:59+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
  "events": [
@@ -1706,18 +1706,18 @@
    "src": "2027 in Glory"
   },
   {
-   "id": "w-ufc-fight-night-0327",
+   "id": "w-ufc-fight-night-302-0327",
    "date": "2027-03-27",
    "org": "UFC",
    "orgLabel": "UFC",
    "disc": "MMA",
-   "title": "UFC Fight Night",
+   "title": "UFC Fight Night 302",
    "est": "19:00",
    "venue": "IG Arena",
    "city": "Nagoya",
    "cc": "JP",
    "tz": "Asia/Tokyo",
-   "wiki": "",
+   "wiki": "UFC Fight Night 302",
    "src": "List of UFC events"
   },
   {
@@ -2200,7 +2200,7 @@
    ],
    "done": true,
    "page": "PFL Africa 4 (2026)",
-   "at": "2026-12-13T18:20:44+00:00"
+   "at": "2026-12-13T18:34:58+00:00"
   },
   "w-ufc-335-1212": {
    "fights": [
@@ -2401,7 +2401,7 @@
    ],
    "done": true,
    "page": "UFC 335",
-   "at": "2026-12-13T18:20:44+00:00"
+   "at": "2026-12-13T18:34:58+00:00"
   },
   "w-bkfc-fight-night-hershey-1204": {
    "fights": [
@@ -2965,7 +2965,7 @@
    ],
    "done": true,
    "page": "2026 in Glory",
-   "at": "2026-12-13T18:20:43+00:00"
+   "at": "2026-12-13T18:34:58+00:00"
   },
   "w-glory-rivals-7-0116": {
    "fights": [
@@ -3051,7 +3051,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-13T15:30:16+00:00"
+   "at": "2026-12-13T18:34:59+00:00"
   },
   "w-bkfsea-bruise-cruise-0123": {
    "fights": [
@@ -3149,7 +3149,7 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-13T15:30:16+00:00"
+   "at": "2026-12-13T18:34:59+00:00"
   },
   "w-bkfc-91-naples-0718": {
    "fights": [
@@ -6408,7 +6408,7 @@
    ],
    "done": false,
    "page": "2026 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-13T12:25:56+00:00"
+   "at": "2026-12-13T18:34:57+00:00"
   },
   "w-bkfc-95-newark-1017": {
    "fights": [
