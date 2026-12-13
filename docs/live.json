@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-13T15:30:17+00:00",
+ "at": "2026-12-13T15:58:36+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-13T14:47:41+00:00",
-  "cards": "2026-12-13T15:30:17+00:00",
+  "news": "2026-12-13T15:58:36+00:00",
+  "cards": "2026-12-13T15:58:36+00:00",
   "events": "2026-12-13T15:30:17+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -2200,7 +2200,7 @@
    ],
    "done": true,
    "page": "PFL Africa 4 (2026)",
-   "at": "2026-12-13T15:30:16+00:00"
+   "at": "2026-12-13T15:58:32+00:00"
   },
   "w-ufc-335-1212": {
    "fights": [
@@ -2401,7 +2401,7 @@
    ],
    "done": true,
    "page": "UFC 335",
-   "at": "2026-12-13T15:30:16+00:00"
+   "at": "2026-12-13T15:58:32+00:00"
   },
   "w-bkfc-fight-night-hershey-1204": {
    "fights": [
@@ -2965,7 +2965,7 @@
    ],
    "done": true,
    "page": "2026 in Glory",
-   "at": "2026-12-13T15:30:15+00:00"
+   "at": "2026-12-13T15:58:31+00:00"
   },
   "w-glory-rivals-7-0116": {
    "fights": [
@@ -8536,6 +8536,62 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "r611958882d",
+   "org": "Boksen",
+   "date": "2026-12-13",
+   "ts": 1797177302.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/murat-gassiev-warns-anthony-joshua-to-keep-his-word-after-tyson-fury-win/",
+   "title": "Murat Gassiev Warns Anthony Joshua to Keep His Word After Tyson Fury Win",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r5ae9b4e450",
+   "org": "Boksen",
+   "date": "2026-12-13",
+   "ts": 1797177101.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/frank-warren-on-tyson-fury-maybe-its-time-to-call-it-a-day",
+   "title": "Frank Warren on Tyson Fury: 'Maybe it's time to call it a day'",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r5635aadd02",
+   "org": "Boksen",
+   "date": "2026-12-13",
+   "ts": 1797175015.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/bellew-on-fury-future-after-aj/",
+   "title": "Tony Bellew assesses whether Tyson Fury will ever fight again after Anthony Joshua loss",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r54aead0a51",
+   "org": "Boksen",
+   "date": "2026-12-13",
+   "ts": 1797173448.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/deontay-wilder-brain-switched-off/",
+   "title": "Fears for Deontay Wilder After ‘Brain Switched Off’ During KO",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r63314bb815",
    "org": "UFC",
    "date": "2026-12-13",
@@ -9107,6 +9163,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
+   "id": "rbce5a5bf76",
+   "org": "Boksen",
+   "date": "2026-12-13",
+   "ts": 1797136907.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/timid-jermell-charlo-finishes-brock-jarvis-in-round-5-after-three-year-layoff/",
+   "title": "Jermell Charlo Finishes Brock Jarvis in Round 5 After Three-Year Layoff",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r6d21506607",
    "org": "Boksen",
    "date": "2026-12-13",
@@ -9210,20 +9280,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
-   "id": "rbce5a5bf76",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797136427.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/timid-jermell-charlo-finishes-brock-jarvis-in-round-5-after-three-year-layoff/",
-   "title": "Jermell Charlo Finishes Brock Jarvis in Round 5 After Three-Year Layoff",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rc20f01ffea",
    "org": "UFC",
    "date": "2026-12-13",
@@ -9236,20 +9292,6 @@
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "r44ab1a7696",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797134939.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/liam-wilson-stops-elnur-samedov-secures-junior-lightweight-title",
-   "title": "Liam Wilson stops Elnur Samedov, secures junior lightweight title",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rbe633de6f9",
@@ -9585,20 +9627,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rb9883d9e5f",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797120432.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/turki-alalshikh-digging-into-mothballs-for-canelo-vs-jermall-charlo/",
-   "title": "Turki Alalshikh Digging Into Mothballs for Canelo Alvarez vs. Jermall Charlo",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r3c84534e73",
    "org": "ONE",
    "date": "2026-12-12",
@@ -9902,81 +9930,6 @@
    "lang": "en",
    "url": "https://www.worldboxingnews.com/vanhouter-undertaker-heavyweight-defeat/",
    "title": "US Heavyweight Enters as Undertaker, Tombstones Dana White Hype",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "redea2f622b",
-   "org": "Boksen",
-   "date": "2026-12-12",
-   "ts": 1797077519.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/canelo-set-to-face-two-weight-champion/",
-   "title": "Canelo Alvarez set to face unbeaten two weight world champion in next fight",
-   "spoiler": false,
-   "sum": "Canelo Alvarez is reportedly set to face former two-weight champion Jermall Charlo next, in a WBC title defence planned for Japan. No date has been confirmed.",
-   "tr": {
-    "nl": {
-     "title": "Canelo Alvarez treft in volgend gevecht ongeslagen wereldkampioen in twee gewichtsklassen",
-     "sum": "Canelo Alvarez neemt het volgens berichten hierna op tegen Jermall Charlo, voormalig kampioen in twee gewichtsklassen, in een WBC-titelverdediging die in Japan gepland is. Een datum is nog niet bevestigd."
-    },
-    "es": {
-     "title": "Canelo Alvarez se enfrentará a un campeón mundial invicto de dos divisiones en su próxima pelea",
-     "sum": "Según informaciones, Canelo Alvarez se medirá a continuación con Jermall Charlo, excampeón de dos divisiones, en una defensa del título del CMB prevista en Japón. No hay fecha confirmada."
-    },
-    "zh": {
-     "title": "Canelo Alvarez下一战将迎战不败的两个级别世界冠军",
-     "sum": "据报道，Canelo Alvarez下一战将对阵前两个级别冠军Jermall Charlo，这场WBC卫冕战计划在日本举行，日期尚未确定。"
-    },
-    "ar": {
-     "title": "Canelo Alvarez يستعد لمواجهة بطل عالم في وزنين لم يُهزم في نزاله المقبل",
-     "sum": "تفيد التقارير بأن Canelo Alvarez سيواجه في نزاله المقبل Jermall Charlo، البطل السابق في وزنين، في دفاع عن لقب WBC مخطط له في اليابان. لم يُحدَّد موعد بعد."
-    },
-    "pt": {
-     "title": "Canelo Alvarez deve enfrentar campeão mundial invicto em duas categorias na próxima luta",
-     "sum": "Segundo relatos, Canelo Alvarez deve enfrentar em seguida Jermall Charlo, ex-campeão em duas categorias, numa defesa do título do CMB planejada para o Japão. Ainda não há data confirmada."
-    },
-    "id": {
-     "title": "Canelo Alvarez Siap Hadapi Juara Dunia Dua Kelas yang Tak Terkalahkan di Laga Berikutnya",
-     "sum": "Canelo Alvarez dikabarkan akan menghadapi Jermall Charlo, mantan juara dua kelas, dalam pertahanan gelar WBC yang direncanakan di Jepang. Tanggalnya belum dipastikan."
-    },
-    "fr": {
-     "title": "Canelo Alvarez va affronter un champion du monde invaincu dans deux catégories lors de son prochain combat",
-     "sum": "Selon les informations, Canelo Alvarez affrontera ensuite Jermall Charlo, ancien champion dans deux catégories, lors d'une défense du titre WBC prévue au Japon. Aucune date n'est confirmée."
-    },
-    "ja": {
-     "title": "Canelo Alvarez、次戦で無敗の2階級制覇王者と対戦へ",
-     "sum": "報道によると、Canelo Alvarezの次戦の相手は元2階級王者Jermall Charloで、日本でのWBC王座防衛戦が計画されている。日程は未定。"
-    },
-    "ru": {
-     "title": "Canelo Alvarez в следующем бою встретится с непобеждённым чемпионом мира в двух весах",
-     "sum": "По сообщениям, следующим соперником Canelo Alvarez станет бывший чемпион в двух весовых категориях Jermall Charlo; защиту титула WBC планируют провести в Японии. Дата не подтверждена."
-    },
-    "th": {
-     "title": "Canelo Alvarez เตรียมพบแชมป์โลกสองรุ่นไร้พ่ายในไฟต์ถัดไป",
-     "sum": "มีรายงานว่า Canelo Alvarez จะพบกับ Jermall Charlo อดีตแชมป์สองรุ่น ในการป้องกันแชมป์ WBC ที่วางแผนจัดในญี่ปุ่น ยังไม่มีการยืนยันวันชก"
-    },
-    "de": {
-     "title": "Canelo Alvarez trifft im nächsten Kampf auf ungeschlagenen Weltmeister in zwei Gewichtsklassen",
-     "sum": "Canelo Alvarez soll Berichten zufolge als Nächstes gegen Jermall Charlo, früheren Champion in zwei Gewichtsklassen, antreten – in einer WBC-Titelverteidigung, die in Japan geplant ist. Ein Datum steht noch nicht fest."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r44737c94dd",
-   "org": "Boksen",
-   "date": "2026-12-12",
-   "ts": 1797047946.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/anthony-joshua-max-kellerman-hater/",
-   "title": "Anthony Joshua Calls Max Kellerman a ‘Hater’ Live on Netflix",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
