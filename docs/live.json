@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-13T17:09:46+00:00",
+ "at": "2026-12-13T18:20:49+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-13T17:09:46+00:00",
-  "cards": "2026-12-13T17:09:46+00:00",
+  "news": "2026-12-13T18:20:49+00:00",
+  "cards": "2026-12-13T18:20:49+00:00",
   "events": "2026-12-13T15:30:17+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -2200,7 +2200,7 @@
    ],
    "done": true,
    "page": "PFL Africa 4 (2026)",
-   "at": "2026-12-13T17:09:42+00:00"
+   "at": "2026-12-13T18:20:44+00:00"
   },
   "w-ufc-335-1212": {
    "fights": [
@@ -2401,7 +2401,7 @@
    ],
    "done": true,
    "page": "UFC 335",
-   "at": "2026-12-13T17:09:43+00:00"
+   "at": "2026-12-13T18:20:44+00:00"
   },
   "w-bkfc-fight-night-hershey-1204": {
    "fights": [
@@ -2965,7 +2965,7 @@
    ],
    "done": true,
    "page": "2026 in Glory",
-   "at": "2026-12-13T17:09:41+00:00"
+   "at": "2026-12-13T18:20:43+00:00"
   },
   "w-glory-rivals-7-0116": {
    "fights": [
@@ -8536,6 +8536,76 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "r6e762f3c4d",
+   "org": "UFC",
+   "date": "2026-12-13",
+   "ts": 1797185513.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/13/ufc-335-michelle-montague-arm-snap/",
+   "title": "Michelle Montague Reacts to Cavalcanti’s Arm Snapping at UFC 335",
+   "spoiler": false,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "rb7838f9f70",
+   "org": "Boksen",
+   "date": "2026-12-13",
+   "ts": 1797184884.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/chisora-on-wilder-performance-bakole/",
+   "title": "Derek Chisora sums up Deontay Wilder’s performance after KO loss to Martin Bakole",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r61d7d5296f",
+   "org": "Boksen",
+   "date": "2026-12-13",
+   "ts": 1797184472.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/george-foreman-son-first-ko-since-death/",
+   "title": "George Foreman’s 18-0 Son Targets First KO Since Dad’s Death",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r7255e379ac",
+   "org": "UFC",
+   "date": "2026-12-13",
+   "ts": 1797184440.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/ufc/diego-lopes-wont-dismiss-featherweight-return-amid-ko-win-over-charles-oliveira-at-ufc-335-the-doors-are-still-open/?utm_source=rss&utm_medium=rss&utm_campaign=diego-lopes-wont-dismiss-featherweight-return-amid-ko-win-over-charles-oliveira-at-ufc-335-the-doors-are-still-open",
+   "title": "Diego Lopes won’t dismiss featherweight return amid KO win over Charles Oliveira at UFC 335: “The doors are still open”",
+   "spoiler": true,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "r0c777bc7b8",
+   "org": "Boksen",
+   "date": "2026-12-13",
+   "ts": 1797182956.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/heavyweight-champion-calls-out-benavidez/",
+   "title": "Heavyweight champion calls out ‘fake Mexican’ David Benavidez for world title fight: “I’ll smash him”",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "re1993a2526",
    "org": "Boksen",
    "date": "2026-12-13",
@@ -9294,20 +9364,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
-   "id": "rc20f01ffea",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797136294.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/alex-pereira/ufc-335-results-alex-pereira-kos-sergei-pavlovich-video/?utm_source=rss&utm_medium=rss&utm_campaign=ufc-335-results-alex-pereira-kos-sergei-pavlovich-video",
-   "title": "UFC 335 Results: Alex Pereira KO’s Sergei Pavlovich (Video)",
-   "spoiler": true,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
    "id": "rbe633de6f9",
    "org": "UFC",
    "date": "2026-12-13",
@@ -9423,67 +9479,6 @@
     "de": {
      "title": "UFC 335: Jared Gordon übersteht frühen Augenstich und gewinnt Rückkampf gegen King Green",
      "sum": "Jared Gordon gewann bei UFC 335 in der T-Mobile Arena in Las Vegas am 12. Dezember 2026 seinen Rückkampf gegen King Green."
-    }
-   },
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "rc385199941",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797129274.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/12/ufc-335-damian-pinas-shuts-down-chris-ewert-with-delayed-reaction-ko/",
-   "title": "UFC 335: Damian Pinas Shuts Down Chris Ewert with Delayed Reaction KO",
-   "spoiler": false,
-   "sum": "Damian Pinas beat Chris Ewert by knockout at UFC 335 at T-Mobile Arena in Las Vegas on 12 December 2026.",
-   "tr": {
-    "nl": {
-     "title": "UFC 335: Damian Pinas schakelt Chris Ewert uit met vertraagde knock-out",
-     "sum": "Damian Pinas versloeg Chris Ewert op knock-out bij UFC 335 in de T-Mobile Arena in Las Vegas op 12 december 2026."
-    },
-    "es": {
-     "title": "UFC 335: Damian Pinas apaga a Chris Ewert con un KO de reacción retardada",
-     "sum": "Damian Pinas venció a Chris Ewert por nocaut en UFC 335, en el T-Mobile Arena de Las Vegas, el 12 de diciembre de 2026."
-    },
-    "zh": {
-     "title": "UFC 335：Damian Pinas以“延迟反应”KO终结Chris Ewert",
-     "sum": "2026年12月12日，在拉斯维加斯T-Mobile Arena举行的UFC 335上，Damian Pinas以KO击败Chris Ewert。"
-    },
-    "ar": {
-     "title": "UFC 335: Damian Pinas يُسقط Chris Ewert بضربة قاضية متأخرة الأثر",
-     "sum": "فاز Damian Pinas على Chris Ewert بالضربة القاضية في UFC 335 في T-Mobile Arena بلاس فيغاس يوم 12 ديسمبر 2026."
-    },
-    "pt": {
-     "title": "UFC 335: Damian Pinas apaga Chris Ewert com nocaute de reação retardada",
-     "sum": "Damian Pinas venceu Chris Ewert por nocaute no UFC 335, na T-Mobile Arena, em Las Vegas, em 12 de dezembro de 2026."
-    },
-    "id": {
-     "title": "UFC 335: Damian Pinas Hentikan Chris Ewert dengan KO Reaksi Tertunda",
-     "sum": "Damian Pinas mengalahkan Chris Ewert lewat KO di UFC 335 di T-Mobile Arena, Las Vegas, pada 12 Desember 2026."
-    },
-    "fr": {
-     "title": "UFC 335 : Damian Pinas éteint Chris Ewert par un KO à retardement",
-     "sum": "Damian Pinas a battu Chris Ewert par KO à l'UFC 335, à la T-Mobile Arena de Las Vegas, le 12 décembre 2026."
-    },
-    "ja": {
-     "title": "UFC 335：Damian Pinasが時間差KOでChris Ewertを沈める",
-     "sum": "2026年12月12日、ラスベガスのT-Mobile Arenaで行われたUFC 335で、Damian PinasがChris EwertにKO勝ちした。"
-    },
-    "ru": {
-     "title": "UFC 335: Damian Pinas выключил Chris Ewert нокаутом с задержкой",
-     "sum": "Damian Pinas победил Chris Ewert нокаутом на UFC 335 в T-Mobile Arena в Лас-Вегасе 12 декабря 2026 года."
-    },
-    "th": {
-     "title": "UFC 335: Damian Pinas ดับเครื่อง Chris Ewert ด้วยการน็อกแบบหน่วงเวลา",
-     "sum": "Damian Pinas เอาชนะ Chris Ewert ด้วยการน็อกเอาต์ในศึก UFC 335 ที่ T-Mobile Arena ลาสเวกัส วันที่ 12 ธันวาคม 2026"
-    },
-    "de": {
-     "title": "UFC 335: Damian Pinas schaltet Chris Ewert mit verzögertem K.o. aus",
-     "sum": "Damian Pinas besiegte Chris Ewert bei UFC 335 in der T-Mobile Arena in Las Vegas am 12. Dezember 2026 per K.o."
     }
    },
    "img": "img/7b90ddf73046.jpg",
@@ -9716,67 +9711,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
-   "id": "r72c2cf4c83",
-   "org": "Boksen",
-   "date": "2026-12-12",
-   "ts": 1797103603.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/usyk-wants-trilogy-as-joshua-beats-fury/",
-   "title": "Oleksandr Usyk says he wants heavyweight trilogy after seeing Anthony Joshua beat Tyson Fury",
-   "spoiler": true,
-   "sum": "Oleksandr Usyk, who watched Anthony Joshua beat Tyson Fury by majority decision on 11 December, says he is open to a third fight with Fury.",
-   "tr": {
-    "nl": {
-     "title": "Oleksandr Usyk wil trilogie in het zwaargewicht nadat hij Anthony Joshua Tyson Fury zag verslaan",
-     "sum": "Oleksandr Usyk, die Anthony Joshua op 11 december Tyson Fury op een meerderheidsbeslissing zag verslaan, staat open voor een derde gevecht met Fury."
-    },
-    "es": {
-     "title": "Oleksandr Usyk quiere una trilogía de peso pesado tras ver a Anthony Joshua vencer a Tyson Fury",
-     "sum": "Oleksandr Usyk, que vio a Anthony Joshua vencer a Tyson Fury por decisión mayoritaria el 11 de diciembre, se muestra abierto a una tercera pelea con Fury."
-    },
-    "zh": {
-     "title": "Oleksandr Usyk看到Anthony Joshua击败Tyson Fury后表示希望重量级三番战",
-     "sum": "Oleksandr Usyk现场观看了Anthony Joshua于12月11日以多数判定击败Tyson Fury的比赛，他表示愿意与Fury进行第三次交手。"
-    },
-    "ar": {
-     "title": "Oleksandr Usyk يريد ثلاثية في الوزن الثقيل بعد مشاهدة Anthony Joshua يهزم Tyson Fury",
-     "sum": "قال Oleksandr Usyk، الذي شاهد فوز Anthony Joshua على Tyson Fury بقرار الأغلبية يوم 11 ديسمبر، إنه منفتح على نزال ثالث مع Fury."
-    },
-    "pt": {
-     "title": "Oleksandr Usyk quer trilogia dos pesados após ver Anthony Joshua vencer Tyson Fury",
-     "sum": "Oleksandr Usyk, que viu Anthony Joshua vencer Tyson Fury por decisão majoritária em 11 de dezembro, diz estar aberto a uma terceira luta com Fury."
-    },
-    "id": {
-     "title": "Oleksandr Usyk Ingin Trilogi Kelas Berat Setelah Melihat Anthony Joshua Kalahkan Tyson Fury",
-     "sum": "Oleksandr Usyk, yang menyaksikan Anthony Joshua mengalahkan Tyson Fury lewat keputusan mayoritas pada 11 Desember, terbuka untuk pertarungan ketiga dengan Fury."
-    },
-    "fr": {
-     "title": "Oleksandr Usyk veut une trilogie chez les lourds après avoir vu Anthony Joshua battre Tyson Fury",
-     "sum": "Oleksandr Usyk, qui a vu Anthony Joshua battre Tyson Fury par décision majoritaire le 11 décembre, se dit ouvert à un troisième combat contre Fury."
-    },
-    "ja": {
-     "title": "Oleksandr Usyk、Anthony JoshuaのTyson Fury撃破を見てヘビー級三部作を希望",
-     "sum": "12月11日にAnthony JoshuaがTyson Furyに判定2-0で勝利した試合を観戦したOleksandr Usykが、Furyとの3度目の対戦に前向きな姿勢を示した。"
-    },
-    "ru": {
-     "title": "Oleksandr Usyk хочет трилогию в тяжёлом весе после победы Anthony Joshua над Tyson Fury",
-     "sum": "Oleksandr Usyk, наблюдавший 11 декабря победу Anthony Joshua над Tyson Fury решением большинства, заявил, что готов к третьему бою с Fury."
-    },
-    "th": {
-     "title": "Oleksandr Usyk อยากชกไตรภาครุ่นเฮฟวีเวท หลังเห็น Anthony Joshua ชนะ Tyson Fury",
-     "sum": "Oleksandr Usyk ซึ่งได้ชม Anthony Joshua ชนะคะแนนเสียงข้างมาก Tyson Fury เมื่อวันที่ 11 ธันวาคม ระบุว่าพร้อมชกกับ Fury เป็นครั้งที่สาม"
-    },
-    "de": {
-     "title": "Oleksandr Usyk will Schwergewichts-Trilogie, nachdem er Anthony Joshuas Sieg über Tyson Fury gesehen hat",
-     "sum": "Oleksandr Usyk, der Anthony Joshuas Mehrheitsentscheidungssieg über Tyson Fury am 11. Dezember verfolgte, zeigt sich offen für einen dritten Kampf gegen Fury."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r215c2b211c",
    "org": "UFC",
    "date": "2026-12-12",
@@ -9856,81 +9790,6 @@
    "url": "https://www.worldboxingnews.com/bivol-smith-live-results/",
    "title": "Dmitry Bivol vs Callum Smith Results",
    "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r42d477d52f",
-   "org": "Boksen",
-   "date": "2026-12-12",
-   "ts": 1797082047.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/chisora-on-furys-performance-vs-joshua/",
-   "title": "Derek Chisora sums up Tyson Fury’s performance in decision loss to Anthony Joshua",
-   "spoiler": false,
-   "sum": "Derek Chisora gives his verdict on Tyson Fury's showing in his majority decision loss to Anthony Joshua in Cardiff.",
-   "tr": {
-    "nl": {
-     "title": "Derek Chisora vat Tyson Fury's optreden samen bij nederlaag op punten tegen Anthony Joshua",
-     "sum": "Derek Chisora geeft zijn oordeel over het optreden van Tyson Fury bij diens nederlaag op meerderheidsbeslissing tegen Anthony Joshua in Cardiff."
-    },
-    "es": {
-     "title": "Derek Chisora resume la actuación de Tyson Fury en su derrota por decisión ante Anthony Joshua",
-     "sum": "Derek Chisora da su opinión sobre la actuación de Tyson Fury en su derrota por decisión mayoritaria ante Anthony Joshua en Cardiff."
-    },
-    "zh": {
-     "title": "Derek Chisora评价Tyson Fury判定负于Anthony Joshua一战的表现",
-     "sum": "Derek Chisora就Tyson Fury在加的夫以多数判定负于Anthony Joshua一战中的表现发表看法。"
-    },
-    "ar": {
-     "title": "Derek Chisora يلخّص أداء Tyson Fury في خسارته بالنقاط أمام Anthony Joshua",
-     "sum": "يقدّم Derek Chisora رأيه في أداء Tyson Fury خلال خسارته بقرار الأغلبية أمام Anthony Joshua في كارديف."
-    },
-    "pt": {
-     "title": "Derek Chisora resume a atuação de Tyson Fury na derrota por decisão para Anthony Joshua",
-     "sum": "Derek Chisora dá sua opinião sobre a atuação de Tyson Fury na derrota por decisão majoritária para Anthony Joshua em Cardiff."
-    },
-    "id": {
-     "title": "Derek Chisora Menilai Penampilan Tyson Fury dalam Kekalahan Angka dari Anthony Joshua",
-     "sum": "Derek Chisora memberikan penilaiannya tentang penampilan Tyson Fury saat kalah keputusan mayoritas dari Anthony Joshua di Cardiff."
-    },
-    "fr": {
-     "title": "Derek Chisora résume la prestation de Tyson Fury dans sa défaite aux points contre Anthony Joshua",
-     "sum": "Derek Chisora donne son avis sur la prestation de Tyson Fury lors de sa défaite par décision majoritaire face à Anthony Joshua à Cardiff."
-    },
-    "ja": {
-     "title": "Derek Chisora、Anthony Joshuaに判定負けしたTyson Furyの戦いぶりを総括",
-     "sum": "Derek Chisoraが、カーディフでAnthony Joshuaに判定2-0で敗れたTyson Furyの戦いぶりについて自身の見解を語った。"
-    },
-    "ru": {
-     "title": "Derek Chisora подвёл итог выступлению Tyson Fury в проигранном по очкам бою с Anthony Joshua",
-     "sum": "Derek Chisora оценил выступление Tyson Fury в бою с Anthony Joshua в Кардиффе, который Fury проиграл решением большинства."
-    },
-    "th": {
-     "title": "Derek Chisora สรุปฟอร์มของ Tyson Fury ในไฟต์แพ้คะแนน Anthony Joshua",
-     "sum": "Derek Chisora ให้ความเห็นต่อฟอร์มการชกของ Tyson Fury ในไฟต์ที่แพ้คะแนนเสียงข้างมากให้ Anthony Joshua ที่คาร์ดิฟฟ์"
-    },
-    "de": {
-     "title": "Derek Chisora bilanziert Tyson Furys Auftritt bei der Punktniederlage gegen Anthony Joshua",
-     "sum": "Derek Chisora bewertet Tyson Furys Leistung bei dessen Niederlage nach Mehrheitsentscheidung gegen Anthony Joshua in Cardiff."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rac9a49ac37",
-   "org": "Boksen",
-   "date": "2026-12-12",
-   "ts": 1797081666.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/vanhouter-undertaker-heavyweight-defeat/",
-   "title": "US Heavyweight Enters as Undertaker, Tombstones Dana White Hype",
-   "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
