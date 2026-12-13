@@ -13,9 +13,14 @@ from common import clean, http
 FEEDS = [
     ('UFC.com', 'https://www.ufc.com/rss/news', 'UFC'),
     ('ONE Championship', 'https://www.onefc.com/feed/', 'ONE'),
-    ('GLORY Kickboxing', 'https://glorykickboxing.com/feed', 'Glory'),
     ('Cageside Press', 'https://cagesidepress.com/feed/', None),
     ('Boxing News', 'https://boxingnewsonline.net/feed/', 'Boksen'),
+    ('BoxingScene', 'https://www.boxingscene.com/rss', 'Boksen'),
+    ('World Boxing News', 'https://www.worldboxingnews.net/feed/', 'Boksen'),
+    ('Boxing News 24', 'https://www.boxingnews24.com/feed/', 'Boksen'),
+    ('Fightnews', 'https://www.fightnews.com/feed', None),
+    ('Combat Press', 'https://www.combatpress.com/feed/', None),
+    ('BJPenn.com', 'https://www.bjpenn.com/feed/', None),
     ('Bad Left Hook', 'https://www.badlefthook.com/rss/index.xml', 'Boksen'),
 ]
 ORG_WORDS = [('UFC', r'\bUFC\b'), ('PFL', r'\bPFL\b'), ('ONE', r'\bONE (?:Championship|Fight Night|Friday|Samurai|\d)'),
@@ -42,7 +47,7 @@ def _date(s):
         return (m.group(1), 0) if m else ('', 0)
 
 
-def news(log, per_feed=8, total=40):
+def news(log, per_feed=6, total=60):
     items = []
     for src, url, org_def in FEEDS:
         try:

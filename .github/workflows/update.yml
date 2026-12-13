@@ -11,6 +11,7 @@ on:
         default: false
 
 permissions:
+  actions: write
   contents: write
   pages: write
   id-token: write
@@ -22,10 +23,12 @@ concurrency:
 jobs:
   verversen:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 25
     environment:
       name: github-pages
     steps:
+      - name: Starttijd
+        run: echo "START=$(date +%s)" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
@@ -53,3 +56,13 @@ jobs:
         if: steps.opslaan.outputs.nieuw == '1' || inputs.alles
         continue-on-error: true   # lukt pas als Pages aan staat (Settings > Pages > Source: GitHub Actions)
         uses: actions/deploy-pages@v4
+      - name: Volgende ronde over 15 minuten
+        # GitHub voert het rooster (cron) bij nieuwe mappen vaak uren te laat uit. Daarom plant elke ronde zelf de
+        # volgende. Het rooster hierboven blijft als reserve als deze keten ooit stopt.
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          left=$(( 840 - ( $(date +%s) - START ) ))
+          if [ "$left" -gt 0 ]; then sleep "$left"; fi
+          gh workflow run update.yml --repo "$GITHUB_REPOSITORY" --ref main
