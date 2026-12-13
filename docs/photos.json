@@ -23,5 +23,13 @@
   "img": "img/a1373a34b035.jpg",
   "cred": "Ron Mader · CC BY-SA 2.0",
   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+ },
+ "zaal:Westfalenhalle": null,
+ "stad:Dortmund": {
+  "file": "File:Dortmund Skyline by Night.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Dortmund_Skyline_by_Night.jpg/960px-Dortmund_Skyline_by_Night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "cred": "Lucas Kaufmann · CC BY-SA 4.0",
+  "credUrl": "https://commons.wikimedia.org/wiki/File:Dortmund_Skyline_by_Night.jpg",
+  "img": "img/176cebef8f68.jpg"
  }
 }
