@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-13T21:39:49+00:00",
+ "at": "2026-12-13T21:53:55+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-13T20:42:50+00:00",
-  "cards": "2026-12-13T21:39:49+00:00",
+  "news": "2026-12-13T21:53:55+00:00",
+  "cards": "2026-12-13T21:53:55+00:00",
   "events": "2026-12-13T18:34:59+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -2200,7 +2200,7 @@
    ],
    "done": true,
    "page": "PFL Africa 4 (2026)",
-   "at": "2026-12-13T21:39:49+00:00"
+   "at": "2026-12-13T21:53:50+00:00"
   },
   "w-ufc-335-1212": {
    "fights": [
@@ -2401,7 +2401,7 @@
    ],
    "done": true,
    "page": "UFC 335",
-   "at": "2026-12-13T21:39:49+00:00"
+   "at": "2026-12-13T21:53:51+00:00"
   },
   "w-bkfc-fight-night-hershey-1204": {
    "fights": [
@@ -2965,7 +2965,7 @@
    ],
    "done": true,
    "page": "2026 in Glory",
-   "at": "2026-12-13T21:39:48+00:00"
+   "at": "2026-12-13T21:53:49+00:00"
   },
   "w-glory-rivals-7-0116": {
    "fights": [
@@ -8531,9 +8531,6 @@
    "url": "https://www.ufc.com/news/inside-making-martial-war-aidan-whites-new-manga-inspired-by-mixed-martial-arts",
    "title": "Inside The Making Of 'Martial War,' Aidan White's New Manga Inspired By MMA",
    "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg",
    "sum": "Aidan White and Will Carter created 'Martial War', a Dark Horse Comics manga about ninja in feudal Japan fighting in an Octagon tournament, made with Shaman King creator Hiroyuki Takei. Volume 1 comes out on 6 April 2027.",
    "tr": {
     "nl": {
@@ -8580,7 +8577,66 @@
      "title": "Hinter den Kulissen von 'Martial War', Aidan Whites neuem MMA-inspirierten Manga",
      "sum": "Aidan White und Will Carter schufen mit Shaman-King-Schöpfer Hiroyuki Takei 'Martial War', einen Manga von Dark Horse Comics über Ninjas im feudalen Japan, die in einem Octagon-Turnier kämpfen. Band 1 erscheint am 6. April 2027."
     }
-   }
+   },
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "rc41636fe24",
+   "org": "UFC",
+   "date": "2026-12-13",
+   "ts": 1797198128.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/13/angela-hill-anime-tinged-ufc-335-face-off/",
+   "title": "Angela Hill Opens Up on Anime-Tinged UFC 335 Face-Off",
+   "spoiler": false,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "r2337e44916",
+   "org": "UFC",
+   "date": "2026-12-13",
+   "ts": 1797197268.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/ufc/charles-oliveira-apologizes-after-quick-ko-loss-to-diego-lopes-at-ufc-335-today-wasnt-a-good-day/?utm_source=rss&utm_medium=rss&utm_campaign=charles-oliveira-apologizes-after-quick-ko-loss-to-diego-lopes-at-ufc-335-today-wasnt-a-good-day",
+   "title": "Charles Oliveira apologizes after quick KO loss to Diego Lopes at UFC 335: “Today wasn’t a good day”",
+   "spoiler": false,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "ra4ea5f59a9",
+   "org": "Boksen",
+   "date": "2026-12-13",
+   "ts": 1797196538.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/bivol-on-smith-ability-as-retains-titles/",
+   "title": "Dmitry Bivol praises Callum Smith after retaining unified titles",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r5b7bc276b8",
+   "org": "Boksen",
+   "date": "2026-12-13",
+   "ts": 1797195297.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/benavidez-predicts-garcia-vs-lopez/",
+   "title": "David Benavidez sees only one winner in Ryan Garcia vs Teofimo Lopez: “He’ll KO him”",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r4ff5dcc39c",
@@ -8592,9 +8648,6 @@
    "url": "https://www.bjpenn.com/mma-news/ufc/max-holloway-calls-out-diego-lopes-for-bmf-clash-in-march-after-ufc-335-outcome-lets-run-it/?utm_source=rss&utm_medium=rss&utm_campaign=max-holloway-calls-out-diego-lopes-for-bmf-clash-in-march-after-ufc-335-outcome-lets-run-it",
    "title": "Max Holloway calls out Diego Lopes for BMF clash in March after UFC 335 outcome: “Let’s run it?”",
    "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg",
    "sum": "Max Holloway has called out Diego Lopes for a BMF title fight in March, following UFC 335 at T-Mobile Arena in Las Vegas on 12 December.",
    "tr": {
     "nl": {
@@ -8641,7 +8694,10 @@
      "title": "Max Holloway fordert Diego Lopes nach UFC 335 zum BMF-Kampf im März heraus: „Machen wir's?“",
      "sum": "Max Holloway hat Diego Lopes nach UFC 335 in der T-Mobile Arena in Las Vegas am 12. Dezember zu einem BMF-Titelkampf im März herausgefordert."
     }
-   }
+   },
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "re229faaeba",
@@ -8653,9 +8709,6 @@
    "url": "https://cagesidepress.com/2026/12/13/mike-perry-books-jorge-masvidal-at-ufc-337/",
    "title": "Mike Perry Books Return Fight Against Jorge Masvidal at UFC 337",
    "spoiler": false,
-   "img": "img/5eba07c602c3.jpg",
-   "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg",
    "sum": "Mike Perry and Jorge Masvidal are booked to fight each other at UFC 337.",
    "tr": {
     "nl": {
@@ -8702,7 +8755,10 @@
      "title": "Mike Perry trifft bei seinem Comeback auf Jorge Masvidal bei UFC 337",
      "sum": "Mike Perry und Jorge Masvidal treffen bei UFC 337 aufeinander."
     }
-   }
+   },
+   "img": "img/5eba07c602c3.jpg",
+   "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
   },
   {
    "id": "r86e820f1c8",
@@ -8714,9 +8770,6 @@
    "url": "https://fightnews.com/usa-boxing-announces-2027-high-performance-elite-team-selection-camp-roster/202650",
    "title": "USA Boxing Announces 2027 High Performance Elite Team Selection Camp Roster",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
    "sum": "USA Boxing named 20 men and 19 women for its 2027 elite team selection camp in Colorado Springs, from 3 January to 18 February 2027, after the national championships in Lafayette, Louisiana, ended on 12 December.",
    "tr": {
     "nl": {
@@ -8763,7 +8816,10 @@
      "title": "USA Boxing gibt Kader für das Auswahlcamp des Elite-Teams 2027 bekannt",
      "sum": "USA Boxing hat 20 Männer und 19 Frauen für das Auswahlcamp des Elite-Teams 2027 in Colorado Springs vom 3. Januar bis 18. Februar 2027 nominiert, nach den nationalen Meisterschaften in Lafayette, Louisiana, die am 12. Dezember endeten."
     }
-   }
+   },
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rebaaf3b900",
@@ -8775,9 +8831,6 @@
    "url": "https://www.boxingscene.com/articles/tyson-furys-trainer-blames-long-camp-for-flat-performance-against-anthony-joshua",
    "title": "Tyson Fury's trainer blames long camp for flat performance against Anthony Joshua",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
    "sum": "Robert McInnes, Tyson Fury's trainer in Thailand, says a long training camp contributed to Fury's flat display in his majority-decision loss to Anthony Joshua at Cardiff's Principality Stadium on 11 December.",
    "tr": {
     "nl": {
@@ -8824,7 +8877,10 @@
      "title": "Tyson Furys Trainer macht langes Camp für flachen Auftritt gegen Anthony Joshua verantwortlich",
      "sum": "Robert McInnes, Tyson Furys Trainer in Thailand, sagt, das lange Trainingscamp habe zu Furys blassem Auftritt bei der Mehrheitsentscheidungs-Niederlage gegen Anthony Joshua im Principality Stadium in Cardiff am 11. Dezember beigetragen."
     }
-   }
+   },
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r8c0ba51e92",
@@ -8836,9 +8892,6 @@
    "url": "https://fightnews.com/poirier-and-rampage-jackson-headline-star-broadcast-team-for-iba-bare-knuckle-in-miami/202647",
    "title": "Poirier And Rampage Jackson Headline Star Broadcast Team For IBA Bare Knuckle In Miami",
    "spoiler": false,
-   "img": "img/2e8ddd576c75.jpg",
-   "cred": "Dmoore5556 · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Seminole_Hard_Rock_Hotel_%26_Casino_Hollywood_2_(June_2019).jpg",
    "sum": "Dustin Poirier and Quinton 'Rampage' Jackson join the broadcast team for IBA Bare Knuckle 7 at the James L. Knight Center in Miami on 14 December. Diego Brandao vs John Lineker headlines the card.",
    "tr": {
     "nl": {
@@ -8885,7 +8938,10 @@
      "title": "Poirier und Rampage Jackson führen Star-Kommentatorenteam bei IBA Bare Knuckle in Miami an",
      "sum": "Dustin Poirier und Quinton 'Rampage' Jackson gehören zum Übertragungsteam von IBA Bare Knuckle 7 im James L. Knight Center in Miami am 14. Dezember. Hauptkampf ist Diego Brandao gegen John Lineker."
     }
-   }
+   },
+   "img": "img/2e8ddd576c75.jpg",
+   "cred": "Dmoore5556 · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Seminole_Hard_Rock_Hotel_%26_Casino_Hollywood_2_(June_2019).jpg"
   },
   {
    "id": "rb823f85dd2",
@@ -8897,9 +8953,6 @@
    "url": "https://www.boxingnews24.com/2026/12/bad-omens-blamed-for-tyson-furys-poor-performance-against-anthony-joshua-in-cardiff/",
    "title": "Bad Omens Blamed for Tyson Fury’s Poor Performance Against Anthony Joshua in Cardiff",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
    "sum": "Promoter Frank Warren mentioned two pre-fight incidents before Tyson Fury's majority-decision loss to Anthony Joshua in Cardiff, but said he did not think they affected the result. The fight drew over 74,000 fans to the Principality Stadium.",
    "tr": {
     "nl": {
@@ -8946,7 +8999,10 @@
      "title": "Schlechte Omen für Tyson Furys schwache Leistung gegen Anthony Joshua in Cardiff verantwortlich gemacht",
      "sum": "Promoter Frank Warren nannte zwei Vorfälle vor Tyson Furys Niederlage nach Mehrheitsentscheidung gegen Anthony Joshua in Cardiff, glaubt aber nicht, dass sie das Ergebnis beeinflussten. Über 74.000 Fans kamen ins Principality Stadium."
     }
-   }
+   },
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rff20865bcd",
@@ -8958,9 +9014,6 @@
    "url": "https://cagesidepress.com/2026/12/13/strickland-vs-imavov-2-to-headline-ufc-337/",
    "title": "Strickland vs. Imavov 2 to Headline UFC 337",
    "spoiler": false,
-   "img": "img/5eba07c602c3.jpg",
-   "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg",
    "sum": "Sean Strickland will defend the UFC middleweight title against Nassourdine Imavov in a rematch that headlines UFC 337.",
    "tr": {
     "nl": {
@@ -9007,7 +9060,10 @@
      "title": "Strickland vs. Imavov 2 als Hauptkampf von UFC 337",
      "sum": "Sean Strickland verteidigt den UFC-Mittelgewichtstitel in einem Rückkampf gegen Nassourdine Imavov, dem Hauptkampf von UFC 337."
     }
-   }
+   },
+   "img": "img/5eba07c602c3.jpg",
+   "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
   },
   {
    "id": "r525b656862",
@@ -9019,9 +9075,6 @@
    "url": "https://www.ufc.com/news/the-bigger-picture-ufc-335-oliveira-vs-lopes",
    "title": "The Bigger Picture | UFC 335: Oliveira vs Lopes",
    "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg",
    "sum": "UFC.com's photo recap of UFC 335 at T-Mobile Arena in Las Vegas on 12 December, headlined by Charles Oliveira vs Diego Lopes, with Alex Pereira vs Sergei Pavlovich as the co-main event.",
    "tr": {
     "nl": {
@@ -9068,7 +9121,10 @@
      "title": "Das große Ganze | UFC 335: Oliveira vs Lopes",
      "sum": "Fotorückblick von UFC.com auf UFC 335 in der T-Mobile Arena in Las Vegas am 12. Dezember, mit Charles Oliveira gegen Diego Lopes als Hauptkampf und Alex Pereira gegen Sergei Pavlovich als Co-Main-Event."
     }
-   }
+   },
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "r5ebcfffc83",
@@ -9080,9 +9136,6 @@
    "url": "https://www.bjpenn.com/mma-news/ufc/alex-pereira-claims-he-locked-up-another-ufc-title-fight-after-putting-sergei-pavlovich-to-sleep/?utm_source=rss&utm_medium=rss&utm_campaign=alex-pereira-claims-he-locked-up-another-ufc-title-fight-after-putting-sergei-pavlovich-to-sleep",
    "title": "Alex Pereira claims he locked up another UFC title fight after putting Sergei Pavlovich to sleep",
    "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg",
    "sum": "Alex Pereira says his win over Sergei Pavlovich at UFC 335 in Las Vegas on 12 December has earned him another UFC title fight.",
    "tr": {
     "nl": {
@@ -9129,7 +9182,10 @@
      "title": "Alex Pereira: Nach dem K.o. gegen Sergei Pavlovich ist mir ein weiterer UFC-Titelkampf sicher",
      "sum": "Alex Pereira sagt, sein Sieg über Sergei Pavlovich bei UFC 335 in Las Vegas am 12. Dezember habe ihm einen weiteren UFC-Titelkampf eingebracht."
     }
-   }
+   },
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
    "id": "r57b90d1e86",
@@ -9141,9 +9197,6 @@
    "url": "https://combatpress.com/2026/12/ben-willeford-is-putting-everything-into-ufc-cleveland/?utm_source=rss&utm_medium=rss&utm_campaign=ben-willeford-is-putting-everything-into-ufc-cleveland",
    "title": "Ben Willeford Is Putting Everything Into UFC Cleveland",
    "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg",
    "sum": "Unbeaten flyweight Ben Willeford (7-0), who trains at Strong Style in Cleveland, wants to make his UFC debut at UFC Cleveland at Rocket Arena on 13 February 2027. He has no bout booked yet.",
    "tr": {
     "nl": {
@@ -9190,7 +9243,10 @@
      "title": "Ben Willeford setzt alles auf UFC Cleveland",
      "sum": "Der ungeschlagene Fliegengewichtler Ben Willeford (7-0), der bei Strong Style in Cleveland trainiert, will bei UFC Cleveland in der Rocket Arena am 13. Februar 2027 sein UFC-Debüt geben. Einen Gegner hat er noch nicht."
     }
-   }
+   },
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
    "id": "r6e762f3c4d",
@@ -9202,9 +9258,6 @@
    "url": "https://cagesidepress.com/2026/12/13/ufc-335-michelle-montague-arm-snap/",
    "title": "Michelle Montague Reacts to Cavalcanti’s Arm Snapping at UFC 335",
    "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg",
    "sum": "Michelle Montague spoke about her second-round submission win over Jacqueline Cavalcanti at UFC 335 in Las Vegas on 12 December.",
    "tr": {
     "nl": {
@@ -9251,7 +9304,10 @@
      "title": "Michelle Montague reagiert auf Cavalcantis Armverletzung bei UFC 335",
      "sum": "Michelle Montague sprach über ihren Aufgabesieg in der zweiten Runde gegen Jacqueline Cavalcanti bei UFC 335 in Las Vegas am 12. Dezember."
     }
-   }
+   },
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "rb7838f9f70",
@@ -9263,9 +9319,6 @@
    "url": "https://boxingnewsonline.net/news/chisora-on-wilder-performance-bakole/",
    "title": "Derek Chisora sums up Deontay Wilder’s performance after KO loss to Martin Bakole",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
    "sum": "Derek Chisora commented on Deontay Wilder's third-round stoppage loss to Martin Bakole on the Fury-Joshua undercard in Cardiff. Chisora beat Wilder by split decision in April; Bakole had replaced Jai Opetaia.",
    "tr": {
     "nl": {
@@ -9312,7 +9365,10 @@
      "title": "Derek Chisora fasst Deontay Wilders Leistung nach K.o.-Niederlage gegen Martin Bakole zusammen",
      "sum": "Derek Chisora äußerte sich zu Deontay Wilders Abbruchniederlage in Runde drei gegen Martin Bakole im Vorprogramm von Fury-Joshua in Cardiff. Chisora hatte Wilder im April nach geteilter Entscheidung besiegt; Bakole ersetzte Jai Opetaia."
     }
-   }
+   },
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r61d7d5296f",
@@ -9324,9 +9380,6 @@
    "url": "https://www.worldboxingnews.com/george-foreman-son-first-ko-since-death/",
    "title": "George Foreman’s 18-0 Son Targets First KO Since Dad’s Death",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
    "sum": "Unbeaten heavyweight George Foreman III (18-0) fights for the first time since his father's death, in a six-round bout at Gulfstream Park in Hallandale, Florida, on 16 January 2027. His opponent has not been named.",
    "tr": {
     "nl": {
@@ -9373,7 +9426,10 @@
      "title": "George Foremans ungeschlagener Sohn (18-0) will ersten K.o. seit dem Tod des Vaters",
      "sum": "Schwergewichtler George Foreman III (18-0) boxt erstmals seit dem Tod seines Vaters, über sechs Runden im Gulfstream Park in Hallandale, Florida, am 16. Januar 2027. Sein Gegner steht noch nicht fest."
     }
-   }
+   },
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r7255e379ac",
@@ -9385,9 +9441,6 @@
    "url": "https://www.bjpenn.com/mma-news/ufc/diego-lopes-wont-dismiss-featherweight-return-amid-ko-win-over-charles-oliveira-at-ufc-335-the-doors-are-still-open/?utm_source=rss&utm_medium=rss&utm_campaign=diego-lopes-wont-dismiss-featherweight-return-amid-ko-win-over-charles-oliveira-at-ufc-335-the-doors-are-still-open",
    "title": "Diego Lopes won’t dismiss featherweight return amid KO win over Charles Oliveira at UFC 335: “The doors are still open”",
    "spoiler": true,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg",
    "sum": "Diego Lopes, who knocked out Charles Oliveira at UFC 335 in Las Vegas on 12 December, says a return to featherweight remains possible.",
    "tr": {
     "nl": {
@@ -9434,7 +9487,10 @@
      "title": "Diego Lopes schließt nach K.o.-Sieg über Charles Oliveira bei UFC 335 Rückkehr ins Federgewicht nicht aus: „Die Türen sind noch offen“",
      "sum": "Diego Lopes, der Charles Oliveira bei UFC 335 in Las Vegas am 12. Dezember k.o. schlug, sagt, eine Rückkehr ins Federgewicht sei weiterhin möglich."
     }
-   }
+   },
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "r0c777bc7b8",
@@ -9446,9 +9502,6 @@
    "url": "https://boxingnewsonline.net/news/heavyweight-champion-calls-out-benavidez/",
    "title": "Heavyweight champion calls out ‘fake Mexican’ David Benavidez for world title fight: “I’ll smash him”",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
    "sum": "IBF heavyweight champion Filip Hrgovic says he would defend his title against David Benavidez if Benavidez moves up to heavyweight. Hrgovic is first set to face mandatory challenger Frank Sanchez in early 2027.",
    "tr": {
     "nl": {
@@ -9495,7 +9548,10 @@
      "title": "Schwergewichts-Champion fordert David Benavidez zum WM-Kampf heraus",
      "sum": "IBF-Schwergewichtsweltmeister Filip Hrgovic würde seinen Titel gegen David Benavidez verteidigen, falls dieser ins Schwergewicht aufsteigt. Zunächst trifft Hrgovic Anfang 2027 auf Pflichtherausforderer Frank Sanchez."
     }
-   }
+   },
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "re1993a2526",
@@ -9507,9 +9563,6 @@
    "url": "https://fightnews.com/wbo-ibf-unified-convention-final-day-report/202616",
    "title": "WBO-IBF Unified Convention Final Day Report",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
    "sum": "The WBO-IBF Unified Convention in Orlando closed on 13 December with committee reports, a BoxRec presentation, the WBO president's report and a gala dinner. The 2027 WBO convention is planned for Budapest, Hungary.",
    "tr": {
     "nl": {
@@ -9556,7 +9609,10 @@
      "title": "Bericht vom letzten Tag der gemeinsamen WBO-IBF-Convention",
      "sum": "Die gemeinsame WBO-IBF-Convention in Orlando endete am 13. Dezember mit Ausschussberichten, einer BoxRec-Präsentation, dem Bericht des WBO-Präsidenten und einem Galadinner. Die WBO-Convention 2027 ist in Budapest geplant."
     }
-   }
+   },
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r611958882d",
@@ -9568,9 +9624,6 @@
    "url": "https://www.boxingnews24.com/2026/12/murat-gassiev-warns-anthony-joshua-to-keep-his-word-after-tyson-fury-win/",
    "title": "Murat Gassiev Warns Anthony Joshua to Keep His Word After Tyson Fury Win",
    "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
    "sum": "Murat Gassiev, who holds a WBA heavyweight title, wants Anthony Joshua to face him next after Joshua beat Tyson Fury by majority decision in Cardiff. Gassiev is willing to move his planned March return to April or May.",
    "tr": {
     "nl": {
@@ -9617,7 +9670,10 @@
      "title": "Murat Gassiev ermahnt Anthony Joshua nach Sieg über Tyson Fury, sein Wort zu halten",
      "sum": "Murat Gassiev, Inhaber eines WBA-Schwergewichtstitels, will als Nächstes gegen Anthony Joshua boxen, nachdem dieser Tyson Fury in Cardiff nach Mehrheitsentscheidung besiegte. Gassiev würde sein für März geplantes Comeback auf April oder Mai verschieben."
     }
-   }
+   },
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r5ae9b4e450",
@@ -9629,9 +9685,6 @@
    "url": "https://www.boxingscene.com/articles/frank-warren-on-tyson-fury-maybe-its-time-to-call-it-a-day",
    "title": "Frank Warren on Tyson Fury: 'Maybe it's time to call it a day'",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
    "sum": "Promoter Frank Warren says Tyson Fury (36-3-1), 38, may need to consider retirement after his loss to Anthony Joshua at Cardiff's Principality Stadium on 11 December. He says a serious talk is planned.",
    "tr": {
     "nl": {
@@ -9678,7 +9731,10 @@
      "title": "Frank Warren über Tyson Fury: „Vielleicht ist es Zeit aufzuhören“",
      "sum": "Promoter Frank Warren meint, Tyson Fury (36-3-1), 38, sollte nach seiner Niederlage gegen Anthony Joshua im Principality Stadium in Cardiff am 11. Dezember vielleicht ans Karriereende denken. Ein ernstes Gespräch ist geplant."
     }
-   }
+   },
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r5635aadd02",
@@ -9690,9 +9746,6 @@
    "url": "https://boxingnewsonline.net/news/bellew-on-fury-future-after-aj/",
    "title": "Tony Bellew assesses whether Tyson Fury will ever fight again after Anthony Joshua loss",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
    "sum": "Former world champion Tony Bellew said on IFL TV that he expects Tyson Fury to fight again after his majority-decision loss to Anthony Joshua in Cardiff, where Joshua won the WBA 'super' heavyweight title.",
    "tr": {
     "nl": {
@@ -9739,7 +9792,10 @@
      "title": "Tony Bellew schätzt ein, ob Tyson Fury nach der Niederlage gegen Anthony Joshua noch einmal boxt",
      "sum": "Ex-Weltmeister Tony Bellew sagte bei IFL TV, er erwarte, dass Tyson Fury nach seiner Mehrheitsentscheidungs-Niederlage gegen Anthony Joshua in Cardiff wieder boxt. Joshua gewann dort den WBA-'Super'-Titel im Schwergewicht."
     }
-   }
+   },
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r54aead0a51",
@@ -9751,9 +9807,6 @@
    "url": "https://www.worldboxingnews.com/deontay-wilder-brain-switched-off/",
    "title": "Fears for Deontay Wilder After ‘Brain Switched Off’ During KO",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
    "sum": "Martin Bakole knocked out former WBC heavyweight champion Deontay Wilder at the Principality Stadium in Cardiff on 11 December. It was the fourth stoppage defeat of Wilder's professional career.",
    "tr": {
     "nl": {
@@ -9800,7 +9853,10 @@
      "title": "Sorge um Deontay Wilder nach K.o.",
      "sum": "Martin Bakole schlug den früheren WBC-Schwergewichtsweltmeister Deontay Wilder am 11. Dezember im Principality Stadium in Cardiff k.o. Es war die vierte vorzeitige Niederlage in Wilders Profikarriere."
     }
-   }
+   },
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r63314bb815",
@@ -9812,9 +9868,6 @@
    "url": "https://cagesidepress.com/2026/12/13/ufc-335-diego-lopes-open-to-undisputed-title-or-defending-bmf/",
    "title": "UFC 335: Diego Lopes Open to Undisputed Title, Or Defending BMF",
    "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg",
    "sum": "After UFC 335 in Las Vegas on 12 December, Diego Lopes says he is open to fighting for an undisputed UFC title or to defending his BMF title.",
    "tr": {
     "nl": {
@@ -9861,7 +9914,10 @@
      "title": "UFC 335: Diego Lopes offen für unumstrittenen Titel oder BMF-Verteidigung",
      "sum": "Nach UFC 335 in Las Vegas am 12. Dezember zeigt sich Diego Lopes offen für einen Kampf um einen unumstrittenen UFC-Titel oder eine Verteidigung seines BMF-Titels."
     }
-   }
+   },
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "rf8fc634a29",
@@ -9873,9 +9929,6 @@
    "url": "https://www.bjpenn.com/mma-news/alex-pereira/alex-pereira-wants-insanely-quick-turnaround-following-huge-ufc-335-win/?utm_source=rss&utm_medium=rss&utm_campaign=alex-pereira-wants-insanely-quick-turnaround-following-huge-ufc-335-win",
    "title": "Alex Pereira wants insanely quick turnaround following huge UFC 335 win",
    "spoiler": true,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg",
    "sum": "Alex Pereira, who knocked out Sergei Pavlovich in round two at UFC 335 in Las Vegas on 12 December, wants to fight again very soon.",
    "tr": {
     "nl": {
@@ -9922,7 +9975,10 @@
      "title": "Alex Pereira will nach großem Sieg bei UFC 335 extrem schnell wieder kämpfen",
      "sum": "Alex Pereira, der Sergei Pavlovich bei UFC 335 in Las Vegas am 12. Dezember in Runde zwei k.o. schlug, will sehr bald wieder kämpfen."
     }
-   }
+   },
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "rff68705196",
@@ -9934,9 +9990,6 @@
    "url": "https://cagesidepress.com/2026/12/13/ufc-nagoya-first-japanese-show-decade/",
    "title": "UFC Nagoya Marks Promotion’s First Japanese Show in Nearly a Decade",
    "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg",
    "sum": "The UFC is holding an event in Nagoya, its first show in Japan in nearly a decade.",
    "tr": {
     "nl": {
@@ -9983,7 +10036,10 @@
      "title": "UFC Nagoya ist das erste Japan-Event der Organisation seit fast zehn Jahren",
      "sum": "Die UFC veranstaltet ein Event in Nagoya, ihre erste Show in Japan seit fast einem Jahrzehnt."
     }
-   }
+   },
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
    "id": "rae98905159",
@@ -9995,9 +10051,6 @@
    "url": "https://www.bjpenn.com/mma-news/joshua-van/full-main-card-for-ufc-336-van-vs-kape-has-been-officially-confirmed/?utm_source=rss&utm_medium=rss&utm_campaign=full-main-card-for-ufc-336-van-vs-kape-has-been-officially-confirmed",
    "title": "Full main card for UFC 336: Van vs Kape has been officially confirmed",
    "spoiler": false,
-   "img": "img/130e0fb8458c.jpg",
-   "cred": "Paperfire · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Scotiabank_Arena_-_2018_(cropped).jpg",
    "sum": "The full main card for UFC 336, headlined by Joshua Van vs Manel Kape, has been officially confirmed.",
    "tr": {
     "nl": {
@@ -10044,21 +10097,10 @@
      "title": "Komplette Main Card von UFC 336: Van vs Kape offiziell bestätigt",
      "sum": "Die komplette Main Card von UFC 336 mit Joshua Van gegen Manel Kape als Hauptkampf ist offiziell bestätigt."
     }
-   }
-  },
-  {
-   "id": "rf373ecb677",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797164413.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/13/poatan-lopes-secure-bonuses-to-close-out-year-at-ufc-335/",
-   "title": "Poatan, Lopes Secure Bonuses to Close Out Year at UFC 335",
-   "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+   },
+   "img": "img/130e0fb8458c.jpg",
+   "cred": "Paperfire · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Scotiabank_Arena_-_2018_(cropped).jpg"
   },
   {
    "id": "r28bf8897c7",
@@ -10069,20 +10111,6 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/erislandy-lara-on-tim-tszyu-retirement/",
    "title": "Erislandy Lara delivers honest verdict on whether Tim Tszyu should retire after devastating KO loss",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r352ed0f450",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797162096.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/usyk-on-fury-performance-joshua/",
-   "title": "Oleksandr Usyk gives honest verdict on what Tyson Fury got wrong against Anthony Joshua",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -10143,20 +10171,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r500d8fdf5b",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797156243.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/klitschko-on-joshua-vs-fury-result/",
-   "title": "Wladimir Klitschko sums up Anthony Joshua’s victory over Tyson Fury",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r12104cb1b0",
@@ -10393,20 +10407,6 @@
      "sum": "Überblick von UFC.com über die Ergebnisse der Main Card von UFC 335 mit Charles Oliveira gegen Diego Lopes als Hauptkampf in der T-Mobile Arena in Las Vegas am 12. Dezember 2026."
     }
    },
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "r7a0e336941",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797138738.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/diego-lopes/pros-react-after-diego-lopes-kos-charles-oliveira-at-ufc-335/?utm_source=rss&utm_medium=rss&utm_campaign=pros-react-after-diego-lopes-kos-charles-oliveira-at-ufc-335",
-   "title": "Pros react after Diego Lopes KO’s Charles Oliveira at UFC 335",
-   "spoiler": false,
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
