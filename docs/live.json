@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-13T12:26:02+00:00",
+ "at": "2026-12-13T13:36:48+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-13T12:26:02+00:00",
-  "cards": "2026-12-13T12:26:02+00:00",
+  "news": "2026-12-13T13:36:48+00:00",
+  "cards": "2026-12-13T13:36:48+00:00",
   "events": "2026-12-12T23:40:59+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -2185,7 +2185,7 @@
    ],
    "done": true,
    "page": "PFL Africa 4 (2026)",
-   "at": "2026-12-13T12:25:57+00:00"
+   "at": "2026-12-13T13:36:44+00:00"
   },
   "w-ufc-335-1212": {
    "fights": [
@@ -2386,7 +2386,7 @@
    ],
    "done": true,
    "page": "UFC 335",
-   "at": "2026-12-13T12:25:57+00:00"
+   "at": "2026-12-13T13:36:44+00:00"
   },
   "w-bkfc-fight-night-hershey-1204": {
    "fights": [
@@ -2950,7 +2950,7 @@
    ],
    "done": true,
    "page": "2026 in Glory",
-   "at": "2026-12-13T12:25:56+00:00"
+   "at": "2026-12-13T13:36:43+00:00"
   },
   "w-glory-rivals-7-0116": {
    "fights": [
@@ -8507,6 +8507,48 @@
  },
  "news": [
   {
+   "id": "rf8fc634a29",
+   "org": "UFC",
+   "date": "2026-12-13",
+   "ts": 1797167922.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/alex-pereira/alex-pereira-wants-insanely-quick-turnaround-following-huge-ufc-335-win/?utm_source=rss&utm_medium=rss&utm_campaign=alex-pereira-wants-insanely-quick-turnaround-following-huge-ufc-335-win",
+   "title": "Alex Pereira wants insanely quick turnaround following huge UFC 335 win",
+   "spoiler": true,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "rff68705196",
+   "org": "UFC",
+   "date": "2026-12-13",
+   "ts": 1797167678.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/13/ufc-nagoya-first-japanese-show-decade/",
+   "title": "UFC Nagoya Marks Promotion’s First Japanese Show in Nearly a Decade",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "rae98905159",
+   "org": "UFC",
+   "date": "2026-12-13",
+   "ts": 1797167447.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/joshua-van/full-main-card-for-ufc-336-van-vs-kape-has-been-officially-confirmed/?utm_source=rss&utm_medium=rss&utm_campaign=full-main-card-for-ufc-336-van-vs-kape-has-been-officially-confirmed",
+   "title": "Full main card for UFC 336: Van vs Kape has been officially confirmed",
+   "spoiler": false,
+   "img": "img/130e0fb8458c.jpg",
+   "cred": "Paperfire · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Scotiabank_Arena_-_2018_(cropped).jpg"
+  },
+  {
    "id": "rf373ecb677",
    "org": "UFC",
    "date": "2026-12-13",
@@ -9289,20 +9331,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
-   "id": "rf242f5dbd0",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797131863.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/king-green/ufc-335-results-jared-gordon-defeats-king-green-highlights/?utm_source=rss&utm_medium=rss&utm_campaign=ufc-335-results-jared-gordon-defeats-king-green-highlights",
-   "title": "UFC 335 Results: Jared Gordon defeats King Green (Highlights)",
-   "spoiler": true,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
    "id": "rc385199941",
    "org": "UFC",
    "date": "2026-12-13",
@@ -9547,67 +9575,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "r3746a9c9a8",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797125800.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/12/ufc-335-chase-hoopers-low-blow-renders-chris-padilla-unable-to-continue-with-no-contest/",
-   "title": "UFC 335: Chase Hooper’s Low Blow Renders Chris Padilla Unable to Continue With No-Contest",
-   "spoiler": false,
-   "sum": "The bout between Chase Hooper and Chris Padilla at UFC 335 in Las Vegas on 12 December 2026 was ruled a no contest after an accidental foul left Padilla unable to continue.",
-   "tr": {
-    "nl": {
-     "title": "UFC 335: Lage stoot van Chase Hooper maakt verder vechten voor Chris Padilla onmogelijk, no-contest",
-     "sum": "Het gevecht tussen Chase Hooper en Chris Padilla bij UFC 335 in Las Vegas op 12 december 2026 eindigde als no contest nadat Padilla door een onopzettelijke overtreding niet verder kon."
-    },
-    "es": {
-     "title": "UFC 335: Un golpe bajo de Chase Hooper deja a Chris Padilla sin poder continuar y la pelea termina sin resultado",
-     "sum": "El combate entre Chase Hooper y Chris Padilla en UFC 335, en Las Vegas, el 12 de diciembre de 2026, se declaró sin resultado después de que una falta accidental impidiera continuar a Padilla."
-    },
-    "zh": {
-     "title": "UFC 335：Chase Hooper击中下体致Chris Padilla无法继续，比赛判为无效",
-     "sum": "2026年12月12日在拉斯维加斯举行的UFC 335上，Chase Hooper与Chris Padilla的比赛因一次意外犯规导致Padilla无法继续，被判为无效比赛。"
-    },
-    "ar": {
-     "title": "UFC 335: ضربة منخفضة من Chase Hooper تمنع Chris Padilla من المتابعة وتنتهي بلا نتيجة",
-     "sum": "انتهى نزال Chase Hooper وChris Padilla في UFC 335 بلاس فيغاس يوم 12 ديسمبر 2026 بلا نتيجة، بعد أن حالت مخالفة غير متعمدة دون استكمال Padilla للنزال."
-    },
-    "pt": {
-     "title": "UFC 335: Golpe baixo de Chase Hooper deixa Chris Padilla sem condições e luta termina sem resultado",
-     "sum": "A luta entre Chase Hooper e Chris Padilla no UFC 335, em Las Vegas, em 12 de dezembro de 2026, foi declarada sem resultado depois que uma falta acidental impediu Padilla de continuar."
-    },
-    "id": {
-     "title": "UFC 335: Pukulan Rendah Chase Hooper Membuat Chris Padilla Tak Bisa Lanjut, Berakhir No Contest",
-     "sum": "Pertarungan Chase Hooper dan Chris Padilla di UFC 335 di Las Vegas pada 12 Desember 2026 dinyatakan no contest setelah pelanggaran tak disengaja membuat Padilla tidak bisa melanjutkan."
-    },
-    "fr": {
-     "title": "UFC 335 : Un coup bas de Chase Hooper empêche Chris Padilla de continuer, no contest",
-     "sum": "Le combat entre Chase Hooper et Chris Padilla à l'UFC 335, à Las Vegas le 12 décembre 2026, a été déclaré no contest après une faute involontaire qui a empêché Padilla de poursuivre."
-    },
-    "ja": {
-     "title": "UFC 335：Chase HooperのローブローでChris Padillaが続行不能、ノーコンテストに",
-     "sum": "2026年12月12日、ラスベガスで行われたUFC 335のChase Hooper対Chris Padilla戦は、偶発的な反則でPadillaが続行不能となりノーコンテストとなった。"
-    },
-    "ru": {
-     "title": "UFC 335: удар ниже пояса от Chase Hooper не позволил Chris Padilla продолжить, бой признан несостоявшимся",
-     "sum": "Бой Chase Hooper и Chris Padilla на UFC 335 в Лас-Вегасе 12 декабря 2026 года признан несостоявшимся после случайного нарушения, из-за которого Padilla не смог продолжить."
-    },
-    "th": {
-     "title": "UFC 335: หมัดต่ำของ Chase Hooper ทำให้ Chris Padilla สู้ต่อไม่ได้ ไฟต์จบแบบไม่มีผลตัดสิน",
-     "sum": "ไฟต์ระหว่าง Chase Hooper กับ Chris Padilla ในศึก UFC 335 ที่ลาสเวกัส วันที่ 12 ธันวาคม 2026 จบลงแบบไม่มีผลตัดสิน หลังการฟาวล์โดยไม่ตั้งใจทำให้ Padilla สู้ต่อไม่ได้"
-    },
-    "de": {
-     "title": "UFC 335: Tiefschlag von Chase Hooper – Chris Padilla kann nicht weitermachen, No Contest",
-     "sum": "Der Kampf zwischen Chase Hooper und Chris Padilla bei UFC 335 in Las Vegas am 12. Dezember 2026 wurde als No Contest gewertet, nachdem Padilla nach einem unabsichtlichen Foul nicht weiterkämpfen konnte."
-    }
-   },
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
    "id": "ra8d8ed8944",
    "org": "Boksen",
    "date": "2026-12-13",
@@ -9620,20 +9587,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r3b693aa5fa",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797123429.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/ufc-335/ufc-335-oliveira-vs-lopes-live-results-and-highlights/?utm_source=rss&utm_medium=rss&utm_campaign=ufc-335-oliveira-vs-lopes-live-results-and-highlights",
-   "title": "UFC 335: ‘Oliveira vs. Lopes’ Live Results and Highlights",
-   "spoiler": true,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "r8d7d9f0f18",
