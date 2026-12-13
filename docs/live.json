@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-13T15:58:36+00:00",
+ "at": "2026-12-13T17:09:46+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-13T15:58:36+00:00",
-  "cards": "2026-12-13T15:58:36+00:00",
+  "news": "2026-12-13T17:09:46+00:00",
+  "cards": "2026-12-13T17:09:46+00:00",
   "events": "2026-12-13T15:30:17+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -2200,7 +2200,7 @@
    ],
    "done": true,
    "page": "PFL Africa 4 (2026)",
-   "at": "2026-12-13T15:58:32+00:00"
+   "at": "2026-12-13T17:09:42+00:00"
   },
   "w-ufc-335-1212": {
    "fights": [
@@ -2401,7 +2401,7 @@
    ],
    "done": true,
    "page": "UFC 335",
-   "at": "2026-12-13T15:58:32+00:00"
+   "at": "2026-12-13T17:09:43+00:00"
   },
   "w-bkfc-fight-night-hershey-1204": {
    "fights": [
@@ -2965,7 +2965,7 @@
    ],
    "done": true,
    "page": "2026 in Glory",
-   "at": "2026-12-13T15:58:31+00:00"
+   "at": "2026-12-13T17:09:41+00:00"
   },
   "w-glory-rivals-7-0116": {
    "fights": [
@@ -8536,6 +8536,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "re1993a2526",
+   "org": "Boksen",
+   "date": "2026-12-13",
+   "ts": 1797177376.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/wbo-ibf-unified-convention-final-day-report/202616",
+   "title": "WBO-IBF Unified Convention Final Day Report",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r611958882d",
    "org": "Boksen",
    "date": "2026-12-13",
@@ -9027,67 +9041,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
-   "id": "rb3363793ce",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797138000.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/ufc-returns-japan-first-time-10-years",
-   "title": "UFC RETURNS TO JAPAN FOR THE FIRST TIME IN 10 YEARS",
-   "spoiler": false,
-   "sum": "The UFC holds a Road to UFC event and a Fight Night at IG Arena in Nagoya, Japan, on 27 and 28 March 2027. Bouts for the cards have not been announced yet.",
-   "tr": {
-    "nl": {
-     "title": "UFC KEERT VOOR HET EERST IN 10 JAAR TERUG NAAR JAPAN",
-     "sum": "De UFC organiseert op 27 en 28 maart 2027 een Road to UFC-evenement en een Fight Night in de IG Arena in Nagoya, Japan. De gevechten zijn nog niet bekendgemaakt."
-    },
-    "es": {
-     "title": "LA UFC REGRESA A JAPÓN POR PRIMERA VEZ EN 10 AÑOS",
-     "sum": "La UFC celebra un evento Road to UFC y una Fight Night en el IG Arena de Nagoya, Japón, el 27 y 28 de marzo de 2027. Los combates aún no se han anunciado."
-    },
-    "zh": {
-     "title": "UFC十年来首次重返日本",
-     "sum": "UFC将于2027年3月27日和28日在日本名古屋IG Arena举办Road to UFC赛事和一场Fight Night。具体对阵尚未公布。"
-    },
-    "ar": {
-     "title": "UFC يعود إلى اليابان لأول مرة منذ 10 سنوات",
-     "sum": "ينظم UFC حدث Road to UFC وأمسية Fight Night في IG Arena بمدينة ناغويا اليابانية يومي 27 و28 مارس 2027. لم يُعلن عن النزالات بعد."
-    },
-    "pt": {
-     "title": "UFC VOLTA AO JAPÃO PELA PRIMEIRA VEZ EM 10 ANOS",
-     "sum": "O UFC realiza um evento Road to UFC e um Fight Night na IG Arena, em Nagoya, no Japão, em 27 e 28 de março de 2027. As lutas ainda não foram anunciadas."
-    },
-    "id": {
-     "title": "UFC KEMBALI KE JEPANG UNTUK PERTAMA KALINYA DALAM 10 TAHUN",
-     "sum": "UFC menggelar ajang Road to UFC dan Fight Night di IG Arena, Nagoya, Jepang, pada 27 dan 28 Maret 2027. Daftar pertarungan belum diumumkan."
-    },
-    "fr": {
-     "title": "L'UFC REVIENT AU JAPON POUR LA PREMIÈRE FOIS EN 10 ANS",
-     "sum": "L'UFC organise un événement Road to UFC et une Fight Night à l'IG Arena de Nagoya, au Japon, les 27 et 28 mars 2027. Les combats n'ont pas encore été annoncés."
-    },
-    "ja": {
-     "title": "UFC、10年ぶりに日本へ帰還",
-     "sum": "UFCは2027年3月27日と28日、愛知県名古屋市のIGアリーナでRoad to UFCとFight Nightを開催する。対戦カードはまだ発表されていない。"
-    },
-    "ru": {
-     "title": "UFC ВПЕРВЫЕ ЗА 10 ЛЕТ ВОЗВРАЩАЕТСЯ В ЯПОНИЮ",
-     "sum": "UFC проведёт турнир Road to UFC и Fight Night на IG Arena в японской Нагое 27 и 28 марта 2027 года. Бои пока не объявлены."
-    },
-    "th": {
-     "title": "UFC กลับสู่ญี่ปุ่นครั้งแรกในรอบ 10 ปี",
-     "sum": "UFC จะจัดศึก Road to UFC และ Fight Night ที่ IG Arena เมืองนาโงยา ญี่ปุ่น วันที่ 27 และ 28 มีนาคม 2027 ยังไม่มีการประกาศคู่ชก"
-    },
-    "de": {
-     "title": "UFC KEHRT ERSTMALS SEIT 10 JAHREN NACH JAPAN ZURÜCK",
-     "sum": "Die UFC veranstaltet am 27. und 28. März 2027 ein Road-to-UFC-Event und eine Fight Night in der IG Arena in Nagoya, Japan. Kämpfe wurden noch nicht bekanntgegeben."
-    }
-   },
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
    "id": "rc499e71f20",
    "org": "UFC",
    "date": "2026-12-13",
@@ -9147,6 +9100,67 @@
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "rb3363793ce",
+   "org": "UFC",
+   "date": "2026-12-13",
+   "ts": 1797138000.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/ufc-returns-japan-first-time-10-years",
+   "title": "UFC RETURNS TO JAPAN FOR THE FIRST TIME IN 10 YEARS",
+   "spoiler": false,
+   "sum": "The UFC holds a Road to UFC event and a Fight Night at IG Arena in Nagoya, Japan, on 27 and 28 March 2027. Bouts for the cards have not been announced yet.",
+   "tr": {
+    "nl": {
+     "title": "UFC KEERT VOOR HET EERST IN 10 JAAR TERUG NAAR JAPAN",
+     "sum": "De UFC organiseert op 27 en 28 maart 2027 een Road to UFC-evenement en een Fight Night in de IG Arena in Nagoya, Japan. De gevechten zijn nog niet bekendgemaakt."
+    },
+    "es": {
+     "title": "LA UFC REGRESA A JAPÓN POR PRIMERA VEZ EN 10 AÑOS",
+     "sum": "La UFC celebra un evento Road to UFC y una Fight Night en el IG Arena de Nagoya, Japón, el 27 y 28 de marzo de 2027. Los combates aún no se han anunciado."
+    },
+    "zh": {
+     "title": "UFC十年来首次重返日本",
+     "sum": "UFC将于2027年3月27日和28日在日本名古屋IG Arena举办Road to UFC赛事和一场Fight Night。具体对阵尚未公布。"
+    },
+    "ar": {
+     "title": "UFC يعود إلى اليابان لأول مرة منذ 10 سنوات",
+     "sum": "ينظم UFC حدث Road to UFC وأمسية Fight Night في IG Arena بمدينة ناغويا اليابانية يومي 27 و28 مارس 2027. لم يُعلن عن النزالات بعد."
+    },
+    "pt": {
+     "title": "UFC VOLTA AO JAPÃO PELA PRIMEIRA VEZ EM 10 ANOS",
+     "sum": "O UFC realiza um evento Road to UFC e um Fight Night na IG Arena, em Nagoya, no Japão, em 27 e 28 de março de 2027. As lutas ainda não foram anunciadas."
+    },
+    "id": {
+     "title": "UFC KEMBALI KE JEPANG UNTUK PERTAMA KALINYA DALAM 10 TAHUN",
+     "sum": "UFC menggelar ajang Road to UFC dan Fight Night di IG Arena, Nagoya, Jepang, pada 27 dan 28 Maret 2027. Daftar pertarungan belum diumumkan."
+    },
+    "fr": {
+     "title": "L'UFC REVIENT AU JAPON POUR LA PREMIÈRE FOIS EN 10 ANS",
+     "sum": "L'UFC organise un événement Road to UFC et une Fight Night à l'IG Arena de Nagoya, au Japon, les 27 et 28 mars 2027. Les combats n'ont pas encore été annoncés."
+    },
+    "ja": {
+     "title": "UFC、10年ぶりに日本へ帰還",
+     "sum": "UFCは2027年3月27日と28日、愛知県名古屋市のIGアリーナでRoad to UFCとFight Nightを開催する。対戦カードはまだ発表されていない。"
+    },
+    "ru": {
+     "title": "UFC ВПЕРВЫЕ ЗА 10 ЛЕТ ВОЗВРАЩАЕТСЯ В ЯПОНИЮ",
+     "sum": "UFC проведёт турнир Road to UFC и Fight Night на IG Arena в японской Нагое 27 и 28 марта 2027 года. Бои пока не объявлены."
+    },
+    "th": {
+     "title": "UFC กลับสู่ญี่ปุ่นครั้งแรกในรอบ 10 ปี",
+     "sum": "UFC จะจัดศึก Road to UFC และ Fight Night ที่ IG Arena เมืองนาโงยา ญี่ปุ่น วันที่ 27 และ 28 มีนาคม 2027 ยังไม่มีการประกาศคู่ชก"
+    },
+    "de": {
+     "title": "UFC KEHRT ERSTMALS SEIT 10 JAHREN NACH JAPAN ZURÜCK",
+     "sum": "Die UFC veranstaltet am 27. und 28. März 2027 ein Road-to-UFC-Event und eine Fight Night in der IG Arena in Nagoya, Japan. Kämpfe wurden noch nicht bekanntgegeben."
+    }
+   },
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
    "id": "rbe2dbaa7fa",
@@ -9814,20 +9828,6 @@
    "url": "https://fightnews.com/junior-and-elite-non-olympic-weight-class-crowned-on-day-five-of-2026-usa-boxing-national-championships/202573",
    "title": "Junior And Elite Non-Olympic Weight Class Crowned On Day Five Of 2026 USA Boxing National Championships",
    "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r8297c98859",
-   "org": "Boksen",
-   "date": "2026-12-12",
-   "ts": 1797094713.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/day-four-wbo-ibf-unified-convention-report/202545",
-   "title": "Day Four: WBO-IBF Unified Convention Report",
-   "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
