@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-14T04:59:30+00:00",
+ "at": "2026-12-14T07:21:19+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-14T04:59:30+00:00",
-  "cards": "2026-12-14T03:48:42+00:00",
+  "news": "2026-12-14T07:21:19+00:00",
+  "cards": "2026-12-14T06:52:53+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8583,6 +8583,34 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "rca0b33b62b",
+   "org": "ONE",
+   "date": "2026-12-14",
+   "ts": 1797230476.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/dont-lose-hope-or-faith-in-me-yet-songchainoi-reflects-on-turbulent-times-after-comeback-win/",
+   "title": "‘Don’t Lose Hope Or Faith In Me Yet’ – Songchainoi Reflects On Turbulent Times After Comeback Win",
+   "spoiler": true,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "r5433381a19",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797230082.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/canelo-alvarez-ignores-erislandy-lara-again-as-jermall-charlo-gets-tokyo-spot/",
+   "title": "Canelo Alvarez Ignores Erislandy Lara Again as Jermall Charlo Gets Tokyo Spot",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r909c4a103d",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -9727,67 +9755,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r611958882d",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797177302.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/murat-gassiev-warns-anthony-joshua-to-keep-his-word-after-tyson-fury-win/",
-   "title": "Murat Gassiev Warns Anthony Joshua to Keep His Word After Tyson Fury Win",
-   "spoiler": true,
-   "sum": "Murat Gassiev, who holds a WBA heavyweight title, wants Anthony Joshua to face him next after Joshua beat Tyson Fury by majority decision in Cardiff. Gassiev is willing to move his planned March return to April or May.",
-   "tr": {
-    "nl": {
-     "title": "Murat Gassiev waarschuwt Anthony Joshua zich aan zijn woord te houden na zege op Tyson Fury",
-     "sum": "Murat Gassiev, houder van een WBA-zwaargewichttitel, wil dat Anthony Joshua hem als volgende treft nu Joshua Tyson Fury op meerderheidsbeslissing versloeg in Cardiff. Gassiev wil zijn geplande rentree van maart naar april of mei schuiven."
-    },
-    "es": {
-     "title": "Murat Gassiev advierte a Anthony Joshua que cumpla su palabra tras vencer a Tyson Fury",
-     "sum": "Murat Gassiev, poseedor de un título pesado de la WBA, quiere que Anthony Joshua sea su próximo rival tras vencer a Tyson Fury por decisión mayoritaria en Cardiff. Gassiev está dispuesto a mover su regreso de marzo a abril o mayo."
-    },
-    "zh": {
-     "title": "Murat Gassiev警告Anthony Joshua在击败Tyson Fury后信守承诺",
-     "sum": "持有WBA重量级头衔的Murat Gassiev希望Anthony Joshua在加的夫以多数判定击败Tyson Fury后下一战对阵自己。Gassiev愿意把原定3月的复出推迟到4月或5月。"
-    },
-    "ar": {
-     "title": "Murat Gassiev يحذّر Anthony Joshua من الإخلال بوعده بعد فوزه على Tyson Fury",
-     "sum": "يريد Murat Gassiev، حامل أحد ألقاب WBA للوزن الثقيل، أن يواجهه Anthony Joshua في نزاله القادم بعد فوز Joshua على Tyson Fury بقرار الأغلبية في كارديف. ومستعد لتأجيل عودته المقررة في مارس إلى أبريل أو مايو."
-    },
-    "pt": {
-     "title": "Murat Gassiev avisa Anthony Joshua para cumprir a palavra após vitória sobre Tyson Fury",
-     "sum": "Murat Gassiev, dono de um título peso-pesado da WBA, quer que Anthony Joshua o enfrente a seguir, depois de vencer Tyson Fury por decisão majoritária em Cardiff. Gassiev aceita adiar a volta prevista para março para abril ou maio."
-    },
-    "id": {
-     "title": "Murat Gassiev ingatkan Anthony Joshua tepati janji usai menang atas Tyson Fury",
-     "sum": "Murat Gassiev, pemegang gelar kelas berat WBA, ingin Anthony Joshua menghadapinya berikutnya setelah Joshua mengalahkan Tyson Fury dengan angka mayoritas di Cardiff. Gassiev siap menunda comeback Maret ke April atau Mei."
-    },
-    "fr": {
-     "title": "Murat Gassiev prévient Anthony Joshua de tenir parole après sa victoire sur Tyson Fury",
-     "sum": "Murat Gassiev, détenteur d'un titre WBA des lourds, veut affronter Anthony Joshua ensuite, après la victoire de Joshua sur Tyson Fury par décision majoritaire à Cardiff. Gassiev est prêt à décaler son retour de mars à avril ou mai."
-    },
-    "ja": {
-     "title": "Murat Gassiev、Tyson Furyに勝ったAnthony Joshuaに約束を守るよう警告",
-     "sum": "WBAヘビー級王座を持つMurat Gassievは、カーディフでTyson Furyに判定2-0で勝ったAnthony Joshuaに次戦で自分と戦うよう求めている。3月予定の復帰戦を4月か5月にずらす用意もあるという。"
-    },
-    "ru": {
-     "title": "Murat Gassiev предупредил Anthony Joshua сдержать слово после победы над Tyson Fury",
-     "sum": "Murat Gassiev, владеющий титулом WBA в супертяжёлом весе, хочет, чтобы Anthony Joshua следующим встретился с ним после победы над Tyson Fury решением большинства в Кардиффе. Gassiev готов перенести возвращение с марта на апрель или май."
-    },
-    "th": {
-     "title": "Murat Gassiev เตือน Anthony Joshua ให้รักษาคำพูดหลังชนะ Tyson Fury",
-     "sum": "Murat Gassiev ผู้ครองแชมป์เฮฟวีเวต WBA ต้องการให้ Anthony Joshua เจอกับเขาเป็นไฟต์ต่อไป หลัง Joshua ชนะคะแนนเสียงข้างมาก Tyson Fury ที่คาร์ดิฟฟ์ Gassiev พร้อมเลื่อนการกลับมาจากมีนาคมเป็นเมษายนหรือพฤษภาคม"
-    },
-    "de": {
-     "title": "Murat Gassiev ermahnt Anthony Joshua nach Sieg über Tyson Fury, sein Wort zu halten",
-     "sum": "Murat Gassiev, Inhaber eines WBA-Schwergewichtstitels, will als Nächstes gegen Anthony Joshua boxen, nachdem dieser Tyson Fury in Cardiff nach Mehrheitsentscheidung besiegte. Gassiev würde sein für März geplantes Comeback auf April oder Mai verschieben."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r5ae9b4e450",
    "org": "Boksen",
    "date": "2026-12-13",
@@ -10522,67 +10489,6 @@
    "img": "img/5eba07c602c3.jpg",
    "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
-  },
-  {
-   "id": "r3b5ec60f3c",
-   "org": "ONE",
-   "date": "2026-12-13",
-   "ts": 1797127200.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/features/3-massive-reasons-to-watch-the-inner-circle-43-on-december-18/",
-   "title": "3 Massive Reasons To Watch The Inner Circle 43 On December 18",
-   "spoiler": false,
-   "sum": "ONE previews The Inner Circle 43 at Lumpinee Stadium in Bangkok on 18 December, featuring two world title fights: Nico Carrillo vs Nabil Anane and Prajanchai vs Aliff Sor Dechapan.",
-   "tr": {
-    "nl": {
-     "title": "3 grote redenen om The Inner Circle 43 op 18 december te kijken",
-     "sum": "ONE blikt vooruit op The Inner Circle 43 in het Lumpinee Stadium in Bangkok op 18 december, met twee wereldtitelgevechten: Nico Carrillo tegen Nabil Anane en Prajanchai tegen Aliff Sor Dechapan."
-    },
-    "es": {
-     "title": "3 grandes razones para ver The Inner Circle 43 el 18 de diciembre",
-     "sum": "ONE presenta The Inner Circle 43, en el Lumpinee Stadium de Bangkok el 18 de diciembre, con dos peleas por título mundial: Nico Carrillo contra Nabil Anane y Prajanchai contra Aliff Sor Dechapan."
-    },
-    "zh": {
-     "title": "12月18日观看The Inner Circle 43的3大理由",
-     "sum": "ONE前瞻12月18日在曼谷Lumpinee体育场举行的The Inner Circle 43，包含两场世界冠军战：Nico Carrillo对阵Nabil Anane，Prajanchai对阵Aliff Sor Dechapan。"
-    },
-    "ar": {
-     "title": "3 أسباب كبيرة لمشاهدة The Inner Circle 43 يوم 18 ديسمبر",
-     "sum": "تستعرض ONE حدث The Inner Circle 43 على ملعب Lumpinee في بانكوك يوم 18 ديسمبر، والذي يضم نزالين على لقبين عالميين: Nico Carrillo ضد Nabil Anane وPrajanchai ضد Aliff Sor Dechapan."
-    },
-    "pt": {
-     "title": "3 grandes motivos para assistir ao The Inner Circle 43 em 18 de dezembro",
-     "sum": "O ONE apresenta o The Inner Circle 43, no Lumpinee Stadium, em Bangkok, em 18 de dezembro, com duas disputas de título mundial: Nico Carrillo contra Nabil Anane e Prajanchai contra Aliff Sor Dechapan."
-    },
-    "id": {
-     "title": "3 Alasan Besar untuk Menonton The Inner Circle 43 pada 18 Desember",
-     "sum": "ONE mengulas The Inner Circle 43 di Lumpinee Stadium, Bangkok, pada 18 Desember, dengan dua laga perebutan gelar dunia: Nico Carrillo vs Nabil Anane dan Prajanchai vs Aliff Sor Dechapan."
-    },
-    "fr": {
-     "title": "3 grandes raisons de regarder The Inner Circle 43 le 18 décembre",
-     "sum": "ONE présente The Inner Circle 43, au Lumpinee Stadium de Bangkok le 18 décembre, avec deux combats pour un titre mondial : Nico Carrillo contre Nabil Anane et Prajanchai contre Aliff Sor Dechapan."
-    },
-    "ja": {
-     "title": "12月18日のThe Inner Circle 43を見逃せない3つの理由",
-     "sum": "ONEが12月18日にバンコクのルンピニー・スタジアムで開催されるThe Inner Circle 43をプレビュー。Nico Carrillo対Nabil Anane、Prajanchai対Aliff Sor Dechapanの2つの世界タイトル戦が組まれている。"
-    },
-    "ru": {
-     "title": "3 веские причины посмотреть The Inner Circle 43 18 декабря",
-     "sum": "ONE анонсирует The Inner Circle 43 на стадионе Lumpinee в Бангкоке 18 декабря с двумя титульными боями: Nico Carrillo против Nabil Anane и Prajanchai против Aliff Sor Dechapan."
-    },
-    "th": {
-     "title": "3 เหตุผลสำคัญที่ต้องดู The Inner Circle 43 วันที่ 18 ธันวาคม",
-     "sum": "ONE พรีวิวศึก The Inner Circle 43 ที่สนามมวยลุมพินี กรุงเทพฯ วันที่ 18 ธันวาคม ซึ่งมีไฟต์ชิงแชมป์โลกสองคู่ ได้แก่ Nico Carrillo พบ Nabil Anane และ Prajanchai พบ Aliff Sor Dechapan"
-    },
-    "de": {
-     "title": "3 gute Gründe, The Inner Circle 43 am 18. Dezember zu schauen",
-     "sum": "ONE gibt einen Ausblick auf The Inner Circle 43 im Lumpinee Stadium in Bangkok am 18. Dezember mit zwei WM-Kämpfen: Nico Carrillo gegen Nabil Anane und Prajanchai gegen Aliff Sor Dechapan."
-    }
-   },
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r5cb265d1b1",
