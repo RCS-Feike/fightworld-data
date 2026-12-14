@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-14T16:50:02+00:00",
+ "at": "2026-12-14T18:00:57+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-14T16:50:02+00:00",
+  "news": "2026-12-14T18:00:57+00:00",
   "cards": "2026-12-14T16:07:20+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
@@ -8583,6 +8583,62 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "r75688151a2",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797270813.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/judah-on-wilder-ko-defeat-to-bakole/",
+   "title": "Zab Judah sum’s up Deontay Wilder’s third round knockout defeat to Martin Bakole",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rce378b4965",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797267600.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/frank-warren-blames-referee-howard-foster-for-awful-joshua-fury-fight",
+   "title": "Frank Warren blames referee Howard Foster for 'awful' Joshua-Fury fight",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r3154cb436f",
+   "org": "UFC",
+   "date": "2026-12-14",
+   "ts": 1797267588.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/14/jacqueline-cavalcanti-responds-lack-humanity-montague-harrison/",
+   "title": "Jacqueline Cavalcanti Responds to Lack of “Basic Humanity” Shown by Montague, Harrison Following UFC 335 Injury",
+   "spoiler": false,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "r374a8a203d",
+   "org": "UFC",
+   "date": "2026-12-14",
+   "ts": 1797267351.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/dana-white-ufc-335-thoughts-2026-zuffa-boxings-first-year-more",
+   "title": "Dana White On UFC 335, Thoughts On 2026, Zuffa Boxing’s First Year + More",
+   "spoiler": false,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
    "id": "r3a54c3d2fb",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -8830,20 +8886,6 @@
    "url": "https://boxingnewsonline.net/news/haye-on-current-heavy-who-beat-hims/",
    "title": "David Haye names the only current heavyweight who could beat him in his prime",
    "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rb17c2575fc",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797244347.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/heavy-champion-says-fury-should-retire/",
-   "title": "Heavyweight world champion says ‘washed up’ Tyson Fury should retire after Anthony Joshua loss",
-   "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
@@ -10158,67 +10200,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "r6e762f3c4d",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797185513.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/13/ufc-335-michelle-montague-arm-snap/",
-   "title": "Michelle Montague Reacts to Cavalcanti’s Arm Snapping at UFC 335",
-   "spoiler": false,
-   "sum": "Michelle Montague spoke about her second-round submission win over Jacqueline Cavalcanti at UFC 335 in Las Vegas on 12 December.",
-   "tr": {
-    "nl": {
-     "title": "Michelle Montague reageert op het moment met Cavalcanti's arm op UFC 335",
-     "sum": "Michelle Montague vertelde over haar zege via submissie in de tweede ronde op Jacqueline Cavalcanti op UFC 335 in Las Vegas op 12 december."
-    },
-    "es": {
-     "title": "Michelle Montague reacciona a la lesión de brazo de Cavalcanti en UFC 335",
-     "sum": "Michelle Montague habló de su victoria por sumisión en el segundo asalto sobre Jacqueline Cavalcanti en UFC 335, en Las Vegas, el 12 de diciembre."
-    },
-    "zh": {
-     "title": "Michelle Montague回应UFC 335上Cavalcanti手臂受伤一幕",
-     "sum": "Michelle Montague谈到了她12月12日在拉斯维加斯UFC 335上第二回合降服Jacqueline Cavalcanti的胜利。"
-    },
-    "ar": {
-     "title": "Michelle Montague تعلّق على إصابة ذراع Cavalcanti في UFC 335",
-     "sum": "تحدثت Michelle Montague عن فوزها بالاستسلام في الجولة الثانية على Jacqueline Cavalcanti في UFC 335 بلاس فيغاس يوم 12 ديسمبر."
-    },
-    "pt": {
-     "title": "Michelle Montague reage à lesão no braço de Cavalcanti no UFC 335",
-     "sum": "Michelle Montague falou sobre a vitória por finalização no segundo round sobre Jacqueline Cavalcanti no UFC 335, em Las Vegas, em 12 de dezembro."
-    },
-    "id": {
-     "title": "Michelle Montague tanggapi insiden lengan Cavalcanti di UFC 335",
-     "sum": "Michelle Montague berbicara tentang kemenangan submission ronde kedua atas Jacqueline Cavalcanti di UFC 335, Las Vegas, 12 Desember."
-    },
-    "fr": {
-     "title": "Michelle Montague réagit à la blessure au bras de Cavalcanti à l'UFC 335",
-     "sum": "Michelle Montague a évoqué sa victoire par soumission au deuxième round face à Jacqueline Cavalcanti à l'UFC 335 à Las Vegas le 12 décembre."
-    },
-    "ja": {
-     "title": "Michelle Montague、UFC 335でのCavalcantiの腕の負傷について語る",
-     "sum": "Michelle Montagueが、12月12日にラスベガスで行われたUFC 335でJacqueline Cavalcantiに2ラウンド一本勝ちした試合について語った。"
-    },
-    "ru": {
-     "title": "Michelle Montague отреагировала на травму руки Cavalcanti на UFC 335",
-     "sum": "Michelle Montague рассказала о победе сдачей во втором раунде над Jacqueline Cavalcanti на UFC 335 в Лас-Вегасе 12 декабря."
-    },
-    "th": {
-     "title": "Michelle Montague เผยความรู้สึกต่อเหตุการณ์แขนของ Cavalcanti ที่ UFC 335",
-     "sum": "Michelle Montague พูดถึงชัยชนะด้วยการซับมิชชันในยกที่สองเหนือ Jacqueline Cavalcanti ในศึก UFC 335 ที่ลาสเวกัส 12 ธันวาคม"
-    },
-    "de": {
-     "title": "Michelle Montague reagiert auf Cavalcantis Armverletzung bei UFC 335",
-     "sum": "Michelle Montague sprach über ihren Aufgabesieg in der zweiten Runde gegen Jacqueline Cavalcanti bei UFC 335 in Las Vegas am 12. Dezember."
-    }
-   },
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
    "id": "r61d7d5296f",
    "org": "Boksen",
    "date": "2026-12-13",
@@ -10273,67 +10254,6 @@
     "de": {
      "title": "George Foremans ungeschlagener Sohn (18-0) will ersten K.o. seit dem Tod des Vaters",
      "sum": "Schwergewichtler George Foreman III (18-0) boxt erstmals seit dem Tod seines Vaters, über sechs Runden im Gulfstream Park in Hallandale, Florida, am 16. Januar 2027. Sein Gegner steht noch nicht fest."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r5ae9b4e450",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797177101.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/frank-warren-on-tyson-fury-maybe-its-time-to-call-it-a-day",
-   "title": "Frank Warren on Tyson Fury: 'Maybe it's time to call it a day'",
-   "spoiler": false,
-   "sum": "Promoter Frank Warren says Tyson Fury (36-3-1), 38, may need to consider retirement after his loss to Anthony Joshua at Cardiff's Principality Stadium on 11 December. He says a serious talk is planned.",
-   "tr": {
-    "nl": {
-     "title": "Frank Warren over Tyson Fury: 'Misschien is het tijd om te stoppen'",
-     "sum": "Promotor Frank Warren zegt dat Tyson Fury (36-3-1), 38 jaar, misschien moet stoppen na zijn nederlaag tegen Anthony Joshua in het Principality Stadium in Cardiff op 11 december. Er komt een serieus gesprek."
-    },
-    "es": {
-     "title": "Frank Warren sobre Tyson Fury: 'Quizás es hora de retirarse'",
-     "sum": "El promotor Frank Warren dice que Tyson Fury (36-3-1), de 38 años, quizá deba plantearse la retirada tras su derrota ante Anthony Joshua en el Principality Stadium de Cardiff el 11 de diciembre. Habrá una conversación seria."
-    },
-    "zh": {
-     "title": "Frank Warren谈Tyson Fury：“也许是时候退役了”",
-     "sum": "推广人Frank Warren表示，38岁的Tyson Fury（36-3-1）在12月11日于加的夫Principality Stadium输给Anthony Joshua后，或许该考虑退役。双方计划进行一次认真的谈话。"
-    },
-    "ar": {
-     "title": "Frank Warren عن Tyson Fury: «ربما حان وقت الاعتزال»",
-     "sum": "يقول المروّج Frank Warren إن Tyson Fury (36-3-1) البالغ 38 عامًا قد يحتاج إلى التفكير في الاعتزال بعد خسارته أمام Anthony Joshua على ملعب Principality في كارديف يوم 11 ديسمبر، وإن حديثًا جادًا مخطط له."
-    },
-    "pt": {
-     "title": "Frank Warren sobre Tyson Fury: 'Talvez seja hora de parar'",
-     "sum": "O promotor Frank Warren diz que Tyson Fury (36-3-1), de 38 anos, talvez precise pensar na aposentadoria após a derrota para Anthony Joshua no Principality Stadium, em Cardiff, em 11 de dezembro. Uma conversa séria está prevista."
-    },
-    "id": {
-     "title": "Frank Warren soal Tyson Fury: 'Mungkin sudah waktunya pensiun'",
-     "sum": "Promotor Frank Warren mengatakan Tyson Fury (36-3-1), 38 tahun, mungkin perlu mempertimbangkan pensiun setelah kalah dari Anthony Joshua di Principality Stadium, Cardiff, 11 Desember. Pembicaraan serius sudah direncanakan."
-    },
-    "fr": {
-     "title": "Frank Warren sur Tyson Fury : « Il est peut-être temps d'arrêter »",
-     "sum": "Le promoteur Frank Warren estime que Tyson Fury (36-3-1), 38 ans, devrait peut-être envisager la retraite après sa défaite face à Anthony Joshua au Principality Stadium de Cardiff le 11 décembre. Une discussion sérieuse est prévue."
-    },
-    "ja": {
-     "title": "Frank WarrenがTyson Furyについて「引退の時かもしれない」",
-     "sum": "プロモーターのFrank Warrenは、12月11日にカーディフのPrincipality StadiumでAnthony Joshuaに敗れた38歳のTyson Fury（36-3-1）について、引退を考える時かもしれないと語った。真剣な話し合いを予定しているという。"
-    },
-    "ru": {
-     "title": "Frank Warren о Tyson Fury: «Возможно, пора завершать»",
-     "sum": "Промоутер Frank Warren считает, что 38-летнему Tyson Fury (36-3-1), возможно, стоит подумать о завершении карьеры после поражения от Anthony Joshua на Principality Stadium в Кардиффе 11 декабря. Запланирован серьёзный разговор."
-    },
-    "th": {
-     "title": "Frank Warren พูดถึง Tyson Fury: 'บางทีอาจถึงเวลาแขวนนวม'",
-     "sum": "โปรโมเตอร์ Frank Warren กล่าวว่า Tyson Fury (36-3-1) วัย 38 ปี อาจต้องพิจารณาเลิกชกหลังแพ้ Anthony Joshua ที่ Principality Stadium คาร์ดิฟฟ์ เมื่อ 11 ธันวาคม และจะมีการพูดคุยกันอย่างจริงจัง"
-    },
-    "de": {
-     "title": "Frank Warren über Tyson Fury: „Vielleicht ist es Zeit aufzuhören“",
-     "sum": "Promoter Frank Warren meint, Tyson Fury (36-3-1), 38, sollte nach seiner Niederlage gegen Anthony Joshua im Principality Stadium in Cardiff am 11. Dezember vielleicht ans Karriereende denken. Ein ernstes Gespräch ist geplant."
     }
    },
    "img": "img/b3df6f0165cf.jpg",
@@ -10646,67 +10566,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
-   "id": "rbe633de6f9",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797134400.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/sean-strickland-defends-middleweight-title-against-nassourdine-imavov-orlando-jorge-masvidal-mike-perry",
-   "title": "Sean Strickland Defends Middleweight Title Against Nassourdine Imavov In Orlando, Jorge Masvidal And Mike Perry Return To Octagon",
-   "spoiler": false,
-   "sum": "Middleweight champion Sean Strickland defends his title in a rematch with Nassourdine Imavov at UFC 337 at the Kia Center in Orlando on 20 February. Jorge Masvidal faces Mike Perry in the co-main event.",
-   "tr": {
-    "nl": {
-     "title": "Sean Strickland verdedigt middengewichttitel tegen Nassourdine Imavov in Orlando, Jorge Masvidal en Mike Perry keren terug in de Octagon",
-     "sum": "Middengewichtkampioen Sean Strickland verdedigt zijn titel in een rematch tegen Nassourdine Imavov bij UFC 337 in het Kia Center in Orlando op 20 februari. In het co-hoofdgevecht treft Jorge Masvidal Mike Perry."
-    },
-    "es": {
-     "title": "Sean Strickland defiende el título de peso medio ante Nassourdine Imavov en Orlando; Jorge Masvidal y Mike Perry vuelven al Octágono",
-     "sum": "El campeón de peso medio Sean Strickland defiende su título en una revancha contra Nassourdine Imavov en UFC 337, en el Kia Center de Orlando, el 20 de febrero. Jorge Masvidal se mide a Mike Perry en el coestelar."
-    },
-    "zh": {
-     "title": "Sean Strickland将在奥兰多对Nassourdine Imavov卫冕中量级金腰带，Jorge Masvidal与Mike Perry重返八角笼",
-     "sum": "中量级冠军Sean Strickland将于2月20日在奥兰多Kia Center举行的UFC 337上与Nassourdine Imavov二番战卫冕。联合主赛为Jorge Masvidal对阵Mike Perry。"
-    },
-    "ar": {
-     "title": "Sean Strickland يدافع عن لقب الوزن المتوسط أمام Nassourdine Imavov في أورلاندو، وعودة Jorge Masvidal وMike Perry إلى الأوكتاغون",
-     "sum": "يدافع بطل الوزن المتوسط Sean Strickland عن لقبه في نزال إعادة أمام Nassourdine Imavov في UFC 337 بمركز Kia Center في أورلاندو يوم 20 فبراير. ويواجه Jorge Masvidal منافسه Mike Perry في النزال الرئيسي المشترك."
-    },
-    "pt": {
-     "title": "Sean Strickland defende o cinturão dos médios contra Nassourdine Imavov em Orlando; Jorge Masvidal e Mike Perry voltam ao Octógono",
-     "sum": "O campeão dos médios Sean Strickland defende o título em revanche contra Nassourdine Imavov no UFC 337, no Kia Center, em Orlando, em 20 de fevereiro. Jorge Masvidal enfrenta Mike Perry na luta coprincipal."
-    },
-    "id": {
-     "title": "Sean Strickland Pertahankan Gelar Kelas Menengah Melawan Nassourdine Imavov di Orlando, Jorge Masvidal dan Mike Perry Kembali ke Octagon",
-     "sum": "Juara kelas menengah Sean Strickland mempertahankan gelarnya dalam laga ulang melawan Nassourdine Imavov di UFC 337 di Kia Center, Orlando, pada 20 Februari. Jorge Masvidal menghadapi Mike Perry di laga co-main event."
-    },
-    "fr": {
-     "title": "Sean Strickland défend son titre des poids moyens contre Nassourdine Imavov à Orlando, retour de Jorge Masvidal et Mike Perry dans l'Octogone",
-     "sum": "Le champion des poids moyens Sean Strickland remet son titre en jeu lors d'une revanche contre Nassourdine Imavov à l'UFC 337, au Kia Center d'Orlando, le 20 février. Jorge Masvidal affronte Mike Perry en co-main event."
-    },
-    "ja": {
-     "title": "Sean StricklandがオーランドでNassourdine Imavov相手にミドル級王座防衛戦、Jorge MasvidalとMike Perryがオクタゴンへ復帰",
-     "sum": "ミドル級王者Sean Stricklandが2月20日、オーランドのKia Centerで開催のUFC 337でNassourdine Imavovとの再戦に臨み、王座防衛を目指す。セミメインはJorge Masvidal対Mike Perry。"
-    },
-    "ru": {
-     "title": "Sean Strickland защитит титул в среднем весе против Nassourdine Imavov в Орландо, Jorge Masvidal и Mike Perry возвращаются в октагон",
-     "sum": "Чемпион в среднем весе Sean Strickland защитит титул в реванше с Nassourdine Imavov на UFC 337 в Kia Center в Орландо 20 февраля. В со-главном бою Jorge Masvidal встретится с Mike Perry."
-    },
-    "th": {
-     "title": "Sean Strickland ป้องกันแชมป์มิดเดิลเวทพบ Nassourdine Imavov ที่ออร์แลนโด Jorge Masvidal และ Mike Perry กลับสู่กรงแปดเหลี่ยม",
-     "sum": "Sean Strickland แชมป์รุ่นมิดเดิลเวท จะป้องกันแชมป์ในไฟต์รีแมตช์กับ Nassourdine Imavov ในศึก UFC 337 ที่ Kia Center ออร์แลนโด วันที่ 20 กุมภาพันธ์ ส่วนคู่รองเป็น Jorge Masvidal พบ Mike Perry"
-    },
-    "de": {
-     "title": "Sean Strickland verteidigt Mittelgewichtstitel gegen Nassourdine Imavov in Orlando, Jorge Masvidal und Mike Perry kehren ins Octagon zurück",
-     "sum": "Mittelgewichts-Champion Sean Strickland verteidigt seinen Titel am 20. Februar bei UFC 337 im Kia Center in Orlando in einem Rückkampf gegen Nassourdine Imavov. Im Co-Main-Event trifft Jorge Masvidal auf Mike Perry."
-    }
-   },
-   "img": "img/5eba07c602c3.jpg",
-   "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
-  },
-  {
    "id": "r5cb265d1b1",
    "org": "UFC",
    "date": "2026-12-12",
@@ -10824,6 +10683,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "r6111d1ef28",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121220/moses-itauma-vs-arslanbek-makhmudov-official-for-february-6th-in-london",
+   "title": "Moses Itauma vs Arslanbek Makhmudov official for February 6th in London",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "re24e1a56da",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -10847,20 +10720,6 @@
    "url": "https://www.badlefthook.com/boxing-news/121207/dana-white-expects-to-claim-eventual-win-over-rival-eddie-hearn-boxing-news-2026",
    "title": "‘I’m going to wipe him out’: Dana White says he’ll claim eventual win over rival Eddie Hearn",
    "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rc854c3c8f9",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121203/tim-tszyu-says-hes-still-determined-to-carry-on-after-knockout-loss-to-erislandy-lara-boxing-news-2026",
-   "title": "‘So close, yet so far’: Tim Tszyu says he’s still determined to carry on after knockout loss to Erislandy Lara",
-   "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
