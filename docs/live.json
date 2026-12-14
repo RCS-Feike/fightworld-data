@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-14T10:40:15+00:00",
+ "at": "2026-12-14T10:54:31+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-14T09:43:32+00:00",
+  "news": "2026-12-14T10:54:31+00:00",
   "cards": "2026-12-14T09:57:52+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
@@ -8583,6 +8583,34 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "rb17c2575fc",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797244347.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/heavy-champion-says-fury-should-retire/",
+   "title": "Heavyweight world champion says ‘washed up’ Tyson Fury should retire after Anthony Joshua loss",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r0b6e637c24",
+   "org": "ONE",
+   "date": "2026-12-14",
+   "ts": 1797243500.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/pawel-jaworski-claims-double-gold-helena-crevar-repeats-at-2026-ibjjf-no-gi-world-championship/",
+   "title": "Pawel Jaworski Claims Double Gold, Helena Crevar Repeats At 2026 IBJJF No-Gi World Championship",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "r2eb64636e9",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -8592,9 +8620,6 @@
    "url": "https://boxingnewsonline.net/news/audley-harrison-on-fury-after-aj/",
    "title": "Audley Harrison sums up Tyson Fury’s current ability after clear Anthony Joshua defeat",
    "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
    "sum": "Former Olympic champion Audley Harrison gave his view on Tyson Fury's current level after Fury lost a majority decision to Anthony Joshua at the Principality Stadium in Cardiff.",
    "tr": {
     "nl": {
@@ -8641,7 +8666,10 @@
      "title": "Audley Harrison fasst Tyson Furys aktuelles Niveau nach klarer Niederlage gegen Anthony Joshua zusammen",
      "sum": "Der frühere Olympiasieger Audley Harrison äußerte sich zu Tyson Furys aktuellem Niveau, nachdem Fury im Principality Stadium in Cardiff gegen Anthony Joshua nach Punkten (Mehrheitsentscheidung) verlor."
     }
-   }
+   },
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r68b16c5d2d",
@@ -8653,9 +8681,6 @@
    "url": "https://www.worldboxingnews.com/anthony-joshua-third-world-title/",
    "title": "Anthony Joshua Is a Three-Time Champ but ‘Belt Doesn’t Matter’",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
    "sum": "After beating Tyson Fury in Cardiff for the vacant WBA heavyweight title, Anthony Joshua is a three-time world champion. Promoter Eddie Hearn played down a mandatory defence against Murat Gassiev.",
    "tr": {
     "nl": {
@@ -8702,7 +8727,10 @@
      "title": "Anthony Joshua ist dreifacher Champion, aber „der Gürtel ist egal“",
      "sum": "Nach seinem Sieg über Tyson Fury in Cardiff um den vakanten WBA-Schwergewichtstitel ist Anthony Joshua dreifacher Weltmeister. Promoter Eddie Hearn spielte eine Pflichtverteidigung gegen Murat Gassiev herunter."
     }
-   }
+   },
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rca0b33b62b",
@@ -8714,9 +8742,6 @@
    "url": "https://www.onefc.com/news/dont-lose-hope-or-faith-in-me-yet-songchainoi-reflects-on-turbulent-times-after-comeback-win/",
    "title": "‘Don’t Lose Hope Or Faith In Me Yet’ – Songchainoi Reflects On Turbulent Times After Comeback Win",
    "spoiler": true,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg",
    "sum": "Thai fighter Songchainoi Kiatsongrit ended a three-fight losing run with a unanimous decision over Rifdean Masdor at The Inner Circle 42 at Lumpinee Stadium, Bangkok, on 11 December. He hopes for a rematch with champion Nadaka Yoshinari.",
    "tr": {
     "nl": {
@@ -8763,7 +8788,10 @@
      "title": "„Verliert noch nicht die Hoffnung oder den Glauben an mich“ – Songchainoi blickt nach Comeback-Sieg auf turbulente Zeiten zurück",
      "sum": "Der Thailänder Songchainoi Kiatsongrit beendete eine Serie von drei Niederlagen mit einem einstimmigen Punktsieg über Rifdean Masdor bei The Inner Circle 42 im Lumpinee Stadium in Bangkok am 11. Dezember. Er hofft auf ein Rematch mit Champion Nadaka Yoshinari."
     }
-   }
+   },
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r5433381a19",
@@ -8775,9 +8803,6 @@
    "url": "https://www.boxingnews24.com/2026/12/canelo-alvarez-ignores-erislandy-lara-again-as-jermall-charlo-gets-tokyo-spot/",
    "title": "Canelo Alvarez Ignores Erislandy Lara Again as Jermall Charlo Gets Tokyo Spot",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
    "sum": "After Erislandy Lara's knockout of Tim Tszyu, Canelo Alvarez is again linked with other opponents, with Jermall Charlo reportedly lined up for a bout in Tokyo in March 2027 backed by Turki Alalshikh.",
    "tr": {
     "nl": {
@@ -8824,7 +8849,10 @@
      "title": "Canelo Alvarez ignoriert Erislandy Lara erneut, Jermall Charlo erhält den Platz in Tokio",
      "sum": "Nach Erislandy Laras K.-o.-Sieg über Tim Tszyu wird Canelo Alvarez erneut mit anderen Gegnern verbunden: Berichten zufolge ist Jermall Charlo für einen Kampf in Tokio im März 2027 vorgesehen, unterstützt von Turki Alalshikh."
     }
-   }
+   },
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r909c4a103d",
@@ -8836,9 +8864,6 @@
    "url": "https://www.boxingnews24.com/2026/12/turki-alalshikh-begs-dana-white-for-alcatraz-boxing-card/",
    "title": "Turki Alalshikh Begs Dana White for Alcatraz Boxing Card",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
    "sum": "Turki Alalshikh said in Cardiff that he wants TKO's Dana White and Nick Khan to stage a boxing event on Alcatraz Island near San Francisco. The plan faces major logistical hurdles.",
    "tr": {
     "nl": {
@@ -8885,7 +8910,10 @@
      "title": "Turki Alalshikh fleht Dana White um Box-Abend auf Alcatraz an",
      "sum": "Turki Alalshikh sagte in Cardiff, er wolle, dass Dana White und Nick Khan von TKO eine Boxveranstaltung auf der Insel Alcatraz bei San Francisco ausrichten. Der Plan stößt auf große logistische Hürden."
     }
-   }
+   },
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r526692b68c",
@@ -8897,9 +8925,6 @@
    "url": "https://www.onefc.com/news/hes-got-more-to-lose-nabil-anane-turns-up-heat-on-nico-carrillo-ahead-of-one-world-title-rematch/",
    "title": "‘He’s Got More To Lose’ – Nabil Anane Turns Up Heat On Nico Carrillo Ahead Of ONE World Title Rematch",
    "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg",
    "sum": "Nabil Anane meets ONE Featherweight Muay Thai World Champion Nico Carrillo in a rematch at The Inner Circle 43 at Lumpinee Stadium, Bangkok, on 18 December. Anane won their first meeting in January 2025 by first-round TKO.",
    "tr": {
     "nl": {
@@ -8946,7 +8971,10 @@
      "title": "„Er hat mehr zu verlieren“ – Nabil Anane erhöht vor ONE-WM-Rückkampf den Druck auf Nico Carrillo",
      "sum": "Nabil Anane trifft bei The Inner Circle 43 im Lumpinee Stadium in Bangkok am 18. Dezember im Rückkampf auf ONE-Weltmeister im Muay Thai Federgewicht Nico Carrillo. Anane gewann das erste Duell im Januar 2025 durch TKO in Runde eins."
     }
-   }
+   },
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r5bc1f4369d",
@@ -8958,9 +8986,6 @@
    "url": "https://cagesidepress.com/2026/12/13/ufc-335-junior-tafa-sacrifice/",
    "title": "Junior Tafa Outlines Sacrifice He Made to Fight at UFC 335",
    "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg",
    "sum": "Heavyweight Junior Tafa spoke about what he gave up to take his fight at UFC 335, held on 12 December at T-Mobile Arena in Las Vegas.",
    "tr": {
     "nl": {
@@ -9007,7 +9032,10 @@
      "title": "Junior Tafa schildert sein Opfer für den Kampf bei UFC 335",
      "sum": "Schwergewicht Junior Tafa sprach darüber, was er aufgab, um bei UFC 335 am 12. Dezember in der T-Mobile Arena in Las Vegas zu kämpfen."
     }
-   }
+   },
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "rf96b96f654",
@@ -9019,9 +9047,6 @@
    "url": "https://www.boxingnews24.com/2026/12/devin-haney-plans-to-handicap-liam-paro-offense-saturday/",
    "title": "Devin Haney Plans to Handicap Liam Paro Offense Saturday",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
    "sum": "WBO welterweight champion Devin Haney outlined his plan to neutralise IBF champion Liam Paro's left hand before their unification bout on Saturday 19 December at the Chase Center in San Francisco.",
    "tr": {
     "nl": {
@@ -9068,7 +9093,10 @@
      "title": "Devin Haney will Liam Paros Offensive am Samstag ausbremsen",
      "sum": "WBO-Weltergewichtschampion Devin Haney erläuterte, wie er die linke Hand von IBF-Champion Liam Paro neutralisieren will, vor ihrem Vereinigungskampf am Samstag, 19. Dezember, im Chase Center in San Francisco."
     }
-   }
+   },
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rb14a1be08a",
@@ -9080,9 +9108,6 @@
    "url": "https://www.bjpenn.com/mma-news/ufc/dana-white-questions-if-charles-oliveira-was-in-right-mind-frame-prior-to-ko-loss-at-ufc-335/?utm_source=rss&utm_medium=rss&utm_campaign=dana-white-questions-if-charles-oliveira-was-in-right-mind-frame-prior-to-ko-loss-at-ufc-335",
    "title": "Dana White questions if Charles Oliveira was in right mind frame prior to KO loss at UFC 335",
    "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg",
    "sum": "UFC president Dana White questioned whether Charles Oliveira was in the right frame of mind before his first-round knockout loss to Diego Lopes at UFC 335 in Las Vegas on 12 December.",
    "tr": {
     "nl": {
@@ -9129,7 +9154,10 @@
      "title": "Dana White zweifelt an Charles Oliveiras mentaler Verfassung vor K.-o.-Niederlage bei UFC 335",
      "sum": "UFC-Präsident Dana White fragte sich, ob Charles Oliveira vor seiner K.-o.-Niederlage in Runde eins gegen Diego Lopes bei UFC 335 in Las Vegas am 12. Dezember mental richtig eingestellt war."
     }
-   }
+   },
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "r60cf2b984c",
@@ -9141,9 +9169,6 @@
    "url": "https://www.boxingnews24.com/2026/12/eddie-hearn-targets-beterbiev-trilogy-or-canelo-for-bivol/",
    "title": "Eddie Hearn Targets Beterbiev Trilogy or Canelo for Bivol",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
    "sum": "After Dmitry Bivol beat Callum Smith by unanimous decision in Yekaterinburg, Russia, promoter Eddie Hearn named a third fight with Artur Beterbiev or a rematch with Canelo Alvarez as the next options.",
    "tr": {
     "nl": {
@@ -9190,7 +9215,10 @@
      "title": "Eddie Hearn peilt für Bivol Beterbiev-Trilogie oder Canelo an",
      "sum": "Nach Dmitry Bivols einstimmigem Punktsieg über Callum Smith in Jekaterinburg, Russland, nannte Promoter Eddie Hearn einen dritten Kampf gegen Artur Beterbiev oder ein Rematch mit Canelo Alvarez als nächste Optionen."
     }
-   }
+   },
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r132300d821",
@@ -9202,9 +9230,6 @@
    "url": "https://cagesidepress.com/2026/12/13/ufc-335-john-yannis-wants-full-camp-next/",
    "title": "UFC 335: John Yannis Wants a Full Camp Next",
    "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg",
    "sum": "After his fight at UFC 335 in Las Vegas on 12 December, John Yannis said he wants a full training camp before his next bout.",
    "tr": {
     "nl": {
@@ -9251,7 +9276,10 @@
      "title": "UFC 335: John Yannis will als Nächstes ein volles Trainingslager",
      "sum": "Nach seinem Kampf bei UFC 335 in Las Vegas am 12. Dezember sagte John Yannis, er wolle vor seinem nächsten Kampf ein vollständiges Trainingslager absolvieren."
     }
-   }
+   },
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "r7362ea0cfb",
@@ -9263,9 +9291,6 @@
    "url": "https://www.boxingnews24.com/2026/12/jesse-rodriguez-insists-he-never-said-no-to-naoya-inoue-despite-team-pricing-him-out/",
    "title": "Jesse Rodriguez Insists He Never Said No to Naoya Inoue Despite Team Pricing Him Out",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
    "sum": "Jesse Rodriguez says he never turned down a fight with Naoya Inoue, after his team reportedly did not accept the offer. Inoue is now set to face Bruce Carrington in March.",
    "tr": {
     "nl": {
@@ -9312,7 +9337,10 @@
      "title": "Jesse Rodriguez beteuert, nie Nein zu Naoya Inoue gesagt zu haben, trotz hoher Forderungen seines Teams",
      "sum": "Jesse Rodriguez sagt, er habe einen Kampf gegen Naoya Inoue nie abgelehnt, nachdem sein Team das Angebot Berichten zufolge nicht annahm. Inoue trifft nun im März auf Bruce Carrington."
     }
-   }
+   },
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rc41636fe24",
@@ -9324,9 +9352,6 @@
    "url": "https://cagesidepress.com/2026/12/13/angela-hill-anime-tinged-ufc-335-face-off/",
    "title": "Angela Hill Opens Up on Anime-Tinged UFC 335 Face-Off",
    "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg",
    "sum": "Angela Hill talked about her anime-themed face-off ahead of her bout at UFC 335 in Las Vegas on 12 December.",
    "tr": {
     "nl": {
@@ -9373,7 +9398,10 @@
      "title": "Angela Hill über ihr Anime-angehauchtes Face-off bei UFC 335",
      "sum": "Angela Hill sprach über ihr Face-off im Anime-Stil vor ihrem Kampf bei UFC 335 in Las Vegas am 12. Dezember."
     }
-   }
+   },
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "r2337e44916",
@@ -9385,9 +9413,6 @@
    "url": "https://www.bjpenn.com/mma-news/ufc/charles-oliveira-apologizes-after-quick-ko-loss-to-diego-lopes-at-ufc-335-today-wasnt-a-good-day/?utm_source=rss&utm_medium=rss&utm_campaign=charles-oliveira-apologizes-after-quick-ko-loss-to-diego-lopes-at-ufc-335-today-wasnt-a-good-day",
    "title": "Charles Oliveira apologizes after quick KO loss to Diego Lopes at UFC 335: “Today wasn’t a good day”",
    "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg",
    "sum": "Charles Oliveira apologised to fans after Diego Lopes knocked him out in the first round of the UFC 335 main event in Las Vegas on 12 December.",
    "tr": {
     "nl": {
@@ -9434,7 +9459,10 @@
      "title": "Charles Oliveira entschuldigt sich nach schneller K.-o.-Niederlage gegen Diego Lopes bei UFC 335: „Heute war kein guter Tag“",
      "sum": "Charles Oliveira entschuldigte sich bei den Fans, nachdem Diego Lopes ihn im Hauptkampf von UFC 335 in Las Vegas am 12. Dezember in Runde eins k.o. schlug."
     }
-   }
+   },
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "ra4ea5f59a9",
@@ -9446,9 +9474,6 @@
    "url": "https://boxingnewsonline.net/news/bivol-on-smith-ability-as-retains-titles/",
    "title": "Dmitry Bivol praises Callum Smith after retaining unified titles",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
    "sum": "Dmitry Bivol kept his unified light heavyweight titles with a wide unanimous decision over Callum Smith in Russia and afterwards explained his game plan and the threat Smith posed.",
    "tr": {
     "nl": {
@@ -9495,7 +9520,10 @@
      "title": "Dmitry Bivol lobt Callum Smith nach Verteidigung seiner vereinigten Titel",
      "sum": "Dmitry Bivol verteidigte seine vereinigten Halbschwergewichtstitel mit einem klaren einstimmigen Punktsieg über Callum Smith in Russland und erklärte danach seinen Plan und Smiths Gefährlichkeit."
     }
-   }
+   },
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r5b7bc276b8",
@@ -9507,9 +9535,6 @@
    "url": "https://boxingnewsonline.net/news/benavidez-predicts-garcia-vs-lopez/",
    "title": "David Benavidez sees only one winner in Ryan Garcia vs Teofimo Lopez: “He’ll KO him”",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
    "sum": "David Benavidez predicts a knockout win for Ryan Garcia over Teofimo Lopez in their planned welterweight unification on 6 February at the MGM Grand Garden Arena in Las Vegas.",
    "tr": {
     "nl": {
@@ -9556,7 +9581,10 @@
      "title": "David Benavidez sieht bei Ryan Garcia gegen Teofimo Lopez nur einen Sieger: „Er schlägt ihn k.o.“",
      "sum": "David Benavidez sagt einen K.-o.-Sieg von Ryan Garcia über Teofimo Lopez in ihrem geplanten Weltergewichts-Vereinigungskampf am 6. Februar in der MGM Grand Garden Arena in Las Vegas voraus."
     }
-   }
+   },
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r4ff5dcc39c",
@@ -10596,67 +10624,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r5635aadd02",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797175015.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/bellew-on-fury-future-after-aj/",
-   "title": "Tony Bellew assesses whether Tyson Fury will ever fight again after Anthony Joshua loss",
-   "spoiler": false,
-   "sum": "Former world champion Tony Bellew said on IFL TV that he expects Tyson Fury to fight again after his majority-decision loss to Anthony Joshua in Cardiff, where Joshua won the WBA 'super' heavyweight title.",
-   "tr": {
-    "nl": {
-     "title": "Tony Bellew beoordeelt of Tyson Fury ooit nog vecht na verlies tegen Anthony Joshua",
-     "sum": "Oud-wereldkampioen Tony Bellew zei bij IFL TV dat hij verwacht dat Tyson Fury nog eens bokst na zijn verlies op meerderheidsbeslissing tegen Anthony Joshua in Cardiff, waar Joshua de WBA 'super'-zwaargewichttitel won."
-    },
-    "es": {
-     "title": "Tony Bellew analiza si Tyson Fury volverá a pelear tras perder con Anthony Joshua",
-     "sum": "El excampeón mundial Tony Bellew dijo en IFL TV que espera que Tyson Fury vuelva a pelear tras su derrota por decisión mayoritaria ante Anthony Joshua en Cardiff, donde Joshua ganó el título pesado 'super' de la WBA."
-    },
-    "zh": {
-     "title": "Tony Bellew评估Tyson Fury输给Anthony Joshua后是否还会再战",
-     "sum": "前世界拳王Tony Bellew在IFL TV上表示，他预计Tyson Fury在加的夫以多数判定输给Anthony Joshua后还会复出。Joshua在该战中赢得WBA“超级”重量级头衔。"
-    },
-    "ar": {
-     "title": "Tony Bellew يقيّم ما إذا كان Tyson Fury سيعود للنزال بعد خسارته أمام Anthony Joshua",
-     "sum": "قال بطل العالم السابق Tony Bellew عبر IFL TV إنه يتوقع عودة Tyson Fury للنزال بعد خسارته بقرار الأغلبية أمام Anthony Joshua في كارديف، حيث فاز Joshua بلقب WBA «سوبر» للوزن الثقيل."
-    },
-    "pt": {
-     "title": "Tony Bellew avalia se Tyson Fury voltará a lutar após derrota para Anthony Joshua",
-     "sum": "O ex-campeão mundial Tony Bellew disse à IFL TV que espera que Tyson Fury volte a lutar após a derrota por decisão majoritária para Anthony Joshua em Cardiff, onde Joshua conquistou o título 'super' dos pesados da WBA."
-    },
-    "id": {
-     "title": "Tony Bellew menilai apakah Tyson Fury akan bertanding lagi usai kalah dari Anthony Joshua",
-     "sum": "Mantan juara dunia Tony Bellew mengatakan di IFL TV bahwa ia yakin Tyson Fury akan bertanding lagi setelah kalah angka mayoritas dari Anthony Joshua di Cardiff, tempat Joshua meraih gelar kelas berat 'super' WBA."
-    },
-    "fr": {
-     "title": "Tony Bellew se demande si Tyson Fury combattra de nouveau après sa défaite contre Anthony Joshua",
-     "sum": "L'ancien champion du monde Tony Bellew a déclaré sur IFL TV qu'il s'attend à revoir Tyson Fury combattre après sa défaite par décision majoritaire face à Anthony Joshua à Cardiff, où Joshua a remporté le titre « super » WBA des lourds."
-    },
-    "ja": {
-     "title": "Tony Bellew、Anthony Joshuaに敗れたTyson Furyが再び戦うかを分析",
-     "sum": "元世界王者Tony BellewはIFL TVで、カーディフでAnthony Joshuaに判定2-0で敗れたTyson Furyは再び戦うだろうと述べた。Joshuaはこの試合でWBA「スーパー」ヘビー級王座を獲得した。"
-    },
-    "ru": {
-     "title": "Tony Bellew оценил, выйдет ли Tyson Fury снова на ринг после поражения от Anthony Joshua",
-     "sum": "Бывший чемпион мира Tony Bellew заявил на IFL TV, что ожидает возвращения Tyson Fury после поражения решением большинства от Anthony Joshua в Кардиффе, где Joshua завоевал «суперский» титул WBA в супертяжёлом весе."
-    },
-    "th": {
-     "title": "Tony Bellew ประเมินว่า Tyson Fury จะกลับมาชกอีกหรือไม่หลังแพ้ Anthony Joshua",
-     "sum": "อดีตแชมป์โลก Tony Bellew กล่าวทาง IFL TV ว่าเขาคาดว่า Tyson Fury จะกลับมาชกอีก หลังแพ้คะแนนเสียงข้างมากให้ Anthony Joshua ที่คาร์ดิฟฟ์ ซึ่ง Joshua คว้าเข็มขัด WBA 'ซูเปอร์' รุ่นเฮฟวีเวต"
-    },
-    "de": {
-     "title": "Tony Bellew schätzt ein, ob Tyson Fury nach der Niederlage gegen Anthony Joshua noch einmal boxt",
-     "sum": "Ex-Weltmeister Tony Bellew sagte bei IFL TV, er erwarte, dass Tyson Fury nach seiner Mehrheitsentscheidungs-Niederlage gegen Anthony Joshua in Cardiff wieder boxt. Joshua gewann dort den WBA-'Super'-Titel im Schwergewicht."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r54aead0a51",
    "org": "Boksen",
    "date": "2026-12-13",
@@ -10788,9 +10755,6 @@
    "url": "https://www.worldboxingnews.com/jermell-charlo-ko-erislandy-lara/",
    "title": "Jermell Charlo’s One-Punch KO Opens Door to Erislandy Lara Fight",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
    "sum": "Jermell Charlo stopped Brock Jarvis in round five on the Gold Coast, Australia, in his first fight since 2023. The win could lead to a middleweight title fight with Erislandy Lara.",
    "tr": {
     "nl": {
@@ -10837,7 +10801,10 @@
      "title": "Jermell Charlos K.-o. mit einem Schlag öffnet Tür zum Kampf gegen Erislandy Lara",
      "sum": "Jermell Charlo stoppte Brock Jarvis in Runde fünf an der Gold Coast in Australien, in seinem ersten Kampf seit 2023. Der Sieg könnte zu einem Mittelgewichts-Titelkampf gegen Erislandy Lara führen."
     }
-   }
+   },
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r9b86a38fb4",
@@ -10849,9 +10816,6 @@
    "url": "https://www.boxingscene.com/articles/pointing-anthony-joshua-toward-the-oasis-of-retirement",
    "title": "Pointing Anthony Joshua toward the oasis of retirement",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
    "sum": "A BoxingScene column argues that Anthony Joshua should consider retiring after his decision win over Tyson Fury in Cardiff, while Joshua has said he wants to keep fighting.",
    "tr": {
     "nl": {
@@ -10898,7 +10862,10 @@
      "title": "Anthony Joshua den Weg zur Oase des Ruhestands weisen",
      "sum": "Eine BoxingScene-Kolumne meint, Anthony Joshua solle nach seinem Punktsieg über Tyson Fury in Cardiff über ein Karriereende nachdenken, während Joshua sagt, er wolle weiterboxen."
     }
-   }
+   },
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r557325c7d1",
@@ -10910,9 +10877,6 @@
    "url": "https://www.boxingscene.com/articles/hebert-conceicao-sousa-impresses-with-emphatic-win-over-isaias-lucero",
    "title": "Hebert Conceicao Sousa impresses with emphatic win over Isaias Lucero",
    "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
    "sum": "Brazilian Olympic champion Hebert Conceicao Sousa stayed unbeaten at 13-0 by stopping Isaias Lucero in round eight in Kissimmee, Florida, on 12 December.",
    "tr": {
     "nl": {
@@ -10959,7 +10923,10 @@
      "title": "Hebert Conceicao Sousa beeindruckt mit klarem Sieg über Isaias Lucero",
      "sum": "Der brasilianische Olympiasieger Hebert Conceicao Sousa blieb ungeschlagen (13-0), indem er Isaias Lucero am 12. Dezember in Kissimmee, Florida, in Runde acht stoppte."
     }
-   }
+   },
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "re9b26d7151",
@@ -10971,9 +10938,6 @@
    "url": "https://www.onefc.com/news/prajanchai-vacates-muay-thai-world-title-new-undisputed-world-champion-aliff-to-defend-belt-against-abdallah-ondash/",
    "title": "Prajanchai Vacates Muay Thai World Title, New Undisputed World Champion Aliff To Defend Belt Against Abdallah Ondash",
    "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg",
    "sum": "Prajanchai PK has vacated the ONE Strawweight Muay Thai World Title, making Aliff Sor Dechapan undisputed champion. Aliff defends against Abdallah Ondash at The Inner Circle 43 at Lumpinee Stadium, Bangkok, on 18 December.",
    "tr": {
     "nl": {
@@ -11020,7 +10984,10 @@
      "title": "Prajanchai legt Muay-Thai-WM-Titel nieder, neuer unumstrittener Weltmeister Aliff verteidigt gegen Abdallah Ondash",
      "sum": "Prajanchai PK hat den ONE-WM-Titel im Muay Thai Strohgewicht niedergelegt, womit Aliff Sor Dechapan unumstrittener Champion ist. Aliff verteidigt gegen Abdallah Ondash bei The Inner Circle 43 im Lumpinee Stadium in Bangkok am 18. Dezember."
     }
-   }
+   },
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r12104cb1b0",
@@ -11032,9 +10999,6 @@
    "url": "https://www.onefc.com/features/give-myself-a-real-opportunity-how-bebeto-oliveira-bet-on-himself-to-chase-his-one-world-title-dream/",
    "title": "‘Give Myself A Real Opportunity’ – How Bebeto Oliveira Bet On Himself To Chase His ONE World Title Dream",
    "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg",
    "sum": "IBJJF world champion Bebeto Oliveira challenges Diogo Reis for the ONE Flyweight Submission Grappling World Title at ONE Fight Night 50 at Lumpinee Stadium, Bangkok, on 18 December.",
    "tr": {
     "nl": {
@@ -11081,7 +11045,10 @@
      "title": "„Mir eine echte Chance geben“ – wie Bebeto Oliveira auf sich selbst setzte, um seinen ONE-WM-Traum zu verfolgen",
      "sum": "IBJJF-Weltmeister Bebeto Oliveira fordert Diogo Reis um den ONE-WM-Titel im Submission Grappling Fliegengewicht bei ONE Fight Night 50 im Lumpinee Stadium in Bangkok am 18. Dezember heraus."
     }
-   }
+   },
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r1fd1c79a6f",
@@ -11093,9 +11060,6 @@
    "url": "https://www.worldboxingnews.com/tim-tszyu-nightmare-lara-ko/",
    "title": "Tszyu Six Minutes From Two-Weight Glory, Wiped Out by Lara, 43",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
    "sum": "Erislandy Lara, 43, knocked out Tim Tszyu late in round ten of their WBA middleweight title fight on the Gold Coast, Australia, while Tszyu was ahead on all three scorecards.",
    "tr": {
     "nl": {
@@ -11142,7 +11106,10 @@
      "title": "Tszyu sechs Minuten vor Titel in zweiter Gewichtsklasse, von 43-jährigem Lara ausgeknockt",
      "sum": "Der 43-jährige Erislandy Lara schlug Tim Tszyu spät in Runde zehn ihres WBA-Mittelgewichts-Titelkampfs an der Gold Coast in Australien k.o., während Tszyu auf allen drei Punktzetteln vorn lag."
     }
-   }
+   },
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r0516fa3da5",
@@ -11215,9 +11182,6 @@
    "url": "https://www.boxingscene.com/articles/erislandy-lara-defends-title-with-spectacular-ko-of-tim-tszyu",
    "title": "Erislandy Lara defends title with spectacular KO of Tim Tszyu",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
    "sum": "Erislandy Lara kept his WBA middleweight title by stopping Tim Tszyu in round ten at Cbus Super Stadium on the Gold Coast, Australia, on 12 December.",
    "tr": {
     "nl": {
@@ -11264,68 +11228,10 @@
      "title": "Erislandy Lara verteidigt Titel mit spektakulärem K.-o. gegen Tim Tszyu",
      "sum": "Erislandy Lara behielt seinen WBA-Mittelgewichtstitel, indem er Tim Tszyu am 12. Dezember im Cbus Super Stadium an der Gold Coast in Australien in Runde zehn stoppte."
     }
-   }
-  },
-  {
-   "id": "ra9ed6b6987",
-   "org": "ONE",
-   "date": "2026-12-13",
-   "ts": 1797140517.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/features/everything-in-my-life-changed-nabil-anane-recalls-the-night-that-made-him-a-superstar/",
-   "title": "‘Everything In My Life Changed’ – Nabil Anane Recalls The Night That Made Him A Superstar",
-   "spoiler": false,
-   "sum": "Nabil Anane recalls his January 2025 win over Nico Carrillo at ONE 170 in Bangkok. He challenges Carrillo for the ONE featherweight Muay Thai world title at The Inner Circle 43 on 18 December.",
-   "tr": {
-    "nl": {
-     "title": "'Alles in mijn leven veranderde' – Nabil Anane over de avond die hem een superster maakte",
-     "sum": "Nabil Anane blikt terug op zijn zege op Nico Carrillo bij ONE 170 in Bangkok in januari 2025. Op 18 december daagt hij Carrillo uit voor de ONE-wereldtitel Muay Thai in het vedergewicht bij The Inner Circle 43."
-    },
-    "es": {
-     "title": "'Todo en mi vida cambió': Nabil Anane recuerda la noche que lo convirtió en superestrella",
-     "sum": "Nabil Anane recuerda su victoria sobre Nico Carrillo en ONE 170, en Bangkok, en enero de 2025. Desafía a Carrillo por el título mundial de Muay Thai peso pluma de ONE en The Inner Circle 43 el 18 de diciembre."
-    },
-    "zh": {
-     "title": "“我的人生彻底改变”——Nabil Anane回忆让他成为巨星的那一夜",
-     "sum": "Nabil Anane回顾了2025年1月在曼谷ONE 170上战胜Nico Carrillo的比赛。12月18日，他将在The Inner Circle 43上挑战Carrillo的ONE羽量级泰拳世界冠军头衔。"
-    },
-    "ar": {
-     "title": "«تغيّر كل شيء في حياتي» – Nabil Anane يستعيد الليلة التي جعلته نجمًا",
-     "sum": "يستعيد Nabil Anane فوزه على Nico Carrillo في ONE 170 في بانكوك في يناير 2025. ويتحدى Carrillo على لقب ONE العالمي للمواي تاي في وزن الريشة في The Inner Circle 43 يوم 18 ديسمبر."
-    },
-    "pt": {
-     "title": "'Tudo na minha vida mudou' – Nabil Anane relembra a noite que o tornou um superastro",
-     "sum": "Nabil Anane relembra a vitória sobre Nico Carrillo no ONE 170, em Bangkok, em janeiro de 2025. Ele desafia Carrillo pelo título mundial peso-pena de Muay Thai do ONE no The Inner Circle 43, em 18 de dezembro."
-    },
-    "id": {
-     "title": "'Segalanya dalam Hidup Saya Berubah' – Nabil Anane Mengenang Malam yang Menjadikannya Superstar",
-     "sum": "Nabil Anane mengenang kemenangannya atas Nico Carrillo di ONE 170 di Bangkok pada Januari 2025. Ia menantang Carrillo untuk gelar dunia Muay Thai kelas bulu ONE di The Inner Circle 43 pada 18 Desember."
-    },
-    "fr": {
-     "title": "« Tout a changé dans ma vie » – Nabil Anane se souvient de la soirée qui a fait de lui une superstar",
-     "sum": "Nabil Anane revient sur sa victoire face à Nico Carrillo au ONE 170 à Bangkok en janvier 2025. Il défie Carrillo pour le titre mondial ONE de Muay Thai des poids plume à The Inner Circle 43 le 18 décembre."
-    },
-    "ja": {
-     "title": "「人生のすべてが変わった」――Nabil Ananeがスターになった夜を振り返る",
-     "sum": "Nabil Ananeが2025年1月にバンコクのONE 170でNico Carrilloに勝利した試合を振り返る。12月18日のThe Inner Circle 43で、CarrilloのONEフェザー級ムエタイ世界王座に挑戦する。"
-    },
-    "ru": {
-     "title": "«Всё в моей жизни изменилось» – Nabil Anane вспоминает вечер, сделавший его суперзвездой",
-     "sum": "Nabil Anane вспоминает победу над Nico Carrillo на ONE 170 в Бангкоке в январе 2025 года. 18 декабря на The Inner Circle 43 он бросит вызов Carrillo в бою за титул чемпиона мира ONE по муай-тай в полулёгком весе."
-    },
-    "th": {
-     "title": "'ทุกอย่างในชีวิตผมเปลี่ยนไป' – Nabil Anane ย้อนนึกถึงค่ำคืนที่ทำให้เขาเป็นซูเปอร์สตาร์",
-     "sum": "Nabil Anane ย้อนนึกถึงชัยชนะเหนือ Nico Carrillo ในศึก ONE 170 ที่กรุงเทพฯ เมื่อมกราคม 2025 เขาจะท้าชิงเข็มขัดแชมป์โลกมวยไทยรุ่นเฟเธอร์เวท ONE จาก Carrillo ในศึก The Inner Circle 43 วันที่ 18 ธันวาคม"
-    },
-    "de": {
-     "title": "„Alles in meinem Leben hat sich verändert“ – Nabil Anane erinnert sich an die Nacht, die ihn zum Superstar machte",
-     "sum": "Nabil Anane erinnert sich an seinen Sieg über Nico Carrillo bei ONE 170 in Bangkok im Januar 2025. Am 18. Dezember fordert er Carrillo bei The Inner Circle 43 um den ONE-Weltmeistertitel im Muay Thai im Federgewicht heraus."
-    }
    },
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r959cd40534",
@@ -11382,6 +11288,67 @@
     "de": {
      "title": "Ergebnisse der Main Card | UFC 335: Oliveira vs Lopes",
      "sum": "Überblick von UFC.com über die Ergebnisse der Main Card von UFC 335 mit Charles Oliveira gegen Diego Lopes als Hauptkampf in der T-Mobile Arena in Las Vegas am 12. Dezember 2026."
+    }
+   },
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "rc499e71f20",
+   "org": "UFC",
+   "date": "2026-12-13",
+   "ts": 1797138000.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
+   "title": "Official Scorecards | UFC 335: Oliveira vs Lopes",
+   "spoiler": true,
+   "sum": "UFC.com publishes the official judges' scorecards for the bouts of UFC 335: Oliveira vs Lopes, held on 12 December 2026 at T-Mobile Arena in Las Vegas.",
+   "tr": {
+    "nl": {
+     "title": "Officiële jurykaarten | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com publiceert de officiële scorekaarten van de juryleden voor de gevechten van UFC 335: Oliveira vs Lopes, gehouden op 12 december 2026 in de T-Mobile Arena in Las Vegas."
+    },
+    "es": {
+     "title": "Tarjetas oficiales | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com publica las tarjetas oficiales de los jueces de los combates de UFC 335: Oliveira vs Lopes, celebrado el 12 de diciembre de 2026 en el T-Mobile Arena de Las Vegas."
+    },
+    "zh": {
+     "title": "官方裁判评分卡 | UFC 335：Oliveira vs Lopes",
+     "sum": "UFC.com公布了2026年12月12日在拉斯维加斯T-Mobile Arena举行的UFC 335：Oliveira vs Lopes各场比赛的官方裁判评分卡。"
+    },
+    "ar": {
+     "title": "بطاقات الحكام الرسمية | UFC 335: Oliveira ضد Lopes",
+     "sum": "ينشر UFC.com بطاقات التحكيم الرسمية لنزالات UFC 335: Oliveira ضد Lopes، الذي أقيم في 12 ديسمبر 2026 في T-Mobile Arena بلاس فيغاس."
+    },
+    "pt": {
+     "title": "Cartões oficiais | UFC 335: Oliveira vs Lopes",
+     "sum": "O UFC.com publica os cartões oficiais dos juízes das lutas do UFC 335: Oliveira vs Lopes, realizado em 12 de dezembro de 2026 na T-Mobile Arena, em Las Vegas."
+    },
+    "id": {
+     "title": "Kartu Skor Resmi | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com merilis kartu skor resmi juri untuk pertarungan di UFC 335: Oliveira vs Lopes, yang digelar pada 12 Desember 2026 di T-Mobile Arena, Las Vegas."
+    },
+    "fr": {
+     "title": "Feuilles de pointage officielles | UFC 335 : Oliveira vs Lopes",
+     "sum": "UFC.com publie les feuilles de pointage officielles des juges pour les combats de l'UFC 335 : Oliveira vs Lopes, disputé le 12 décembre 2026 à la T-Mobile Arena de Las Vegas."
+    },
+    "ja": {
+     "title": "公式ジャッジ採点表 | UFC 335：Oliveira vs Lopes",
+     "sum": "UFC.comが、2026年12月12日にラスベガスのT-Mobile Arenaで行われたUFC 335：Oliveira vs Lopes各試合の公式ジャッジ採点表を公開。"
+    },
+    "ru": {
+     "title": "Официальные записки судей | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com публикует официальные судейские записки боёв UFC 335: Oliveira vs Lopes, прошедшего 12 декабря 2026 года в T-Mobile Arena в Лас-Вегасе."
+    },
+    "th": {
+     "title": "ใบคะแนนกรรมการอย่างเป็นทางการ | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com เผยแพร่ใบคะแนนกรรมการอย่างเป็นทางการของไฟต์ต่างๆ ในศึก UFC 335: Oliveira vs Lopes ซึ่งจัดขึ้นวันที่ 12 ธันวาคม 2026 ที่ T-Mobile Arena ลาสเวกัส"
+    },
+    "de": {
+     "title": "Offizielle Punktzettel | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com veröffentlicht die offiziellen Punktzettel der Kampfrichter für die Kämpfe von UFC 335: Oliveira vs Lopes am 12. Dezember 2026 in der T-Mobile Arena in Las Vegas."
     }
    },
    "img": "img/7b90ddf73046.jpg",
@@ -11450,67 +11417,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "rc499e71f20",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797138000.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
-   "title": "Official Scorecards | UFC 335: Oliveira vs Lopes",
-   "spoiler": true,
-   "sum": "UFC.com publishes the official judges' scorecards for the bouts of UFC 335: Oliveira vs Lopes, held on 12 December 2026 at T-Mobile Arena in Las Vegas.",
-   "tr": {
-    "nl": {
-     "title": "Officiële jurykaarten | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com publiceert de officiële scorekaarten van de juryleden voor de gevechten van UFC 335: Oliveira vs Lopes, gehouden op 12 december 2026 in de T-Mobile Arena in Las Vegas."
-    },
-    "es": {
-     "title": "Tarjetas oficiales | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com publica las tarjetas oficiales de los jueces de los combates de UFC 335: Oliveira vs Lopes, celebrado el 12 de diciembre de 2026 en el T-Mobile Arena de Las Vegas."
-    },
-    "zh": {
-     "title": "官方裁判评分卡 | UFC 335：Oliveira vs Lopes",
-     "sum": "UFC.com公布了2026年12月12日在拉斯维加斯T-Mobile Arena举行的UFC 335：Oliveira vs Lopes各场比赛的官方裁判评分卡。"
-    },
-    "ar": {
-     "title": "بطاقات الحكام الرسمية | UFC 335: Oliveira ضد Lopes",
-     "sum": "ينشر UFC.com بطاقات التحكيم الرسمية لنزالات UFC 335: Oliveira ضد Lopes، الذي أقيم في 12 ديسمبر 2026 في T-Mobile Arena بلاس فيغاس."
-    },
-    "pt": {
-     "title": "Cartões oficiais | UFC 335: Oliveira vs Lopes",
-     "sum": "O UFC.com publica os cartões oficiais dos juízes das lutas do UFC 335: Oliveira vs Lopes, realizado em 12 de dezembro de 2026 na T-Mobile Arena, em Las Vegas."
-    },
-    "id": {
-     "title": "Kartu Skor Resmi | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com merilis kartu skor resmi juri untuk pertarungan di UFC 335: Oliveira vs Lopes, yang digelar pada 12 Desember 2026 di T-Mobile Arena, Las Vegas."
-    },
-    "fr": {
-     "title": "Feuilles de pointage officielles | UFC 335 : Oliveira vs Lopes",
-     "sum": "UFC.com publie les feuilles de pointage officielles des juges pour les combats de l'UFC 335 : Oliveira vs Lopes, disputé le 12 décembre 2026 à la T-Mobile Arena de Las Vegas."
-    },
-    "ja": {
-     "title": "公式ジャッジ採点表 | UFC 335：Oliveira vs Lopes",
-     "sum": "UFC.comが、2026年12月12日にラスベガスのT-Mobile Arenaで行われたUFC 335：Oliveira vs Lopes各試合の公式ジャッジ採点表を公開。"
-    },
-    "ru": {
-     "title": "Официальные записки судей | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com публикует официальные судейские записки боёв UFC 335: Oliveira vs Lopes, прошедшего 12 декабря 2026 года в T-Mobile Arena в Лас-Вегасе."
-    },
-    "th": {
-     "title": "ใบคะแนนกรรมการอย่างเป็นทางการ | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com เผยแพร่ใบคะแนนกรรมการอย่างเป็นทางการของไฟต์ต่างๆ ในศึก UFC 335: Oliveira vs Lopes ซึ่งจัดขึ้นวันที่ 12 ธันวาคม 2026 ที่ T-Mobile Arena ลาสเวกัส"
-    },
-    "de": {
-     "title": "Offizielle Punktzettel | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com veröffentlicht die offiziellen Punktzettel der Kampfrichter für die Kämpfe von UFC 335: Oliveira vs Lopes am 12. Dezember 2026 in der T-Mobile Arena in Las Vegas."
-    }
-   },
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
    "id": "rbe2dbaa7fa",
    "org": "Boksen",
    "date": "2026-12-13",
@@ -11520,9 +11426,6 @@
    "url": "https://www.boxingscene.com/articles/jermell-charlo-powers-through-brock-jarvis-inside-five-rounds",
    "title": "Jermell Charlo powers through Brock Jarvis inside five rounds",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg",
    "sum": "In his middleweight debut, Jermell Charlo stopped Brock Jarvis in round five on 12 December at Cbus Super Stadium on the Gold Coast, on the Lara vs. Tszyu undercard.",
    "tr": {
     "nl": {
@@ -11569,7 +11472,10 @@
      "title": "Jermell Charlo setzt sich in fünf Runden gegen Brock Jarvis durch",
      "sum": "Bei seinem Mittelgewichtsdebüt stoppte Jermell Charlo Brock Jarvis am 12. Dezember im Cbus Super Stadium an der Gold Coast in Runde fünf, im Vorprogramm von Lara gegen Tszyu."
     }
-   }
+   },
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rbe633de6f9",
@@ -11642,9 +11548,6 @@
    "url": "https://combatpress.com/2026/12/ufc-335-oliveira-vs-lopes-results/?utm_source=rss&utm_medium=rss&utm_campaign=ufc-335-oliveira-vs-lopes-results",
    "title": "UFC 335 Results: Lopes Starches Oliveira; Pereira Crushes Pavlovich",
    "spoiler": true,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg",
    "sum": "At UFC 335 in Las Vegas on 12 December, Diego Lopes knocked out Charles Oliveira in the first round to take the BMF title, and Alex Pereira knocked out Sergei Pavlovich in round two.",
    "tr": {
     "nl": {
@@ -11691,7 +11594,10 @@
      "title": "UFC-335-Ergebnisse: Lopes schickt Oliveira zu Boden, Pereira zerlegt Pavlovich",
      "sum": "Bei UFC 335 in Las Vegas am 12. Dezember schlug Diego Lopes Charles Oliveira in Runde eins k.o. und holte den BMF-Titel; Alex Pereira schlug Sergei Pavlovich in Runde zwei k.o."
     }
-   }
+   },
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "r215c2b211c",
