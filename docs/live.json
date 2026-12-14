@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-14T08:32:30+00:00",
+ "at": "2026-12-14T09:43:32+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-14T08:32:30+00:00",
+  "news": "2026-12-14T09:43:32+00:00",
   "cards": "2026-12-14T06:52:53+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
@@ -8583,6 +8583,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "r2eb64636e9",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797237467.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/audley-harrison-on-fury-after-aj/",
+   "title": "Audley Harrison sums up Tyson Fury’s current ability after clear Anthony Joshua defeat",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r68b16c5d2d",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -10011,20 +10025,6 @@
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "r28bf8897c7",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797163148.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/erislandy-lara-on-tim-tszyu-retirement/",
-   "title": "Erislandy Lara delivers honest verdict on whether Tim Tszyu should retire after devastating KO loss",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r9821062e0d",
