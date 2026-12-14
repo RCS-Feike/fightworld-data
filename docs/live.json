@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-14T12:05:29+00:00",
+ "at": "2026-12-14T13:16:36+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-14T12:05:29+00:00",
-  "cards": "2026-12-14T09:57:52+00:00",
+  "news": "2026-12-14T13:16:36+00:00",
+  "cards": "2026-12-14T13:02:28+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8583,6 +8583,118 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "raddb3bb45b",
+   "org": "UFC",
+   "date": "2026-12-14",
+   "ts": 1797253831.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/israel-adesanya/ufc-youngster-still-wants-to-face-israel-adesanya-despite-five-fight-losing-streak/?utm_source=rss&utm_medium=rss&utm_campaign=ufc-youngster-still-wants-to-face-israel-adesanya-despite-five-fight-losing-streak",
+   "title": "UFC youngster still wants to face Israel Adesanya despite five-fight losing streak",
+   "spoiler": false,
+   "img": "img/631a5734737b.jpg",
+   "cred": "B.alotaby · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg"
+  },
+  {
+   "id": "r676aa572f3",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797253679.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/dmitriy-salita-white-house/",
+   "title": "Dmitriy Salita Caps Record-Breaking Year With White House Invite",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r0547c25ba6",
+   "org": "UFC",
+   "date": "2026-12-14",
+   "ts": 1797253447.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/jorge-masvidal/jorge-masvidal-believes-ufc-dropped-the-ball-on-leon-edwards-grudge-match/?utm_source=rss&utm_medium=rss&utm_campaign=jorge-masvidal-believes-ufc-dropped-the-ball-on-leon-edwards-grudge-match",
+   "title": "Jorge Masvidal believes UFC ‘dropped the ball’ on Leon Edwards grudge match",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "r8b3abdbfc6",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797252607.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/unimpressed-murat-gassiev-wants-anthony-joshua-fight-in-april-or-may",
+   "title": "Unimpressed Murat Gassiev wants Anthony Joshua fight in April or May",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "re3a1b8e408",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797252260.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/tony-bellew-on-canelo-vs-bivol-2/",
+   "title": "Tony Bellew sums up Canelo’s chances of beating Dmitry Bivol in rematch",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r85e2108c7c",
+   "org": "ONE",
+   "date": "2026-12-14",
+   "ts": 1797251720.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/thought-i-had-him-out-jonathan-di-bella-reflects-on-explosive-world-title-defense-against-wang-junguang/",
+   "title": "‘Thought I Had Him Out’ – Jonathan Di Bella Reflects On Explosive World Title Defense Against Wang Junguang",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "r54717e670f",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797251445.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/moses-itauma-to-return-against-arslanbek-makhmudov-on-february-6",
+   "title": "Moses Itauma to return against Arslanbek Makhmudov on February 6",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r6558a98155",
+   "org": "ONE",
+   "date": "2026-12-14",
+   "ts": 1797250745.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/get-all-the-things-that-i-lost-tang-kai-vows-to-reclaim-featherweight-gold-after-outlasting-enkh-orgil-baatarkhuu/",
+   "title": "‘Get All The Things That I Lost’ – Tang Kai Vows To Reclaim Featherweight Gold After Outlasting Enkh-Orgil Baatarkhuu",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "rdee3000d85",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -9568,67 +9680,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r5b7bc276b8",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797195297.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/benavidez-predicts-garcia-vs-lopez/",
-   "title": "David Benavidez sees only one winner in Ryan Garcia vs Teofimo Lopez: “He’ll KO him”",
-   "spoiler": false,
-   "sum": "David Benavidez predicts a knockout win for Ryan Garcia over Teofimo Lopez in their planned welterweight unification on 6 February at the MGM Grand Garden Arena in Las Vegas.",
-   "tr": {
-    "nl": {
-     "title": "David Benavidez ziet maar één winnaar in Ryan Garcia tegen Teofimo Lopez: 'Hij slaat hem KO'",
-     "sum": "David Benavidez voorspelt een knock-outzege voor Ryan Garcia op Teofimo Lopez in hun geplande unificatiegevecht in het weltergewicht op 6 februari in de MGM Grand Garden Arena in Las Vegas."
-    },
-    "es": {
-     "title": "David Benavidez ve un solo ganador en Ryan Garcia vs Teofimo Lopez: 'Lo noqueará'",
-     "sum": "David Benavidez pronostica una victoria por nocaut de Ryan Garcia sobre Teofimo Lopez en su unificación wélter prevista para el 6 de febrero en el MGM Grand Garden Arena de Las Vegas."
-    },
-    "zh": {
-     "title": "David Benavidez 认为 Ryan Garcia 对 Teofimo Lopez 只有一个赢家：“他会 KO 对手”",
-     "sum": "David Benavidez 预测 Ryan Garcia 将在2月6日于拉斯维加斯 MGM Grand Garden Arena 举行的次中量级统一战中 KO Teofimo Lopez。"
-    },
-    "ar": {
-     "title": "David Benavidez يرى فائزاً واحداً في Ryan Garcia ضد Teofimo Lopez: «سيسقطه بالضربة القاضية»",
-     "sum": "يتوقع David Benavidez فوز Ryan Garcia بالضربة القاضية على Teofimo Lopez في نزال توحيد ألقاب وزن الويلتر المقرر يوم 6 فبراير في MGM Grand Garden Arena بلاس فيغاس."
-    },
-    "pt": {
-     "title": "David Benavidez vê só um vencedor em Ryan Garcia vs Teofimo Lopez: 'Ele vai nocauteá-lo'",
-     "sum": "David Benavidez prevê vitória por nocaute de Ryan Garcia sobre Teofimo Lopez na unificação dos meio-médios prevista para 6 de fevereiro no MGM Grand Garden Arena, em Las Vegas."
-    },
-    "id": {
-     "title": "David Benavidez hanya lihat satu pemenang di Ryan Garcia vs Teofimo Lopez: 'Dia akan meng-KO-nya'",
-     "sum": "David Benavidez memprediksi Ryan Garcia menang KO atas Teofimo Lopez dalam laga unifikasi kelas welter yang direncanakan pada 6 Februari di MGM Grand Garden Arena, Las Vegas."
-    },
-    "fr": {
-     "title": "David Benavidez ne voit qu'un vainqueur dans Ryan Garcia vs Teofimo Lopez : « Il va le mettre KO »",
-     "sum": "David Benavidez prédit une victoire par KO de Ryan Garcia sur Teofimo Lopez lors de leur réunification des welters prévue le 6 février au MGM Grand Garden Arena de Las Vegas."
-    },
-    "ja": {
-     "title": "David Benavidez、Ryan Garcia 対 Teofimo Lopez の勝者は一人と予想「KO する」",
-     "sum": "David Benavidez は、2月6日にラスベガスの MGM Grand Garden Arena で予定されるウェルター級統一戦で Ryan Garcia が Teofimo Lopez を KO すると予想した。"
-    },
-    "ru": {
-     "title": "David Benavidez видит лишь одного победителя в бою Ryan Garcia – Teofimo Lopez: «Он его нокаутирует»",
-     "sum": "David Benavidez прогнозирует победу Ryan Garcia нокаутом над Teofimo Lopez в запланированном объединительном бою в полусреднем весе 6 февраля на MGM Grand Garden Arena в Лас-Вегасе."
-    },
-    "th": {
-     "title": "David Benavidez มองผู้ชนะคนเดียวในศึก Ryan Garcia พบ Teofimo Lopez: 'เขาจะน็อก'",
-     "sum": "David Benavidez คาดว่า Ryan Garcia จะชนะน็อก Teofimo Lopez ในไฟต์รวมเข็มขัดรุ่นเวลเตอร์เวทที่วางแผนไว้วันที่ 6 กุมภาพันธ์ ที่ MGM Grand Garden Arena ลาสเวกัส"
-    },
-    "de": {
-     "title": "David Benavidez sieht bei Ryan Garcia gegen Teofimo Lopez nur einen Sieger: „Er schlägt ihn k.o.“",
-     "sum": "David Benavidez sagt einen K.-o.-Sieg von Ryan Garcia über Teofimo Lopez in ihrem geplanten Weltergewichts-Vereinigungskampf am 6. Februar in der MGM Grand Garden Arena in Las Vegas voraus."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r4ff5dcc39c",
    "org": "UFC",
    "date": "2026-12-13",
@@ -10361,67 +10412,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r7255e379ac",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797184440.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/ufc/diego-lopes-wont-dismiss-featherweight-return-amid-ko-win-over-charles-oliveira-at-ufc-335-the-doors-are-still-open/?utm_source=rss&utm_medium=rss&utm_campaign=diego-lopes-wont-dismiss-featherweight-return-amid-ko-win-over-charles-oliveira-at-ufc-335-the-doors-are-still-open",
-   "title": "Diego Lopes won’t dismiss featherweight return amid KO win over Charles Oliveira at UFC 335: “The doors are still open”",
-   "spoiler": true,
-   "sum": "Diego Lopes, who knocked out Charles Oliveira at UFC 335 in Las Vegas on 12 December, says a return to featherweight remains possible.",
-   "tr": {
-    "nl": {
-     "title": "Diego Lopes sluit terugkeer naar vedergewicht niet uit na KO-zege op Charles Oliveira op UFC 335: 'De deur staat nog open'",
-     "sum": "Diego Lopes, die Charles Oliveira knock-out sloeg op UFC 335 in Las Vegas op 12 december, zegt dat een terugkeer naar het vedergewicht nog mogelijk is."
-    },
-    "es": {
-     "title": "Diego Lopes no descarta volver al peso pluma tras su KO a Charles Oliveira en UFC 335: 'Las puertas siguen abiertas'",
-     "sum": "Diego Lopes, que noqueó a Charles Oliveira en UFC 335 en Las Vegas el 12 de diciembre, dice que sigue siendo posible volver al peso pluma."
-    },
-    "zh": {
-     "title": "Diego Lopes在UFC 335击倒Charles Oliveira后不排除重返羽量级：“大门仍然敞开”",
-     "sum": "12月12日在拉斯维加斯UFC 335上击倒Charles Oliveira的Diego Lopes表示，重返羽量级仍有可能。"
-    },
-    "ar": {
-     "title": "Diego Lopes لا يستبعد العودة إلى وزن الريشة بعد فوزه بالضربة القاضية على Charles Oliveira في UFC 335: «الأبواب ما زالت مفتوحة»",
-     "sum": "يقول Diego Lopes، الذي أسقط Charles Oliveira بالضربة القاضية في UFC 335 بلاس فيغاس يوم 12 ديسمبر، إن العودة إلى وزن الريشة لا تزال ممكنة."
-    },
-    "pt": {
-     "title": "Diego Lopes não descarta volta ao peso-pena após nocautear Charles Oliveira no UFC 335: 'As portas continuam abertas'",
-     "sum": "Diego Lopes, que nocauteou Charles Oliveira no UFC 335, em Las Vegas, em 12 de dezembro, diz que voltar ao peso-pena ainda é possível."
-    },
-    "id": {
-     "title": "Diego Lopes tak menutup kemungkinan kembali ke kelas bulu usai KO Charles Oliveira di UFC 335: 'Pintunya masih terbuka'",
-     "sum": "Diego Lopes, yang meng-KO Charles Oliveira di UFC 335, Las Vegas, 12 Desember, mengatakan kembali ke kelas bulu masih mungkin."
-    },
-    "fr": {
-     "title": "Diego Lopes n'exclut pas un retour chez les poids plumes après son KO sur Charles Oliveira à l'UFC 335 : « Les portes restent ouvertes »",
-     "sum": "Diego Lopes, qui a mis KO Charles Oliveira à l'UFC 335 à Las Vegas le 12 décembre, affirme qu'un retour chez les poids plumes reste possible."
-    },
-    "ja": {
-     "title": "UFC 335でCharles OliveiraをKOしたDiego Lopes、フェザー級復帰も否定せず「扉はまだ開いている」",
-     "sum": "12月12日にラスベガスで行われたUFC 335でCharles OliveiraをKOしたDiego Lopesは、フェザー級への復帰もまだあり得ると語った。"
-    },
-    "ru": {
-     "title": "Diego Lopes не исключает возвращения в полулёгкий вес после нокаута Charles Oliveira на UFC 335: «Двери всё ещё открыты»",
-     "sum": "Diego Lopes, нокаутировавший Charles Oliveira на UFC 335 в Лас-Вегасе 12 декабря, говорит, что возвращение в полулёгкий вес остаётся возможным."
-    },
-    "th": {
-     "title": "Diego Lopes ไม่ปิดทางกลับรุ่นเฟเธอร์เวตหลังน็อก Charles Oliveira ที่ UFC 335: 'ประตูยังเปิดอยู่'",
-     "sum": "Diego Lopes ผู้น็อก Charles Oliveira ในศึก UFC 335 ที่ลาสเวกัสเมื่อ 12 ธันวาคม กล่าวว่ายังมีโอกาสกลับไปชกรุ่นเฟเธอร์เวต"
-    },
-    "de": {
-     "title": "Diego Lopes schließt nach K.o.-Sieg über Charles Oliveira bei UFC 335 Rückkehr ins Federgewicht nicht aus: „Die Türen sind noch offen“",
-     "sum": "Diego Lopes, der Charles Oliveira bei UFC 335 in Las Vegas am 12. Dezember k.o. schlug, sagt, eine Rückkehr ins Federgewicht sei weiterhin möglich."
-    }
-   },
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
    "id": "r5ae9b4e450",
    "org": "Boksen",
    "date": "2026-12-13",
@@ -10542,67 +10532,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rf8fc634a29",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797167922.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/alex-pereira/alex-pereira-wants-insanely-quick-turnaround-following-huge-ufc-335-win/?utm_source=rss&utm_medium=rss&utm_campaign=alex-pereira-wants-insanely-quick-turnaround-following-huge-ufc-335-win",
-   "title": "Alex Pereira wants insanely quick turnaround following huge UFC 335 win",
-   "spoiler": true,
-   "sum": "Alex Pereira, who knocked out Sergei Pavlovich in round two at UFC 335 in Las Vegas on 12 December, wants to fight again very soon.",
-   "tr": {
-    "nl": {
-     "title": "Alex Pereira wil razendsnel weer vechten na grote zege op UFC 335",
-     "sum": "Alex Pereira, die Sergei Pavlovich in de tweede ronde knock-out sloeg op UFC 335 in Las Vegas op 12 december, wil heel snel weer vechten."
-    },
-    "es": {
-     "title": "Alex Pereira quiere volver rapidísimo tras su gran victoria en UFC 335",
-     "sum": "Alex Pereira, que noqueó a Sergei Pavlovich en el segundo asalto en UFC 335 en Las Vegas el 12 de diciembre, quiere volver a pelear muy pronto."
-    },
-    "zh": {
-     "title": "Alex Pereira在UFC 335大胜后希望极速再战",
-     "sum": "12月12日在拉斯维加斯UFC 335上第二回合击倒Sergei Pavlovich的Alex Pereira希望尽快再次出战。"
-    },
-    "ar": {
-     "title": "Alex Pereira يريد العودة بسرعة كبيرة بعد فوزه الكبير في UFC 335",
-     "sum": "يريد Alex Pereira، الذي أسقط Sergei Pavlovich بالضربة القاضية في الجولة الثانية في UFC 335 بلاس فيغاس يوم 12 ديسمبر، العودة للنزال قريبًا جدًا."
-    },
-    "pt": {
-     "title": "Alex Pereira quer voltar rapidíssimo após grande vitória no UFC 335",
-     "sum": "Alex Pereira, que nocauteou Sergei Pavlovich no segundo round do UFC 335, em Las Vegas, em 12 de dezembro, quer lutar de novo muito em breve."
-    },
-    "id": {
-     "title": "Alex Pereira ingin segera bertarung lagi usai kemenangan besar di UFC 335",
-     "sum": "Alex Pereira, yang meng-KO Sergei Pavlovich di ronde kedua UFC 335, Las Vegas, 12 Desember, ingin segera bertarung lagi."
-    },
-    "fr": {
-     "title": "Alex Pereira veut revenir très vite après sa grande victoire à l'UFC 335",
-     "sum": "Alex Pereira, qui a mis KO Sergei Pavlovich au deuxième round de l'UFC 335 à Las Vegas le 12 décembre, veut combattre de nouveau très rapidement."
-    },
-    "ja": {
-     "title": "Alex Pereira、UFC 335での大勝後に超短期間での再出場を希望",
-     "sum": "12月12日にラスベガスで行われたUFC 335でSergei Pavlovichを2ラウンドKOしたAlex Pereiraは、すぐにでも再び戦いたいと考えている。"
-    },
-    "ru": {
-     "title": "Alex Pereira хочет очень быстро вернуться после крупной победы на UFC 335",
-     "sum": "Alex Pereira, нокаутировавший Sergei Pavlovich во втором раунде на UFC 335 в Лас-Вегасе 12 декабря, хочет снова драться в ближайшее время."
-    },
-    "th": {
-     "title": "Alex Pereira อยากกลับมาชกเร็วสุดๆ หลังชัยชนะครั้งใหญ่ที่ UFC 335",
-     "sum": "Alex Pereira ผู้น็อก Sergei Pavlovich ในยกที่สองของศึก UFC 335 ที่ลาสเวกัสเมื่อ 12 ธันวาคม ต้องการกลับมาชกอีกครั้งในเร็วๆ นี้"
-    },
-    "de": {
-     "title": "Alex Pereira will nach großem Sieg bei UFC 335 extrem schnell wieder kämpfen",
-     "sum": "Alex Pereira, der Sergei Pavlovich bei UFC 335 in Las Vegas am 12. Dezember in Runde zwei k.o. schlug, will sehr bald wieder kämpfen."
-    }
-   },
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "r9821062e0d",
@@ -10849,67 +10778,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "r12104cb1b0",
-   "org": "ONE",
-   "date": "2026-12-13",
-   "ts": 1797156000.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/features/give-myself-a-real-opportunity-how-bebeto-oliveira-bet-on-himself-to-chase-his-one-world-title-dream/",
-   "title": "‘Give Myself A Real Opportunity’ – How Bebeto Oliveira Bet On Himself To Chase His ONE World Title Dream",
-   "spoiler": false,
-   "sum": "IBJJF world champion Bebeto Oliveira challenges Diogo Reis for the ONE Flyweight Submission Grappling World Title at ONE Fight Night 50 at Lumpinee Stadium, Bangkok, on 18 December.",
-   "tr": {
-    "nl": {
-     "title": "'Mezelf een echte kans geven' – hoe Bebeto Oliveira op zichzelf vertrouwde om zijn ONE-wereldtiteldroom na te jagen",
-     "sum": "IBJJF-wereldkampioen Bebeto Oliveira daagt Diogo Reis uit voor de ONE-wereldtitel submission grappling vlieggewicht op ONE Fight Night 50 in het Lumpinee Stadium in Bangkok op 18 december."
-    },
-    "es": {
-     "title": "'Darme una oportunidad real': cómo Bebeto Oliveira apostó por sí mismo para perseguir su sueño del título mundial de ONE",
-     "sum": "El campeón mundial de la IBJJF Bebeto Oliveira desafía a Diogo Reis por el título mundial de grappling de sumisión peso mosca de ONE en ONE Fight Night 50, en el Lumpinee Stadium de Bangkok, el 18 de diciembre."
-    },
-    "zh": {
-     "title": "“给自己一个真正的机会”——Bebeto Oliveira 如何相信自己追逐 ONE 世界冠军梦",
-     "sum": "IBJJF 世界冠军 Bebeto Oliveira 将于12月18日在曼谷 Lumpinee Stadium 举行的 ONE Fight Night 50 上挑战 Diogo Reis，争夺 ONE 蝇量级降服缠斗世界冠军。"
-    },
-    "ar": {
-     "title": "«أمنح نفسي فرصة حقيقية» – كيف راهن Bebeto Oliveira على نفسه لملاحقة حلم لقب ONE العالمي",
-     "sum": "يتحدى بطل العالم في IBJJF، Bebeto Oliveira، البطل Diogo Reis على لقب ONE العالمي للمصارعة الإخضاعية في وزن الذبابة ضمن ONE Fight Night 50 بملعب Lumpinee في بانكوك يوم 18 ديسمبر."
-    },
-    "pt": {
-     "title": "'Me dar uma oportunidade real' – como Bebeto Oliveira apostou em si mesmo para perseguir o sonho do título mundial do ONE",
-     "sum": "O campeão mundial da IBJJF Bebeto Oliveira desafia Diogo Reis pelo título mundial peso-mosca de grappling do ONE no ONE Fight Night 50, no Lumpinee Stadium, em Bangkok, em 18 de dezembro."
-    },
-    "id": {
-     "title": "'Memberi diri saya kesempatan nyata' – bagaimana Bebeto Oliveira percaya diri mengejar mimpi gelar dunia ONE",
-     "sum": "Juara dunia IBJJF Bebeto Oliveira menantang Diogo Reis untuk gelar dunia submission grappling kelas terbang ONE di ONE Fight Night 50, Lumpinee Stadium, Bangkok, pada 18 Desember."
-    },
-    "fr": {
-     "title": "« Me donner une vraie chance » – comment Bebeto Oliveira a misé sur lui-même pour viser le titre mondial ONE",
-     "sum": "Le champion du monde IBJJF Bebeto Oliveira défie Diogo Reis pour le titre mondial ONE de grappling-soumission des poids mouches lors de ONE Fight Night 50 au Lumpinee Stadium de Bangkok, le 18 décembre."
-    },
-    "ja": {
-     "title": "「自分に本当のチャンスを」– Bebeto Oliveira が自らを信じ ONE 世界王座の夢を追う",
-     "sum": "IBJJF 世界王者 Bebeto Oliveira が12月18日、バンコクの Lumpinee Stadium で行われる ONE Fight Night 50 で Diogo Reis の持つ ONE フライ級サブミッション・グラップリング世界王座に挑む。"
-    },
-    "ru": {
-     "title": "«Дать себе настоящий шанс» – как Bebeto Oliveira поверил в себя ради мечты о титуле ONE",
-     "sum": "Чемпион мира IBJJF Bebeto Oliveira бросит вызов Diogo Reis в бою за титул чемпиона мира ONE по сабмишн-грэпплингу в наилегчайшем весе на ONE Fight Night 50 на стадионе Lumpinee в Бангкоке 18 декабря."
-    },
-    "th": {
-     "title": "'ให้โอกาสตัวเองอย่างแท้จริง' – Bebeto Oliveira เชื่อมั่นในตัวเองเพื่อไล่ตามฝันแชมป์โลก ONE",
-     "sum": "แชมป์โลก IBJJF Bebeto Oliveira ท้าชิงแชมป์โลกซับมิชชันแกรปปลิงรุ่นฟลายเวท ONE กับ Diogo Reis ในศึก ONE Fight Night 50 ที่สนาม Lumpinee กรุงเทพฯ วันที่ 18 ธันวาคม"
-    },
-    "de": {
-     "title": "„Mir eine echte Chance geben“ – wie Bebeto Oliveira auf sich selbst setzte, um seinen ONE-WM-Traum zu verfolgen",
-     "sum": "IBJJF-Weltmeister Bebeto Oliveira fordert Diogo Reis um den ONE-WM-Titel im Submission Grappling Fliegengewicht bei ONE Fight Night 50 im Lumpinee Stadium in Bangkok am 18. Dezember heraus."
-    }
-   },
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
    "id": "r1fd1c79a6f",
    "org": "Boksen",
    "date": "2026-12-13",
@@ -10964,128 +10832,6 @@
     "de": {
      "title": "Tszyu sechs Minuten vor Titel in zweiter Gewichtsklasse, von 43-jährigem Lara ausgeknockt",
      "sum": "Der 43-jährige Erislandy Lara schlug Tim Tszyu spät in Runde zehn ihres WBA-Mittelgewichts-Titelkampfs an der Gold Coast in Australien k.o., während Tszyu auf allen drei Punktzetteln vorn lag."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r0516fa3da5",
-   "org": "ONE",
-   "date": "2026-12-13",
-   "ts": 1797141600.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/features/i-was-very-difficult-to-hit-antonio-cesar-looks-back-on-the-day-the-flash-was-born/",
-   "title": "‘I Was Very Difficult To Hit’ – Antonio Cesar Looks Back On The Day ‘The Flash’ Was Born",
-   "spoiler": false,
-   "sum": "Brazilian flyweight Antonio Cesar looks back on the early fight that earned him the nickname 'The Flash'. He faces Viet Anh Do at ONE Fight Night 50 at Lumpinee Stadium in Bangkok on 18 December.",
-   "tr": {
-    "nl": {
-     "title": "'Ik was heel moeilijk te raken' – Antonio Cesar blikt terug op de dag dat 'The Flash' werd geboren",
-     "sum": "De Braziliaanse vlieggewicht Antonio Cesar blikt terug op het vroege gevecht dat hem de bijnaam 'The Flash' opleverde. Hij treft Viet Anh Do op ONE Fight Night 50 in het Lumpinee Stadium in Bangkok op 18 december."
-    },
-    "es": {
-     "title": "'Era muy difícil de golpear': Antonio Cesar recuerda el día en que nació 'The Flash'",
-     "sum": "El peso mosca brasileño Antonio Cesar recuerda la pelea temprana que le dio el apodo 'The Flash'. Se enfrenta a Viet Anh Do en ONE Fight Night 50, en el Lumpinee Stadium de Bangkok, el 18 de diciembre."
-    },
-    "zh": {
-     "title": "“我很难被击中”——Antonio Cesar回顾“The Flash”诞生的那一天",
-     "sum": "巴西蝇量级选手Antonio Cesar回顾了让他获得“The Flash”绰号的早期比赛。他将于12月18日在曼谷Lumpinee体育场举行的ONE Fight Night 50上对阵Viet Anh Do。"
-    },
-    "ar": {
-     "title": "«كان من الصعب جدًا إصابتي» – Antonio Cesar يستعيد اليوم الذي وُلد فيه «The Flash»",
-     "sum": "يستعيد المقاتل البرازيلي في وزن الذبابة Antonio Cesar النزال المبكر الذي منحه لقب «The Flash». يواجه Viet Anh Do في ONE Fight Night 50 على ملعب Lumpinee في بانكوك يوم 18 ديسمبر."
-    },
-    "pt": {
-     "title": "'Eu era muito difícil de acertar' – Antonio Cesar relembra o dia em que nasceu 'The Flash'",
-     "sum": "O peso-mosca brasileiro Antonio Cesar relembra a luta do início da carreira que lhe rendeu o apelido 'The Flash'. Ele enfrenta Viet Anh Do no ONE Fight Night 50, no Lumpinee Stadium, em Bangkok, em 18 de dezembro."
-    },
-    "id": {
-     "title": "'Saya Sangat Sulit Dipukul' – Antonio Cesar Mengenang Hari Lahirnya 'The Flash'",
-     "sum": "Petarung kelas terbang asal Brasil Antonio Cesar mengenang pertarungan awal yang memberinya julukan 'The Flash'. Ia menghadapi Viet Anh Do di ONE Fight Night 50 di Lumpinee Stadium, Bangkok, pada 18 Desember."
-    },
-    "fr": {
-     "title": "« J'étais très difficile à toucher » – Antonio Cesar revient sur le jour où 'The Flash' est né",
-     "sum": "Le poids mouche brésilien Antonio Cesar revient sur le combat de ses débuts qui lui a valu le surnom 'The Flash'. Il affronte Viet Anh Do au ONE Fight Night 50, au Lumpinee Stadium de Bangkok, le 18 décembre."
-    },
-    "ja": {
-     "title": "「打たれにくかった」――Antonio Cesarが「The Flash」誕生の日を振り返る",
-     "sum": "ブラジルのフライ級ファイターAntonio Cesarが「The Flash」の異名を得たキャリア初期の試合を振り返る。12月18日、バンコクのルンピニー・スタジアムで開催のONE Fight Night 50でViet Anh Doと対戦する。"
-    },
-    "ru": {
-     "title": "«В меня было очень трудно попасть» – Antonio Cesar вспоминает день рождения «The Flash»",
-     "sum": "Бразильский боец наилегчайшего веса Antonio Cesar вспоминает ранний бой, принёсший ему прозвище «The Flash». 18 декабря он встретится с Viet Anh Do на ONE Fight Night 50 на стадионе Lumpinee в Бангкоке."
-    },
-    "th": {
-     "title": "'ผมโดนต่อยยากมาก' – Antonio Cesar ย้อนรำลึกวันที่ 'The Flash' ถือกำเนิด",
-     "sum": "Antonio Cesar นักสู้รุ่นฟลายเวทชาวบราซิล ย้อนเล่าถึงไฟต์ช่วงแรกที่ทำให้เขาได้ฉายา 'The Flash' เขาจะพบกับ Viet Anh Do ในศึก ONE Fight Night 50 ที่สนามมวยลุมพินี กรุงเทพฯ วันที่ 18 ธันวาคม"
-    },
-    "de": {
-     "title": "„Ich war sehr schwer zu treffen“ – Antonio Cesar blickt auf den Tag zurück, an dem 'The Flash' geboren wurde",
-     "sum": "Der brasilianische Fliegengewichtler Antonio Cesar erinnert sich an den frühen Kampf, der ihm den Spitznamen 'The Flash' einbrachte. Er trifft am 18. Dezember bei ONE Fight Night 50 im Lumpinee Stadium in Bangkok auf Viet Anh Do."
-    }
-   },
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r5a261c2ade",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797141368.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/erislandy-lara-defends-title-with-spectacular-ko-of-tim-tszyu",
-   "title": "Erislandy Lara defends title with spectacular KO of Tim Tszyu",
-   "spoiler": false,
-   "sum": "Erislandy Lara kept his WBA middleweight title by stopping Tim Tszyu in round ten at Cbus Super Stadium on the Gold Coast, Australia, on 12 December.",
-   "tr": {
-    "nl": {
-     "title": "Erislandy Lara verdedigt titel met spectaculaire KO op Tim Tszyu",
-     "sum": "Erislandy Lara behield zijn WBA-titel in het middengewicht door Tim Tszyu in ronde tien te stoppen in het Cbus Super Stadium aan de Gold Coast in Australië op 12 december."
-    },
-    "es": {
-     "title": "Erislandy Lara defiende su título con un espectacular KO a Tim Tszyu",
-     "sum": "Erislandy Lara retuvo su título mediano de la WBA al detener a Tim Tszyu en el décimo asalto en el Cbus Super Stadium de la Gold Coast, Australia, el 12 de diciembre."
-    },
-    "zh": {
-     "title": "Erislandy Lara 精彩 KO Tim Tszyu 成功卫冕",
-     "sum": "12月12日，Erislandy Lara 在澳大利亚黄金海岸 Cbus Super Stadium 第十回合终止 Tim Tszyu，卫冕 WBA 中量级金腰带。"
-    },
-    "ar": {
-     "title": "Erislandy Lara يدافع عن لقبه بضربة قاضية مذهلة على Tim Tszyu",
-     "sum": "احتفظ Erislandy Lara بلقب WBA للوزن المتوسط بإيقاف Tim Tszyu في الجولة العاشرة في ملعب Cbus Super Stadium بغولد كوست في أستراليا يوم 12 ديسمبر."
-    },
-    "pt": {
-     "title": "Erislandy Lara defende o título com nocaute espetacular sobre Tim Tszyu",
-     "sum": "Erislandy Lara manteve o título dos médios da WBA ao parar Tim Tszyu no 10º round no Cbus Super Stadium, em Gold Coast, na Austrália, em 12 de dezembro."
-    },
-    "id": {
-     "title": "Erislandy Lara pertahankan gelar dengan KO spektakuler atas Tim Tszyu",
-     "sum": "Erislandy Lara mempertahankan gelar kelas menengah WBA dengan menghentikan Tim Tszyu di ronde kesepuluh di Cbus Super Stadium, Gold Coast, Australia, pada 12 Desember."
-    },
-    "fr": {
-     "title": "Erislandy Lara conserve son titre avec un KO spectaculaire sur Tim Tszyu",
-     "sum": "Erislandy Lara a conservé son titre WBA des moyens en arrêtant Tim Tszyu au dixième round au Cbus Super Stadium de la Gold Coast, en Australie, le 12 décembre."
-    },
-    "ja": {
-     "title": "Erislandy Lara、Tim Tszyu を鮮烈 KO し王座防衛",
-     "sum": "Erislandy Lara が12月12日、オーストラリア・ゴールドコーストの Cbus Super Stadium で Tim Tszyu を10回で止め、WBA ミドル級王座を防衛した。"
-    },
-    "ru": {
-     "title": "Erislandy Lara защитил титул эффектным нокаутом Tim Tszyu",
-     "sum": "Erislandy Lara сохранил титул WBA в среднем весе, остановив Tim Tszyu в десятом раунде на Cbus Super Stadium на Голд-Косте в Австралии 12 декабря."
-    },
-    "th": {
-     "title": "Erislandy Lara ป้องกันแชมป์ด้วยการน็อก Tim Tszyu อย่างสวยงาม",
-     "sum": "Erislandy Lara ป้องกันแชมป์รุ่นมิดเดิลเวท WBA ด้วยการหยุด Tim Tszyu ในยกสิบที่ Cbus Super Stadium โกลด์โคสต์ ออสเตรเลีย เมื่อ 12 ธันวาคม"
-    },
-    "de": {
-     "title": "Erislandy Lara verteidigt Titel mit spektakulärem K.-o. gegen Tim Tszyu",
-     "sum": "Erislandy Lara behielt seinen WBA-Mittelgewichtstitel, indem er Tim Tszyu am 12. Dezember im Cbus Super Stadium an der Gold Coast in Australien in Runde zehn stoppte."
     }
    },
    "img": "img/b3df6f0165cf.jpg",
@@ -11276,67 +11022,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
-   "id": "rbe2dbaa7fa",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797137362.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/jermell-charlo-powers-through-brock-jarvis-inside-five-rounds",
-   "title": "Jermell Charlo powers through Brock Jarvis inside five rounds",
-   "spoiler": false,
-   "sum": "In his middleweight debut, Jermell Charlo stopped Brock Jarvis in round five on 12 December at Cbus Super Stadium on the Gold Coast, on the Lara vs. Tszyu undercard.",
-   "tr": {
-    "nl": {
-     "title": "Jermell Charlo walst binnen vijf ronden over Brock Jarvis heen",
-     "sum": "In zijn debuut in het middengewicht stopte Jermell Charlo Brock Jarvis in ronde vijf op 12 december in het Cbus Super Stadium aan de Gold Coast, in het voorprogramma van Lara tegen Tszyu."
-    },
-    "es": {
-     "title": "Jermell Charlo arrolla a Brock Jarvis en menos de cinco asaltos",
-     "sum": "En su debut en el peso mediano, Jermell Charlo detuvo a Brock Jarvis en el quinto asalto el 12 de diciembre en el Cbus Super Stadium de la Gold Coast, en la cartelera de Lara vs. Tszyu."
-    },
-    "zh": {
-     "title": "Jermell Charlo 五回合内击败 Brock Jarvis",
-     "sum": "Jermell Charlo 中量级首秀于12月12日在黄金海岸 Cbus Super Stadium 第五回合终止 Brock Jarvis，该战为 Lara 对 Tszyu 的垫场赛。"
-    },
-    "ar": {
-     "title": "Jermell Charlo يتجاوز Brock Jarvis في أقل من خمس جولات",
-     "sum": "في أول ظهور له في الوزن المتوسط، أوقف Jermell Charlo منافسه Brock Jarvis في الجولة الخامسة يوم 12 ديسمبر في Cbus Super Stadium بغولد كوست، ضمن البرنامج التمهيدي لنزال Lara ضد Tszyu."
-    },
-    "pt": {
-     "title": "Jermell Charlo passa por Brock Jarvis em cinco rounds",
-     "sum": "Em sua estreia nos médios, Jermell Charlo parou Brock Jarvis no 5º round em 12 de dezembro no Cbus Super Stadium, em Gold Coast, no card preliminar de Lara vs. Tszyu."
-    },
-    "id": {
-     "title": "Jermell Charlo libas Brock Jarvis dalam lima ronde",
-     "sum": "Dalam debut kelas menengahnya, Jermell Charlo menghentikan Brock Jarvis di ronde kelima pada 12 Desember di Cbus Super Stadium, Gold Coast, di partai pendukung Lara vs. Tszyu."
-    },
-    "fr": {
-     "title": "Jermell Charlo vient à bout de Brock Jarvis en cinq rounds",
-     "sum": "Pour ses débuts chez les moyens, Jermell Charlo a arrêté Brock Jarvis au cinquième round le 12 décembre au Cbus Super Stadium de la Gold Coast, en sous-carte de Lara vs. Tszyu."
-    },
-    "ja": {
-     "title": "Jermell Charlo、Brock Jarvis を5回以内に圧倒",
-     "sum": "ミドル級転向初戦の Jermell Charlo が12月12日、ゴールドコーストの Cbus Super Stadium で Brock Jarvis を5回で止めた。Lara 対 Tszyu のアンダーカード。"
-    },
-    "ru": {
-     "title": "Jermell Charlo разобрался с Brock Jarvis за пять раундов",
-     "sum": "В дебюте в среднем весе Jermell Charlo остановил Brock Jarvis в пятом раунде 12 декабря на Cbus Super Stadium на Голд-Косте в андеркарде боя Lara – Tszyu."
-    },
-    "th": {
-     "title": "Jermell Charlo บดขยี้ Brock Jarvis ภายในห้ายก",
-     "sum": "ในการเปิดตัวรุ่นมิดเดิลเวท Jermell Charlo หยุด Brock Jarvis ได้ในยกห้าเมื่อ 12 ธันวาคม ที่ Cbus Super Stadium โกลด์โคสต์ ในรายการรองของศึก Lara พบ Tszyu"
-    },
-    "de": {
-     "title": "Jermell Charlo setzt sich in fünf Runden gegen Brock Jarvis durch",
-     "sum": "Bei seinem Mittelgewichtsdebüt stoppte Jermell Charlo Brock Jarvis am 12. Dezember im Cbus Super Stadium an der Gold Coast in Runde fünf, im Vorprogramm von Lara gegen Tszyu."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rbe633de6f9",
    "org": "UFC",
    "date": "2026-12-13",
@@ -11485,20 +11170,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r7aa5da8451",
-   "org": "Boksen",
-   "date": "2026-12-12",
-   "ts": 1797090853.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/bivol-smith-scorecard/",
-   "title": "Dmitry Bivol vs Callum Smith Scorecard",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r47aa93682e",
