@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-13T23:04:53+00:00",
+ "at": "2026-12-14T00:15:45+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-13T23:04:53+00:00",
-  "cards": "2026-12-13T23:04:53+00:00",
+  "news": "2026-12-14T00:15:45+00:00",
+  "cards": "2026-12-13T23:47:18+00:00",
   "events": "2026-12-13T18:34:59+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8583,6 +8583,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "r132300d821",
+   "org": "UFC",
+   "date": "2026-12-14",
+   "ts": 1797207110.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/13/ufc-335-john-yannis-wants-full-camp-next/",
+   "title": "UFC 335: John Yannis Wants a Full Camp Next",
+   "spoiler": false,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
    "id": "r7362ea0cfb",
    "org": "Boksen",
    "date": "2026-12-13",
@@ -9993,67 +10007,6 @@
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "rff68705196",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797167678.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/13/ufc-nagoya-first-japanese-show-decade/",
-   "title": "UFC Nagoya Marks Promotion’s First Japanese Show in Nearly a Decade",
-   "spoiler": false,
-   "sum": "The UFC is holding an event in Nagoya, its first show in Japan in nearly a decade.",
-   "tr": {
-    "nl": {
-     "title": "UFC Nagoya is eerste Japanse evenement van de organisatie in bijna tien jaar",
-     "sum": "De UFC houdt een evenement in Nagoya, de eerste show in Japan in bijna tien jaar."
-    },
-    "es": {
-     "title": "UFC Nagoya marca el primer evento de la empresa en Japón en casi una década",
-     "sum": "UFC celebra un evento en Nagoya, su primera velada en Japón en casi diez años."
-    },
-    "zh": {
-     "title": "UFC名古屋站是该组织近十年来首次在日本办赛",
-     "sum": "UFC将在名古屋举办赛事，这是其近十年来首次在日本办赛。"
-    },
-    "ar": {
-     "title": "UFC Nagoya أول حدث للمنظمة في اليابان منذ نحو عقد",
-     "sum": "تقيم UFC حدثًا في ناغويا، وهو أول عرض لها في اليابان منذ ما يقرب من عشر سنوات."
-    },
-    "pt": {
-     "title": "UFC Nagoya marca o primeiro evento da organização no Japão em quase uma década",
-     "sum": "O UFC realiza um evento em Nagoya, o primeiro no Japão em quase dez anos."
-    },
-    "id": {
-     "title": "UFC Nagoya jadi ajang pertama promotor itu di Jepang dalam hampir satu dekade",
-     "sum": "UFC menggelar ajang di Nagoya, acara pertamanya di Jepang dalam hampir sepuluh tahun."
-    },
-    "fr": {
-     "title": "L'UFC Nagoya, premier événement de l'organisation au Japon depuis près de dix ans",
-     "sum": "L'UFC organise un événement à Nagoya, son premier au Japon depuis près d'une décennie."
-    },
-    "ja": {
-     "title": "UFC名古屋大会、約10年ぶりの日本開催に",
-     "sum": "UFCが名古屋で大会を開催する。日本での開催は約10年ぶりとなる。"
-    },
-    "ru": {
-     "title": "UFC Nagoya станет первым турниром организации в Японии почти за десятилетие",
-     "sum": "UFC проведёт турнир в Нагое — первый в Японии почти за десять лет."
-    },
-    "th": {
-     "title": "UFC Nagoya เป็นศึกแรกของ UFC ในญี่ปุ่นในรอบเกือบทศวรรษ",
-     "sum": "UFC จัดศึกที่นาโกย่า ซึ่งเป็นรายการแรกในญี่ปุ่นในรอบเกือบสิบปี"
-    },
-    "de": {
-     "title": "UFC Nagoya ist das erste Japan-Event der Organisation seit fast zehn Jahren",
-     "sum": "Die UFC veranstaltet ein Event in Nagoya, ihre erste Show in Japan seit fast einem Jahrzehnt."
-    }
-   },
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
    "id": "rae98905159",
