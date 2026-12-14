@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-14T00:44:11+00:00",
+ "at": "2026-12-14T01:26:42+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-14T00:15:45+00:00",
+  "news": "2026-12-14T01:26:42+00:00",
   "cards": "2026-12-14T00:44:11+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
@@ -8583,6 +8583,34 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "rb14a1be08a",
+   "org": "UFC",
+   "date": "2026-12-14",
+   "ts": 1797209252.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/ufc/dana-white-questions-if-charles-oliveira-was-in-right-mind-frame-prior-to-ko-loss-at-ufc-335/?utm_source=rss&utm_medium=rss&utm_campaign=dana-white-questions-if-charles-oliveira-was-in-right-mind-frame-prior-to-ko-loss-at-ufc-335",
+   "title": "Dana White questions if Charles Oliveira was in right mind frame prior to KO loss at UFC 335",
+   "spoiler": false,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "r60cf2b984c",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797208098.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/eddie-hearn-targets-beterbiev-trilogy-or-canelo-for-bivol/",
+   "title": "Eddie Hearn Targets Beterbiev Trilogy or Canelo for Bivol",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r132300d821",
    "org": "UFC",
    "date": "2026-12-14",
@@ -10009,67 +10037,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
-   "id": "rae98905159",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797167447.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/joshua-van/full-main-card-for-ufc-336-van-vs-kape-has-been-officially-confirmed/?utm_source=rss&utm_medium=rss&utm_campaign=full-main-card-for-ufc-336-van-vs-kape-has-been-officially-confirmed",
-   "title": "Full main card for UFC 336: Van vs Kape has been officially confirmed",
-   "spoiler": false,
-   "sum": "The full main card for UFC 336, headlined by Joshua Van vs Manel Kape, has been officially confirmed.",
-   "tr": {
-    "nl": {
-     "title": "Volledige main card van UFC 336: Van vs Kape officieel bevestigd",
-     "sum": "De volledige main card van UFC 336, met Joshua Van tegen Manel Kape als hoofdgevecht, is officieel bevestigd."
-    },
-    "es": {
-     "title": "Confirmada oficialmente la cartelera estelar completa de UFC 336: Van vs Kape",
-     "sum": "La cartelera estelar completa de UFC 336, encabezada por Joshua Van vs Manel Kape, ya está confirmada oficialmente."
-    },
-    "zh": {
-     "title": "UFC 336：Van对Kape完整主赛卡正式确定",
-     "sum": "以Joshua Van对Manel Kape为主赛的UFC 336完整主赛卡已正式确定。"
-    },
-    "ar": {
-     "title": "تأكيد البطاقة الرئيسية الكاملة لـ UFC 336: Van ضد Kape رسميًا",
-     "sum": "تأكدت رسميًا البطاقة الرئيسية الكاملة لـ UFC 336، ويتصدرها نزال Joshua Van ضد Manel Kape."
-    },
-    "pt": {
-     "title": "Card principal completo do UFC 336: Van x Kape é confirmado oficialmente",
-     "sum": "O card principal completo do UFC 336, encabeçado por Joshua Van x Manel Kape, foi confirmado oficialmente."
-    },
-    "id": {
-     "title": "Kartu utama lengkap UFC 336: Van vs Kape resmi dikonfirmasi",
-     "sum": "Kartu utama lengkap UFC 336, dengan laga utama Joshua Van vs Manel Kape, telah resmi dikonfirmasi."
-    },
-    "fr": {
-     "title": "La carte principale complète de l'UFC 336 : Van contre Kape officiellement confirmée",
-     "sum": "La carte principale complète de l'UFC 336, avec Joshua Van contre Manel Kape en tête d'affiche, est officiellement confirmée."
-    },
-    "ja": {
-     "title": "UFC 336：Van対Kapeのメインカード全容が正式決定",
-     "sum": "Joshua Van対Manel KapeをメインとするUFC 336のメインカード全容が正式に決まった。"
-    },
-    "ru": {
-     "title": "Полный основной кард UFC 336: Van против Kape официально подтверждён",
-     "sum": "Полный основной кард UFC 336 с главным боем Joshua Van против Manel Kape официально подтверждён."
-    },
-    "th": {
-     "title": "ยืนยันอย่างเป็นทางการ การ์ดหลักครบชุดของ UFC 336: Van vs Kape",
-     "sum": "การ์ดหลักครบชุดของ UFC 336 ที่มีคู่เอก Joshua Van พบ Manel Kape ได้รับการยืนยันอย่างเป็นทางการแล้ว"
-    },
-    "de": {
-     "title": "Komplette Main Card von UFC 336: Van vs Kape offiziell bestätigt",
-     "sum": "Die komplette Main Card von UFC 336 mit Joshua Van gegen Manel Kape als Hauptkampf ist offiziell bestätigt."
-    }
-   },
-   "img": "img/130e0fb8458c.jpg",
-   "cred": "Paperfire · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Scotiabank_Arena_-_2018_(cropped).jpg"
-  },
-  {
    "id": "r28bf8897c7",
    "org": "Boksen",
    "date": "2026-12-13",
@@ -10379,67 +10346,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
-   "id": "rc499e71f20",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797138000.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
-   "title": "Official Scorecards | UFC 335: Oliveira vs Lopes",
-   "spoiler": true,
-   "sum": "UFC.com publishes the official judges' scorecards for the bouts of UFC 335: Oliveira vs Lopes, held on 12 December 2026 at T-Mobile Arena in Las Vegas.",
-   "tr": {
-    "nl": {
-     "title": "Officiële jurykaarten | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com publiceert de officiële scorekaarten van de juryleden voor de gevechten van UFC 335: Oliveira vs Lopes, gehouden op 12 december 2026 in de T-Mobile Arena in Las Vegas."
-    },
-    "es": {
-     "title": "Tarjetas oficiales | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com publica las tarjetas oficiales de los jueces de los combates de UFC 335: Oliveira vs Lopes, celebrado el 12 de diciembre de 2026 en el T-Mobile Arena de Las Vegas."
-    },
-    "zh": {
-     "title": "官方裁判评分卡 | UFC 335：Oliveira vs Lopes",
-     "sum": "UFC.com公布了2026年12月12日在拉斯维加斯T-Mobile Arena举行的UFC 335：Oliveira vs Lopes各场比赛的官方裁判评分卡。"
-    },
-    "ar": {
-     "title": "بطاقات الحكام الرسمية | UFC 335: Oliveira ضد Lopes",
-     "sum": "ينشر UFC.com بطاقات التحكيم الرسمية لنزالات UFC 335: Oliveira ضد Lopes، الذي أقيم في 12 ديسمبر 2026 في T-Mobile Arena بلاس فيغاس."
-    },
-    "pt": {
-     "title": "Cartões oficiais | UFC 335: Oliveira vs Lopes",
-     "sum": "O UFC.com publica os cartões oficiais dos juízes das lutas do UFC 335: Oliveira vs Lopes, realizado em 12 de dezembro de 2026 na T-Mobile Arena, em Las Vegas."
-    },
-    "id": {
-     "title": "Kartu Skor Resmi | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com merilis kartu skor resmi juri untuk pertarungan di UFC 335: Oliveira vs Lopes, yang digelar pada 12 Desember 2026 di T-Mobile Arena, Las Vegas."
-    },
-    "fr": {
-     "title": "Feuilles de pointage officielles | UFC 335 : Oliveira vs Lopes",
-     "sum": "UFC.com publie les feuilles de pointage officielles des juges pour les combats de l'UFC 335 : Oliveira vs Lopes, disputé le 12 décembre 2026 à la T-Mobile Arena de Las Vegas."
-    },
-    "ja": {
-     "title": "公式ジャッジ採点表 | UFC 335：Oliveira vs Lopes",
-     "sum": "UFC.comが、2026年12月12日にラスベガスのT-Mobile Arenaで行われたUFC 335：Oliveira vs Lopes各試合の公式ジャッジ採点表を公開。"
-    },
-    "ru": {
-     "title": "Официальные записки судей | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com публикует официальные судейские записки боёв UFC 335: Oliveira vs Lopes, прошедшего 12 декабря 2026 года в T-Mobile Arena в Лас-Вегасе."
-    },
-    "th": {
-     "title": "ใบคะแนนกรรมการอย่างเป็นทางการ | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com เผยแพร่ใบคะแนนกรรมการอย่างเป็นทางการของไฟต์ต่างๆ ในศึก UFC 335: Oliveira vs Lopes ซึ่งจัดขึ้นวันที่ 12 ธันวาคม 2026 ที่ T-Mobile Arena ลาสเวกัส"
-    },
-    "de": {
-     "title": "Offizielle Punktzettel | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com veröffentlicht die offiziellen Punktzettel der Kampfrichter für die Kämpfe von UFC 335: Oliveira vs Lopes am 12. Dezember 2026 in der T-Mobile Arena in Las Vegas."
-    }
-   },
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
    "id": "rb3363793ce",
    "org": "UFC",
    "date": "2026-12-13",
@@ -10501,6 +10407,67 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "rc499e71f20",
+   "org": "UFC",
+   "date": "2026-12-13",
+   "ts": 1797138000.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
+   "title": "Official Scorecards | UFC 335: Oliveira vs Lopes",
+   "spoiler": true,
+   "sum": "UFC.com publishes the official judges' scorecards for the bouts of UFC 335: Oliveira vs Lopes, held on 12 December 2026 at T-Mobile Arena in Las Vegas.",
+   "tr": {
+    "nl": {
+     "title": "Officiële jurykaarten | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com publiceert de officiële scorekaarten van de juryleden voor de gevechten van UFC 335: Oliveira vs Lopes, gehouden op 12 december 2026 in de T-Mobile Arena in Las Vegas."
+    },
+    "es": {
+     "title": "Tarjetas oficiales | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com publica las tarjetas oficiales de los jueces de los combates de UFC 335: Oliveira vs Lopes, celebrado el 12 de diciembre de 2026 en el T-Mobile Arena de Las Vegas."
+    },
+    "zh": {
+     "title": "官方裁判评分卡 | UFC 335：Oliveira vs Lopes",
+     "sum": "UFC.com公布了2026年12月12日在拉斯维加斯T-Mobile Arena举行的UFC 335：Oliveira vs Lopes各场比赛的官方裁判评分卡。"
+    },
+    "ar": {
+     "title": "بطاقات الحكام الرسمية | UFC 335: Oliveira ضد Lopes",
+     "sum": "ينشر UFC.com بطاقات التحكيم الرسمية لنزالات UFC 335: Oliveira ضد Lopes، الذي أقيم في 12 ديسمبر 2026 في T-Mobile Arena بلاس فيغاس."
+    },
+    "pt": {
+     "title": "Cartões oficiais | UFC 335: Oliveira vs Lopes",
+     "sum": "O UFC.com publica os cartões oficiais dos juízes das lutas do UFC 335: Oliveira vs Lopes, realizado em 12 de dezembro de 2026 na T-Mobile Arena, em Las Vegas."
+    },
+    "id": {
+     "title": "Kartu Skor Resmi | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com merilis kartu skor resmi juri untuk pertarungan di UFC 335: Oliveira vs Lopes, yang digelar pada 12 Desember 2026 di T-Mobile Arena, Las Vegas."
+    },
+    "fr": {
+     "title": "Feuilles de pointage officielles | UFC 335 : Oliveira vs Lopes",
+     "sum": "UFC.com publie les feuilles de pointage officielles des juges pour les combats de l'UFC 335 : Oliveira vs Lopes, disputé le 12 décembre 2026 à la T-Mobile Arena de Las Vegas."
+    },
+    "ja": {
+     "title": "公式ジャッジ採点表 | UFC 335：Oliveira vs Lopes",
+     "sum": "UFC.comが、2026年12月12日にラスベガスのT-Mobile Arenaで行われたUFC 335：Oliveira vs Lopes各試合の公式ジャッジ採点表を公開。"
+    },
+    "ru": {
+     "title": "Официальные записки судей | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com публикует официальные судейские записки боёв UFC 335: Oliveira vs Lopes, прошедшего 12 декабря 2026 года в T-Mobile Arena в Лас-Вегасе."
+    },
+    "th": {
+     "title": "ใบคะแนนกรรมการอย่างเป็นทางการ | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com เผยแพร่ใบคะแนนกรรมการอย่างเป็นทางการของไฟต์ต่างๆ ในศึก UFC 335: Oliveira vs Lopes ซึ่งจัดขึ้นวันที่ 12 ธันวาคม 2026 ที่ T-Mobile Arena ลาสเวกัส"
+    },
+    "de": {
+     "title": "Offizielle Punktzettel | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com veröffentlicht die offiziellen Punktzettel der Kampfrichter für die Kämpfe von UFC 335: Oliveira vs Lopes am 12. Dezember 2026 in der T-Mobile Arena in Las Vegas."
+    }
+   },
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
    "id": "rbe2dbaa7fa",
    "org": "Boksen",
    "date": "2026-12-13",
@@ -10523,20 +10490,6 @@
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/timid-jermell-charlo-finishes-brock-jarvis-in-round-5-after-three-year-layoff/",
    "title": "Jermell Charlo Finishes Brock Jarvis in Round 5 After Three-Year Layoff",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r6d21506607",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797136855.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/erislandy-lara-vs-tim-tszyu-charlo-vs-jarvis-live-results-and-round-by-round-updates/",
-   "title": "Erislandy Lara vs. Tim Tszyu, Charlo vs. Jarvis: Tonight’s Live Results and Round-by-Round Updates",
    "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
