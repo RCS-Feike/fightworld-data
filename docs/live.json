@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-14T02:37:32+00:00",
+ "at": "2026-12-14T03:48:42+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-14T02:37:32+00:00",
-  "cards": "2026-12-14T00:44:11+00:00",
+  "news": "2026-12-14T03:48:42+00:00",
+  "cards": "2026-12-14T03:48:42+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -3051,7 +3051,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-14T00:44:11+00:00"
+   "at": "2026-12-14T03:48:37+00:00"
   },
   "w-bkfsea-bruise-cruise-0123": {
    "fights": [
@@ -3149,7 +3149,7 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-14T00:44:11+00:00"
+   "at": "2026-12-14T03:48:37+00:00"
   },
   "w-bkfc-91-naples-0718": {
    "fights": [
@@ -8583,6 +8583,34 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "r526692b68c",
+   "org": "ONE",
+   "date": "2026-12-14",
+   "ts": 1797218109.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/hes-got-more-to-lose-nabil-anane-turns-up-heat-on-nico-carrillo-ahead-of-one-world-title-rematch/",
+   "title": "‘He’s Got More To Lose’ – Nabil Anane Turns Up Heat On Nico Carrillo Ahead Of ONE World Title Rematch",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "r5bc1f4369d",
+   "org": "UFC",
+   "date": "2026-12-14",
+   "ts": 1797216420.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/13/ufc-335-junior-tafa-sacrifice/",
+   "title": "Junior Tafa Outlines Sacrifice He Made to Fight at UFC 335",
+   "spoiler": false,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
    "id": "rf96b96f654",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -9929,67 +9957,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r63314bb815",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797170774.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/13/ufc-335-diego-lopes-open-to-undisputed-title-or-defending-bmf/",
-   "title": "UFC 335: Diego Lopes Open to Undisputed Title, Or Defending BMF",
-   "spoiler": false,
-   "sum": "After UFC 335 in Las Vegas on 12 December, Diego Lopes says he is open to fighting for an undisputed UFC title or to defending his BMF title.",
-   "tr": {
-    "nl": {
-     "title": "UFC 335: Diego Lopes staat open voor onbetwiste titel of verdediging van BMF",
-     "sum": "Na UFC 335 in Las Vegas op 12 december zegt Diego Lopes open te staan voor een gevecht om een onbetwiste UFC-titel of een verdediging van zijn BMF-titel."
-    },
-    "es": {
-     "title": "UFC 335: Diego Lopes, abierto al título indiscutido o a defender el BMF",
-     "sum": "Tras UFC 335 en Las Vegas el 12 de diciembre, Diego Lopes dice estar abierto a pelear por un título indiscutido de UFC o a defender su título BMF."
-    },
-    "zh": {
-     "title": "UFC 335：Diego Lopes愿争夺无可争议头衔或卫冕BMF",
-     "sum": "12月12日拉斯维加斯UFC 335之后，Diego Lopes表示愿意争夺UFC无可争议头衔，或卫冕他的BMF头衔。"
-    },
-    "ar": {
-     "title": "UFC 335: Diego Lopes منفتح على اللقب الموحّد أو الدفاع عن BMF",
-     "sum": "بعد UFC 335 في لاس فيغاس يوم 12 ديسمبر، يقول Diego Lopes إنه منفتح على القتال على لقب UFC موحّد أو الدفاع عن لقب BMF."
-    },
-    "pt": {
-     "title": "UFC 335: Diego Lopes aberto a cinturão linear ou a defender o BMF",
-     "sum": "Após o UFC 335 em Las Vegas, em 12 de dezembro, Diego Lopes diz estar aberto a disputar um cinturão linear do UFC ou a defender seu título BMF."
-    },
-    "id": {
-     "title": "UFC 335: Diego Lopes terbuka untuk gelar tak terbantahkan atau mempertahankan BMF",
-     "sum": "Usai UFC 335 di Las Vegas, 12 Desember, Diego Lopes mengatakan terbuka untuk merebut gelar UFC tak terbantahkan atau mempertahankan gelar BMF."
-    },
-    "fr": {
-     "title": "UFC 335 : Diego Lopes ouvert à un titre incontesté ou à défendre le BMF",
-     "sum": "Après l'UFC 335 à Las Vegas le 12 décembre, Diego Lopes se dit ouvert à un combat pour un titre UFC incontesté ou à une défense de son titre BMF."
-    },
-    "ja": {
-     "title": "UFC 335：Diego Lopes、統一王座挑戦もBMF防衛も視野",
-     "sum": "12月12日のラスベガスでのUFC 335の後、Diego LopesはUFC統一王座への挑戦にもBMF王座の防衛にも前向きだと語った。"
-    },
-    "ru": {
-     "title": "UFC 335: Diego Lopes открыт для боя за бесспорный титул или защиты BMF",
-     "sum": "После UFC 335 в Лас-Вегасе 12 декабря Diego Lopes заявил, что готов драться за бесспорный титул UFC или защищать титул BMF."
-    },
-    "th": {
-     "title": "UFC 335: Diego Lopes เปิดรับทั้งชิงแชมป์ไร้ข้อกังขาหรือป้องกัน BMF",
-     "sum": "หลังศึก UFC 335 ที่ลาสเวกัสเมื่อ 12 ธันวาคม Diego Lopes กล่าวว่าพร้อมชิงแชมป์ UFC แบบไร้ข้อกังขาหรือป้องกันเข็มขัด BMF"
-    },
-    "de": {
-     "title": "UFC 335: Diego Lopes offen für unumstrittenen Titel oder BMF-Verteidigung",
-     "sum": "Nach UFC 335 in Las Vegas am 12. Dezember zeigt sich Diego Lopes offen für einen Kampf um einen unumstrittenen UFC-Titel oder eine Verteidigung seines BMF-Titels."
-    }
-   },
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
    "id": "rf8fc634a29",
    "org": "UFC",
    "date": "2026-12-13",
@@ -10611,67 +10578,6 @@
     "de": {
      "title": "3 gute Gründe, The Inner Circle 43 am 18. Dezember zu schauen",
      "sum": "ONE gibt einen Ausblick auf The Inner Circle 43 im Lumpinee Stadium in Bangkok am 18. Dezember mit zwei WM-Kämpfen: Nico Carrillo gegen Nabil Anane und Prajanchai gegen Aliff Sor Dechapan."
-    }
-   },
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r3c84534e73",
-   "org": "ONE",
-   "date": "2026-12-12",
-   "ts": 1797113436.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/jeremy-mercera-vs-karim-el-omrani-heavyweight-kickboxing-fight-added-to-the-inner-circle-43-full-card-revealed/",
-   "title": "Jeremy Mercera Vs. Karim El Omrani Heavyweight Kickboxing Fight Added To The Inner Circle 43, Full Card Revealed",
-   "spoiler": false,
-   "sum": "A heavyweight kickboxing bout between Jeremy Mercera and Karim El Omrani joins The Inner Circle 43 at Lumpinee Stadium in Bangkok on 18 December. Nico Carrillo vs Nabil Anane tops the now complete card.",
-   "tr": {
-    "nl": {
-     "title": "Jeremy Mercera tegen Karim El Omrani in het zwaargewicht kickboksen toegevoegd aan The Inner Circle 43, volledige kaart bekend",
-     "sum": "Een zwaargewichtpartij kickboksen tussen Jeremy Mercera en Karim El Omrani is toegevoegd aan The Inner Circle 43 in het Lumpinee Stadium in Bangkok op 18 december. Nico Carrillo tegen Nabil Anane is het hoofdgevecht van de nu complete kaart."
-    },
-    "es": {
-     "title": "Jeremy Mercera vs. Karim El Omrani, de kickboxing peso pesado, se suma a The Inner Circle 43; cartelera completa revelada",
-     "sum": "Un combate de kickboxing de peso pesado entre Jeremy Mercera y Karim El Omrani se suma a The Inner Circle 43, en el Lumpinee Stadium de Bangkok, el 18 de diciembre. Nico Carrillo contra Nabil Anane encabeza la cartelera ya completa."
-    },
-    "zh": {
-     "title": "Jeremy Mercera对Karim El Omrani重量级踢拳赛加入The Inner Circle 43，完整对阵公布",
-     "sum": "Jeremy Mercera与Karim El Omrani的重量级踢拳比赛加入12月18日在曼谷Lumpinee体育场举行的The Inner Circle 43。完整对阵现已公布，主赛为Nico Carrillo对阵Nabil Anane。"
-    },
-    "ar": {
-     "title": "إضافة نزال الكيك بوكسينغ للوزن الثقيل Jeremy Mercera ضد Karim El Omrani إلى The Inner Circle 43 والكشف عن البطاقة الكاملة",
-     "sum": "أُضيف نزال كيك بوكسينغ في الوزن الثقيل بين Jeremy Mercera وKarim El Omrani إلى The Inner Circle 43 على ملعب Lumpinee في بانكوك يوم 18 ديسمبر. ويتصدر نزال Nico Carrillo ضد Nabil Anane البطاقة المكتملة."
-    },
-    "pt": {
-     "title": "Jeremy Mercera vs. Karim El Omrani, no kickboxing peso-pesado, entra no The Inner Circle 43; card completo revelado",
-     "sum": "Uma luta de kickboxing peso-pesado entre Jeremy Mercera e Karim El Omrani foi adicionada ao The Inner Circle 43, no Lumpinee Stadium, em Bangkok, em 18 de dezembro. Nico Carrillo contra Nabil Anane encabeça o card, agora completo."
-    },
-    "id": {
-     "title": "Laga Kickboxing Kelas Berat Jeremy Mercera vs. Karim El Omrani Ditambahkan ke The Inner Circle 43, Kartu Lengkap Diumumkan",
-     "sum": "Laga kickboxing kelas berat antara Jeremy Mercera dan Karim El Omrani ditambahkan ke The Inner Circle 43 di Lumpinee Stadium, Bangkok, pada 18 Desember. Nico Carrillo vs Nabil Anane menjadi laga utama di kartu yang kini lengkap."
-    },
-    "fr": {
-     "title": "Jeremy Mercera vs Karim El Omrani en kickboxing poids lourds ajouté à The Inner Circle 43, carte complète dévoilée",
-     "sum": "Un combat de kickboxing des poids lourds entre Jeremy Mercera et Karim El Omrani rejoint The Inner Circle 43, au Lumpinee Stadium de Bangkok le 18 décembre. Nico Carrillo contre Nabil Anane est en tête de la carte désormais complète."
-    },
-    "ja": {
-     "title": "Jeremy Mercera対Karim El Omraniのヘビー級キックボクシング戦がThe Inner Circle 43に追加、全カード発表",
-     "sum": "Jeremy MerceraとKarim El Omraniのヘビー級キックボクシング戦が、12月18日にバンコクのルンピニー・スタジアムで行われるThe Inner Circle 43に追加された。全カードが確定し、メインはNico Carrillo対Nabil Anane。"
-    },
-    "ru": {
-     "title": "Бой Jeremy Mercera против Karim El Omrani в тяжёлом весе по кикбоксингу добавлен в The Inner Circle 43, кард объявлен полностью",
-     "sum": "Бой по кикбоксингу в тяжёлом весе между Jeremy Mercera и Karim El Omrani добавлен в The Inner Circle 43 на стадионе Lumpinee в Бангкоке 18 декабря. Главный бой теперь полного карда: Nico Carrillo против Nabil Anane."
-    },
-    "th": {
-     "title": "Jeremy Mercera พบ Karim El Omrani คิกบ็อกซิ่งรุ่นเฮฟวีเวท ถูกเพิ่มเข้าศึก The Inner Circle 43 เปิดโปรแกรมครบทุกคู่",
-     "sum": "ไฟต์คิกบ็อกซิ่งรุ่นเฮฟวีเวทระหว่าง Jeremy Mercera กับ Karim El Omrani ถูกเพิ่มเข้าศึก The Inner Circle 43 ที่สนามมวยลุมพินี กรุงเทพฯ วันที่ 18 ธันวาคม โดยคู่เอกของโปรแกรมที่ครบแล้วคือ Nico Carrillo พบ Nabil Anane"
-    },
-    "de": {
-     "title": "Jeremy Mercera gegen Karim El Omrani im Schwergewichts-Kickboxen zu The Inner Circle 43 hinzugefügt, komplette Card enthüllt",
-     "sum": "Ein Schwergewichtskampf im Kickboxen zwischen Jeremy Mercera und Karim El Omrani wurde zu The Inner Circle 43 im Lumpinee Stadium in Bangkok am 18. Dezember hinzugefügt. Nico Carrillo gegen Nabil Anane führt die nun komplette Card an."
     }
    },
    "img": "img/3f0c70bfca3e.jpg",
