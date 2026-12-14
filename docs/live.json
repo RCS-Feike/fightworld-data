@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-14T15:38:49+00:00",
+ "at": "2026-12-14T16:50:02+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-14T15:38:49+00:00",
-  "cards": "2026-12-14T13:02:28+00:00",
+  "news": "2026-12-14T16:50:02+00:00",
+  "cards": "2026-12-14T16:07:20+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8583,6 +8583,34 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "r3a54c3d2fb",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797266188.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/deontay-wilder-hall-of-fame-debate/",
+   "title": "Deontay Wilder Getting Wiped Out Again Fuels Hall of Fame Debate",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r0659d9ec49",
+   "org": "ONE",
+   "date": "2026-12-14",
+   "ts": 1797263264.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/one-day-hell-become-a-champion-superbon-confident-johan-ghazalis-future-after-the-inner-circle-42-setback/",
+   "title": "‘One Day He’ll Become A Champion’ – Superbon Confident Johan Ghazali’s Future After The Inner Circle 42 Setback",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "r1fa66eb77c",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -9091,67 +9119,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r526692b68c",
-   "org": "ONE",
-   "date": "2026-12-14",
-   "ts": 1797218109.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/hes-got-more-to-lose-nabil-anane-turns-up-heat-on-nico-carrillo-ahead-of-one-world-title-rematch/",
-   "title": "‘He’s Got More To Lose’ – Nabil Anane Turns Up Heat On Nico Carrillo Ahead Of ONE World Title Rematch",
-   "spoiler": false,
-   "sum": "Nabil Anane meets ONE Featherweight Muay Thai World Champion Nico Carrillo in a rematch at The Inner Circle 43 at Lumpinee Stadium, Bangkok, on 18 December. Anane won their first meeting in January 2025 by first-round TKO.",
-   "tr": {
-    "nl": {
-     "title": "'Hij heeft meer te verliezen' – Nabil Anane voert de druk op Nico Carrillo op voor ONE-wereldtitelrevanche",
-     "sum": "Nabil Anane treft ONE-wereldkampioen muay thai vedergewicht Nico Carrillo in een revanche bij The Inner Circle 43 in het Lumpinee Stadium in Bangkok op 18 december. Anane won hun eerste duel in januari 2025 met een TKO in ronde één."
-    },
-    "es": {
-     "title": "'Él tiene más que perder': Nabil Anane presiona a Nico Carrillo antes de la revancha por el título mundial de ONE",
-     "sum": "Nabil Anane se mide al campeón mundial de muay thai peso pluma de ONE, Nico Carrillo, en una revancha en The Inner Circle 43, en el Lumpinee Stadium de Bangkok, el 18 de diciembre. Anane ganó el primer duelo en enero de 2025 por TKO en el primer asalto."
-    },
-    "zh": {
-     "title": "“他要失去的更多”——Nabil Anane 在 ONE 世界冠军复仇战前向 Nico Carrillo 施压",
-     "sum": "Nabil Anane 将于12月18日在曼谷 Lumpinee Stadium 的 The Inner Circle 43 上再战 ONE 羽量级泰拳世界冠军 Nico Carrillo。2025年1月两人首战，Anane 首回合 TKO 获胜。"
-    },
-    "ar": {
-     "title": "«لديه ما يخسره أكثر» – Nabil Anane يضغط على Nico Carrillo قبل نزال الثأر على لقب ONE العالمي",
-     "sum": "يواجه Nabil Anane بطل ONE العالمي للمواي تاي في وزن الريشة Nico Carrillo في نزال ثأري ضمن The Inner Circle 43 بملعب Lumpinee في بانكوك يوم 18 ديسمبر. وكان Anane قد فاز في لقائهما الأول في يناير 2025 بالضربة القاضية الفنية في الجولة الأولى."
-    },
-    "pt": {
-     "title": "'Ele tem mais a perder' – Nabil Anane aumenta a pressão sobre Nico Carrillo antes da revanche pelo título mundial do ONE",
-     "sum": "Nabil Anane enfrenta o campeão mundial peso-pena de muay thai do ONE, Nico Carrillo, em revanche no The Inner Circle 43, no Lumpinee Stadium, em Bangkok, em 18 de dezembro. Anane venceu o primeiro duelo em janeiro de 2025 por nocaute técnico no 1º round."
-    },
-    "id": {
-     "title": "'Dia punya lebih banyak yang dipertaruhkan' – Nabil Anane menekan Nico Carrillo jelang laga ulang gelar dunia ONE",
-     "sum": "Nabil Anane menghadapi juara dunia muay thai kelas bulu ONE Nico Carrillo dalam laga ulang di The Inner Circle 43, Lumpinee Stadium, Bangkok, pada 18 Desember. Anane memenangi duel pertama pada Januari 2025 lewat TKO ronde pertama."
-    },
-    "fr": {
-     "title": "« Il a plus à perdre » – Nabil Anane met la pression sur Nico Carrillo avant leur revanche pour le titre mondial ONE",
-     "sum": "Nabil Anane affronte le champion du monde ONE de muay-thaï des poids plumes Nico Carrillo en revanche lors de The Inner Circle 43 au Lumpinee Stadium de Bangkok, le 18 décembre. Anane avait gagné leur premier duel en janvier 2025 par TKO au premier round."
-    },
-    "ja": {
-     "title": "「失うものが多いのは向こうだ」– Nabil Anane、ONE世界王座再戦を前に Nico Carrillo に圧力",
-     "sum": "Nabil Anane が12月18日、バンコクの Lumpinee Stadium で行われる The Inner Circle 43 で ONE フェザー級ムエタイ世界王者 Nico Carrillo と再戦する。2025年1月の初戦は Anane が1回 TKO で勝利した。"
-    },
-    "ru": {
-     "title": "«Ему есть что терять» – Nabil Anane давит на Nico Carrillo перед реваншем за титул чемпиона мира ONE",
-     "sum": "Nabil Anane проведёт реванш с чемпионом мира ONE по муай-тай в полулёгком весе Nico Carrillo на The Inner Circle 43 на стадионе Lumpinee в Бангкоке 18 декабря. Первый бой в январе 2025 года Anane выиграл техническим нокаутом в первом раунде."
-    },
-    "th": {
-     "title": "'เขามีอะไรต้องเสียมากกว่า' – Nabil Anane กดดัน Nico Carrillo ก่อนรีแมตช์ชิงแชมป์โลก ONE",
-     "sum": "Nabil Anane รีแมตช์กับแชมป์โลกมวยไทยรุ่นเฟเธอร์เวท ONE Nico Carrillo ในศึก The Inner Circle 43 ที่สนาม Lumpinee กรุงเทพฯ วันที่ 18 ธันวาคม Anane ชนะไฟต์แรกเมื่อมกราคม 2025 ด้วย TKO ยกแรก"
-    },
-    "de": {
-     "title": "„Er hat mehr zu verlieren“ – Nabil Anane erhöht vor ONE-WM-Rückkampf den Druck auf Nico Carrillo",
-     "sum": "Nabil Anane trifft bei The Inner Circle 43 im Lumpinee Stadium in Bangkok am 18. Dezember im Rückkampf auf ONE-Weltmeister im Muay Thai Federgewicht Nico Carrillo. Anane gewann das erste Duell im Januar 2025 durch TKO in Runde eins."
-    }
-   },
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r5bc1f4369d",
@@ -10496,67 +10463,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r1fd1c79a6f",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797155559.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/tim-tszyu-nightmare-lara-ko/",
-   "title": "Tszyu Six Minutes From Two-Weight Glory, Wiped Out by Lara, 43",
-   "spoiler": false,
-   "sum": "Erislandy Lara, 43, knocked out Tim Tszyu late in round ten of their WBA middleweight title fight on the Gold Coast, Australia, while Tszyu was ahead on all three scorecards.",
-   "tr": {
-    "nl": {
-     "title": "Tszyu zes minuten verwijderd van titel in tweede gewichtsklasse, uitgeschakeld door Lara (43)",
-     "sum": "De 43-jarige Erislandy Lara sloeg Tim Tszyu laat in ronde tien knock-out in hun WBA-titelgevecht middengewicht aan de Gold Coast in Australië, terwijl Tszyu op alle drie de scorekaarten voorstond."
-    },
-    "es": {
-     "title": "Tszyu, a seis minutos de la gloria en dos categorías, arrasado por Lara, de 43 años",
-     "sum": "Erislandy Lara, de 43 años, noqueó a Tim Tszyu al final del décimo asalto de su pelea por el título mediano de la WBA en la Gold Coast, Australia, cuando Tszyu ganaba en las tres tarjetas."
-    },
-    "zh": {
-     "title": "Tszyu 距两个级别称王仅差六分钟，被43岁的 Lara 击垮",
-     "sum": "43岁的 Erislandy Lara 在澳大利亚黄金海岸的 WBA 中量级冠军战第十回合末段击倒 Tim Tszyu，当时 Tszyu 在三位裁判的计分卡上均领先。"
-    },
-    "ar": {
-     "title": "Tszyu على بعد ست دقائق من المجد في وزنين، أطاح به Lara ذو الـ43 عاماً",
-     "sum": "أسقط Erislandy Lara (43 عاماً) منافسه Tim Tszyu بالضربة القاضية في أواخر الجولة العاشرة من نزال لقب WBA للوزن المتوسط في غولد كوست بأستراليا، بينما كان Tszyu متقدماً على بطاقات الحكام الثلاث."
-    },
-    "pt": {
-     "title": "Tszyu a seis minutos da glória em duas categorias, derrubado por Lara, de 43 anos",
-     "sum": "Erislandy Lara, de 43 anos, nocauteou Tim Tszyu no fim do 10º round da luta pelo título dos médios da WBA em Gold Coast, na Austrália, quando Tszyu vencia nas três papeletas."
-    },
-    "id": {
-     "title": "Tszyu enam menit dari kejayaan dua kelas, disapu bersih oleh Lara (43)",
-     "sum": "Erislandy Lara (43) meng-KO Tim Tszyu di akhir ronde kesepuluh laga perebutan gelar kelas menengah WBA di Gold Coast, Australia, saat Tszyu unggul di ketiga kartu juri."
-    },
-    "fr": {
-     "title": "Tszyu à six minutes de la gloire dans deux catégories, balayé par Lara, 43 ans",
-     "sum": "Erislandy Lara, 43 ans, a mis KO Tim Tszyu en fin de dixième round de leur combat pour le titre WBA des moyens sur la Gold Coast, en Australie, alors que Tszyu menait sur les trois cartes."
-    },
-    "ja": {
-     "title": "2階級制覇まであと6分の Tszyu、43歳 Lara に沈む",
-     "sum": "43歳の Erislandy Lara が、オーストラリア・ゴールドコーストで行われた WBA ミドル級タイトル戦の10回終盤に Tim Tszyu を KO。Tszyu は3者の採点で全てリードしていた。"
-    },
-    "ru": {
-     "title": "Tszyu был в шести минутах от титула во второй весовой, но его снёс 43-летний Lara",
-     "sum": "43-летний Erislandy Lara нокаутировал Tim Tszyu в конце десятого раунда боя за титул WBA в среднем весе на Голд-Косте в Австралии, когда Tszyu лидировал на всех трёх судейских записках."
-    },
-    "th": {
-     "title": "Tszyu ห่างแชมป์สองรุ่นเพียงหกนาที ก่อนถูก Lara วัย 43 ล้มลง",
-     "sum": "Erislandy Lara วัย 43 ปี น็อก Tim Tszyu ช่วงท้ายยกสิบในไฟต์ชิงแชมป์รุ่นมิดเดิลเวท WBA ที่โกลด์โคสต์ ออสเตรเลีย ขณะที่ Tszyu นำบนใบคะแนนของกรรมการทั้งสามคน"
-    },
-    "de": {
-     "title": "Tszyu sechs Minuten vor Titel in zweiter Gewichtsklasse, von 43-jährigem Lara ausgeknockt",
-     "sum": "Der 43-jährige Erislandy Lara schlug Tim Tszyu spät in Runde zehn ihres WBA-Mittelgewichts-Titelkampfs an der Gold Coast in Australien k.o., während Tszyu auf allen drei Punktzetteln vorn lag."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r959cd40534",
    "org": "UFC",
    "date": "2026-12-13",
@@ -10918,6 +10824,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "re24e1a56da",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121211/turki-alalshikh-targets-oleksandr-usyk-vs-david-benavidez-fight-in-mexico-boxing-news-2026",
+   "title": "Turki Alalshikh targets Mexico for proposed Oleksandr Usyk vs David Benavidez fight",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r20c4468c02",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -10940,20 +10860,6 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-news/121203/tim-tszyu-says-hes-still-determined-to-carry-on-after-knockout-loss-to-erislandy-lara-boxing-news-2026",
    "title": "‘So close, yet so far’: Tim Tszyu says he’s still determined to carry on after knockout loss to Erislandy Lara",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rfce1ae95f5",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-schedule/121197/how-to-watch-devin-haney-liam-paro-tony-yoka-miller-cacace-ball-khyzhiak-streaming-tv-schedule-boxing-news-2026",
-   "title": "Devin Haney vs Liam Paro, Yoka-Miller, Cacace-Ball, Khyzhniak, and more: Boxing schedule and previews for December 18-20, 2026",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
