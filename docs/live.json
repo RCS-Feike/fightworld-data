@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-14T01:26:42+00:00",
+ "at": "2026-12-14T02:37:32+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-14T01:26:42+00:00",
+  "news": "2026-12-14T02:37:32+00:00",
   "cards": "2026-12-14T00:44:11+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
@@ -8583,6 +8583,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "rf96b96f654",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797215804.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/devin-haney-plans-to-handicap-liam-paro-offense-saturday/",
+   "title": "Devin Haney Plans to Handicap Liam Paro Offense Saturday",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rb14a1be08a",
    "org": "UFC",
    "date": "2026-12-14",
@@ -10477,20 +10491,6 @@
    "url": "https://www.boxingscene.com/articles/jermell-charlo-powers-through-brock-jarvis-inside-five-rounds",
    "title": "Jermell Charlo powers through Brock Jarvis inside five rounds",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rbce5a5bf76",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797136907.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/timid-jermell-charlo-finishes-brock-jarvis-in-round-5-after-three-year-layoff/",
-   "title": "Jermell Charlo Finishes Brock Jarvis in Round 5 After Three-Year Layoff",
-   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
