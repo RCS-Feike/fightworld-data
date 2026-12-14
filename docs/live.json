@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-14T07:21:19+00:00",
+ "at": "2026-12-14T08:32:30+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-14T07:21:19+00:00",
+  "news": "2026-12-14T08:32:30+00:00",
   "cards": "2026-12-14T06:52:53+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
@@ -8583,6 +8583,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "r68b16c5d2d",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797237011.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/anthony-joshua-third-world-title/",
+   "title": "Anthony Joshua Is a Three-Time Champ but ‘Belt Doesn’t Matter’",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rca0b33b62b",
    "org": "ONE",
    "date": "2026-12-14",
@@ -10541,20 +10555,6 @@
    "lang": "en",
    "url": "https://www.worldboxingnews.com/bivol-smith-scorecard/",
    "title": "Dmitry Bivol vs Callum Smith Scorecard",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r43aa1e5217",
-   "org": "Boksen",
-   "date": "2026-12-12",
-   "ts": 1797087405.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/bivol-smith-live-results/",
-   "title": "Dmitry Bivol vs Callum Smith Results",
    "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
