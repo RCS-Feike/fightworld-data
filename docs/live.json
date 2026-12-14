@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-14T10:54:31+00:00",
+ "at": "2026-12-14T12:05:29+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-14T10:54:31+00:00",
+  "news": "2026-12-14T12:05:29+00:00",
   "cards": "2026-12-14T09:57:52+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
@@ -8583,6 +8583,34 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "rdee3000d85",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797246822.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/dave-allen-on-wilder-bakole-action/",
+   "title": "Dave Allen sums up Deontay Wilder’s performance in brutal KO loss to Martin Bakole",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rfb7095e05b",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797246504.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/haye-on-current-heavy-who-beat-hims/",
+   "title": "David Haye names the only current heavyweight who could beat him in his prime",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rb17c2575fc",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -8595,6 +8623,20 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rac98f5b012",
+   "org": "UFC",
+   "date": "2026-12-14",
+   "ts": 1797244291.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/results-from-ufc-335-in-las-vegas/202664",
+   "title": "Results From UFC 335 In Las Vegas",
+   "spoiler": true,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "r0b6e637c24",
@@ -10258,67 +10300,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
-   "id": "rb7838f9f70",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797184884.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/chisora-on-wilder-performance-bakole/",
-   "title": "Derek Chisora sums up Deontay Wilder’s performance after KO loss to Martin Bakole",
-   "spoiler": false,
-   "sum": "Derek Chisora commented on Deontay Wilder's third-round stoppage loss to Martin Bakole on the Fury-Joshua undercard in Cardiff. Chisora beat Wilder by split decision in April; Bakole had replaced Jai Opetaia.",
-   "tr": {
-    "nl": {
-     "title": "Derek Chisora vat prestatie van Deontay Wilder samen na knock-outnederlaag tegen Martin Bakole",
-     "sum": "Derek Chisora gaf commentaar op Deontay Wilders nederlaag door stopzetting in de derde ronde tegen Martin Bakole in het voorprogramma van Fury-Joshua in Cardiff. Chisora versloeg Wilder in april op verdeelde beslissing; Bakole verving Jai Opetaia."
-    },
-    "es": {
-     "title": "Derek Chisora resume la actuación de Deontay Wilder tras su derrota por KO ante Martin Bakole",
-     "sum": "Derek Chisora opinó sobre la derrota de Deontay Wilder por detención en el tercer asalto ante Martin Bakole en la cartelera de Fury-Joshua en Cardiff. Chisora venció a Wilder por decisión dividida en abril; Bakole sustituyó a Jai Opetaia."
-    },
-    "zh": {
-     "title": "Derek Chisora评价Deontay Wilder被Martin Bakole击倒落败",
-     "sum": "Derek Chisora评论了Deontay Wilder在加的夫Fury对Joshua垫赛中第三回合被Martin Bakole终止比赛落败。Chisora曾在4月以分歧判定击败Wilder；Bakole是替代Jai Opetaia出战。"
-    },
-    "ar": {
-     "title": "Derek Chisora يلخّص أداء Deontay Wilder بعد خسارته بالضربة القاضية أمام Martin Bakole",
-     "sum": "علّق Derek Chisora على خسارة Deontay Wilder بالإيقاف في الجولة الثالثة أمام Martin Bakole ضمن البطاقة الثانوية لنزال Fury وJoshua في كارديف. فاز Chisora على Wilder بقرار منقسم في أبريل، وحلّ Bakole بدلًا من Jai Opetaia."
-    },
-    "pt": {
-     "title": "Derek Chisora resume atuação de Deontay Wilder após derrota por nocaute para Martin Bakole",
-     "sum": "Derek Chisora comentou a derrota de Deontay Wilder por interrupção no terceiro round para Martin Bakole no card de Fury x Joshua, em Cardiff. Chisora venceu Wilder por decisão dividida em abril; Bakole substituiu Jai Opetaia."
-    },
-    "id": {
-     "title": "Derek Chisora ulas penampilan Deontay Wilder usai kalah KO dari Martin Bakole",
-     "sum": "Derek Chisora mengomentari kekalahan Deontay Wilder lewat penghentian ronde ketiga dari Martin Bakole di partai pendukung Fury-Joshua di Cardiff. Chisora mengalahkan Wilder dengan angka terbelah pada April; Bakole menggantikan Jai Opetaia."
-    },
-    "fr": {
-     "title": "Derek Chisora résume la prestation de Deontay Wilder après sa défaite par KO contre Martin Bakole",
-     "sum": "Derek Chisora a commenté la défaite de Deontay Wilder par arrêt au troisième round face à Martin Bakole en sous-carte de Fury-Joshua à Cardiff. Chisora avait battu Wilder par décision partagée en avril ; Bakole remplaçait Jai Opetaia."
-    },
-    "ja": {
-     "title": "Derek Chisora、Martin BakoleにKO負けしたDeontay Wilderの内容を総括",
-     "sum": "Derek Chisoraは、カーディフでのFury対Joshuaのアンダーカードで、Deontay WilderがMartin Bakoleに3ラウンドでストップ負けした試合についてコメント。Chisoraは4月にWilderに判定2-1で勝っており、BakoleはJai Opetaiaの代役だった。"
-    },
-    "ru": {
-     "title": "Derek Chisora оценил выступление Deontay Wilder после поражения нокаутом от Martin Bakole",
-     "sum": "Derek Chisora прокомментировал поражение Deontay Wilder остановкой в третьем раунде от Martin Bakole в андеркарте боя Fury — Joshua в Кардиффе. Chisora победил Wilder раздельным решением в апреле; Bakole заменил Jai Opetaia."
-    },
-    "th": {
-     "title": "Derek Chisora สรุปฟอร์มของ Deontay Wilder หลังแพ้น็อก Martin Bakole",
-     "sum": "Derek Chisora วิจารณ์การแพ้ถูกหยุดยกสามของ Deontay Wilder ต่อ Martin Bakole ในรายการรองของศึก Fury-Joshua ที่คาร์ดิฟฟ์ Chisora ชนะคะแนนแตก Wilder เมื่อเดือนเมษายน ส่วน Bakole ลงชกแทน Jai Opetaia"
-    },
-    "de": {
-     "title": "Derek Chisora fasst Deontay Wilders Leistung nach K.o.-Niederlage gegen Martin Bakole zusammen",
-     "sum": "Derek Chisora äußerte sich zu Deontay Wilders Abbruchniederlage in Runde drei gegen Martin Bakole im Vorprogramm von Fury-Joshua in Cardiff. Chisora hatte Wilder im April nach geteilter Entscheidung besiegt; Bakole ersetzte Jai Opetaia."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r61d7d5296f",
    "org": "Boksen",
    "date": "2026-12-13",
@@ -10439,128 +10420,6 @@
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "r0c777bc7b8",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797182956.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/heavyweight-champion-calls-out-benavidez/",
-   "title": "Heavyweight champion calls out ‘fake Mexican’ David Benavidez for world title fight: “I’ll smash him”",
-   "spoiler": false,
-   "sum": "IBF heavyweight champion Filip Hrgovic says he would defend his title against David Benavidez if Benavidez moves up to heavyweight. Hrgovic is first set to face mandatory challenger Frank Sanchez in early 2027.",
-   "tr": {
-    "nl": {
-     "title": "Zwaargewichtkampioen daagt David Benavidez uit voor wereldtitelgevecht",
-     "sum": "IBF-zwaargewichtkampioen Filip Hrgovic zegt dat hij zijn titel wil verdedigen tegen David Benavidez als die naar het zwaargewicht gaat. Hrgovic treft eerst verplichte uitdager Frank Sanchez begin 2027."
-    },
-    "es": {
-     "title": "Campeón de peso pesado reta a David Benavidez a una pelea por el título mundial",
-     "sum": "El campeón de peso pesado de la IBF Filip Hrgovic dice que defendería su título ante David Benavidez si este sube al peso pesado. Antes, Hrgovic se medirá al retador obligatorio Frank Sanchez a principios de 2027."
-    },
-    "zh": {
-     "title": "重量级拳王向David Benavidez发起世界拳王争霸战挑战",
-     "sum": "IBF重量级拳王Filip Hrgovic表示，如果David Benavidez升至重量级，他愿意与其进行卫冕战。Hrgovic将先在2027年初对阵强制挑战者Frank Sanchez。"
-    },
-    "ar": {
-     "title": "بطل الوزن الثقيل يتحدى David Benavidez لنزال على اللقب العالمي",
-     "sum": "يقول بطل IBF للوزن الثقيل Filip Hrgovic إنه سيدافع عن لقبه أمام David Benavidez إذا صعد الأخير إلى الوزن الثقيل. يواجه Hrgovic أولًا المنافس الإلزامي Frank Sanchez في أوائل 2027."
-    },
-    "pt": {
-     "title": "Campeão dos pesados desafia David Benavidez para luta pelo título mundial",
-     "sum": "O campeão peso-pesado da IBF Filip Hrgovic diz que defenderia o título contra David Benavidez se ele subir para os pesados. Antes, Hrgovic enfrenta o desafiante obrigatório Frank Sanchez no início de 2027."
-    },
-    "id": {
-     "title": "Juara kelas berat tantang David Benavidez untuk laga gelar dunia",
-     "sum": "Juara kelas berat IBF Filip Hrgovic mengatakan siap mempertahankan gelarnya melawan David Benavidez jika Benavidez naik ke kelas berat. Hrgovic lebih dulu menghadapi penantang wajib Frank Sanchez awal 2027."
-    },
-    "fr": {
-     "title": "Le champion des lourds défie David Benavidez pour un combat de championnat du monde",
-     "sum": "Le champion IBF des poids lourds Filip Hrgovic se dit prêt à défendre son titre contre David Benavidez si celui-ci monte chez les lourds. Hrgovic doit d'abord affronter le challenger obligatoire Frank Sanchez début 2027."
-    },
-    "ja": {
-     "title": "ヘビー級王者がDavid Benavidezに世界タイトル戦を要求",
-     "sum": "IBFヘビー級王者Filip Hrgovicは、David Benavidezがヘビー級に上げるなら王座防衛戦を行うと語った。Hrgovicはまず2027年初めに指名挑戦者Frank Sanchezと対戦する予定。"
-    },
-    "ru": {
-     "title": "Чемпион в супертяжёлом весе вызвал David Benavidez на бой за титул чемпиона мира",
-     "sum": "Чемпион IBF в супертяжёлом весе Filip Hrgovic готов защитить титул против David Benavidez, если тот поднимется в супертяжёлый вес. Сначала Hrgovic встретится с обязательным претендентом Frank Sanchez в начале 2027 года."
-    },
-    "th": {
-     "title": "แชมป์เฮฟวีเวตท้า David Benavidez ชิงแชมป์โลก",
-     "sum": "Filip Hrgovic แชมป์รุ่นเฮฟวีเวต IBF กล่าวว่าพร้อมป้องกันแชมป์กับ David Benavidez หากเขาขยับขึ้นมารุ่นเฮฟวีเวต ก่อนหน้านั้น Hrgovic จะเจอผู้ท้าชิงบังคับ Frank Sanchez ต้นปี 2027"
-    },
-    "de": {
-     "title": "Schwergewichts-Champion fordert David Benavidez zum WM-Kampf heraus",
-     "sum": "IBF-Schwergewichtsweltmeister Filip Hrgovic würde seinen Titel gegen David Benavidez verteidigen, falls dieser ins Schwergewicht aufsteigt. Zunächst trifft Hrgovic Anfang 2027 auf Pflichtherausforderer Frank Sanchez."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "re1993a2526",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797177376.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/wbo-ibf-unified-convention-final-day-report/202616",
-   "title": "WBO-IBF Unified Convention Final Day Report",
-   "spoiler": false,
-   "sum": "The WBO-IBF Unified Convention in Orlando closed on 13 December with committee reports, a BoxRec presentation, the WBO president's report and a gala dinner. The 2027 WBO convention is planned for Budapest, Hungary.",
-   "tr": {
-    "nl": {
-     "title": "Verslag van de slotdag van de gezamenlijke WBO-IBF-conventie",
-     "sum": "De gezamenlijke WBO-IBF-conventie in Orlando sloot op 13 december af met commissierapporten, een presentatie van BoxRec, het verslag van de WBO-voorzitter en een galadiner. De WBO-conventie van 2027 staat gepland in Boedapest."
-    },
-    "es": {
-     "title": "Informe del último día de la convención unificada WBO-IBF",
-     "sum": "La convención unificada WBO-IBF en Orlando cerró el 13 de diciembre con informes de comités, una presentación de BoxRec, el informe del presidente de la WBO y una cena de gala. La convención WBO 2027 está prevista en Budapest."
-    },
-    "zh": {
-     "title": "WBO-IBF联合大会最后一天报道",
-     "sum": "在奥兰多举行的WBO-IBF联合大会于12月13日闭幕，当天有各委员会报告、BoxRec介绍、WBO主席报告和晚宴。2027年WBO大会计划在匈牙利布达佩斯举行。"
-    },
-    "ar": {
-     "title": "تقرير اليوم الأخير من المؤتمر الموحّد لـ WBO وIBF",
-     "sum": "اختُتم المؤتمر الموحّد لـ WBO وIBF في أورلاندو يوم 13 ديسمبر بتقارير اللجان وعرض من BoxRec وتقرير رئيس WBO وعشاء احتفالي. ومن المقرر عقد مؤتمر WBO لعام 2027 في بودابست بالمجر."
-    },
-    "pt": {
-     "title": "Relato do último dia da convenção unificada WBO-IBF",
-     "sum": "A convenção unificada WBO-IBF em Orlando terminou em 13 de dezembro com relatórios de comitês, apresentação da BoxRec, relatório do presidente da WBO e jantar de gala. A convenção da WBO de 2027 está prevista para Budapeste, Hungria."
-    },
-    "id": {
-     "title": "Laporan hari terakhir konvensi gabungan WBO-IBF",
-     "sum": "Konvensi gabungan WBO-IBF di Orlando ditutup 13 Desember dengan laporan komite, presentasi BoxRec, laporan presiden WBO, dan makan malam gala. Konvensi WBO 2027 direncanakan di Budapest, Hungaria."
-    },
-    "fr": {
-     "title": "Compte rendu de la dernière journée de la convention unifiée WBO-IBF",
-     "sum": "La convention unifiée WBO-IBF à Orlando s'est achevée le 13 décembre avec des rapports de commissions, une présentation de BoxRec, le rapport du président de la WBO et un dîner de gala. La convention WBO 2027 est prévue à Budapest."
-    },
-    "ja": {
-     "title": "WBO-IBF合同総会 最終日リポート",
-     "sum": "オーランドで開かれたWBO-IBF合同総会は12月13日、各委員会の報告、BoxRecのプレゼンテーション、WBO会長の報告、ガラディナーで閉幕した。2027年のWBO総会はハンガリーのブダペストで開催予定。"
-    },
-    "ru": {
-     "title": "Отчёт о заключительном дне объединённого конвента WBO-IBF",
-     "sum": "Объединённый конвент WBO-IBF в Орландо завершился 13 декабря докладами комитетов, презентацией BoxRec, отчётом президента WBO и гала-ужином. Конвент WBO 2027 года планируется провести в Будапеште."
-    },
-    "th": {
-     "title": "รายงานวันสุดท้ายของการประชุมร่วม WBO-IBF",
-     "sum": "การประชุมร่วม WBO-IBF ที่ออร์แลนโดปิดฉากเมื่อ 13 ธันวาคม ด้วยรายงานของคณะกรรมการ การนำเสนอของ BoxRec รายงานของประธาน WBO และงานเลี้ยงกาลาดินเนอร์ การประชุม WBO ปี 2027 มีแผนจัดที่บูดาเปสต์ ฮังการี"
-    },
-    "de": {
-     "title": "Bericht vom letzten Tag der gemeinsamen WBO-IBF-Convention",
-     "sum": "Die gemeinsame WBO-IBF-Convention in Orlando endete am 13. Dezember mit Ausschussberichten, einer BoxRec-Präsentation, dem Bericht des WBO-Präsidenten und einem Galadinner. Die WBO-Convention 2027 ist in Budapest geplant."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r5ae9b4e450",
@@ -11295,67 +11154,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
-   "id": "rc499e71f20",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797138000.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
-   "title": "Official Scorecards | UFC 335: Oliveira vs Lopes",
-   "spoiler": true,
-   "sum": "UFC.com publishes the official judges' scorecards for the bouts of UFC 335: Oliveira vs Lopes, held on 12 December 2026 at T-Mobile Arena in Las Vegas.",
-   "tr": {
-    "nl": {
-     "title": "Officiële jurykaarten | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com publiceert de officiële scorekaarten van de juryleden voor de gevechten van UFC 335: Oliveira vs Lopes, gehouden op 12 december 2026 in de T-Mobile Arena in Las Vegas."
-    },
-    "es": {
-     "title": "Tarjetas oficiales | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com publica las tarjetas oficiales de los jueces de los combates de UFC 335: Oliveira vs Lopes, celebrado el 12 de diciembre de 2026 en el T-Mobile Arena de Las Vegas."
-    },
-    "zh": {
-     "title": "官方裁判评分卡 | UFC 335：Oliveira vs Lopes",
-     "sum": "UFC.com公布了2026年12月12日在拉斯维加斯T-Mobile Arena举行的UFC 335：Oliveira vs Lopes各场比赛的官方裁判评分卡。"
-    },
-    "ar": {
-     "title": "بطاقات الحكام الرسمية | UFC 335: Oliveira ضد Lopes",
-     "sum": "ينشر UFC.com بطاقات التحكيم الرسمية لنزالات UFC 335: Oliveira ضد Lopes، الذي أقيم في 12 ديسمبر 2026 في T-Mobile Arena بلاس فيغاس."
-    },
-    "pt": {
-     "title": "Cartões oficiais | UFC 335: Oliveira vs Lopes",
-     "sum": "O UFC.com publica os cartões oficiais dos juízes das lutas do UFC 335: Oliveira vs Lopes, realizado em 12 de dezembro de 2026 na T-Mobile Arena, em Las Vegas."
-    },
-    "id": {
-     "title": "Kartu Skor Resmi | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com merilis kartu skor resmi juri untuk pertarungan di UFC 335: Oliveira vs Lopes, yang digelar pada 12 Desember 2026 di T-Mobile Arena, Las Vegas."
-    },
-    "fr": {
-     "title": "Feuilles de pointage officielles | UFC 335 : Oliveira vs Lopes",
-     "sum": "UFC.com publie les feuilles de pointage officielles des juges pour les combats de l'UFC 335 : Oliveira vs Lopes, disputé le 12 décembre 2026 à la T-Mobile Arena de Las Vegas."
-    },
-    "ja": {
-     "title": "公式ジャッジ採点表 | UFC 335：Oliveira vs Lopes",
-     "sum": "UFC.comが、2026年12月12日にラスベガスのT-Mobile Arenaで行われたUFC 335：Oliveira vs Lopes各試合の公式ジャッジ採点表を公開。"
-    },
-    "ru": {
-     "title": "Официальные записки судей | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com публикует официальные судейские записки боёв UFC 335: Oliveira vs Lopes, прошедшего 12 декабря 2026 года в T-Mobile Arena в Лас-Вегасе."
-    },
-    "th": {
-     "title": "ใบคะแนนกรรมการอย่างเป็นทางการ | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com เผยแพร่ใบคะแนนกรรมการอย่างเป็นทางการของไฟต์ต่างๆ ในศึก UFC 335: Oliveira vs Lopes ซึ่งจัดขึ้นวันที่ 12 ธันวาคม 2026 ที่ T-Mobile Arena ลาสเวกัส"
-    },
-    "de": {
-     "title": "Offizielle Punktzettel | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com veröffentlicht die offiziellen Punktzettel der Kampfrichter für die Kämpfe von UFC 335: Oliveira vs Lopes am 12. Dezember 2026 in der T-Mobile Arena in Las Vegas."
-    }
-   },
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
    "id": "rb3363793ce",
    "org": "UFC",
    "date": "2026-12-13",
@@ -11415,6 +11213,67 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "rc499e71f20",
+   "org": "UFC",
+   "date": "2026-12-13",
+   "ts": 1797138000.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
+   "title": "Official Scorecards | UFC 335: Oliveira vs Lopes",
+   "spoiler": true,
+   "sum": "UFC.com publishes the official judges' scorecards for the bouts of UFC 335: Oliveira vs Lopes, held on 12 December 2026 at T-Mobile Arena in Las Vegas.",
+   "tr": {
+    "nl": {
+     "title": "Officiële jurykaarten | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com publiceert de officiële scorekaarten van de juryleden voor de gevechten van UFC 335: Oliveira vs Lopes, gehouden op 12 december 2026 in de T-Mobile Arena in Las Vegas."
+    },
+    "es": {
+     "title": "Tarjetas oficiales | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com publica las tarjetas oficiales de los jueces de los combates de UFC 335: Oliveira vs Lopes, celebrado el 12 de diciembre de 2026 en el T-Mobile Arena de Las Vegas."
+    },
+    "zh": {
+     "title": "官方裁判评分卡 | UFC 335：Oliveira vs Lopes",
+     "sum": "UFC.com公布了2026年12月12日在拉斯维加斯T-Mobile Arena举行的UFC 335：Oliveira vs Lopes各场比赛的官方裁判评分卡。"
+    },
+    "ar": {
+     "title": "بطاقات الحكام الرسمية | UFC 335: Oliveira ضد Lopes",
+     "sum": "ينشر UFC.com بطاقات التحكيم الرسمية لنزالات UFC 335: Oliveira ضد Lopes، الذي أقيم في 12 ديسمبر 2026 في T-Mobile Arena بلاس فيغاس."
+    },
+    "pt": {
+     "title": "Cartões oficiais | UFC 335: Oliveira vs Lopes",
+     "sum": "O UFC.com publica os cartões oficiais dos juízes das lutas do UFC 335: Oliveira vs Lopes, realizado em 12 de dezembro de 2026 na T-Mobile Arena, em Las Vegas."
+    },
+    "id": {
+     "title": "Kartu Skor Resmi | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com merilis kartu skor resmi juri untuk pertarungan di UFC 335: Oliveira vs Lopes, yang digelar pada 12 Desember 2026 di T-Mobile Arena, Las Vegas."
+    },
+    "fr": {
+     "title": "Feuilles de pointage officielles | UFC 335 : Oliveira vs Lopes",
+     "sum": "UFC.com publie les feuilles de pointage officielles des juges pour les combats de l'UFC 335 : Oliveira vs Lopes, disputé le 12 décembre 2026 à la T-Mobile Arena de Las Vegas."
+    },
+    "ja": {
+     "title": "公式ジャッジ採点表 | UFC 335：Oliveira vs Lopes",
+     "sum": "UFC.comが、2026年12月12日にラスベガスのT-Mobile Arenaで行われたUFC 335：Oliveira vs Lopes各試合の公式ジャッジ採点表を公開。"
+    },
+    "ru": {
+     "title": "Официальные записки судей | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com публикует официальные судейские записки боёв UFC 335: Oliveira vs Lopes, прошедшего 12 декабря 2026 года в T-Mobile Arena в Лас-Вегасе."
+    },
+    "th": {
+     "title": "ใบคะแนนกรรมการอย่างเป็นทางการ | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com เผยแพร่ใบคะแนนกรรมการอย่างเป็นทางการของไฟต์ต่างๆ ในศึก UFC 335: Oliveira vs Lopes ซึ่งจัดขึ้นวันที่ 12 ธันวาคม 2026 ที่ T-Mobile Arena ลาสเวกัส"
+    },
+    "de": {
+     "title": "Offizielle Punktzettel | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com veröffentlicht die offiziellen Punktzettel der Kampfrichter für die Kämpfe von UFC 335: Oliveira vs Lopes am 12. Dezember 2026 in der T-Mobile Arena in Las Vegas."
+    }
+   },
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "rbe2dbaa7fa",
