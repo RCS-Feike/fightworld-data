@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-14T03:48:42+00:00",
+ "at": "2026-12-14T04:59:30+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-14T03:48:42+00:00",
+  "news": "2026-12-14T04:59:30+00:00",
   "cards": "2026-12-14T03:48:42+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
@@ -8583,6 +8583,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "r909c4a103d",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797221934.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/turki-alalshikh-begs-dana-white-for-alcatraz-boxing-card/",
+   "title": "Turki Alalshikh Begs Dana White for Alcatraz Boxing Card",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r526692b68c",
    "org": "ONE",
    "date": "2026-12-14",
@@ -10111,20 +10125,6 @@
    "url": "https://www.worldboxingnews.com/tim-tszyu-nightmare-lara-ko/",
    "title": "Tszyu Six Minutes From Two-Weight Glory, Wiped Out by Lara, 43",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r9372e3a6e0",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797142213.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/erislandy-lara-stops-tim-tszyu-in-round-10-jermell-charlo-finishes-brock-jarvis-in-gold-coast/",
-   "title": "Erislandy Lara Stops Tim Tszyu in Round 10, Jermell Charlo Finishes Brock Jarvis in Gold Coast",
-   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
