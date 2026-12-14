@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-14T18:00:57+00:00",
+ "at": "2026-12-14T19:12:37+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-14T18:00:57+00:00",
-  "cards": "2026-12-14T16:07:20+00:00",
+  "news": "2026-12-14T19:12:37+00:00",
+  "cards": "2026-12-14T19:12:37+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -2988,19 +2988,31 @@
       "w": false,
       "kg": 85
      },
-     "a": "TBA",
-     "b": "TBA",
+     "a": "TBD",
+     "b": "TBD",
      "role": "co"
     },
     {
      "sec": "main",
      "cls": {
-      "c": "L",
+      "c": "F",
       "w": false,
-      "kg": 70
+      "kg": 65
      },
-     "a": "Jeffrey van Duijn",
-     "b": "Amin Bouhedadja",
+     "a": "Ayoub Bourass",
+     "b": "Aitor Ibáñez",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false,
+      "kg": 95,
+      "plus": true
+     },
+     "a": "Chahid Chaquibi",
+     "b": "Valentino Brunswijk",
      "role": ""
     },
     {
@@ -3017,13 +3029,12 @@
     {
      "sec": "main",
      "cls": {
-      "c": "H",
+      "c": "L",
       "w": false,
-      "kg": 95,
-      "plus": true
+      "kg": 70
      },
-     "a": "Chahid Chaquibi",
-     "b": "Valentino Brunswijk",
+     "a": "Jeffrey van Duijn",
+     "b": "Amin Bouhedadja",
      "role": ""
     },
     {
@@ -3051,7 +3062,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-14T03:48:37+00:00"
+   "at": "2026-12-14T19:12:17+00:00"
   },
   "w-bkfsea-bruise-cruise-0123": {
    "fights": [
@@ -3149,7 +3160,7 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-14T03:48:37+00:00"
+   "at": "2026-12-14T19:12:17+00:00"
   },
   "w-bkfc-91-naples-0718": {
    "fights": [
@@ -6408,7 +6419,7 @@
    ],
    "done": false,
    "page": "2026 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-14T00:44:09+00:00"
+   "at": "2026-12-14T19:12:16+00:00"
   },
   "w-bkfc-95-newark-1017": {
    "fights": [
@@ -8583,6 +8594,48 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "r53a8496b8e",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797273814.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/fans-react-to-moses-itauma-vs-arslanbek-makhmudov-mismatch-at-the-o2/",
+   "title": "Fans React to Moses Itauma vs. Arslanbek Makhmudov Mismatch at The O2",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r18ddf9dead",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797273424.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/itauma-verdict-on-fury-losing-to-joshua/",
+   "title": "Moses Itauma delivers honest verdict on Tyson Fury losing one-sided fight to Anthony Joshua",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rb7fcb5b464",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797273107.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/moses-itauma-on-joshua-fury-have-you-ever-had-a-tear-up-at-3am",
+   "title": "Moses Itauma on Joshua-Fury: 'Have you ever had a tear-up at 3am?'",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r75688151a2",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -8637,20 +8690,6 @@
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "r3a54c3d2fb",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797266188.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/deontay-wilder-hall-of-fame-debate/",
-   "title": "Deontay Wilder Getting Wiped Out Again Fuels Hall of Fame Debate",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r0659d9ec49",
@@ -8765,20 +8804,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg"
   },
   {
-   "id": "r676aa572f3",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797253679.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/dmitriy-salita-white-house/",
-   "title": "Dmitriy Salita Caps Record-Breaking Year With White House Invite",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r0547c25ba6",
    "org": "UFC",
    "date": "2026-12-14",
@@ -8877,20 +8902,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rfb7095e05b",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797246504.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/haye-on-current-heavy-who-beat-hims/",
-   "title": "David Haye names the only current heavyweight who could beat him in his prime",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rac98f5b012",
    "org": "UFC",
    "date": "2026-12-14",
@@ -8917,67 +8928,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r68b16c5d2d",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797237011.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/anthony-joshua-third-world-title/",
-   "title": "Anthony Joshua Is a Three-Time Champ but ‘Belt Doesn’t Matter’",
-   "spoiler": false,
-   "sum": "After beating Tyson Fury in Cardiff for the vacant WBA heavyweight title, Anthony Joshua is a three-time world champion. Promoter Eddie Hearn played down a mandatory defence against Murat Gassiev.",
-   "tr": {
-    "nl": {
-     "title": "Anthony Joshua is drievoudig kampioen, maar 'de gordel doet er niet toe'",
-     "sum": "Na zijn zege op Tyson Fury in Cardiff om de vacante WBA-zwaargewichttitel is Anthony Joshua drievoudig wereldkampioen. Promotor Eddie Hearn deed een verplichte titelverdediging tegen Murat Gassiev af als onbelangrijk."
-    },
-    "es": {
-     "title": "Anthony Joshua es tricampeón, pero 'el cinturón no importa'",
-     "sum": "Tras vencer a Tyson Fury en Cardiff por el título pesado vacante de la WBA, Anthony Joshua es campeón mundial por tercera vez. El promotor Eddie Hearn restó importancia a una defensa obligatoria ante Murat Gassiev."
-    },
-    "zh": {
-     "title": "Anthony Joshua 三度称王，但“腰带并不重要”",
-     "sum": "Anthony Joshua 在加的夫击败 Tyson Fury，夺得空缺的 WBA 重量级金腰带，成为三届世界冠军。推广人 Eddie Hearn 淡化了对 Murat Gassiev 的强制卫冕战。"
-    },
-    "ar": {
-     "title": "Anthony Joshua بطل للمرة الثالثة لكن «الحزام لا يهم»",
-     "sum": "بعد فوزه على Tyson Fury في كارديف بلقب WBA الشاغر للوزن الثقيل، أصبح Anthony Joshua بطلاً للعالم ثلاث مرات. وقلّل المروّج Eddie Hearn من أهمية الدفاع الإلزامي أمام Murat Gassiev."
-    },
-    "pt": {
-     "title": "Anthony Joshua é tricampeão, mas 'o cinturão não importa'",
-     "sum": "Depois de vencer Tyson Fury em Cardiff pelo título vago dos pesados da WBA, Anthony Joshua é tricampeão mundial. O promotor Eddie Hearn minimizou uma defesa obrigatória contra Murat Gassiev."
-    },
-    "id": {
-     "title": "Anthony Joshua juara tiga kali, tetapi 'sabuk tidak penting'",
-     "sum": "Setelah mengalahkan Tyson Fury di Cardiff untuk gelar kelas berat WBA yang kosong, Anthony Joshua menjadi juara dunia tiga kali. Promotor Eddie Hearn mengecilkan arti pertahanan wajib melawan Murat Gassiev."
-    },
-    "fr": {
-     "title": "Anthony Joshua triple champion, mais « la ceinture n'a pas d'importance »",
-     "sum": "Vainqueur de Tyson Fury à Cardiff pour le titre WBA vacant des lourds, Anthony Joshua est champion du monde pour la troisième fois. Le promoteur Eddie Hearn a minimisé une défense obligatoire face à Murat Gassiev."
-    },
-    "ja": {
-     "title": "Anthony Joshua が3度目の王者に、だが「ベルトは重要ではない」",
-     "sum": "カーディフで Tyson Fury を破り空位の WBA ヘビー級王座を獲得した Anthony Joshua は3度目の世界王者に。プロモーターの Eddie Hearn は Murat Gassiev との指名試合を重視しない姿勢を示した。"
-    },
-    "ru": {
-     "title": "Anthony Joshua — трёхкратный чемпион, но «пояс не важен»",
-     "sum": "Победив Tyson Fury в Кардиффе в бою за вакантный титул WBA в супертяжёлом весе, Anthony Joshua стал трёхкратным чемпионом мира. Промоутер Eddie Hearn преуменьшил значение обязательной защиты против Murat Gassiev."
-    },
-    "th": {
-     "title": "Anthony Joshua เป็นแชมป์สามสมัย แต่ 'เข็มขัดไม่สำคัญ'",
-     "sum": "หลังชนะ Tyson Fury ที่คาร์ดิฟฟ์ คว้าแชมป์รุ่นเฮฟวีเวท WBA ที่ว่างอยู่ Anthony Joshua กลายเป็นแชมป์โลกสามสมัย โปรโมเตอร์ Eddie Hearn ลดความสำคัญของการป้องกันแชมป์ภาคบังคับกับ Murat Gassiev"
-    },
-    "de": {
-     "title": "Anthony Joshua ist dreifacher Champion, aber „der Gürtel ist egal“",
-     "sum": "Nach seinem Sieg über Tyson Fury in Cardiff um den vakanten WBA-Schwergewichtstitel ist Anthony Joshua dreifacher Weltmeister. Promoter Eddie Hearn spielte eine Pflichtverteidigung gegen Murat Gassiev herunter."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rca0b33b62b",
@@ -9773,250 +9723,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
   },
   {
-   "id": "r86e820f1c8",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797188844.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/usa-boxing-announces-2027-high-performance-elite-team-selection-camp-roster/202650",
-   "title": "USA Boxing Announces 2027 High Performance Elite Team Selection Camp Roster",
-   "spoiler": false,
-   "sum": "USA Boxing named 20 men and 19 women for its 2027 elite team selection camp in Colorado Springs, from 3 January to 18 February 2027, after the national championships in Lafayette, Louisiana, ended on 12 December.",
-   "tr": {
-    "nl": {
-     "title": "USA Boxing maakt selectie bekend voor 2027 High Performance Elite-selectiekamp",
-     "sum": "USA Boxing selecteerde 20 mannen en 19 vrouwen voor het elite-selectiekamp 2027 in Colorado Springs, van 3 januari tot 18 februari 2027, na de nationale kampioenschappen in Lafayette, Louisiana, die op 12 december eindigden."
-    },
-    "es": {
-     "title": "USA Boxing anuncia la lista del campamento de selección del equipo élite de alto rendimiento 2027",
-     "sum": "USA Boxing convocó a 20 hombres y 19 mujeres para su campamento de selección del equipo élite 2027 en Colorado Springs, del 3 de enero al 18 de febrero de 2027, tras el campeonato nacional en Lafayette, Luisiana, que terminó el 12 de diciembre."
-    },
-    "zh": {
-     "title": "USA Boxing公布2027年高水平精英队选拔营名单",
-     "sum": "USA Boxing在12月12日于路易斯安那州Lafayette结束的全国锦标赛后，公布了2027年精英队选拔营名单，共20名男选手和19名女选手，集训于2027年1月3日至2月18日在Colorado Springs举行。"
-    },
-    "ar": {
-     "title": "USA Boxing تعلن قائمة معسكر اختيار فريق النخبة عالي الأداء لعام 2027",
-     "sum": "أعلنت USA Boxing أسماء 20 رجلاً و19 امرأة لمعسكر اختيار فريق النخبة 2027 في Colorado Springs من 3 يناير إلى 18 فبراير 2027، بعد البطولة الوطنية في Lafayette بولاية لويزيانا التي انتهت في 12 ديسمبر."
-    },
-    "pt": {
-     "title": "USA Boxing anuncia lista do camp de seleção da equipe elite de alto rendimento 2027",
-     "sum": "A USA Boxing convocou 20 homens e 19 mulheres para o camp de seleção da equipe elite 2027 em Colorado Springs, de 3 de janeiro a 18 de fevereiro de 2027, após o campeonato nacional em Lafayette, Louisiana, encerrado em 12 de dezembro."
-    },
-    "id": {
-     "title": "USA Boxing umumkan daftar kamp seleksi tim elite High Performance 2027",
-     "sum": "USA Boxing memanggil 20 petinju putra dan 19 putri ke kamp seleksi tim elite 2027 di Colorado Springs, 3 Januari hingga 18 Februari 2027, setelah kejuaraan nasional di Lafayette, Louisiana, berakhir 12 Desember."
-    },
-    "fr": {
-     "title": "USA Boxing dévoile la liste du camp de sélection de l'équipe élite haute performance 2027",
-     "sum": "USA Boxing a retenu 20 hommes et 19 femmes pour son camp de sélection de l'équipe élite 2027 à Colorado Springs, du 3 janvier au 18 février 2027, après les championnats nationaux de Lafayette, en Louisiane, terminés le 12 décembre."
-    },
-    "ja": {
-     "title": "USA Boxingが2027年ハイパフォーマンス・エリートチーム選考合宿のメンバーを発表",
-     "sum": "USA Boxingは12月12日にルイジアナ州Lafayetteで終了した全米選手権を受け、2027年1月3日から2月18日までColorado Springsで行うエリートチーム選考合宿に男子20人、女子19人を選んだ。"
-    },
-    "ru": {
-     "title": "USA Boxing объявила состав сбора по отбору в элитную сборную 2027 года",
-     "sum": "USA Boxing назвала 20 мужчин и 19 женщин для отборочного сбора элитной команды 2027 года в Колорадо-Спрингс с 3 января по 18 февраля 2027 года после национального чемпионата в Лафайетте (Луизиана), завершившегося 12 декабря."
-    },
-    "th": {
-     "title": "USA Boxing ประกาศรายชื่อแคมป์คัดเลือกทีมชุดใหญ่ High Performance ปี 2027",
-     "sum": "USA Boxing เรียกนักมวยชาย 20 คนและหญิง 19 คนเข้าแคมป์คัดเลือกทีมชุดใหญ่ 2027 ที่ Colorado Springs ระหว่าง 3 มกราคมถึง 18 กุมภาพันธ์ 2027 หลังการชิงแชมป์ประเทศที่ Lafayette รัฐลุยเซียนาจบลงเมื่อ 12 ธันวาคม"
-    },
-    "de": {
-     "title": "USA Boxing gibt Kader für das Auswahlcamp des Elite-Teams 2027 bekannt",
-     "sum": "USA Boxing hat 20 Männer und 19 Frauen für das Auswahlcamp des Elite-Teams 2027 in Colorado Springs vom 3. Januar bis 18. Februar 2027 nominiert, nach den nationalen Meisterschaften in Lafayette, Louisiana, die am 12. Dezember endeten."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rebaaf3b900",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797188620.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/tyson-furys-trainer-blames-long-camp-for-flat-performance-against-anthony-joshua",
-   "title": "Tyson Fury's trainer blames long camp for flat performance against Anthony Joshua",
-   "spoiler": false,
-   "sum": "Robert McInnes, Tyson Fury's trainer in Thailand, says a long training camp contributed to Fury's flat display in his majority-decision loss to Anthony Joshua at Cardiff's Principality Stadium on 11 December.",
-   "tr": {
-    "nl": {
-     "title": "Trainer van Tyson Fury wijt matte prestatie tegen Anthony Joshua aan lang trainingskamp",
-     "sum": "Robert McInnes, de trainer van Tyson Fury in Thailand, zegt dat het lange trainingskamp bijdroeg aan Fury's matte optreden bij zijn verlies op meerderheidsbeslissing tegen Anthony Joshua in het Principality Stadium in Cardiff op 11 december."
-    },
-    "es": {
-     "title": "El entrenador de Tyson Fury culpa al largo campamento de su actuación apagada ante Anthony Joshua",
-     "sum": "Robert McInnes, entrenador de Tyson Fury en Tailandia, afirma que el largo campamento influyó en la apagada actuación de Fury en su derrota por decisión mayoritaria ante Anthony Joshua en el Principality Stadium de Cardiff el 11 de diciembre."
-    },
-    "zh": {
-     "title": "Tyson Fury的教练将对阵Anthony Joshua的低迷表现归咎于漫长的训练营",
-     "sum": "Tyson Fury在泰国的教练Robert McInnes表示，漫长的训练营导致Fury在12月11日于加的夫Principality Stadium以多数判定输给Anthony Joshua的比赛中表现平淡。"
-    },
-    "ar": {
-     "title": "مدرب Tyson Fury يُرجع أداءه الباهت أمام Anthony Joshua إلى المعسكر الطويل",
-     "sum": "يقول Robert McInnes، مدرب Tyson Fury في تايلاند، إن معسكر التدريب الطويل ساهم في أداء Fury الباهت في خسارته بقرار الأغلبية أمام Anthony Joshua على ملعب Principality في كارديف يوم 11 ديسمبر."
-    },
-    "pt": {
-     "title": "Treinador de Tyson Fury culpa camp longo por atuação apagada contra Anthony Joshua",
-     "sum": "Robert McInnes, treinador de Tyson Fury na Tailândia, diz que o camp longo contribuiu para a atuação apagada de Fury na derrota por decisão majoritária para Anthony Joshua no Principality Stadium, em Cardiff, em 11 de dezembro."
-    },
-    "id": {
-     "title": "Pelatih Tyson Fury salahkan kamp panjang atas penampilan datar melawan Anthony Joshua",
-     "sum": "Robert McInnes, pelatih Tyson Fury di Thailand, mengatakan kamp latihan yang panjang ikut menyebabkan penampilan datar Fury saat kalah angka mayoritas dari Anthony Joshua di Principality Stadium, Cardiff, 11 Desember."
-    },
-    "fr": {
-     "title": "L'entraîneur de Tyson Fury accuse le long camp de sa prestation terne face à Anthony Joshua",
-     "sum": "Robert McInnes, entraîneur de Tyson Fury en Thaïlande, estime que le long camp a contribué à la prestation terne de Fury lors de sa défaite par décision majoritaire face à Anthony Joshua au Principality Stadium de Cardiff le 11 décembre."
-    },
-    "ja": {
-     "title": "Tyson Furyのトレーナー、Anthony Joshua戦の精彩を欠いた内容は長いキャンプが原因と指摘",
-     "sum": "Tyson Furyのタイでのトレーナー、Robert McInnesは、12月11日にカーディフのPrincipality StadiumでAnthony Joshuaに判定2-0で敗れた試合でFuryが精彩を欠いたのは長いキャンプが一因だと語った。"
-    },
-    "ru": {
-     "title": "Тренер Tyson Fury винит долгий лагерь в блеклом выступлении против Anthony Joshua",
-     "sum": "Robert McInnes, тренер Tyson Fury в Таиланде, считает, что долгий тренировочный лагерь повлиял на блеклое выступление Fury в поражении решением большинства от Anthony Joshua на Principality Stadium в Кардиффе 11 декабря."
-    },
-    "th": {
-     "title": "เทรนเนอร์ของ Tyson Fury โทษแคมป์ที่ยาวนานทำให้ฟอร์มจืดเจอ Anthony Joshua",
-     "sum": "Robert McInnes เทรนเนอร์ของ Tyson Fury ในไทย กล่าวว่าแคมป์ซ้อมที่ยาวนานมีส่วนทำให้ Fury ฟอร์มจืดในไฟต์ที่แพ้คะแนนเสียงข้างมากให้ Anthony Joshua ที่ Principality Stadium คาร์ดิฟฟ์ เมื่อ 11 ธันวาคม"
-    },
-    "de": {
-     "title": "Tyson Furys Trainer macht langes Camp für flachen Auftritt gegen Anthony Joshua verantwortlich",
-     "sum": "Robert McInnes, Tyson Furys Trainer in Thailand, sagt, das lange Trainingscamp habe zu Furys blassem Auftritt bei der Mehrheitsentscheidungs-Niederlage gegen Anthony Joshua im Principality Stadium in Cardiff am 11. Dezember beigetragen."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r8c0ba51e92",
-   "org": "BKFC",
-   "date": "2026-12-13",
-   "ts": 1797188501.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/poirier-and-rampage-jackson-headline-star-broadcast-team-for-iba-bare-knuckle-in-miami/202647",
-   "title": "Poirier And Rampage Jackson Headline Star Broadcast Team For IBA Bare Knuckle In Miami",
-   "spoiler": false,
-   "sum": "Dustin Poirier and Quinton 'Rampage' Jackson join the broadcast team for IBA Bare Knuckle 7 at the James L. Knight Center in Miami on 14 December. Diego Brandao vs John Lineker headlines the card.",
-   "tr": {
-    "nl": {
-     "title": "Poirier en Rampage Jackson leiden sterk commentaarteam bij IBA Bare Knuckle in Miami",
-     "sum": "Dustin Poirier en Quinton 'Rampage' Jackson zitten in het uitzendteam van IBA Bare Knuckle 7 in het James L. Knight Center in Miami op 14 december. Diego Brandao tegen John Lineker is het hoofdgevecht."
-    },
-    "es": {
-     "title": "Poirier y Rampage Jackson encabezan un equipo de transmisión estelar para IBA Bare Knuckle en Miami",
-     "sum": "Dustin Poirier y Quinton 'Rampage' Jackson se suman a la transmisión de IBA Bare Knuckle 7 en el James L. Knight Center de Miami el 14 de diciembre. Diego Brandao vs John Lineker es la pelea estelar."
-    },
-    "zh": {
-     "title": "Poirier和Rampage Jackson领衔IBA Bare Knuckle迈阿密赛事明星解说团队",
-     "sum": "Dustin Poirier和Quinton 'Rampage' Jackson加入12月14日在迈阿密James L. Knight Center举行的IBA Bare Knuckle 7解说团队。主赛为Diego Brandao对阵John Lineker。"
-    },
-    "ar": {
-     "title": "Poirier وRampage Jackson يتصدران فريق بث نجومي لـ IBA Bare Knuckle في ميامي",
-     "sum": "ينضم Dustin Poirier وQuinton 'Rampage' Jackson إلى فريق بث IBA Bare Knuckle 7 في James L. Knight Center بميامي يوم 14 ديسمبر. النزال الرئيسي بين Diego Brandao وJohn Lineker."
-    },
-    "pt": {
-     "title": "Poirier e Rampage Jackson lideram equipe de transmissão estrelada do IBA Bare Knuckle em Miami",
-     "sum": "Dustin Poirier e Quinton 'Rampage' Jackson integram a transmissão do IBA Bare Knuckle 7 no James L. Knight Center, em Miami, em 14 de dezembro. Diego Brandao x John Lineker é a luta principal."
-    },
-    "id": {
-     "title": "Poirier dan Rampage Jackson pimpin tim siaran bintang IBA Bare Knuckle di Miami",
-     "sum": "Dustin Poirier dan Quinton 'Rampage' Jackson bergabung dengan tim siaran IBA Bare Knuckle 7 di James L. Knight Center, Miami, 14 Desember. Diego Brandao vs John Lineker menjadi laga utama."
-    },
-    "fr": {
-     "title": "Poirier et Rampage Jackson en tête d'une équipe de diffusion étoilée pour l'IBA Bare Knuckle à Miami",
-     "sum": "Dustin Poirier et Quinton 'Rampage' Jackson rejoignent l'équipe de diffusion de l'IBA Bare Knuckle 7 au James L. Knight Center de Miami le 14 décembre. Diego Brandao contre John Lineker est en tête d'affiche."
-    },
-    "ja": {
-     "title": "PoirierとRampage JacksonがマイアミのIBA Bare Knuckle豪華中継陣に",
-     "sum": "Dustin PoirierとQuinton 'Rampage' Jacksonが、12月14日にマイアミのJames L. Knight Centerで開催されるIBA Bare Knuckle 7の中継に参加。メインはDiego Brandao対John Lineker。"
-    },
-    "ru": {
-     "title": "Poirier и Rampage Jackson возглавят звёздную команду трансляции IBA Bare Knuckle в Майами",
-     "sum": "Dustin Poirier и Quinton 'Rampage' Jackson войдут в команду трансляции IBA Bare Knuckle 7 в James L. Knight Center в Майами 14 декабря. Главный бой — Diego Brandao против John Lineker."
-    },
-    "th": {
-     "title": "Poirier และ Rampage Jackson นำทีมพากย์ระดับดาราศึก IBA Bare Knuckle ที่ไมอามี",
-     "sum": "Dustin Poirier และ Quinton 'Rampage' Jackson ร่วมทีมถ่ายทอดสด IBA Bare Knuckle 7 ที่ James L. Knight Center ไมอามี 14 ธันวาคม คู่เอกคือ Diego Brandao พบ John Lineker"
-    },
-    "de": {
-     "title": "Poirier und Rampage Jackson führen Star-Kommentatorenteam bei IBA Bare Knuckle in Miami an",
-     "sum": "Dustin Poirier und Quinton 'Rampage' Jackson gehören zum Übertragungsteam von IBA Bare Knuckle 7 im James L. Knight Center in Miami am 14. Dezember. Hauptkampf ist Diego Brandao gegen John Lineker."
-    }
-   },
-   "img": "img/2e8ddd576c75.jpg",
-   "cred": "Dmoore5556 · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Seminole_Hard_Rock_Hotel_%26_Casino_Hollywood_2_(June_2019).jpg"
-  },
-  {
-   "id": "rb823f85dd2",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797187564.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/bad-omens-blamed-for-tyson-furys-poor-performance-against-anthony-joshua-in-cardiff/",
-   "title": "Bad Omens Blamed for Tyson Fury’s Poor Performance Against Anthony Joshua in Cardiff",
-   "spoiler": false,
-   "sum": "Promoter Frank Warren mentioned two pre-fight incidents before Tyson Fury's majority-decision loss to Anthony Joshua in Cardiff, but said he did not think they affected the result. The fight drew over 74,000 fans to the Principality Stadium.",
-   "tr": {
-    "nl": {
-     "title": "Slechte voortekenen de schuld van zwakke prestatie Tyson Fury tegen Anthony Joshua in Cardiff",
-     "sum": "Promotor Frank Warren noemde twee voorvallen vóór Tyson Fury's verlies op meerderheidsbeslissing tegen Anthony Joshua in Cardiff, maar denkt niet dat ze de uitslag beïnvloedden. Ruim 74.000 fans kwamen naar het Principality Stadium."
-    },
-    "es": {
-     "title": "Culpan a los malos presagios de la pobre actuación de Tyson Fury ante Anthony Joshua en Cardiff",
-     "sum": "El promotor Frank Warren mencionó dos incidentes previos a la derrota por decisión mayoritaria de Tyson Fury ante Anthony Joshua en Cardiff, aunque no cree que influyeran. Más de 74.000 aficionados acudieron al Principality Stadium."
-    },
-    "zh": {
-     "title": "Tyson Fury在加的夫对阵Anthony Joshua表现不佳被归咎于不祥之兆",
-     "sum": "推广人Frank Warren提到了Tyson Fury在加的夫以多数判定输给Anthony Joshua之前的两起赛前事件，但他认为这些并未影响结果。超过74,000名观众来到Principality Stadium观赛。"
-    },
-    "ar": {
-     "title": "نُذر سيئة تُحمَّل مسؤولية أداء Tyson Fury الضعيف أمام Anthony Joshua في كارديف",
-     "sum": "ذكر المروّج Frank Warren حادثتين قبل خسارة Tyson Fury بقرار الأغلبية أمام Anthony Joshua في كارديف، لكنه لا يعتقد أنهما أثّرتا في النتيجة. حضر أكثر من 74 ألف مشجع على ملعب Principality."
-    },
-    "pt": {
-     "title": "Maus presságios são apontados pela atuação fraca de Tyson Fury contra Anthony Joshua em Cardiff",
-     "sum": "O promotor Frank Warren citou dois incidentes antes da derrota de Tyson Fury por decisão majoritária para Anthony Joshua em Cardiff, mas acha que não afetaram o resultado. Mais de 74 mil fãs foram ao Principality Stadium."
-    },
-    "id": {
-     "title": "Pertanda buruk disalahkan atas penampilan buruk Tyson Fury melawan Anthony Joshua di Cardiff",
-     "sum": "Promotor Frank Warren menyebut dua kejadian sebelum kekalahan angka mayoritas Tyson Fury dari Anthony Joshua di Cardiff, tetapi menurutnya tidak memengaruhi hasil. Lebih dari 74.000 penggemar hadir di Principality Stadium."
-    },
-    "fr": {
-     "title": "De mauvais présages accusés de la piètre prestation de Tyson Fury face à Anthony Joshua à Cardiff",
-     "sum": "Le promoteur Frank Warren a évoqué deux incidents d'avant-combat avant la défaite de Tyson Fury par décision majoritaire face à Anthony Joshua à Cardiff, sans penser qu'ils aient influé sur le résultat. Plus de 74 000 fans étaient au Principality Stadium."
-    },
-    "ja": {
-     "title": "カーディフでのAnthony Joshua戦、Tyson Furyの不調は「不吉な前兆」のせい？",
-     "sum": "プロモーターのFrank Warrenは、カーディフでTyson FuryがAnthony Joshuaに判定2-0で敗れる前の2つの出来事に触れたが、結果には影響しなかったとの見方を示した。Principality Stadiumには7万4千人超が来場した。"
-    },
-    "ru": {
-     "title": "Плохие предзнаменования назвали причиной слабого выступления Tyson Fury против Anthony Joshua в Кардиффе",
-     "sum": "Промоутер Frank Warren упомянул два случая перед поражением Tyson Fury решением большинства от Anthony Joshua в Кардиффе, но не считает, что они повлияли на итог. На Principality Stadium пришли более 74 000 зрителей."
-    },
-    "th": {
-     "title": "ลางร้ายถูกโทษว่าทำให้ Tyson Fury ฟอร์มแย่เจอ Anthony Joshua ที่คาร์ดิฟฟ์",
-     "sum": "โปรโมเตอร์ Frank Warren กล่าวถึงเหตุการณ์สองเรื่องก่อนที่ Tyson Fury แพ้คะแนนเสียงข้างมากให้ Anthony Joshua ที่คาร์ดิฟฟ์ แต่เชื่อว่าไม่ได้ส่งผลต่อผล แฟนมวยกว่า 74,000 คนเข้าชมที่ Principality Stadium"
-    },
-    "de": {
-     "title": "Schlechte Omen für Tyson Furys schwache Leistung gegen Anthony Joshua in Cardiff verantwortlich gemacht",
-     "sum": "Promoter Frank Warren nannte zwei Vorfälle vor Tyson Furys Niederlage nach Mehrheitsentscheidung gegen Anthony Joshua in Cardiff, glaubt aber nicht, dass sie das Ergebnis beeinflussten. Über 74.000 Fans kamen ins Principality Stadium."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rff20865bcd",
    "org": "UFC",
    "date": "2026-12-13",
@@ -10198,189 +9904,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r61d7d5296f",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797184472.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/george-foreman-son-first-ko-since-death/",
-   "title": "George Foreman’s 18-0 Son Targets First KO Since Dad’s Death",
-   "spoiler": false,
-   "sum": "Unbeaten heavyweight George Foreman III (18-0) fights for the first time since his father's death, in a six-round bout at Gulfstream Park in Hallandale, Florida, on 16 January 2027. His opponent has not been named.",
-   "tr": {
-    "nl": {
-     "title": "Ongeslagen zoon (18-0) van George Foreman jaagt op eerste KO sinds overlijden vader",
-     "sum": "De ongeslagen zwaargewicht George Foreman III (18-0) bokst voor het eerst sinds de dood van zijn vader, over zes ronden in Gulfstream Park in Hallandale, Florida, op 16 januari 2027. Zijn tegenstander is nog niet bekend."
-    },
-    "es": {
-     "title": "El hijo invicto (18-0) de George Foreman busca su primer KO desde la muerte de su padre",
-     "sum": "El peso pesado invicto George Foreman III (18-0) pelea por primera vez desde la muerte de su padre, a seis asaltos, en Gulfstream Park, Hallandale (Florida), el 16 de enero de 2027. Su rival aún no se ha anunciado."
-    },
-    "zh": {
-     "title": "George Foreman 18战全胜的儿子瞄准父亲去世后首场KO",
-     "sum": "不败重量级拳手George Foreman III（18-0）将于2027年1月16日在佛罗里达州Hallandale的Gulfstream Park进行父亲去世后的首战，为六回合比赛。对手尚未公布。"
-    },
-    "ar": {
-     "title": "ابن George Foreman غير المهزوم (18-0) يسعى لأول ضربة قاضية منذ وفاة والده",
-     "sum": "يخوض الملاكم غير المهزوم في الوزن الثقيل George Foreman III (18-0) أول نزال له منذ وفاة والده، من ست جولات في Gulfstream Park بمدينة Hallandale في فلوريدا يوم 16 يناير 2027. لم يُعلن خصمه بعد."
-    },
-    "pt": {
-     "title": "Filho invicto (18-0) de George Foreman busca primeiro nocaute desde a morte do pai",
-     "sum": "O peso-pesado invicto George Foreman III (18-0) luta pela primeira vez desde a morte do pai, em seis rounds, no Gulfstream Park, em Hallandale, Flórida, em 16 de janeiro de 2027. O adversário ainda não foi anunciado."
-    },
-    "id": {
-     "title": "Putra George Foreman yang 18-0 incar KO pertama sejak ayahnya wafat",
-     "sum": "Petinju kelas berat tak terkalahkan George Foreman III (18-0) bertanding pertama kali sejak ayahnya wafat, laga enam ronde di Gulfstream Park, Hallandale, Florida, 16 Januari 2027. Lawannya belum diumumkan."
-    },
-    "fr": {
-     "title": "Le fils invaincu (18-0) de George Foreman vise son premier KO depuis la mort de son père",
-     "sum": "Le poids lourd invaincu George Foreman III (18-0) combat pour la première fois depuis la mort de son père, en six rounds, au Gulfstream Park de Hallandale, en Floride, le 16 janvier 2027. Son adversaire n'est pas encore connu."
-    },
-    "ja": {
-     "title": "George Foremanの18戦全勝の息子、父の死後初のKOを狙う",
-     "sum": "無敗のヘビー級George Foreman III（18-0）が、2027年1月16日にフロリダ州HallandaleのGulfstream Parkで父の死後初となる6回戦に臨む。対戦相手は未発表。"
-    },
-    "ru": {
-     "title": "Непобеждённый сын George Foreman (18-0) нацелен на первый нокаут после смерти отца",
-     "sum": "Непобеждённый супертяжеловес George Foreman III (18-0) проведёт первый бой после смерти отца — шестираундовый поединок в Gulfstream Park в Халландейле (Флорида) 16 января 2027 года. Соперник пока не назван."
-    },
-    "th": {
-     "title": "ลูกชายไร้พ่าย (18-0) ของ George Foreman เล็งน็อกครั้งแรกนับตั้งแต่พ่อเสียชีวิต",
-     "sum": "George Foreman III นักมวยรุ่นเฮฟวีเวตไร้พ่าย (18-0) จะขึ้นชกครั้งแรกนับตั้งแต่พ่อเสียชีวิต ไฟต์หกยกที่ Gulfstream Park เมือง Hallandale รัฐฟลอริดา 16 มกราคม 2027 ยังไม่ประกาศคู่ชก"
-    },
-    "de": {
-     "title": "George Foremans ungeschlagener Sohn (18-0) will ersten K.o. seit dem Tod des Vaters",
-     "sum": "Schwergewichtler George Foreman III (18-0) boxt erstmals seit dem Tod seines Vaters, über sechs Runden im Gulfstream Park in Hallandale, Florida, am 16. Januar 2027. Sein Gegner steht noch nicht fest."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r54aead0a51",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797173448.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/deontay-wilder-brain-switched-off/",
-   "title": "Fears for Deontay Wilder After ‘Brain Switched Off’ During KO",
-   "spoiler": false,
-   "sum": "Martin Bakole knocked out former WBC heavyweight champion Deontay Wilder at the Principality Stadium in Cardiff on 11 December. It was the fourth stoppage defeat of Wilder's professional career.",
-   "tr": {
-    "nl": {
-     "title": "Zorgen om Deontay Wilder na knock-out",
-     "sum": "Martin Bakole sloeg voormalig WBC-zwaargewichtkampioen Deontay Wilder knock-out in het Principality Stadium in Cardiff op 11 december. Het was de vierde nederlaag door stopzetting in Wilders profcarrière."
-    },
-    "es": {
-     "title": "Preocupación por Deontay Wilder tras su derrota por KO",
-     "sum": "Martin Bakole noqueó al excampeón pesado del CMB Deontay Wilder en el Principality Stadium de Cardiff el 11 de diciembre. Fue la cuarta derrota por detención en la carrera profesional de Wilder."
-    },
-    "zh": {
-     "title": "Deontay Wilder被KO后引发担忧",
-     "sum": "12月11日在加的夫Principality Stadium，Martin Bakole击倒了前WBC重量级拳王Deontay Wilder。这是Wilder职业生涯第四次被终止比赛落败。"
-    },
-    "ar": {
-     "title": "مخاوف على Deontay Wilder بعد خسارته بالضربة القاضية",
-     "sum": "أسقط Martin Bakole بطل WBC السابق للوزن الثقيل Deontay Wilder بالضربة القاضية على ملعب Principality في كارديف يوم 11 ديسمبر، في رابع خسارة بالإيقاف في مسيرة Wilder الاحترافية."
-    },
-    "pt": {
-     "title": "Preocupação com Deontay Wilder após nocaute",
-     "sum": "Martin Bakole nocauteou o ex-campeão peso-pesado do CMB Deontay Wilder no Principality Stadium, em Cardiff, em 11 de dezembro. Foi a quarta derrota por interrupção da carreira profissional de Wilder."
-    },
-    "id": {
-     "title": "Kekhawatiran untuk Deontay Wilder usai kalah KO",
-     "sum": "Martin Bakole meng-KO mantan juara kelas berat WBC Deontay Wilder di Principality Stadium, Cardiff, 11 Desember. Itu kekalahan keempat lewat penghentian dalam karier profesional Wilder."
-    },
-    "fr": {
-     "title": "Inquiétudes pour Deontay Wilder après son KO",
-     "sum": "Martin Bakole a mis KO l'ancien champion WBC des lourds Deontay Wilder au Principality Stadium de Cardiff le 11 décembre. C'est la quatrième défaite avant la limite de la carrière professionnelle de Wilder."
-    },
-    "ja": {
-     "title": "KO負けのDeontay Wilderを心配する声",
-     "sum": "12月11日、カーディフのPrincipality StadiumでMartin Bakoleが元WBCヘビー級王者Deontay WilderをKOした。Wilderにとってプロ4度目のストップ負けとなった。"
-    },
-    "ru": {
-     "title": "Опасения за Deontay Wilder после нокаута",
-     "sum": "Martin Bakole нокаутировал бывшего чемпиона WBC в супертяжёлом весе Deontay Wilder на Principality Stadium в Кардиффе 11 декабря. Это четвёртое досрочное поражение в профессиональной карьере Wilder."
-    },
-    "th": {
-     "title": "ความกังวลต่อ Deontay Wilder หลังแพ้น็อก",
-     "sum": "Martin Bakole น็อกอดีตแชมป์เฮฟวีเวต WBC Deontay Wilder ที่ Principality Stadium คาร์ดิฟฟ์ เมื่อ 11 ธันวาคม นับเป็นการแพ้ถูกหยุดครั้งที่สี่ในอาชีพนักมวยอาชีพของ Wilder"
-    },
-    "de": {
-     "title": "Sorge um Deontay Wilder nach K.o.",
-     "sum": "Martin Bakole schlug den früheren WBC-Schwergewichtsweltmeister Deontay Wilder am 11. Dezember im Principality Stadium in Cardiff k.o. Es war die vierte vorzeitige Niederlage in Wilders Profikarriere."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r9821062e0d",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797160541.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/jermell-charlo-ko-erislandy-lara/",
-   "title": "Jermell Charlo’s One-Punch KO Opens Door to Erislandy Lara Fight",
-   "spoiler": false,
-   "sum": "Jermell Charlo stopped Brock Jarvis in round five on the Gold Coast, Australia, in his first fight since 2023. The win could lead to a middleweight title fight with Erislandy Lara.",
-   "tr": {
-    "nl": {
-     "title": "Knock-out met één klap van Jermell Charlo opent deur naar gevecht met Erislandy Lara",
-     "sum": "Jermell Charlo stopte Brock Jarvis in ronde vijf aan de Gold Coast in Australië, in zijn eerste gevecht sinds 2023. De zege kan leiden tot een titelgevecht in het middengewicht tegen Erislandy Lara."
-    },
-    "es": {
-     "title": "El nocaut de un golpe de Jermell Charlo abre la puerta a una pelea con Erislandy Lara",
-     "sum": "Jermell Charlo detuvo a Brock Jarvis en el quinto asalto en la Gold Coast, Australia, en su primera pelea desde 2023. La victoria podría llevarle a una pelea por el título mediano ante Erislandy Lara."
-    },
-    "zh": {
-     "title": "Jermell Charlo 一拳 KO，为对阵 Erislandy Lara 打开大门",
-     "sum": "Jermell Charlo 在澳大利亚黄金海岸第五回合击败 Brock Jarvis，这是他自2023年以来首战。此胜可能促成与 Erislandy Lara 的中量级冠军战。"
-    },
-    "ar": {
-     "title": "ضربة Jermell Charlo القاضية الواحدة تفتح الباب لنزال مع Erislandy Lara",
-     "sum": "أوقف Jermell Charlo منافسه Brock Jarvis في الجولة الخامسة في غولد كوست بأستراليا، في أول نزال له منذ 2023. وقد يقوده الفوز إلى نزال على لقب الوزن المتوسط أمام Erislandy Lara."
-    },
-    "pt": {
-     "title": "Nocaute de um golpe de Jermell Charlo abre caminho para luta com Erislandy Lara",
-     "sum": "Jermell Charlo parou Brock Jarvis no 5º round em Gold Coast, na Austrália, em sua primeira luta desde 2023. A vitória pode levar a uma disputa de título dos médios contra Erislandy Lara."
-    },
-    "id": {
-     "title": "KO satu pukulan Jermell Charlo buka jalan ke duel dengan Erislandy Lara",
-     "sum": "Jermell Charlo menghentikan Brock Jarvis di ronde kelima di Gold Coast, Australia, dalam laga pertamanya sejak 2023. Kemenangan ini bisa membuka laga perebutan gelar kelas menengah melawan Erislandy Lara."
-    },
-    "fr": {
-     "title": "Le KO d'un seul coup de Jermell Charlo ouvre la voie à un combat contre Erislandy Lara",
-     "sum": "Jermell Charlo a arrêté Brock Jarvis au cinquième round sur la Gold Coast, en Australie, pour son premier combat depuis 2023. Cette victoire pourrait mener à un combat pour le titre des moyens face à Erislandy Lara."
-    },
-    "ja": {
-     "title": "Jermell Charlo の一撃 KO、Erislandy Lara 戦への道開く",
-     "sum": "Jermell Charlo がオーストラリア・ゴールドコーストで Brock Jarvis を5回で止めた。2023年以来の試合での勝利で、Erislandy Lara とのミドル級タイトル戦につながる可能性がある。"
-    },
-    "ru": {
-     "title": "Нокаут Jermell Charlo одним ударом открывает путь к бою с Erislandy Lara",
-     "sum": "Jermell Charlo остановил Brock Jarvis в пятом раунде на Голд-Косте в Австралии в своём первом бою с 2023 года. Победа может привести к титульному бою в среднем весе с Erislandy Lara."
-    },
-    "th": {
-     "title": "หมัดเดียวน็อกของ Jermell Charlo เปิดทางสู่ไฟต์กับ Erislandy Lara",
-     "sum": "Jermell Charlo หยุด Brock Jarvis ได้ในยกห้าที่โกลด์โคสต์ ออสเตรเลีย ในไฟต์แรกนับตั้งแต่ปี 2023 ชัยชนะนี้อาจนำไปสู่ไฟต์ชิงแชมป์รุ่นมิดเดิลเวทกับ Erislandy Lara"
-    },
-    "de": {
-     "title": "Jermell Charlos K.-o. mit einem Schlag öffnet Tür zum Kampf gegen Erislandy Lara",
-     "sum": "Jermell Charlo stoppte Brock Jarvis in Runde fünf an der Gold Coast in Australien, in seinem ersten Kampf seit 2023. Der Sieg könnte zu einem Mittelgewichts-Titelkampf gegen Erislandy Lara führen."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r959cd40534",
@@ -10720,6 +10243,48 @@
    "url": "https://www.badlefthook.com/boxing-news/121207/dana-white-expects-to-claim-eventual-win-over-rival-eddie-hearn-boxing-news-2026",
    "title": "‘I’m going to wipe him out’: Dana White says he’ll claim eventual win over rival Eddie Hearn",
    "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rc854c3c8f9",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121203/tim-tszyu-says-hes-still-determined-to-carry-on-after-knockout-loss-to-erislandy-lara-boxing-news-2026",
+   "title": "‘So close, yet so far’: Tim Tszyu says he’s still determined to carry on after knockout loss to Erislandy Lara",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rfce1ae95f5",
+   "org": "Boksen",
+   "date": "2026-12-13",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-schedule/121197/how-to-watch-devin-haney-liam-paro-tony-yoka-miller-cacace-ball-khyzhiak-streaming-tv-schedule-boxing-news-2026",
+   "title": "Devin Haney vs Liam Paro, Yoka-Miller, Cacace-Ball, Khyzhniak, and more: Boxing schedule and previews for December 18-20, 2026",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r44a3d309ab",
+   "org": "Boksen",
+   "date": "2026-12-13",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121186/erislandy-lara-still-packs-punch-but-are-his-days-numbered-boxing-news-2026",
+   "title": "Erislandy Lara proves he still packs a punch, but are his days numbered?",
+   "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
