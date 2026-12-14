@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-14T13:16:36+00:00",
+ "at": "2026-12-14T14:27:36+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-14T13:16:36+00:00",
+  "news": "2026-12-14T14:27:36+00:00",
   "cards": "2026-12-14T13:02:28+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
@@ -8583,6 +8583,48 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "rf3d280edd1",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797258210.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/eddie-hearn-predicts-bombastic-and-outrageous-next-fight-for-anthony-joshua",
+   "title": "Eddie Hearn predicts ‘bombastic and outrageous’ next fight for Anthony Joshua",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "re2b8d664e1",
+   "org": "ONE",
+   "date": "2026-12-14",
+   "ts": 1797256809.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/features/truly-something-special-aliff-reflects-on-historic-crown-and-meeting-malaysias-prime-minister-ahead-of-the-inner-circle-43/",
+   "title": "‘Truly Something Special’ – Aliff Reflects On Historic Crown And Meeting Malaysia’s Prime Minister Ahead Of The Inner Circle 43",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "r53021f168c",
+   "org": "UFC",
+   "date": "2026-12-14",
+   "ts": 1797254370.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/brandon-moreno/brandon-moreno-discusses-his-future-after-big-ufc-335-victory/?utm_source=rss&utm_medium=rss&utm_campaign=brandon-moreno-discusses-his-future-after-big-ufc-335-victory",
+   "title": "Brandon Moreno discusses his future after big UFC 335 victory",
+   "spoiler": false,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
    "id": "raddb3bb45b",
    "org": "UFC",
    "date": "2026-12-14",
@@ -10168,67 +10210,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
-   "id": "r5ebcfffc83",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797186741.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/ufc/alex-pereira-claims-he-locked-up-another-ufc-title-fight-after-putting-sergei-pavlovich-to-sleep/?utm_source=rss&utm_medium=rss&utm_campaign=alex-pereira-claims-he-locked-up-another-ufc-title-fight-after-putting-sergei-pavlovich-to-sleep",
-   "title": "Alex Pereira claims he locked up another UFC title fight after putting Sergei Pavlovich to sleep",
-   "spoiler": false,
-   "sum": "Alex Pereira says his win over Sergei Pavlovich at UFC 335 in Las Vegas on 12 December has earned him another UFC title fight.",
-   "tr": {
-    "nl": {
-     "title": "Alex Pereira zegt dat hij na de knock-out op Sergei Pavlovich weer een UFC-titelgevecht heeft verdiend",
-     "sum": "Alex Pereira zegt dat zijn zege op Sergei Pavlovich op UFC 335 in Las Vegas op 12 december hem een nieuw UFC-titelgevecht oplevert."
-    },
-    "es": {
-     "title": "Alex Pereira asegura que se ganó otra pelea por el título de UFC tras noquear a Sergei Pavlovich",
-     "sum": "Alex Pereira afirma que su victoria sobre Sergei Pavlovich en UFC 335, en Las Vegas el 12 de diciembre, le ha valido otra pelea por un título de UFC."
-    },
-    "zh": {
-     "title": "Alex Pereira称击倒Sergei Pavlovich后已锁定又一场UFC头衔战",
-     "sum": "Alex Pereira表示，他12月12日在拉斯维加斯UFC 335上战胜Sergei Pavlovich，为自己赢得了又一场UFC头衔战。"
-    },
-    "ar": {
-     "title": "Alex Pereira: ضمنت نزالًا آخر على لقب UFC بعد إسقاط Sergei Pavlovich",
-     "sum": "يقول Alex Pereira إن فوزه على Sergei Pavlovich في UFC 335 بلاس فيغاس يوم 12 ديسمبر منحه نزالًا جديدًا على لقب UFC."
-    },
-    "pt": {
-     "title": "Alex Pereira diz que garantiu outra disputa de cinturão do UFC após nocautear Sergei Pavlovich",
-     "sum": "Alex Pereira diz que a vitória sobre Sergei Pavlovich no UFC 335, em Las Vegas, em 12 de dezembro, lhe garantiu outra disputa de cinturão do UFC."
-    },
-    "id": {
-     "title": "Alex Pereira klaim kunci laga gelar UFC lagi usai menumbangkan Sergei Pavlovich",
-     "sum": "Alex Pereira mengatakan kemenangannya atas Sergei Pavlovich di UFC 335, Las Vegas, 12 Desember, memberinya laga perebutan gelar UFC lagi."
-    },
-    "fr": {
-     "title": "Alex Pereira affirme avoir décroché un nouveau combat pour un titre UFC après avoir mis KO Sergei Pavlovich",
-     "sum": "Alex Pereira estime que sa victoire sur Sergei Pavlovich à l'UFC 335 à Las Vegas le 12 décembre lui vaut un nouveau combat pour un titre UFC."
-    },
-    "ja": {
-     "title": "Alex Pereira、Sergei PavlovichをKOし再びUFCタイトル戦を確実にしたと主張",
-     "sum": "Alex Pereiraは、12月12日にラスベガスで行われたUFC 335でのSergei Pavlovich戦の勝利で、再びUFCタイトル戦の権利を得たと語った。"
-    },
-    "ru": {
-     "title": "Alex Pereira заявил, что после нокаута Sergei Pavlovich обеспечил себе ещё один титульный бой в UFC",
-     "sum": "Alex Pereira говорит, что победа над Sergei Pavlovich на UFC 335 в Лас-Вегасе 12 декабря принесла ему очередной титульный бой в UFC."
-    },
-    "th": {
-     "title": "Alex Pereira อ้างว่าได้ไฟต์ชิงแชมป์ UFC อีกครั้งหลังน็อก Sergei Pavlovich",
-     "sum": "Alex Pereira กล่าวว่าชัยชนะเหนือ Sergei Pavlovich ในศึก UFC 335 ที่ลาสเวกัสเมื่อ 12 ธันวาคม ทำให้เขาได้ไฟต์ชิงแชมป์ UFC อีกครั้ง"
-    },
-    "de": {
-     "title": "Alex Pereira: Nach dem K.o. gegen Sergei Pavlovich ist mir ein weiterer UFC-Titelkampf sicher",
-     "sum": "Alex Pereira sagt, sein Sieg über Sergei Pavlovich bei UFC 335 in Las Vegas am 12. Dezember habe ihm einen weiteren UFC-Titelkampf eingebracht."
-    }
-   },
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
    "id": "r57b90d1e86",
    "org": "UFC",
    "date": "2026-12-13",
@@ -10654,128 +10635,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r557325c7d1",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797159141.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/hebert-conceicao-sousa-impresses-with-emphatic-win-over-isaias-lucero",
-   "title": "Hebert Conceicao Sousa impresses with emphatic win over Isaias Lucero",
-   "spoiler": true,
-   "sum": "Brazilian Olympic champion Hebert Conceicao Sousa stayed unbeaten at 13-0 by stopping Isaias Lucero in round eight in Kissimmee, Florida, on 12 December.",
-   "tr": {
-    "nl": {
-     "title": "Hebert Conceicao Sousa maakt indruk met overtuigende zege op Isaias Lucero",
-     "sum": "De Braziliaanse olympisch kampioen Hebert Conceicao Sousa bleef ongeslagen (13-0) door Isaias Lucero in ronde acht te stoppen in Kissimmee, Florida, op 12 december."
-    },
-    "es": {
-     "title": "Hebert Conceicao Sousa impresiona con una contundente victoria sobre Isaias Lucero",
-     "sum": "El campeón olímpico brasileño Hebert Conceicao Sousa siguió invicto (13-0) al detener a Isaias Lucero en el octavo asalto en Kissimmee, Florida, el 12 de diciembre."
-    },
-    "zh": {
-     "title": "Hebert Conceicao Sousa 强势击败 Isaias Lucero 令人印象深刻",
-     "sum": "巴西奥运冠军 Hebert Conceicao Sousa 于12月12日在佛罗里达州基西米第八回合终止 Isaias Lucero，战绩保持13-0不败。"
-    },
-    "ar": {
-     "title": "Hebert Conceicao Sousa يبهر بفوز حاسم على Isaias Lucero",
-     "sum": "حافظ البطل الأولمبي البرازيلي Hebert Conceicao Sousa على سجله خالياً من الهزائم (13-0) بإيقاف Isaias Lucero في الجولة الثامنة في كيسيمي بفلوريدا يوم 12 ديسمبر."
-    },
-    "pt": {
-     "title": "Hebert Conceição Sousa impressiona com vitória enfática sobre Isaias Lucero",
-     "sum": "O campeão olímpico brasileiro Hebert Conceicao Sousa seguiu invicto (13-0) ao parar Isaias Lucero no 8º round em Kissimmee, na Flórida, em 12 de dezembro."
-    },
-    "id": {
-     "title": "Hebert Conceicao Sousa tampil mengesankan dengan kemenangan telak atas Isaias Lucero",
-     "sum": "Juara Olimpiade asal Brasil Hebert Conceicao Sousa tetap tak terkalahkan (13-0) setelah menghentikan Isaias Lucero di ronde kedelapan di Kissimmee, Florida, pada 12 Desember."
-    },
-    "fr": {
-     "title": "Hebert Conceicao Sousa impressionne avec une nette victoire sur Isaias Lucero",
-     "sum": "Le champion olympique brésilien Hebert Conceicao Sousa est resté invaincu (13-0) en arrêtant Isaias Lucero au huitième round à Kissimmee, en Floride, le 12 décembre."
-    },
-    "ja": {
-     "title": "Hebert Conceicao Sousa、Isaias Lucero に圧勝し強い印象",
-     "sum": "ブラジルの五輪金メダリスト Hebert Conceicao Sousa が12月12日、フロリダ州キシミーで Isaias Lucero を8回で止め、13戦全勝を守った。"
-    },
-    "ru": {
-     "title": "Hebert Conceicao Sousa впечатлил убедительной победой над Isaias Lucero",
-     "sum": "Бразильский олимпийский чемпион Hebert Conceicao Sousa сохранил статус непобеждённого (13-0), остановив Isaias Lucero в восьмом раунде в Киссимми, Флорида, 12 декабря."
-    },
-    "th": {
-     "title": "Hebert Conceicao Sousa สร้างความประทับใจด้วยชัยเหนือ Isaias Lucero อย่างขาดลอย",
-     "sum": "แชมป์โอลิมปิกชาวบราซิล Hebert Conceicao Sousa รักษาสถิติไร้พ่าย 13-0 ด้วยการหยุด Isaias Lucero ในยกแปดที่คิสซิมมี ฟลอริดา เมื่อ 12 ธันวาคม"
-    },
-    "de": {
-     "title": "Hebert Conceicao Sousa beeindruckt mit klarem Sieg über Isaias Lucero",
-     "sum": "Der brasilianische Olympiasieger Hebert Conceicao Sousa blieb ungeschlagen (13-0), indem er Isaias Lucero am 12. Dezember in Kissimmee, Florida, in Runde acht stoppte."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "re9b26d7151",
-   "org": "ONE",
-   "date": "2026-12-13",
-   "ts": 1797156835.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/prajanchai-vacates-muay-thai-world-title-new-undisputed-world-champion-aliff-to-defend-belt-against-abdallah-ondash/",
-   "title": "Prajanchai Vacates Muay Thai World Title, New Undisputed World Champion Aliff To Defend Belt Against Abdallah Ondash",
-   "spoiler": false,
-   "sum": "Prajanchai PK has vacated the ONE Strawweight Muay Thai World Title, making Aliff Sor Dechapan undisputed champion. Aliff defends against Abdallah Ondash at The Inner Circle 43 at Lumpinee Stadium, Bangkok, on 18 December.",
-   "tr": {
-    "nl": {
-     "title": "Prajanchai legt wereldtitel muay thai neer, nieuwe onbetwiste wereldkampioen Aliff verdedigt gordel tegen Abdallah Ondash",
-     "sum": "Prajanchai PK heeft de ONE-wereldtitel muay thai strogewicht neergelegd, waardoor Aliff Sor Dechapan onbetwist kampioen is. Aliff verdedigt tegen Abdallah Ondash bij The Inner Circle 43 in het Lumpinee Stadium in Bangkok op 18 december."
-    },
-    "es": {
-     "title": "Prajanchai deja vacante el título mundial de muay thai; el nuevo campeón indiscutido Aliff defenderá ante Abdallah Ondash",
-     "sum": "Prajanchai PK ha dejado vacante el título mundial de muay thai peso paja de ONE, por lo que Aliff Sor Dechapan es campeón indiscutido. Aliff lo defiende ante Abdallah Ondash en The Inner Circle 43, en el Lumpinee Stadium de Bangkok, el 18 de diciembre."
-    },
-    "zh": {
-     "title": "Prajanchai 让出泰拳世界冠军头衔，新晋无可争议冠军 Aliff 将对阵 Abdallah Ondash 卫冕",
-     "sum": "Prajanchai PK 让出 ONE 草量级泰拳世界冠军头衔，Aliff Sor Dechapan 成为无可争议冠军。Aliff 将于12月18日在曼谷 Lumpinee Stadium 的 The Inner Circle 43 上对阵 Abdallah Ondash 卫冕。"
-    },
-    "ar": {
-     "title": "Prajanchai يتخلى عن لقب المواي تاي العالمي، والبطل الجديد بلا منازع Aliff يدافع عن الحزام أمام Abdallah Ondash",
-     "sum": "تخلى Prajanchai PK عن لقب ONE العالمي للمواي تاي في وزن القش، ليصبح Aliff Sor Dechapan البطل بلا منازع. ويدافع Aliff عن اللقب أمام Abdallah Ondash في The Inner Circle 43 بملعب Lumpinee في بانكوك يوم 18 ديسمبر."
-    },
-    "pt": {
-     "title": "Prajanchai deixa vago o título mundial de muay thai; novo campeão indiscutível Aliff defende o cinturão contra Abdallah Ondash",
-     "sum": "Prajanchai PK deixou vago o título mundial peso-palha de muay thai do ONE, e Aliff Sor Dechapan passa a ser campeão indiscutível. Aliff defende contra Abdallah Ondash no The Inner Circle 43, no Lumpinee Stadium, em Bangkok, em 18 de dezembro."
-    },
-    "id": {
-     "title": "Prajanchai lepas gelar dunia muay thai, juara mutlak baru Aliff pertahankan sabuk lawan Abdallah Ondash",
-     "sum": "Prajanchai PK melepas gelar dunia muay thai kelas jerami ONE, sehingga Aliff Sor Dechapan menjadi juara mutlak. Aliff bertahan melawan Abdallah Ondash di The Inner Circle 43, Lumpinee Stadium, Bangkok, pada 18 Desember."
-    },
-    "fr": {
-     "title": "Prajanchai libère son titre mondial de muay-thaï, le nouveau champion incontesté Aliff le défendra contre Abdallah Ondash",
-     "sum": "Prajanchai PK a libéré le titre mondial ONE de muay-thaï des poids pailles, faisant d'Aliff Sor Dechapan le champion incontesté. Aliff le défend contre Abdallah Ondash lors de The Inner Circle 43 au Lumpinee Stadium de Bangkok, le 18 décembre."
-    },
-    "ja": {
-     "title": "Prajanchai がムエタイ世界王座を返上、新統一王者 Aliff が Abdallah Ondash と防衛戦",
-     "sum": "Prajanchai PK が ONE ストロー級ムエタイ世界王座を返上し、Aliff Sor Dechapan が統一王者に。Aliff は12月18日、バンコクの Lumpinee Stadium で行われる The Inner Circle 43 で Abdallah Ondash を相手に防衛戦を行う。"
-    },
-    "ru": {
-     "title": "Prajanchai оставил титул чемпиона мира по муай-тай, новый абсолютный чемпион Aliff защитит пояс против Abdallah Ondash",
-     "sum": "Prajanchai PK отказался от титула чемпиона мира ONE по муай-тай в минимальном весе, и Aliff Sor Dechapan стал абсолютным чемпионом. Aliff проведёт защиту против Abdallah Ondash на The Inner Circle 43 на стадионе Lumpinee в Бангкоке 18 декабря."
-    },
-    "th": {
-     "title": "Prajanchai สละแชมป์โลกมวยไทย แชมป์ไร้ข้อกังขาคนใหม่ Aliff ป้องกันเข็มขัดกับ Abdallah Ondash",
-     "sum": "Prajanchai PK สละแชมป์โลกมวยไทยรุ่นสตรอว์เวท ONE ทำให้ Aliff Sor Dechapan เป็นแชมป์ไร้ข้อกังขา Aliff จะป้องกันแชมป์กับ Abdallah Ondash ในศึก The Inner Circle 43 ที่สนาม Lumpinee กรุงเทพฯ วันที่ 18 ธันวาคม"
-    },
-    "de": {
-     "title": "Prajanchai legt Muay-Thai-WM-Titel nieder, neuer unumstrittener Weltmeister Aliff verteidigt gegen Abdallah Ondash",
-     "sum": "Prajanchai PK hat den ONE-WM-Titel im Muay Thai Strohgewicht niedergelegt, womit Aliff Sor Dechapan unumstrittener Champion ist. Aliff verteidigt gegen Abdallah Ondash bei The Inner Circle 43 im Lumpinee Stadium in Bangkok am 18. Dezember."
-    }
-   },
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r1fd1c79a6f",
