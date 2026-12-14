@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-14T19:12:37+00:00",
+ "at": "2026-12-14T20:23:17+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-14T19:12:37+00:00",
+  "news": "2026-12-14T20:23:17+00:00",
   "cards": "2026-12-14T19:12:37+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
@@ -8594,6 +8594,62 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "r45bd038aa7",
+   "org": "UFC",
+   "date": "2026-12-14",
+   "ts": 1797279641.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/ufc/alex-pereiras-next-fight-after-ufc-335-win-could-depend-on-tom-aspinalls-status-says-longtime-commentator/?utm_source=rss&utm_medium=rss&utm_campaign=alex-pereiras-next-fight-after-ufc-335-win-could-depend-on-tom-aspinalls-status-says-longtime-commentator",
+   "title": "Alex Pereira’s next fight after UFC 335 win could depend on Tom Aspinall’s status, says longtime commentator",
+   "spoiler": true,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "rb4e2f6b711",
+   "org": "UFC",
+   "date": "2026-12-14",
+   "ts": 1797278891.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/ufc-and-zuffa-boxing-stage-first-events-kazakhstan-under-new-multi-year-partnership",
+   "title": "UFC AND ZUFFA BOXING TO STAGE FIRST EVENTS IN KAZAKHSTAN UNDER NEW MULTI-YEAR PARTNERSHIP",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "re184ce4cab",
+   "org": "UFC",
+   "date": "2026-12-14",
+   "ts": 1797277676.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/ufc/mike-perry-promises-violent-show-in-ufc-337-return-against-jorge-masvidal-i-want-everyone-to-be-entertained/?utm_source=rss&utm_medium=rss&utm_campaign=mike-perry-promises-violent-show-in-ufc-337-return-against-jorge-masvidal-i-want-everyone-to-be-entertained",
+   "title": "Mike Perry promises ‘violent show’ in UFC 337 return against Jorge Masvidal: “I want everyone to be entertained”",
+   "spoiler": false,
+   "img": "img/5eba07c602c3.jpg",
+   "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
+  },
+  {
+   "id": "r567d1be296",
+   "org": "UFC",
+   "date": "2026-12-14",
+   "ts": 1797275663.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/ufc/charles-oliveira-must-decide-if-he-should-keep-fighting-post-ufc-335-says-sean-omalley-that-was-a-bad-knockout/?utm_source=rss&utm_medium=rss&utm_campaign=charles-oliveira-must-decide-if-he-should-keep-fighting-post-ufc-335-says-sean-omalley-that-was-a-bad-knockout",
+   "title": "Charles Oliveira must decide if he should keep fighting post-UFC 335, says Sean O’Malley: “That was a bad knockout”",
+   "spoiler": false,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
    "id": "r53a8496b8e",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -8631,6 +8687,20 @@
    "url": "https://www.boxingscene.com/articles/moses-itauma-on-joshua-fury-have-you-ever-had-a-tear-up-at-3am",
    "title": "Moses Itauma on Joshua-Fury: 'Have you ever had a tear-up at 3am?'",
    "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r88b3904908",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797271582.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/dana-white-vanhouter-first-defeat/",
+   "title": "Dana White’s US Heavyweight Hope Humbled by First Defeat",
+   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
@@ -8690,6 +8760,20 @@
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "r3a54c3d2fb",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797266188.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/deontay-wilder-hall-of-fame-debate/",
+   "title": "Deontay Wilder Getting Wiped Out Again Fuels Hall of Fame Debate",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r0659d9ec49",
@@ -8802,6 +8886,20 @@
    "img": "img/631a5734737b.jpg",
    "cred": "B.alotaby · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg"
+  },
+  {
+   "id": "r676aa572f3",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797253679.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/dmitriy-salita-white-house/",
+   "title": "Dmitriy Salita Caps Record-Breaking Year With White House Invite",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r0547c25ba6",
@@ -8928,6 +9026,67 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "r68b16c5d2d",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797237011.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/anthony-joshua-third-world-title/",
+   "title": "Anthony Joshua Is a Three-Time Champ but ‘Belt Doesn’t Matter’",
+   "spoiler": false,
+   "sum": "After beating Tyson Fury in Cardiff for the vacant WBA heavyweight title, Anthony Joshua is a three-time world champion. Promoter Eddie Hearn played down a mandatory defence against Murat Gassiev.",
+   "tr": {
+    "nl": {
+     "title": "Anthony Joshua is drievoudig kampioen, maar 'de gordel doet er niet toe'",
+     "sum": "Na zijn zege op Tyson Fury in Cardiff om de vacante WBA-zwaargewichttitel is Anthony Joshua drievoudig wereldkampioen. Promotor Eddie Hearn deed een verplichte titelverdediging tegen Murat Gassiev af als onbelangrijk."
+    },
+    "es": {
+     "title": "Anthony Joshua es tricampeón, pero 'el cinturón no importa'",
+     "sum": "Tras vencer a Tyson Fury en Cardiff por el título pesado vacante de la WBA, Anthony Joshua es campeón mundial por tercera vez. El promotor Eddie Hearn restó importancia a una defensa obligatoria ante Murat Gassiev."
+    },
+    "zh": {
+     "title": "Anthony Joshua 三度称王，但“腰带并不重要”",
+     "sum": "Anthony Joshua 在加的夫击败 Tyson Fury，夺得空缺的 WBA 重量级金腰带，成为三届世界冠军。推广人 Eddie Hearn 淡化了对 Murat Gassiev 的强制卫冕战。"
+    },
+    "ar": {
+     "title": "Anthony Joshua بطل للمرة الثالثة لكن «الحزام لا يهم»",
+     "sum": "بعد فوزه على Tyson Fury في كارديف بلقب WBA الشاغر للوزن الثقيل، أصبح Anthony Joshua بطلاً للعالم ثلاث مرات. وقلّل المروّج Eddie Hearn من أهمية الدفاع الإلزامي أمام Murat Gassiev."
+    },
+    "pt": {
+     "title": "Anthony Joshua é tricampeão, mas 'o cinturão não importa'",
+     "sum": "Depois de vencer Tyson Fury em Cardiff pelo título vago dos pesados da WBA, Anthony Joshua é tricampeão mundial. O promotor Eddie Hearn minimizou uma defesa obrigatória contra Murat Gassiev."
+    },
+    "id": {
+     "title": "Anthony Joshua juara tiga kali, tetapi 'sabuk tidak penting'",
+     "sum": "Setelah mengalahkan Tyson Fury di Cardiff untuk gelar kelas berat WBA yang kosong, Anthony Joshua menjadi juara dunia tiga kali. Promotor Eddie Hearn mengecilkan arti pertahanan wajib melawan Murat Gassiev."
+    },
+    "fr": {
+     "title": "Anthony Joshua triple champion, mais « la ceinture n'a pas d'importance »",
+     "sum": "Vainqueur de Tyson Fury à Cardiff pour le titre WBA vacant des lourds, Anthony Joshua est champion du monde pour la troisième fois. Le promoteur Eddie Hearn a minimisé une défense obligatoire face à Murat Gassiev."
+    },
+    "ja": {
+     "title": "Anthony Joshua が3度目の王者に、だが「ベルトは重要ではない」",
+     "sum": "カーディフで Tyson Fury を破り空位の WBA ヘビー級王座を獲得した Anthony Joshua は3度目の世界王者に。プロモーターの Eddie Hearn は Murat Gassiev との指名試合を重視しない姿勢を示した。"
+    },
+    "ru": {
+     "title": "Anthony Joshua — трёхкратный чемпион, но «пояс не важен»",
+     "sum": "Победив Tyson Fury в Кардиффе в бою за вакантный титул WBA в супертяжёлом весе, Anthony Joshua стал трёхкратным чемпионом мира. Промоутер Eddie Hearn преуменьшил значение обязательной защиты против Murat Gassiev."
+    },
+    "th": {
+     "title": "Anthony Joshua เป็นแชมป์สามสมัย แต่ 'เข็มขัดไม่สำคัญ'",
+     "sum": "หลังชนะ Tyson Fury ที่คาร์ดิฟฟ์ คว้าแชมป์รุ่นเฮฟวีเวท WBA ที่ว่างอยู่ Anthony Joshua กลายเป็นแชมป์โลกสามสมัย โปรโมเตอร์ Eddie Hearn ลดความสำคัญของการป้องกันแชมป์ภาคบังคับกับ Murat Gassiev"
+    },
+    "de": {
+     "title": "Anthony Joshua ist dreifacher Champion, aber „der Gürtel ist egal“",
+     "sum": "Nach seinem Sieg über Tyson Fury in Cardiff um den vakanten WBA-Schwergewichtstitel ist Anthony Joshua dreifacher Weltmeister. Promoter Eddie Hearn spielte eine Pflichtverteidigung gegen Murat Gassiev herunter."
+    }
+   },
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rca0b33b62b",
@@ -9235,67 +9394,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rb14a1be08a",
-   "org": "UFC",
-   "date": "2026-12-14",
-   "ts": 1797209252.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/ufc/dana-white-questions-if-charles-oliveira-was-in-right-mind-frame-prior-to-ko-loss-at-ufc-335/?utm_source=rss&utm_medium=rss&utm_campaign=dana-white-questions-if-charles-oliveira-was-in-right-mind-frame-prior-to-ko-loss-at-ufc-335",
-   "title": "Dana White questions if Charles Oliveira was in right mind frame prior to KO loss at UFC 335",
-   "spoiler": false,
-   "sum": "UFC president Dana White questioned whether Charles Oliveira was in the right frame of mind before his first-round knockout loss to Diego Lopes at UFC 335 in Las Vegas on 12 December.",
-   "tr": {
-    "nl": {
-     "title": "Dana White vraagt zich af of Charles Oliveira mentaal klaar was voor KO-nederlaag op UFC 335",
-     "sum": "UFC-president Dana White vroeg zich af of Charles Oliveira mentaal goed in zijn vel zat vóór zijn knock-outnederlaag in ronde één tegen Diego Lopes op UFC 335 in Las Vegas op 12 december."
-    },
-    "es": {
-     "title": "Dana White duda de que Charles Oliveira estuviera bien mentalmente antes de su derrota por KO en UFC 335",
-     "sum": "El presidente de UFC, Dana White, se preguntó si Charles Oliveira tenía la mentalidad adecuada antes de caer por nocaut en el primer asalto ante Diego Lopes en UFC 335, en Las Vegas, el 12 de diciembre."
-    },
-    "zh": {
-     "title": "Dana White 质疑 Charles Oliveira 在 UFC 335 被 KO 前的心态",
-     "sum": "UFC 主席 Dana White 质疑 Charles Oliveira 赛前心态是否正确。12月12日在拉斯维加斯举行的 UFC 335 上，Oliveira 首回合被 Diego Lopes 击倒。"
-    },
-    "ar": {
-     "title": "Dana White يتساءل عن حالة Charles Oliveira الذهنية قبل خسارته بالضربة القاضية في UFC 335",
-     "sum": "تساءل رئيس UFC، Dana White، عمّا إذا كان Charles Oliveira في الحالة الذهنية المناسبة قبل خسارته بالضربة القاضية في الجولة الأولى أمام Diego Lopes في UFC 335 بلاس فيغاس يوم 12 ديسمبر."
-    },
-    "pt": {
-     "title": "Dana White questiona se Charles Oliveira estava com a cabeça no lugar antes da derrota por nocaute no UFC 335",
-     "sum": "O presidente do UFC, Dana White, questionou se Charles Oliveira estava no estado mental certo antes de ser nocauteado por Diego Lopes no 1º round do UFC 335, em Las Vegas, em 12 de dezembro."
-    },
-    "id": {
-     "title": "Dana White pertanyakan kondisi mental Charles Oliveira sebelum kalah KO di UFC 335",
-     "sum": "Presiden UFC Dana White mempertanyakan apakah Charles Oliveira dalam kondisi mental yang tepat sebelum kalah KO di ronde pertama dari Diego Lopes di UFC 335, Las Vegas, 12 Desember."
-    },
-    "fr": {
-     "title": "Dana White se demande si Charles Oliveira était dans le bon état d'esprit avant son KO à l'UFC 335",
-     "sum": "Le président de l'UFC Dana White s'est demandé si Charles Oliveira était dans le bon état d'esprit avant sa défaite par KO au premier round face à Diego Lopes à l'UFC 335, à Las Vegas, le 12 décembre."
-    },
-    "ja": {
-     "title": "Dana White、UFC 335 で KO 負けした Charles Oliveira の精神状態に疑問",
-     "sum": "UFC 代表 Dana White が、12月12日にラスベガスで行われた UFC 335 で Diego Lopes に1回 KO 負けした Charles Oliveira について、試合前の心構えが正しかったのか疑問を呈した。"
-    },
-    "ru": {
-     "title": "Dana White усомнился в настрое Charles Oliveira перед поражением нокаутом на UFC 335",
-     "sum": "Президент UFC Dana White усомнился, был ли Charles Oliveira в правильном настрое перед поражением нокаутом в первом раунде от Diego Lopes на UFC 335 в Лас-Вегасе 12 декабря."
-    },
-    "th": {
-     "title": "Dana White ตั้งคำถามถึงสภาพจิตใจของ Charles Oliveira ก่อนแพ้น็อกใน UFC 335",
-     "sum": "ประธาน UFC Dana White ตั้งคำถามว่า Charles Oliveira มีสภาพจิตใจที่พร้อมหรือไม่ ก่อนแพ้น็อกยกแรกให้ Diego Lopes ในศึก UFC 335 ที่ลาสเวกัส เมื่อ 12 ธันวาคม"
-    },
-    "de": {
-     "title": "Dana White zweifelt an Charles Oliveiras mentaler Verfassung vor K.-o.-Niederlage bei UFC 335",
-     "sum": "UFC-Präsident Dana White fragte sich, ob Charles Oliveira vor seiner K.-o.-Niederlage in Runde eins gegen Diego Lopes bei UFC 335 in Las Vegas am 12. Dezember mental richtig eingestellt war."
-    }
-   },
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
    "id": "r60cf2b984c",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -9533,128 +9631,6 @@
     "de": {
      "title": "Angela Hill über ihr Anime-angehauchtes Face-off bei UFC 335",
      "sum": "Angela Hill sprach über ihr Face-off im Anime-Stil vor ihrem Kampf bei UFC 335 in Las Vegas am 12. Dezember."
-    }
-   },
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "r2337e44916",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797197268.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/ufc/charles-oliveira-apologizes-after-quick-ko-loss-to-diego-lopes-at-ufc-335-today-wasnt-a-good-day/?utm_source=rss&utm_medium=rss&utm_campaign=charles-oliveira-apologizes-after-quick-ko-loss-to-diego-lopes-at-ufc-335-today-wasnt-a-good-day",
-   "title": "Charles Oliveira apologizes after quick KO loss to Diego Lopes at UFC 335: “Today wasn’t a good day”",
-   "spoiler": false,
-   "sum": "Charles Oliveira apologised to fans after Diego Lopes knocked him out in the first round of the UFC 335 main event in Las Vegas on 12 December.",
-   "tr": {
-    "nl": {
-     "title": "Charles Oliveira biedt excuses aan na snelle KO-nederlaag tegen Diego Lopes op UFC 335: 'Vandaag was geen goede dag'",
-     "sum": "Charles Oliveira bood zijn fans excuses aan nadat Diego Lopes hem in de eerste ronde knock-out sloeg in het hoofdgevecht van UFC 335 in Las Vegas op 12 december."
-    },
-    "es": {
-     "title": "Charles Oliveira pide disculpas tras su rápida derrota por KO ante Diego Lopes en UFC 335: 'Hoy no fue un buen día'",
-     "sum": "Charles Oliveira pidió disculpas a los aficionados después de que Diego Lopes lo noqueara en el primer asalto de la pelea estelar de UFC 335, en Las Vegas, el 12 de diciembre."
-    },
-    "zh": {
-     "title": "Charles Oliveira 在 UFC 335 被 Diego Lopes 速 KO 后道歉：“今天不是好日子”",
-     "sum": "12月12日拉斯维加斯 UFC 335 主赛中，Charles Oliveira 首回合被 Diego Lopes 击倒，赛后他向粉丝道歉。"
-    },
-    "ar": {
-     "title": "Charles Oliveira يعتذر بعد خسارته السريعة بالضربة القاضية أمام Diego Lopes في UFC 335: «اليوم لم يكن يوماً جيداً»",
-     "sum": "اعتذر Charles Oliveira للجماهير بعدما أسقطه Diego Lopes بالضربة القاضية في الجولة الأولى من النزال الرئيسي لـ UFC 335 في لاس فيغاس يوم 12 ديسمبر."
-    },
-    "pt": {
-     "title": "Charles Oliveira pede desculpas após nocaute rápido para Diego Lopes no UFC 335: 'Hoje não foi um bom dia'",
-     "sum": "Charles Oliveira pediu desculpas aos fãs depois de ser nocauteado por Diego Lopes no 1º round da luta principal do UFC 335, em Las Vegas, em 12 de dezembro."
-    },
-    "id": {
-     "title": "Charles Oliveira minta maaf usai kalah KO cepat dari Diego Lopes di UFC 335: 'Hari ini bukan hari yang baik'",
-     "sum": "Charles Oliveira meminta maaf kepada penggemar setelah dikalahkan KO oleh Diego Lopes di ronde pertama laga utama UFC 335 di Las Vegas pada 12 Desember."
-    },
-    "fr": {
-     "title": "Charles Oliveira s'excuse après son KO express face à Diego Lopes à l'UFC 335 : « Ce n'était pas un bon jour »",
-     "sum": "Charles Oliveira s'est excusé auprès des fans après avoir été mis KO par Diego Lopes au premier round du combat principal de l'UFC 335, à Las Vegas, le 12 décembre."
-    },
-    "ja": {
-     "title": "Charles Oliveira、UFC 335 で Diego Lopes に速攻 KO 負けし謝罪「今日は良い日ではなかった」",
-     "sum": "12月12日にラスベガスで行われた UFC 335 のメインイベントで Diego Lopes に1回 KO 負けした Charles Oliveira が、ファンに謝罪した。"
-    },
-    "ru": {
-     "title": "Charles Oliveira извинился после быстрого нокаута от Diego Lopes на UFC 335: «Сегодня был не мой день»",
-     "sum": "Charles Oliveira извинился перед болельщиками после того, как Diego Lopes нокаутировал его в первом раунде главного боя UFC 335 в Лас-Вегасе 12 декабря."
-    },
-    "th": {
-     "title": "Charles Oliveira ขอโทษหลังแพ้น็อกเร็วให้ Diego Lopes ใน UFC 335: 'วันนี้ไม่ใช่วันที่ดี'",
-     "sum": "Charles Oliveira กล่าวขอโทษแฟน ๆ หลังถูก Diego Lopes น็อกในยกแรกของคู่เอกศึก UFC 335 ที่ลาสเวกัส เมื่อ 12 ธันวาคม"
-    },
-    "de": {
-     "title": "Charles Oliveira entschuldigt sich nach schneller K.-o.-Niederlage gegen Diego Lopes bei UFC 335: „Heute war kein guter Tag“",
-     "sum": "Charles Oliveira entschuldigte sich bei den Fans, nachdem Diego Lopes ihn im Hauptkampf von UFC 335 in Las Vegas am 12. Dezember in Runde eins k.o. schlug."
-    }
-   },
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "r4ff5dcc39c",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797191907.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/ufc/max-holloway-calls-out-diego-lopes-for-bmf-clash-in-march-after-ufc-335-outcome-lets-run-it/?utm_source=rss&utm_medium=rss&utm_campaign=max-holloway-calls-out-diego-lopes-for-bmf-clash-in-march-after-ufc-335-outcome-lets-run-it",
-   "title": "Max Holloway calls out Diego Lopes for BMF clash in March after UFC 335 outcome: “Let’s run it?”",
-   "spoiler": false,
-   "sum": "Max Holloway has called out Diego Lopes for a BMF title fight in March, following UFC 335 at T-Mobile Arena in Las Vegas on 12 December.",
-   "tr": {
-    "nl": {
-     "title": "Max Holloway daagt Diego Lopes uit voor BMF-gevecht in maart na UFC 335: 'Zullen we?'",
-     "sum": "Max Holloway daagt Diego Lopes uit voor een BMF-titelgevecht in maart, na UFC 335 in de T-Mobile Arena in Las Vegas op 12 december."
-    },
-    "es": {
-     "title": "Max Holloway reta a Diego Lopes a un choque por el BMF en marzo tras UFC 335: '¿Lo hacemos?'",
-     "sum": "Max Holloway retó a Diego Lopes a una pelea por el título BMF en marzo, tras UFC 335 en el T-Mobile Arena de Las Vegas el 12 de diciembre."
-    },
-    "zh": {
-     "title": "UFC 335后Max Holloway向Diego Lopes发起挑战，欲于3月争夺BMF：“来一场？”",
-     "sum": "12月12日在拉斯维加斯T-Mobile Arena举行的UFC 335之后，Max Holloway向Diego Lopes发出挑战，希望在3月进行BMF头衔战。"
-    },
-    "ar": {
-     "title": "Max Holloway يتحدى Diego Lopes لنزال BMF في مارس بعد UFC 335: «هل نفعلها؟»",
-     "sum": "تحدى Max Holloway المقاتل Diego Lopes لنزال على لقب BMF في مارس، بعد UFC 335 في T-Mobile Arena بلاس فيغاس يوم 12 ديسمبر."
-    },
-    "pt": {
-     "title": "Max Holloway desafia Diego Lopes para duelo pelo BMF em março após o UFC 335: 'Vamos nessa?'",
-     "sum": "Max Holloway desafiou Diego Lopes para uma luta pelo cinturão BMF em março, após o UFC 335 na T-Mobile Arena, em Las Vegas, em 12 de dezembro."
-    },
-    "id": {
-     "title": "Max Holloway tantang Diego Lopes untuk duel BMF pada Maret usai UFC 335: 'Ayo kita lakukan?'",
-     "sum": "Max Holloway menantang Diego Lopes untuk laga gelar BMF pada Maret, setelah UFC 335 di T-Mobile Arena, Las Vegas, 12 Desember."
-    },
-    "fr": {
-     "title": "Max Holloway défie Diego Lopes pour un combat BMF en mars après l'UFC 335 : « On y va ? »",
-     "sum": "Max Holloway a défié Diego Lopes pour un combat pour le titre BMF en mars, après l'UFC 335 à la T-Mobile Arena de Las Vegas le 12 décembre."
-    },
-    "ja": {
-     "title": "UFC 335を受けMax HollowayがDiego Lopesに3月のBMF戦を要求「やろうか？」",
-     "sum": "12月12日にラスベガスのT-Mobile Arenaで行われたUFC 335の後、Max HollowayがDiego Lopesに3月のBMF王座戦を呼びかけた。"
-    },
-    "ru": {
-     "title": "Max Holloway вызвал Diego Lopes на бой за BMF в марте после UFC 335: «Сразимся?»",
-     "sum": "После UFC 335 на T-Mobile Arena в Лас-Вегасе 12 декабря Max Holloway вызвал Diego Lopes на бой за титул BMF в марте."
-    },
-    "th": {
-     "title": "Max Holloway ท้า Diego Lopes ชิง BMF ในเดือนมีนาคมหลัง UFC 335: 'มาสู้กันไหม?'",
-     "sum": "Max Holloway ท้า Diego Lopes ชิงเข็มขัด BMF ในเดือนมีนาคม หลังศึก UFC 335 ที่ T-Mobile Arena ลาสเวกัส เมื่อ 12 ธันวาคม"
-    },
-    "de": {
-     "title": "Max Holloway fordert Diego Lopes nach UFC 335 zum BMF-Kampf im März heraus: „Machen wir's?“",
-     "sum": "Max Holloway hat Diego Lopes nach UFC 335 in der T-Mobile Arena in Las Vegas am 12. Dezember zu einem BMF-Titelkampf im März herausgefordert."
     }
    },
    "img": "img/7b90ddf73046.jpg",
@@ -9906,6 +9882,128 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "r61d7d5296f",
+   "org": "Boksen",
+   "date": "2026-12-13",
+   "ts": 1797184472.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/george-foreman-son-first-ko-since-death/",
+   "title": "George Foreman’s 18-0 Son Targets First KO Since Dad’s Death",
+   "spoiler": false,
+   "sum": "Unbeaten heavyweight George Foreman III (18-0) fights for the first time since his father's death, in a six-round bout at Gulfstream Park in Hallandale, Florida, on 16 January 2027. His opponent has not been named.",
+   "tr": {
+    "nl": {
+     "title": "Ongeslagen zoon (18-0) van George Foreman jaagt op eerste KO sinds overlijden vader",
+     "sum": "De ongeslagen zwaargewicht George Foreman III (18-0) bokst voor het eerst sinds de dood van zijn vader, over zes ronden in Gulfstream Park in Hallandale, Florida, op 16 januari 2027. Zijn tegenstander is nog niet bekend."
+    },
+    "es": {
+     "title": "El hijo invicto (18-0) de George Foreman busca su primer KO desde la muerte de su padre",
+     "sum": "El peso pesado invicto George Foreman III (18-0) pelea por primera vez desde la muerte de su padre, a seis asaltos, en Gulfstream Park, Hallandale (Florida), el 16 de enero de 2027. Su rival aún no se ha anunciado."
+    },
+    "zh": {
+     "title": "George Foreman 18战全胜的儿子瞄准父亲去世后首场KO",
+     "sum": "不败重量级拳手George Foreman III（18-0）将于2027年1月16日在佛罗里达州Hallandale的Gulfstream Park进行父亲去世后的首战，为六回合比赛。对手尚未公布。"
+    },
+    "ar": {
+     "title": "ابن George Foreman غير المهزوم (18-0) يسعى لأول ضربة قاضية منذ وفاة والده",
+     "sum": "يخوض الملاكم غير المهزوم في الوزن الثقيل George Foreman III (18-0) أول نزال له منذ وفاة والده، من ست جولات في Gulfstream Park بمدينة Hallandale في فلوريدا يوم 16 يناير 2027. لم يُعلن خصمه بعد."
+    },
+    "pt": {
+     "title": "Filho invicto (18-0) de George Foreman busca primeiro nocaute desde a morte do pai",
+     "sum": "O peso-pesado invicto George Foreman III (18-0) luta pela primeira vez desde a morte do pai, em seis rounds, no Gulfstream Park, em Hallandale, Flórida, em 16 de janeiro de 2027. O adversário ainda não foi anunciado."
+    },
+    "id": {
+     "title": "Putra George Foreman yang 18-0 incar KO pertama sejak ayahnya wafat",
+     "sum": "Petinju kelas berat tak terkalahkan George Foreman III (18-0) bertanding pertama kali sejak ayahnya wafat, laga enam ronde di Gulfstream Park, Hallandale, Florida, 16 Januari 2027. Lawannya belum diumumkan."
+    },
+    "fr": {
+     "title": "Le fils invaincu (18-0) de George Foreman vise son premier KO depuis la mort de son père",
+     "sum": "Le poids lourd invaincu George Foreman III (18-0) combat pour la première fois depuis la mort de son père, en six rounds, au Gulfstream Park de Hallandale, en Floride, le 16 janvier 2027. Son adversaire n'est pas encore connu."
+    },
+    "ja": {
+     "title": "George Foremanの18戦全勝の息子、父の死後初のKOを狙う",
+     "sum": "無敗のヘビー級George Foreman III（18-0）が、2027年1月16日にフロリダ州HallandaleのGulfstream Parkで父の死後初となる6回戦に臨む。対戦相手は未発表。"
+    },
+    "ru": {
+     "title": "Непобеждённый сын George Foreman (18-0) нацелен на первый нокаут после смерти отца",
+     "sum": "Непобеждённый супертяжеловес George Foreman III (18-0) проведёт первый бой после смерти отца — шестираундовый поединок в Gulfstream Park в Халландейле (Флорида) 16 января 2027 года. Соперник пока не назван."
+    },
+    "th": {
+     "title": "ลูกชายไร้พ่าย (18-0) ของ George Foreman เล็งน็อกครั้งแรกนับตั้งแต่พ่อเสียชีวิต",
+     "sum": "George Foreman III นักมวยรุ่นเฮฟวีเวตไร้พ่าย (18-0) จะขึ้นชกครั้งแรกนับตั้งแต่พ่อเสียชีวิต ไฟต์หกยกที่ Gulfstream Park เมือง Hallandale รัฐฟลอริดา 16 มกราคม 2027 ยังไม่ประกาศคู่ชก"
+    },
+    "de": {
+     "title": "George Foremans ungeschlagener Sohn (18-0) will ersten K.o. seit dem Tod des Vaters",
+     "sum": "Schwergewichtler George Foreman III (18-0) boxt erstmals seit dem Tod seines Vaters, über sechs Runden im Gulfstream Park in Hallandale, Florida, am 16. Januar 2027. Sein Gegner steht noch nicht fest."
+    }
+   },
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r54aead0a51",
+   "org": "Boksen",
+   "date": "2026-12-13",
+   "ts": 1797173448.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/deontay-wilder-brain-switched-off/",
+   "title": "Fears for Deontay Wilder After ‘Brain Switched Off’ During KO",
+   "spoiler": false,
+   "sum": "Martin Bakole knocked out former WBC heavyweight champion Deontay Wilder at the Principality Stadium in Cardiff on 11 December. It was the fourth stoppage defeat of Wilder's professional career.",
+   "tr": {
+    "nl": {
+     "title": "Zorgen om Deontay Wilder na knock-out",
+     "sum": "Martin Bakole sloeg voormalig WBC-zwaargewichtkampioen Deontay Wilder knock-out in het Principality Stadium in Cardiff op 11 december. Het was de vierde nederlaag door stopzetting in Wilders profcarrière."
+    },
+    "es": {
+     "title": "Preocupación por Deontay Wilder tras su derrota por KO",
+     "sum": "Martin Bakole noqueó al excampeón pesado del CMB Deontay Wilder en el Principality Stadium de Cardiff el 11 de diciembre. Fue la cuarta derrota por detención en la carrera profesional de Wilder."
+    },
+    "zh": {
+     "title": "Deontay Wilder被KO后引发担忧",
+     "sum": "12月11日在加的夫Principality Stadium，Martin Bakole击倒了前WBC重量级拳王Deontay Wilder。这是Wilder职业生涯第四次被终止比赛落败。"
+    },
+    "ar": {
+     "title": "مخاوف على Deontay Wilder بعد خسارته بالضربة القاضية",
+     "sum": "أسقط Martin Bakole بطل WBC السابق للوزن الثقيل Deontay Wilder بالضربة القاضية على ملعب Principality في كارديف يوم 11 ديسمبر، في رابع خسارة بالإيقاف في مسيرة Wilder الاحترافية."
+    },
+    "pt": {
+     "title": "Preocupação com Deontay Wilder após nocaute",
+     "sum": "Martin Bakole nocauteou o ex-campeão peso-pesado do CMB Deontay Wilder no Principality Stadium, em Cardiff, em 11 de dezembro. Foi a quarta derrota por interrupção da carreira profissional de Wilder."
+    },
+    "id": {
+     "title": "Kekhawatiran untuk Deontay Wilder usai kalah KO",
+     "sum": "Martin Bakole meng-KO mantan juara kelas berat WBC Deontay Wilder di Principality Stadium, Cardiff, 11 Desember. Itu kekalahan keempat lewat penghentian dalam karier profesional Wilder."
+    },
+    "fr": {
+     "title": "Inquiétudes pour Deontay Wilder après son KO",
+     "sum": "Martin Bakole a mis KO l'ancien champion WBC des lourds Deontay Wilder au Principality Stadium de Cardiff le 11 décembre. C'est la quatrième défaite avant la limite de la carrière professionnelle de Wilder."
+    },
+    "ja": {
+     "title": "KO負けのDeontay Wilderを心配する声",
+     "sum": "12月11日、カーディフのPrincipality StadiumでMartin Bakoleが元WBCヘビー級王者Deontay WilderをKOした。Wilderにとってプロ4度目のストップ負けとなった。"
+    },
+    "ru": {
+     "title": "Опасения за Deontay Wilder после нокаута",
+     "sum": "Martin Bakole нокаутировал бывшего чемпиона WBC в супертяжёлом весе Deontay Wilder на Principality Stadium в Кардиффе 11 декабря. Это четвёртое досрочное поражение в профессиональной карьере Wilder."
+    },
+    "th": {
+     "title": "ความกังวลต่อ Deontay Wilder หลังแพ้น็อก",
+     "sum": "Martin Bakole น็อกอดีตแชมป์เฮฟวีเวต WBC Deontay Wilder ที่ Principality Stadium คาร์ดิฟฟ์ เมื่อ 11 ธันวาคม นับเป็นการแพ้ถูกหยุดครั้งที่สี่ในอาชีพนักมวยอาชีพของ Wilder"
+    },
+    "de": {
+     "title": "Sorge um Deontay Wilder nach K.o.",
+     "sum": "Martin Bakole schlug den früheren WBC-Schwergewichtsweltmeister Deontay Wilder am 11. Dezember im Principality Stadium in Cardiff k.o. Es war die vierte vorzeitige Niederlage in Wilders Profikarriere."
+    }
+   },
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r959cd40534",
    "org": "UFC",
    "date": "2026-12-13",
@@ -10026,67 +10124,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "rc499e71f20",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797138000.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
-   "title": "Official Scorecards | UFC 335: Oliveira vs Lopes",
-   "spoiler": true,
-   "sum": "UFC.com publishes the official judges' scorecards for the bouts of UFC 335: Oliveira vs Lopes, held on 12 December 2026 at T-Mobile Arena in Las Vegas.",
-   "tr": {
-    "nl": {
-     "title": "Officiële jurykaarten | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com publiceert de officiële scorekaarten van de juryleden voor de gevechten van UFC 335: Oliveira vs Lopes, gehouden op 12 december 2026 in de T-Mobile Arena in Las Vegas."
-    },
-    "es": {
-     "title": "Tarjetas oficiales | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com publica las tarjetas oficiales de los jueces de los combates de UFC 335: Oliveira vs Lopes, celebrado el 12 de diciembre de 2026 en el T-Mobile Arena de Las Vegas."
-    },
-    "zh": {
-     "title": "官方裁判评分卡 | UFC 335：Oliveira vs Lopes",
-     "sum": "UFC.com公布了2026年12月12日在拉斯维加斯T-Mobile Arena举行的UFC 335：Oliveira vs Lopes各场比赛的官方裁判评分卡。"
-    },
-    "ar": {
-     "title": "بطاقات الحكام الرسمية | UFC 335: Oliveira ضد Lopes",
-     "sum": "ينشر UFC.com بطاقات التحكيم الرسمية لنزالات UFC 335: Oliveira ضد Lopes، الذي أقيم في 12 ديسمبر 2026 في T-Mobile Arena بلاس فيغاس."
-    },
-    "pt": {
-     "title": "Cartões oficiais | UFC 335: Oliveira vs Lopes",
-     "sum": "O UFC.com publica os cartões oficiais dos juízes das lutas do UFC 335: Oliveira vs Lopes, realizado em 12 de dezembro de 2026 na T-Mobile Arena, em Las Vegas."
-    },
-    "id": {
-     "title": "Kartu Skor Resmi | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com merilis kartu skor resmi juri untuk pertarungan di UFC 335: Oliveira vs Lopes, yang digelar pada 12 Desember 2026 di T-Mobile Arena, Las Vegas."
-    },
-    "fr": {
-     "title": "Feuilles de pointage officielles | UFC 335 : Oliveira vs Lopes",
-     "sum": "UFC.com publie les feuilles de pointage officielles des juges pour les combats de l'UFC 335 : Oliveira vs Lopes, disputé le 12 décembre 2026 à la T-Mobile Arena de Las Vegas."
-    },
-    "ja": {
-     "title": "公式ジャッジ採点表 | UFC 335：Oliveira vs Lopes",
-     "sum": "UFC.comが、2026年12月12日にラスベガスのT-Mobile Arenaで行われたUFC 335：Oliveira vs Lopes各試合の公式ジャッジ採点表を公開。"
-    },
-    "ru": {
-     "title": "Официальные записки судей | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com публикует официальные судейские записки боёв UFC 335: Oliveira vs Lopes, прошедшего 12 декабря 2026 года в T-Mobile Arena в Лас-Вегасе."
-    },
-    "th": {
-     "title": "ใบคะแนนกรรมการอย่างเป็นทางการ | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com เผยแพร่ใบคะแนนกรรมการอย่างเป็นทางการของไฟต์ต่างๆ ในศึก UFC 335: Oliveira vs Lopes ซึ่งจัดขึ้นวันที่ 12 ธันวาคม 2026 ที่ T-Mobile Arena ลาสเวกัส"
-    },
-    "de": {
-     "title": "Offizielle Punktzettel | UFC 335: Oliveira vs Lopes",
-     "sum": "UFC.com veröffentlicht die offiziellen Punktzettel der Kampfrichter für die Kämpfe von UFC 335: Oliveira vs Lopes am 12. Dezember 2026 in der T-Mobile Arena in Las Vegas."
-    }
-   },
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "r5cb265d1b1",
@@ -10270,20 +10307,6 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-schedule/121197/how-to-watch-devin-haney-liam-paro-tony-yoka-miller-cacace-ball-khyzhiak-streaming-tv-schedule-boxing-news-2026",
    "title": "Devin Haney vs Liam Paro, Yoka-Miller, Cacace-Ball, Khyzhniak, and more: Boxing schedule and previews for December 18-20, 2026",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r44a3d309ab",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121186/erislandy-lara-still-packs-punch-but-are-his-days-numbered-boxing-news-2026",
-   "title": "Erislandy Lara proves he still packs a punch, but are his days numbered?",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
