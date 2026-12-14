@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-14T14:27:36+00:00",
+ "at": "2026-12-14T15:38:49+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-14T14:27:36+00:00",
+  "news": "2026-12-14T15:38:49+00:00",
   "cards": "2026-12-14T13:02:28+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
@@ -8583,6 +8583,48 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "r1fa66eb77c",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797261400.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/tszyu-statement-after-ko-loss-to-lara/",
+   "title": "Tim Tszyu addresses fighting future after devastating KO defeat to Erislandy Lara",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r2fb5c9c408",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797261088.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/chisora-on-tyson-fury-next-trainer/",
+   "title": "Derek Chisora urges Tyson Fury to ‘get rid’ of SugarHill Steward and hire one man as new trainer",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r8b2afcccdb",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797260053.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/tim-tszyus-heartbreak-on-a-sobering-day-for-australian-boxing",
+   "title": "Tim Tszyu’s heartbreak on a sobering day for Australian boxing",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rf3d280edd1",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -8805,67 +8847,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r2eb64636e9",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797237467.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/audley-harrison-on-fury-after-aj/",
-   "title": "Audley Harrison sums up Tyson Fury’s current ability after clear Anthony Joshua defeat",
-   "spoiler": true,
-   "sum": "Former Olympic champion Audley Harrison gave his view on Tyson Fury's current level after Fury lost a majority decision to Anthony Joshua at the Principality Stadium in Cardiff.",
-   "tr": {
-    "nl": {
-     "title": "Audley Harrison vat het huidige niveau van Tyson Fury samen na duidelijke nederlaag tegen Anthony Joshua",
-     "sum": "Voormalig olympisch kampioen Audley Harrison gaf zijn mening over het huidige niveau van Tyson Fury, nadat Fury op punten (meerderheidsbeslissing) verloor van Anthony Joshua in het Principality Stadium in Cardiff."
-    },
-    "es": {
-     "title": "Audley Harrison resume el nivel actual de Tyson Fury tras su clara derrota ante Anthony Joshua",
-     "sum": "El excampeón olímpico Audley Harrison opinó sobre el nivel actual de Tyson Fury, después de que Fury perdiera por decisión mayoritaria ante Anthony Joshua en el Principality Stadium de Cardiff."
-    },
-    "zh": {
-     "title": "Audley Harrison 总结 Tyson Fury 明显不敌 Anthony Joshua 后的现状",
-     "sum": "前奥运冠军 Audley Harrison 评价了 Tyson Fury 的当前水平。此前 Fury 在加的夫 Principality Stadium 以多数判定输给 Anthony Joshua。"
-    },
-    "ar": {
-     "title": "Audley Harrison يلخص مستوى Tyson Fury الحالي بعد خسارته الواضحة أمام Anthony Joshua",
-     "sum": "أبدى البطل الأولمبي السابق Audley Harrison رأيه في مستوى Tyson Fury الحالي، بعد خسارة Fury بقرار الأغلبية أمام Anthony Joshua في ملعب Principality Stadium في كارديف."
-    },
-    "pt": {
-     "title": "Audley Harrison resume o nível atual de Tyson Fury após clara derrota para Anthony Joshua",
-     "sum": "O ex-campeão olímpico Audley Harrison opinou sobre o nível atual de Tyson Fury, depois de Fury perder por decisão majoritária para Anthony Joshua no Principality Stadium, em Cardiff."
-    },
-    "id": {
-     "title": "Audley Harrison menilai kemampuan Tyson Fury saat ini setelah kalah telak dari Anthony Joshua",
-     "sum": "Mantan juara Olimpiade Audley Harrison memberi pandangannya tentang level Tyson Fury saat ini, setelah Fury kalah angka mayoritas dari Anthony Joshua di Principality Stadium, Cardiff."
-    },
-    "fr": {
-     "title": "Audley Harrison résume le niveau actuel de Tyson Fury après sa nette défaite face à Anthony Joshua",
-     "sum": "L'ancien champion olympique Audley Harrison a donné son avis sur le niveau actuel de Tyson Fury, battu par Anthony Joshua aux points (décision majoritaire) au Principality Stadium de Cardiff."
-    },
-    "ja": {
-     "title": "Audley Harrison、Anthony Joshua に完敗した Tyson Fury の現状を語る",
-     "sum": "元五輪王者 Audley Harrison が、カーディフの Principality Stadium で Anthony Joshua に判定（マジョリティ・デシジョン）で敗れた Tyson Fury の現在の実力について見解を述べた。"
-    },
-    "ru": {
-     "title": "Audley Harrison оценил нынешний уровень Tyson Fury после явного поражения от Anthony Joshua",
-     "sum": "Бывший олимпийский чемпион Audley Harrison высказался о нынешнем уровне Tyson Fury после его поражения решением большинства судей от Anthony Joshua на стадионе Principality Stadium в Кардиффе."
-    },
-    "th": {
-     "title": "Audley Harrison สรุปฝีมือปัจจุบันของ Tyson Fury หลังแพ้ Anthony Joshua อย่างชัดเจน",
-     "sum": "อดีตแชมป์โอลิมปิก Audley Harrison ให้ความเห็นต่อฝีมือปัจจุบันของ Tyson Fury หลัง Fury แพ้คะแนนเสียงข้างมากให้ Anthony Joshua ที่ Principality Stadium เมืองคาร์ดิฟฟ์"
-    },
-    "de": {
-     "title": "Audley Harrison fasst Tyson Furys aktuelles Niveau nach klarer Niederlage gegen Anthony Joshua zusammen",
-     "sum": "Der frühere Olympiasieger Audley Harrison äußerte sich zu Tyson Furys aktuellem Niveau, nachdem Fury im Principality Stadium in Cardiff gegen Anthony Joshua nach Punkten (Mehrheitsentscheidung) verlor."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r68b16c5d2d",
@@ -9659,67 +9640,6 @@
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "ra4ea5f59a9",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797196538.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/bivol-on-smith-ability-as-retains-titles/",
-   "title": "Dmitry Bivol praises Callum Smith after retaining unified titles",
-   "spoiler": false,
-   "sum": "Dmitry Bivol kept his unified light heavyweight titles with a wide unanimous decision over Callum Smith in Russia and afterwards explained his game plan and the threat Smith posed.",
-   "tr": {
-    "nl": {
-     "title": "Dmitry Bivol prijst Callum Smith na behoud van gecombineerde titels",
-     "sum": "Dmitry Bivol behield zijn gecombineerde titels in het halfzwaargewicht met een ruime unanieme puntenzege op Callum Smith in Rusland en lichtte daarna zijn tactiek en het gevaar van Smith toe."
-    },
-    "es": {
-     "title": "Dmitry Bivol elogia a Callum Smith tras retener sus títulos unificados",
-     "sum": "Dmitry Bivol retuvo sus títulos unificados del peso semipesado con una amplia decisión unánime sobre Callum Smith en Rusia y después explicó su plan y el peligro que representaba Smith."
-    },
-    "zh": {
-     "title": "Dmitry Bivol 卫冕统一金腰带后称赞 Callum Smith",
-     "sum": "Dmitry Bivol 在俄罗斯以大比分一致判定击败 Callum Smith，卫冕轻重量级统一金腰带，赛后讲解了战术及 Smith 带来的威胁。"
-    },
-    "ar": {
-     "title": "Dmitry Bivol يشيد بـ Callum Smith بعد احتفاظه بألقابه الموحدة",
-     "sum": "احتفظ Dmitry Bivol بألقابه الموحدة في الوزن الخفيف الثقيل بفوز واسع بقرار إجماعي على Callum Smith في روسيا، ثم شرح خطته والخطر الذي شكّله Smith."
-    },
-    "pt": {
-     "title": "Dmitry Bivol elogia Callum Smith após manter os títulos unificados",
-     "sum": "Dmitry Bivol manteve seus títulos unificados dos meio-pesados com ampla decisão unânime sobre Callum Smith na Rússia e depois explicou sua estratégia e o perigo que Smith representava."
-    },
-    "id": {
-     "title": "Dmitry Bivol puji Callum Smith usai pertahankan gelar unifikasi",
-     "sum": "Dmitry Bivol mempertahankan gelar unifikasi kelas berat ringan dengan menang angka mutlak telak atas Callum Smith di Rusia, lalu menjelaskan strateginya dan ancaman dari Smith."
-    },
-    "fr": {
-     "title": "Dmitry Bivol salue Callum Smith après avoir conservé ses titres unifiés",
-     "sum": "Dmitry Bivol a conservé ses titres unifiés des mi-lourds par une large décision unanime contre Callum Smith en Russie, puis a expliqué son plan de combat et le danger que représentait Smith."
-    },
-    "ja": {
-     "title": "Dmitry Bivol、統一王座防衛後に Callum Smith を称賛",
-     "sum": "Dmitry Bivol がロシアで Callum Smith に大差の判定3-0で勝ち、ライトヘビー級統一王座を防衛。試合後、作戦と Smith の脅威について説明した。"
-    },
-    "ru": {
-     "title": "Dmitry Bivol похвалил Callum Smith после защиты объединённых титулов",
-     "sum": "Dmitry Bivol сохранил объединённые титулы в полутяжёлом весе, уверенно победив Callum Smith единогласным решением в России, и рассказал о своём плане на бой и опасности соперника."
-    },
-    "th": {
-     "title": "Dmitry Bivol ชม Callum Smith หลังป้องกันเข็มขัดรวมสำเร็จ",
-     "sum": "Dmitry Bivol ป้องกันแชมป์รวมรุ่นไลต์เฮฟวีเวทด้วยการชนะคะแนนเอกฉันท์ขาดลอย Callum Smith ที่รัสเซีย และอธิบายแผนการชกรวมถึงอันตรายจาก Smith หลังไฟต์"
-    },
-    "de": {
-     "title": "Dmitry Bivol lobt Callum Smith nach Verteidigung seiner vereinigten Titel",
-     "sum": "Dmitry Bivol verteidigte seine vereinigten Halbschwergewichtstitel mit einem klaren einstimmigen Punktsieg über Callum Smith in Russland und erklärte danach seinen Plan und Smiths Gefährlichkeit."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r4ff5dcc39c",
@@ -10576,67 +10496,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r9b86a38fb4",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797159664.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/pointing-anthony-joshua-toward-the-oasis-of-retirement",
-   "title": "Pointing Anthony Joshua toward the oasis of retirement",
-   "spoiler": false,
-   "sum": "A BoxingScene column argues that Anthony Joshua should consider retiring after his decision win over Tyson Fury in Cardiff, while Joshua has said he wants to keep fighting.",
-   "tr": {
-    "nl": {
-     "title": "Anthony Joshua de weg wijzen naar de oase van het pensioen",
-     "sum": "Een column op BoxingScene stelt dat Anthony Joshua na zijn puntenzege op Tyson Fury in Cardiff aan stoppen zou moeten denken, terwijl Joshua zelf zegt dat hij wil doorgaan."
-    },
-    "es": {
-     "title": "Señalando a Anthony Joshua el oasis de la retirada",
-     "sum": "Una columna de BoxingScene sostiene que Anthony Joshua debería plantearse la retirada tras vencer a Tyson Fury a los puntos en Cardiff, mientras que Joshua ha dicho que quiere seguir peleando."
-    },
-    "zh": {
-     "title": "为 Anthony Joshua 指向退役的绿洲",
-     "sum": "BoxingScene 的一篇专栏认为，Anthony Joshua 在加的夫判定击败 Tyson Fury 后应考虑退役，而 Joshua 本人表示还想继续比赛。"
-    },
-    "ar": {
-     "title": "توجيه Anthony Joshua نحو واحة الاعتزال",
-     "sum": "يرى عمود في BoxingScene أن على Anthony Joshua التفكير في الاعتزال بعد فوزه بالنقاط على Tyson Fury في كارديف، بينما قال Joshua إنه يريد مواصلة القتال."
-    },
-    "pt": {
-     "title": "Apontando Anthony Joshua para o oásis da aposentadoria",
-     "sum": "Uma coluna do BoxingScene defende que Anthony Joshua deveria pensar em se aposentar após vencer Tyson Fury por pontos em Cardiff, enquanto Joshua diz que quer continuar lutando."
-    },
-    "id": {
-     "title": "Mengarahkan Anthony Joshua menuju oase pensiun",
-     "sum": "Sebuah kolom BoxingScene berpendapat Anthony Joshua sebaiknya mempertimbangkan pensiun setelah menang angka atas Tyson Fury di Cardiff, sementara Joshua mengatakan ingin terus bertanding."
-    },
-    "fr": {
-     "title": "Montrer à Anthony Joshua le chemin de l'oasis de la retraite",
-     "sum": "Une chronique de BoxingScene estime qu'Anthony Joshua devrait envisager la retraite après sa victoire aux points sur Tyson Fury à Cardiff, alors que Joshua dit vouloir continuer."
-    },
-    "ja": {
-     "title": "Anthony Joshua に引退というオアシスを指し示す",
-     "sum": "BoxingScene のコラムは、カーディフで Tyson Fury に判定勝ちした Anthony Joshua は引退を考えるべきだと論じている。一方 Joshua 本人は現役続行の意向を示している。"
-    },
-    "ru": {
-     "title": "Указать Anthony Joshua путь к оазису завершения карьеры",
-     "sum": "Колонка BoxingScene утверждает, что Anthony Joshua стоит задуматься о завершении карьеры после победы решением над Tyson Fury в Кардиффе, хотя сам Joshua говорит, что хочет продолжать."
-    },
-    "th": {
-     "title": "ชี้ทาง Anthony Joshua สู่โอเอซิสแห่งการเลิกชก",
-     "sum": "คอลัมน์ของ BoxingScene ระบุว่า Anthony Joshua ควรพิจารณาเลิกชกหลังชนะคะแนน Tyson Fury ที่คาร์ดิฟฟ์ ขณะที่ Joshua บอกว่าต้องการชกต่อ"
-    },
-    "de": {
-     "title": "Anthony Joshua den Weg zur Oase des Ruhestands weisen",
-     "sum": "Eine BoxingScene-Kolumne meint, Anthony Joshua solle nach seinem Punktsieg über Tyson Fury in Cardiff über ein Karriereende nachdenken, während Joshua sagt, er wolle weiterboxen."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r1fd1c79a6f",
    "org": "Boksen",
    "date": "2026-12-13",
@@ -11059,6 +10918,34 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "r20c4468c02",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121207/dana-white-expects-to-claim-eventual-win-over-rival-eddie-hearn-boxing-news-2026",
+   "title": "‘I’m going to wipe him out’: Dana White says he’ll claim eventual win over rival Eddie Hearn",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rc854c3c8f9",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121203/tim-tszyu-says-hes-still-determined-to-carry-on-after-knockout-loss-to-erislandy-lara-boxing-news-2026",
+   "title": "‘So close, yet so far’: Tim Tszyu says he’s still determined to carry on after knockout loss to Erislandy Lara",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rfce1ae95f5",
    "org": "Boksen",
    "date": "2026-12-13",
@@ -11068,34 +10955,6 @@
    "url": "https://www.badlefthook.com/boxing-schedule/121197/how-to-watch-devin-haney-liam-paro-tony-yoka-miller-cacace-ball-khyzhiak-streaming-tv-schedule-boxing-news-2026",
    "title": "Devin Haney vs Liam Paro, Yoka-Miller, Cacace-Ball, Khyzhniak, and more: Boxing schedule and previews for December 18-20, 2026",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r44a3d309ab",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121186/erislandy-lara-still-packs-punch-but-are-his-days-numbered-boxing-news-2026",
-   "title": "Erislandy Lara proves he still packs a punch, but are his days numbered?",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r90537562eb",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/live-boxing-updates/121085/erislandy-lara-vs-tim-tszyu-live-blog-round-by-round-results-boxing-news-2026",
-   "title": "Erislandy Lara vs Tim Tszyu: Live blog, round-by-round and results",
-   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
