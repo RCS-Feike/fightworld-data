@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-15T10:35:30+00:00",
+ "at": "2026-12-15T11:46:26+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-15T10:35:30+00:00",
+  "news": "2026-12-15T11:46:26+00:00",
   "cards": "2026-12-15T10:35:30+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
@@ -8594,6 +8594,48 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "r42cbf7c0bd",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797333866.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/tim-tszyu-promises-return-after-brutal-erislandy-lara-knockout/",
+   "title": "Tim Tszyu Promises Return After Brutal Erislandy Lara Knockout",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r56a3a11bb1",
+   "org": "UFC",
+   "date": "2026-12-15",
+   "ts": 1797331475.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/alex-pereira/alex-pereira-hit-back-at-his-brazilian-critics-following-ufc-335-triumph/?utm_source=rss&utm_medium=rss&utm_campaign=alex-pereira-hit-back-at-his-brazilian-critics-following-ufc-335-triumph",
+   "title": "Alex Pereira hit back at his Brazilian critics following UFC 335 triumph",
+   "spoiler": false,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "r22a2b27443",
+   "org": "UFC",
+   "date": "2026-12-15",
+   "ts": 1797331072.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/alexander-volkov/alexander-volkov-explains-why-he-was-impressed-by-alex-pereiras-win-at-ufc-335/?utm_source=rss&utm_medium=rss&utm_campaign=alexander-volkov-explains-why-he-was-impressed-by-alex-pereiras-win-at-ufc-335",
+   "title": "Alexander Volkov explains why he was impressed by Alex Pereira’s win at UFC 335",
+   "spoiler": true,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
    "id": "r2b98ada941",
    "org": "ONE",
    "date": "2026-12-15",
@@ -8615,7 +8657,7 @@
    "src": "Boxing News",
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/dave-allen-on-itauma-makhmudov/",
-   "title": "Dave Allen makes predicts KO in Moses Itauma vs Makhmudov after losing to the Russian: “Very tough”",
+   "title": "Dave Allen predicts KO in Moses Itauma vs Makhmudov after losing to the Russian: “Very tough”",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8916,20 +8958,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
   },
   {
-   "id": "r567d1be296",
-   "org": "UFC",
-   "date": "2026-12-14",
-   "ts": 1797275663.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/ufc/charles-oliveira-must-decide-if-he-should-keep-fighting-post-ufc-335-says-sean-omalley-that-was-a-bad-knockout/?utm_source=rss&utm_medium=rss&utm_campaign=charles-oliveira-must-decide-if-he-should-keep-fighting-post-ufc-335-says-sean-omalley-that-was-a-bad-knockout",
-   "title": "Charles Oliveira must decide if he should keep fighting post-UFC 335, says Sean O’Malley: “That was a bad knockout”",
-   "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
    "id": "r53a8496b8e",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -9098,20 +9126,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r53021f168c",
-   "org": "UFC",
-   "date": "2026-12-14",
-   "ts": 1797254370.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/brandon-moreno/brandon-moreno-discusses-his-future-after-big-ufc-335-victory/?utm_source=rss&utm_medium=rss&utm_campaign=brandon-moreno-discusses-his-future-after-big-ufc-335-victory",
-   "title": "Brandon Moreno discusses his future after big UFC 335 victory",
-   "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
    "id": "r676aa572f3",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -9269,67 +9283,6 @@
     "de": {
      "title": "Canelo Alvarez ignoriert Erislandy Lara erneut, Jermall Charlo erhält den Platz in Tokio",
      "sum": "Nach Erislandy Laras K.-o.-Sieg über Tim Tszyu wird Canelo Alvarez erneut mit anderen Gegnern verbunden: Berichten zufolge ist Jermall Charlo für einen Kampf in Tokio im März 2027 vorgesehen, unterstützt von Turki Alalshikh."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r909c4a103d",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797221934.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/turki-alalshikh-begs-dana-white-for-alcatraz-boxing-card/",
-   "title": "Turki Alalshikh Begs Dana White for Alcatraz Boxing Card",
-   "spoiler": false,
-   "sum": "Turki Alalshikh said in Cardiff that he wants TKO's Dana White and Nick Khan to stage a boxing event on Alcatraz Island near San Francisco. The plan faces major logistical hurdles.",
-   "tr": {
-    "nl": {
-     "title": "Turki Alalshikh smeekt Dana White om boksgala op Alcatraz",
-     "sum": "Turki Alalshikh zei in Cardiff dat hij wil dat Dana White en Nick Khan van TKO een boksevenement organiseren op het eiland Alcatraz bij San Francisco. Het plan stuit op grote logistieke obstakels."
-    },
-    "es": {
-     "title": "Turki Alalshikh ruega a Dana White una velada de boxeo en Alcatraz",
-     "sum": "Turki Alalshikh dijo en Cardiff que quiere que Dana White y Nick Khan, de TKO, organicen una velada de boxeo en la isla de Alcatraz, cerca de San Francisco. El plan enfrenta grandes obstáculos logísticos."
-    },
-    "zh": {
-     "title": "Turki Alalshikh 恳求 Dana White 在恶魔岛举办拳击赛",
-     "sum": "Turki Alalshikh 在加的夫表示，希望 TKO 的 Dana White 和 Nick Khan 在旧金山附近的恶魔岛举办一场拳击赛事。该计划面临重大后勤困难。"
-    },
-    "ar": {
-     "title": "Turki Alalshikh يتوسل إلى Dana White لإقامة أمسية ملاكمة في ألكاتراز",
-     "sum": "قال Turki Alalshikh في كارديف إنه يريد من Dana White وNick Khan من TKO تنظيم حدث ملاكمة في جزيرة ألكاتراز قرب سان فرانسيسكو. وتواجه الخطة عقبات لوجستية كبيرة."
-    },
-    "pt": {
-     "title": "Turki Alalshikh implora a Dana White por evento de boxe em Alcatraz",
-     "sum": "Turki Alalshikh disse em Cardiff que quer que Dana White e Nick Khan, da TKO, organizem um evento de boxe na ilha de Alcatraz, perto de San Francisco. O plano enfrenta grandes obstáculos logísticos."
-    },
-    "id": {
-     "title": "Turki Alalshikh memohon Dana White gelar kartu tinju di Alcatraz",
-     "sum": "Turki Alalshikh mengatakan di Cardiff bahwa ia ingin Dana White dan Nick Khan dari TKO menggelar acara tinju di Pulau Alcatraz dekat San Francisco. Rencana ini menghadapi kendala logistik besar."
-    },
-    "fr": {
-     "title": "Turki Alalshikh supplie Dana White pour une soirée de boxe à Alcatraz",
-     "sum": "Turki Alalshikh a déclaré à Cardiff vouloir que Dana White et Nick Khan, de TKO, organisent un gala de boxe sur l'île d'Alcatraz, près de San Francisco. Le projet se heurte à d'importants obstacles logistiques."
-    },
-    "ja": {
-     "title": "Turki Alalshikh、Dana White にアルカトラズでのボクシング興行を懇願",
-     "sum": "Turki Alalshikh はカーディフで、TKO の Dana White と Nick Khan にサンフランシスコ近郊のアルカトラズ島でボクシング興行を開いてほしいと語った。計画には大きな運営上の課題がある。"
-    },
-    "ru": {
-     "title": "Turki Alalshikh умоляет Dana White о боксёрском вечере на Алькатрасе",
-     "sum": "Turki Alalshikh заявил в Кардиффе, что хочет, чтобы Dana White и Nick Khan из TKO провели боксёрский турнир на острове Алькатрас близ Сан-Франциско. План сталкивается с серьёзными организационными трудностями."
-    },
-    "th": {
-     "title": "Turki Alalshikh วอน Dana White จัดศึกมวยที่อัลคาทราซ",
-     "sum": "Turki Alalshikh กล่าวที่คาร์ดิฟฟ์ว่าต้องการให้ Dana White และ Nick Khan แห่ง TKO จัดศึกมวยบนเกาะอัลคาทราซใกล้ซานฟรานซิสโก แผนนี้ติดอุปสรรคด้านการจัดการครั้งใหญ่"
-    },
-    "de": {
-     "title": "Turki Alalshikh fleht Dana White um Box-Abend auf Alcatraz an",
-     "sum": "Turki Alalshikh sagte in Cardiff, er wolle, dass Dana White und Nick Khan von TKO eine Boxveranstaltung auf der Insel Alcatraz bei San Francisco ausrichten. Der Plan stößt auf große logistische Hürden."
     }
    },
    "img": "img/b3df6f0165cf.jpg",
