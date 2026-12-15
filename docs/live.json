@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-15T07:02:13+00:00",
+ "at": "2026-12-15T09:24:32+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-15T07:02:13+00:00",
-  "cards": "2026-12-15T04:26:10+00:00",
+  "news": "2026-12-15T09:24:32+00:00",
+  "cards": "2026-12-15T07:30:41+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8930,20 +8930,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r88b3904908",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797271582.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/dana-white-vanhouter-first-defeat/",
-   "title": "Dana White’s US Heavyweight Hope Humbled by First Defeat",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r75688151a2",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -8998,20 +8984,6 @@
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "r3a54c3d2fb",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797266188.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/deontay-wilder-hall-of-fame-debate/",
-   "title": "Deontay Wilder Getting Wiped Out Again Fuels Hall of Fame Debate",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r0659d9ec49",
@@ -9112,20 +9084,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
-   "id": "r676aa572f3",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797253679.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/dmitriy-salita-white-house/",
-   "title": "Dmitriy Salita Caps Record-Breaking Year With White House Invite",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r8b3abdbfc6",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -9152,67 +9110,6 @@
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "r68b16c5d2d",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797237011.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/anthony-joshua-third-world-title/",
-   "title": "Anthony Joshua Is a Three-Time Champ but ‘Belt Doesn’t Matter’",
-   "spoiler": false,
-   "sum": "After beating Tyson Fury in Cardiff for the vacant WBA heavyweight title, Anthony Joshua is a three-time world champion. Promoter Eddie Hearn played down a mandatory defence against Murat Gassiev.",
-   "tr": {
-    "nl": {
-     "title": "Anthony Joshua is drievoudig kampioen, maar 'de gordel doet er niet toe'",
-     "sum": "Na zijn zege op Tyson Fury in Cardiff om de vacante WBA-zwaargewichttitel is Anthony Joshua drievoudig wereldkampioen. Promotor Eddie Hearn deed een verplichte titelverdediging tegen Murat Gassiev af als onbelangrijk."
-    },
-    "es": {
-     "title": "Anthony Joshua es tricampeón, pero 'el cinturón no importa'",
-     "sum": "Tras vencer a Tyson Fury en Cardiff por el título pesado vacante de la WBA, Anthony Joshua es campeón mundial por tercera vez. El promotor Eddie Hearn restó importancia a una defensa obligatoria ante Murat Gassiev."
-    },
-    "zh": {
-     "title": "Anthony Joshua 三度称王，但“腰带并不重要”",
-     "sum": "Anthony Joshua 在加的夫击败 Tyson Fury，夺得空缺的 WBA 重量级金腰带，成为三届世界冠军。推广人 Eddie Hearn 淡化了对 Murat Gassiev 的强制卫冕战。"
-    },
-    "ar": {
-     "title": "Anthony Joshua بطل للمرة الثالثة لكن «الحزام لا يهم»",
-     "sum": "بعد فوزه على Tyson Fury في كارديف بلقب WBA الشاغر للوزن الثقيل، أصبح Anthony Joshua بطلاً للعالم ثلاث مرات. وقلّل المروّج Eddie Hearn من أهمية الدفاع الإلزامي أمام Murat Gassiev."
-    },
-    "pt": {
-     "title": "Anthony Joshua é tricampeão, mas 'o cinturão não importa'",
-     "sum": "Depois de vencer Tyson Fury em Cardiff pelo título vago dos pesados da WBA, Anthony Joshua é tricampeão mundial. O promotor Eddie Hearn minimizou uma defesa obrigatória contra Murat Gassiev."
-    },
-    "id": {
-     "title": "Anthony Joshua juara tiga kali, tetapi 'sabuk tidak penting'",
-     "sum": "Setelah mengalahkan Tyson Fury di Cardiff untuk gelar kelas berat WBA yang kosong, Anthony Joshua menjadi juara dunia tiga kali. Promotor Eddie Hearn mengecilkan arti pertahanan wajib melawan Murat Gassiev."
-    },
-    "fr": {
-     "title": "Anthony Joshua triple champion, mais « la ceinture n'a pas d'importance »",
-     "sum": "Vainqueur de Tyson Fury à Cardiff pour le titre WBA vacant des lourds, Anthony Joshua est champion du monde pour la troisième fois. Le promoteur Eddie Hearn a minimisé une défense obligatoire face à Murat Gassiev."
-    },
-    "ja": {
-     "title": "Anthony Joshua が3度目の王者に、だが「ベルトは重要ではない」",
-     "sum": "カーディフで Tyson Fury を破り空位の WBA ヘビー級王座を獲得した Anthony Joshua は3度目の世界王者に。プロモーターの Eddie Hearn は Murat Gassiev との指名試合を重視しない姿勢を示した。"
-    },
-    "ru": {
-     "title": "Anthony Joshua — трёхкратный чемпион, но «пояс не важен»",
-     "sum": "Победив Tyson Fury в Кардиффе в бою за вакантный титул WBA в супертяжёлом весе, Anthony Joshua стал трёхкратным чемпионом мира. Промоутер Eddie Hearn преуменьшил значение обязательной защиты против Murat Gassiev."
-    },
-    "th": {
-     "title": "Anthony Joshua เป็นแชมป์สามสมัย แต่ 'เข็มขัดไม่สำคัญ'",
-     "sum": "หลังชนะ Tyson Fury ที่คาร์ดิฟฟ์ คว้าแชมป์รุ่นเฮฟวีเวท WBA ที่ว่างอยู่ Anthony Joshua กลายเป็นแชมป์โลกสามสมัย โปรโมเตอร์ Eddie Hearn ลดความสำคัญของการป้องกันแชมป์ภาคบังคับกับ Murat Gassiev"
-    },
-    "de": {
-     "title": "Anthony Joshua ist dreifacher Champion, aber „der Gürtel ist egal“",
-     "sum": "Nach seinem Sieg über Tyson Fury in Cardiff um den vakanten WBA-Schwergewichtstitel ist Anthony Joshua dreifacher Weltmeister. Promoter Eddie Hearn spielte eine Pflichtverteidigung gegen Murat Gassiev herunter."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r5433381a19",
@@ -9581,128 +9478,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "r61d7d5296f",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797184472.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/george-foreman-son-first-ko-since-death/",
-   "title": "George Foreman’s 18-0 Son Targets First KO Since Dad’s Death",
-   "spoiler": false,
-   "sum": "Unbeaten heavyweight George Foreman III (18-0) fights for the first time since his father's death, in a six-round bout at Gulfstream Park in Hallandale, Florida, on 16 January 2027. His opponent has not been named.",
-   "tr": {
-    "nl": {
-     "title": "Ongeslagen zoon (18-0) van George Foreman jaagt op eerste KO sinds overlijden vader",
-     "sum": "De ongeslagen zwaargewicht George Foreman III (18-0) bokst voor het eerst sinds de dood van zijn vader, over zes ronden in Gulfstream Park in Hallandale, Florida, op 16 januari 2027. Zijn tegenstander is nog niet bekend."
-    },
-    "es": {
-     "title": "El hijo invicto (18-0) de George Foreman busca su primer KO desde la muerte de su padre",
-     "sum": "El peso pesado invicto George Foreman III (18-0) pelea por primera vez desde la muerte de su padre, a seis asaltos, en Gulfstream Park, Hallandale (Florida), el 16 de enero de 2027. Su rival aún no se ha anunciado."
-    },
-    "zh": {
-     "title": "George Foreman 18战全胜的儿子瞄准父亲去世后首场KO",
-     "sum": "不败重量级拳手George Foreman III（18-0）将于2027年1月16日在佛罗里达州Hallandale的Gulfstream Park进行父亲去世后的首战，为六回合比赛。对手尚未公布。"
-    },
-    "ar": {
-     "title": "ابن George Foreman غير المهزوم (18-0) يسعى لأول ضربة قاضية منذ وفاة والده",
-     "sum": "يخوض الملاكم غير المهزوم في الوزن الثقيل George Foreman III (18-0) أول نزال له منذ وفاة والده، من ست جولات في Gulfstream Park بمدينة Hallandale في فلوريدا يوم 16 يناير 2027. لم يُعلن خصمه بعد."
-    },
-    "pt": {
-     "title": "Filho invicto (18-0) de George Foreman busca primeiro nocaute desde a morte do pai",
-     "sum": "O peso-pesado invicto George Foreman III (18-0) luta pela primeira vez desde a morte do pai, em seis rounds, no Gulfstream Park, em Hallandale, Flórida, em 16 de janeiro de 2027. O adversário ainda não foi anunciado."
-    },
-    "id": {
-     "title": "Putra George Foreman yang 18-0 incar KO pertama sejak ayahnya wafat",
-     "sum": "Petinju kelas berat tak terkalahkan George Foreman III (18-0) bertanding pertama kali sejak ayahnya wafat, laga enam ronde di Gulfstream Park, Hallandale, Florida, 16 Januari 2027. Lawannya belum diumumkan."
-    },
-    "fr": {
-     "title": "Le fils invaincu (18-0) de George Foreman vise son premier KO depuis la mort de son père",
-     "sum": "Le poids lourd invaincu George Foreman III (18-0) combat pour la première fois depuis la mort de son père, en six rounds, au Gulfstream Park de Hallandale, en Floride, le 16 janvier 2027. Son adversaire n'est pas encore connu."
-    },
-    "ja": {
-     "title": "George Foremanの18戦全勝の息子、父の死後初のKOを狙う",
-     "sum": "無敗のヘビー級George Foreman III（18-0）が、2027年1月16日にフロリダ州HallandaleのGulfstream Parkで父の死後初となる6回戦に臨む。対戦相手は未発表。"
-    },
-    "ru": {
-     "title": "Непобеждённый сын George Foreman (18-0) нацелен на первый нокаут после смерти отца",
-     "sum": "Непобеждённый супертяжеловес George Foreman III (18-0) проведёт первый бой после смерти отца — шестираундовый поединок в Gulfstream Park в Халландейле (Флорида) 16 января 2027 года. Соперник пока не назван."
-    },
-    "th": {
-     "title": "ลูกชายไร้พ่าย (18-0) ของ George Foreman เล็งน็อกครั้งแรกนับตั้งแต่พ่อเสียชีวิต",
-     "sum": "George Foreman III นักมวยรุ่นเฮฟวีเวตไร้พ่าย (18-0) จะขึ้นชกครั้งแรกนับตั้งแต่พ่อเสียชีวิต ไฟต์หกยกที่ Gulfstream Park เมือง Hallandale รัฐฟลอริดา 16 มกราคม 2027 ยังไม่ประกาศคู่ชก"
-    },
-    "de": {
-     "title": "George Foremans ungeschlagener Sohn (18-0) will ersten K.o. seit dem Tod des Vaters",
-     "sum": "Schwergewichtler George Foreman III (18-0) boxt erstmals seit dem Tod seines Vaters, über sechs Runden im Gulfstream Park in Hallandale, Florida, am 16. Januar 2027. Sein Gegner steht noch nicht fest."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r54aead0a51",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797173448.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/deontay-wilder-brain-switched-off/",
-   "title": "Fears for Deontay Wilder After ‘Brain Switched Off’ During KO",
-   "spoiler": false,
-   "sum": "Martin Bakole knocked out former WBC heavyweight champion Deontay Wilder at the Principality Stadium in Cardiff on 11 December. It was the fourth stoppage defeat of Wilder's professional career.",
-   "tr": {
-    "nl": {
-     "title": "Zorgen om Deontay Wilder na knock-out",
-     "sum": "Martin Bakole sloeg voormalig WBC-zwaargewichtkampioen Deontay Wilder knock-out in het Principality Stadium in Cardiff op 11 december. Het was de vierde nederlaag door stopzetting in Wilders profcarrière."
-    },
-    "es": {
-     "title": "Preocupación por Deontay Wilder tras su derrota por KO",
-     "sum": "Martin Bakole noqueó al excampeón pesado del CMB Deontay Wilder en el Principality Stadium de Cardiff el 11 de diciembre. Fue la cuarta derrota por detención en la carrera profesional de Wilder."
-    },
-    "zh": {
-     "title": "Deontay Wilder被KO后引发担忧",
-     "sum": "12月11日在加的夫Principality Stadium，Martin Bakole击倒了前WBC重量级拳王Deontay Wilder。这是Wilder职业生涯第四次被终止比赛落败。"
-    },
-    "ar": {
-     "title": "مخاوف على Deontay Wilder بعد خسارته بالضربة القاضية",
-     "sum": "أسقط Martin Bakole بطل WBC السابق للوزن الثقيل Deontay Wilder بالضربة القاضية على ملعب Principality في كارديف يوم 11 ديسمبر، في رابع خسارة بالإيقاف في مسيرة Wilder الاحترافية."
-    },
-    "pt": {
-     "title": "Preocupação com Deontay Wilder após nocaute",
-     "sum": "Martin Bakole nocauteou o ex-campeão peso-pesado do CMB Deontay Wilder no Principality Stadium, em Cardiff, em 11 de dezembro. Foi a quarta derrota por interrupção da carreira profissional de Wilder."
-    },
-    "id": {
-     "title": "Kekhawatiran untuk Deontay Wilder usai kalah KO",
-     "sum": "Martin Bakole meng-KO mantan juara kelas berat WBC Deontay Wilder di Principality Stadium, Cardiff, 11 Desember. Itu kekalahan keempat lewat penghentian dalam karier profesional Wilder."
-    },
-    "fr": {
-     "title": "Inquiétudes pour Deontay Wilder après son KO",
-     "sum": "Martin Bakole a mis KO l'ancien champion WBC des lourds Deontay Wilder au Principality Stadium de Cardiff le 11 décembre. C'est la quatrième défaite avant la limite de la carrière professionnelle de Wilder."
-    },
-    "ja": {
-     "title": "KO負けのDeontay Wilderを心配する声",
-     "sum": "12月11日、カーディフのPrincipality StadiumでMartin Bakoleが元WBCヘビー級王者Deontay WilderをKOした。Wilderにとってプロ4度目のストップ負けとなった。"
-    },
-    "ru": {
-     "title": "Опасения за Deontay Wilder после нокаута",
-     "sum": "Martin Bakole нокаутировал бывшего чемпиона WBC в супертяжёлом весе Deontay Wilder на Principality Stadium в Кардиффе 11 декабря. Это четвёртое досрочное поражение в профессиональной карьере Wilder."
-    },
-    "th": {
-     "title": "ความกังวลต่อ Deontay Wilder หลังแพ้น็อก",
-     "sum": "Martin Bakole น็อกอดีตแชมป์เฮฟวีเวต WBC Deontay Wilder ที่ Principality Stadium คาร์ดิฟฟ์ เมื่อ 11 ธันวาคม นับเป็นการแพ้ถูกหยุดครั้งที่สี่ในอาชีพนักมวยอาชีพของ Wilder"
-    },
-    "de": {
-     "title": "Sorge um Deontay Wilder nach K.o.",
-     "sum": "Martin Bakole schlug den früheren WBC-Schwergewichtsweltmeister Deontay Wilder am 11. Dezember im Principality Stadium in Cardiff k.o. Es war die vierte vorzeitige Niederlage in Wilders Profikarriere."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r959cd40534",
    "org": "UFC",
    "date": "2026-12-13",
@@ -9928,57 +9703,85 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "r6111d1ef28",
+   "id": "rfce1ae95f5",
    "org": "Boksen",
-   "date": "2026-12-14",
+   "date": "2026-12-13",
    "ts": 0,
    "src": "Bad Left Hook",
    "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121220/moses-itauma-vs-arslanbek-makhmudov-official-for-february-6th-in-london",
-   "title": "Moses Itauma vs Arslanbek Makhmudov official for February 6th in London",
+   "url": "https://www.badlefthook.com/boxing-schedule/121197/how-to-watch-devin-haney-liam-paro-tony-yoka-miller-cacace-ball-khyzhiak-streaming-tv-schedule-boxing-news-2026",
+   "title": "Devin Haney vs Liam Paro, Yoka-Miller, Cacace-Ball, Khyzhniak, and more: Boxing schedule and previews for December 18-20, 2026",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "re24e1a56da",
+   "id": "r44a3d309ab",
    "org": "Boksen",
-   "date": "2026-12-14",
+   "date": "2026-12-13",
    "ts": 0,
    "src": "Bad Left Hook",
    "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121211/turki-alalshikh-targets-oleksandr-usyk-vs-david-benavidez-fight-in-mexico-boxing-news-2026",
-   "title": "Turki Alalshikh targets Mexico for proposed Oleksandr Usyk vs David Benavidez fight",
+   "url": "https://www.badlefthook.com/boxing-news/121186/erislandy-lara-still-packs-punch-but-are-his-days-numbered-boxing-news-2026",
+   "title": "Erislandy Lara proves he still packs a punch, but are his days numbered?",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r20c4468c02",
+   "id": "r90537562eb",
    "org": "Boksen",
-   "date": "2026-12-14",
+   "date": "2026-12-13",
    "ts": 0,
    "src": "Bad Left Hook",
    "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121207/dana-white-expects-to-claim-eventual-win-over-rival-eddie-hearn-boxing-news-2026",
-   "title": "‘I’m going to wipe him out’: Dana White says he’ll claim eventual win over rival Eddie Hearn",
+   "url": "https://www.badlefthook.com/live-boxing-updates/121085/erislandy-lara-vs-tim-tszyu-live-blog-round-by-round-results-boxing-news-2026",
+   "title": "Erislandy Lara vs Tim Tszyu: Live blog, round-by-round and results",
    "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rc854c3c8f9",
+   "id": "r3d655dbd8f",
    "org": "Boksen",
-   "date": "2026-12-14",
+   "date": "2026-12-12",
    "ts": 0,
    "src": "Bad Left Hook",
    "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121203/tim-tszyu-says-hes-still-determined-to-carry-on-after-knockout-loss-to-erislandy-lara-boxing-news-2026",
-   "title": "‘So close, yet so far’: Tim Tszyu says he’s still determined to carry on after knockout loss to Erislandy Lara",
+   "url": "https://www.badlefthook.com/live-boxing-updates/121080/dmitry-bivol-vs-callum-smith-live-blog-round-by-round-results-dazn-boxing-news-2026",
+   "title": "Dmitry Bivol vs Callum Smith: Live blog, round-by-round and results",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r7bdfdb524e",
+   "org": "Boksen",
+   "date": "2026-12-12",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-results/121105/dmitry-bivol-routs-callum-smith-watch-full-fight-video-highlights-boxing-news-2026",
+   "title": "Dmitry Bivol routs Callum Smith, watch full fight video highlights",
    "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "re49211250d",
+   "org": "Boksen",
+   "date": "2026-12-11",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-results/121059/anthony-joshua-beats-tyson-fury-long-awaited-clash-highlights-netflix-boxing-news-2026",
+   "title": "Anthony Joshua beats Tyson Fury in long-awaited clash: Highlights and results",
+   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
