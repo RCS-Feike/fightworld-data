@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-15T03:29:14+00:00",
+ "at": "2026-12-15T04:40:15+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-15T03:29:14+00:00",
-  "cards": "2026-12-15T01:21:34+00:00",
+  "news": "2026-12-15T04:40:15+00:00",
+  "cards": "2026-12-15T04:26:10+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8594,6 +8594,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "r7a1a39ba11",
+   "org": "ONE",
+   "date": "2026-12-15",
+   "ts": 1797305704.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/we-did-great-today-johan-estupinan-recaps-wild-rematch-with-johan-ghazali-at-the-inner-circle-42/",
+   "title": "‘We Did Great Today’ – Johan Estupinan Recaps Wild Rematch With Johan Ghazali At The Inner Circle 42",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "r28fa0cfaf1",
    "org": "ONE",
    "date": "2026-12-15",
@@ -9106,20 +9120,6 @@
    "lang": "en",
    "url": "https://www.onefc.com/news/thought-i-had-him-out-jonathan-di-bella-reflects-on-explosive-world-title-defense-against-wang-junguang/",
    "title": "‘Thought I Had Him Out’ – Jonathan Di Bella Reflects On Explosive World Title Defense Against Wang Junguang",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r6558a98155",
-   "org": "ONE",
-   "date": "2026-12-14",
-   "ts": 1797250745.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/get-all-the-things-that-i-lost-tang-kai-vows-to-reclaim-featherweight-gold-after-outlasting-enkh-orgil-baatarkhuu/",
-   "title": "‘Get All The Things That I Lost’ – Tang Kai Vows To Reclaim Featherweight Gold After Outlasting Enkh-Orgil Baatarkhuu",
    "spoiler": false,
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
@@ -9811,65 +9811,65 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
-   "id": "rb3363793ce",
+   "id": "rc499e71f20",
    "org": "UFC",
    "date": "2026-12-13",
    "ts": 1797138000.0,
    "src": "UFC.com",
    "lang": "en",
-   "url": "https://www.ufc.com/news/ufc-returns-japan-first-time-10-years",
-   "title": "UFC RETURNS TO JAPAN FOR THE FIRST TIME IN 10 YEARS",
-   "spoiler": false,
-   "sum": "The UFC holds a Road to UFC event and a Fight Night at IG Arena in Nagoya, Japan, on 27 and 28 March 2027. Bouts for the cards have not been announced yet.",
+   "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
+   "title": "Official Scorecards | UFC 335: Oliveira vs Lopes",
+   "spoiler": true,
+   "sum": "UFC.com publishes the official judges' scorecards for the bouts of UFC 335: Oliveira vs Lopes, held on 12 December 2026 at T-Mobile Arena in Las Vegas.",
    "tr": {
     "nl": {
-     "title": "UFC KEERT VOOR HET EERST IN 10 JAAR TERUG NAAR JAPAN",
-     "sum": "De UFC organiseert op 27 en 28 maart 2027 een Road to UFC-evenement en een Fight Night in de IG Arena in Nagoya, Japan. De gevechten zijn nog niet bekendgemaakt."
+     "title": "Officiële jurykaarten | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com publiceert de officiële scorekaarten van de juryleden voor de gevechten van UFC 335: Oliveira vs Lopes, gehouden op 12 december 2026 in de T-Mobile Arena in Las Vegas."
     },
     "es": {
-     "title": "LA UFC REGRESA A JAPÓN POR PRIMERA VEZ EN 10 AÑOS",
-     "sum": "La UFC celebra un evento Road to UFC y una Fight Night en el IG Arena de Nagoya, Japón, el 27 y 28 de marzo de 2027. Los combates aún no se han anunciado."
+     "title": "Tarjetas oficiales | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com publica las tarjetas oficiales de los jueces de los combates de UFC 335: Oliveira vs Lopes, celebrado el 12 de diciembre de 2026 en el T-Mobile Arena de Las Vegas."
     },
     "zh": {
-     "title": "UFC十年来首次重返日本",
-     "sum": "UFC将于2027年3月27日和28日在日本名古屋IG Arena举办Road to UFC赛事和一场Fight Night。具体对阵尚未公布。"
+     "title": "官方裁判评分卡 | UFC 335：Oliveira vs Lopes",
+     "sum": "UFC.com公布了2026年12月12日在拉斯维加斯T-Mobile Arena举行的UFC 335：Oliveira vs Lopes各场比赛的官方裁判评分卡。"
     },
     "ar": {
-     "title": "UFC يعود إلى اليابان لأول مرة منذ 10 سنوات",
-     "sum": "ينظم UFC حدث Road to UFC وأمسية Fight Night في IG Arena بمدينة ناغويا اليابانية يومي 27 و28 مارس 2027. لم يُعلن عن النزالات بعد."
+     "title": "بطاقات الحكام الرسمية | UFC 335: Oliveira ضد Lopes",
+     "sum": "ينشر UFC.com بطاقات التحكيم الرسمية لنزالات UFC 335: Oliveira ضد Lopes، الذي أقيم في 12 ديسمبر 2026 في T-Mobile Arena بلاس فيغاس."
     },
     "pt": {
-     "title": "UFC VOLTA AO JAPÃO PELA PRIMEIRA VEZ EM 10 ANOS",
-     "sum": "O UFC realiza um evento Road to UFC e um Fight Night na IG Arena, em Nagoya, no Japão, em 27 e 28 de março de 2027. As lutas ainda não foram anunciadas."
+     "title": "Cartões oficiais | UFC 335: Oliveira vs Lopes",
+     "sum": "O UFC.com publica os cartões oficiais dos juízes das lutas do UFC 335: Oliveira vs Lopes, realizado em 12 de dezembro de 2026 na T-Mobile Arena, em Las Vegas."
     },
     "id": {
-     "title": "UFC KEMBALI KE JEPANG UNTUK PERTAMA KALINYA DALAM 10 TAHUN",
-     "sum": "UFC menggelar ajang Road to UFC dan Fight Night di IG Arena, Nagoya, Jepang, pada 27 dan 28 Maret 2027. Daftar pertarungan belum diumumkan."
+     "title": "Kartu Skor Resmi | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com merilis kartu skor resmi juri untuk pertarungan di UFC 335: Oliveira vs Lopes, yang digelar pada 12 Desember 2026 di T-Mobile Arena, Las Vegas."
     },
     "fr": {
-     "title": "L'UFC REVIENT AU JAPON POUR LA PREMIÈRE FOIS EN 10 ANS",
-     "sum": "L'UFC organise un événement Road to UFC et une Fight Night à l'IG Arena de Nagoya, au Japon, les 27 et 28 mars 2027. Les combats n'ont pas encore été annoncés."
+     "title": "Feuilles de pointage officielles | UFC 335 : Oliveira vs Lopes",
+     "sum": "UFC.com publie les feuilles de pointage officielles des juges pour les combats de l'UFC 335 : Oliveira vs Lopes, disputé le 12 décembre 2026 à la T-Mobile Arena de Las Vegas."
     },
     "ja": {
-     "title": "UFC、10年ぶりに日本へ帰還",
-     "sum": "UFCは2027年3月27日と28日、愛知県名古屋市のIGアリーナでRoad to UFCとFight Nightを開催する。対戦カードはまだ発表されていない。"
+     "title": "公式ジャッジ採点表 | UFC 335：Oliveira vs Lopes",
+     "sum": "UFC.comが、2026年12月12日にラスベガスのT-Mobile Arenaで行われたUFC 335：Oliveira vs Lopes各試合の公式ジャッジ採点表を公開。"
     },
     "ru": {
-     "title": "UFC ВПЕРВЫЕ ЗА 10 ЛЕТ ВОЗВРАЩАЕТСЯ В ЯПОНИЮ",
-     "sum": "UFC проведёт турнир Road to UFC и Fight Night на IG Arena в японской Нагое 27 и 28 марта 2027 года. Бои пока не объявлены."
+     "title": "Официальные записки судей | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com публикует официальные судейские записки боёв UFC 335: Oliveira vs Lopes, прошедшего 12 декабря 2026 года в T-Mobile Arena в Лас-Вегасе."
     },
     "th": {
-     "title": "UFC กลับสู่ญี่ปุ่นครั้งแรกในรอบ 10 ปี",
-     "sum": "UFC จะจัดศึก Road to UFC และ Fight Night ที่ IG Arena เมืองนาโงยา ญี่ปุ่น วันที่ 27 และ 28 มีนาคม 2027 ยังไม่มีการประกาศคู่ชก"
+     "title": "ใบคะแนนกรรมการอย่างเป็นทางการ | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com เผยแพร่ใบคะแนนกรรมการอย่างเป็นทางการของไฟต์ต่างๆ ในศึก UFC 335: Oliveira vs Lopes ซึ่งจัดขึ้นวันที่ 12 ธันวาคม 2026 ที่ T-Mobile Arena ลาสเวกัส"
     },
     "de": {
-     "title": "UFC KEHRT ERSTMALS SEIT 10 JAHREN NACH JAPAN ZURÜCK",
-     "sum": "Die UFC veranstaltet am 27. und 28. März 2027 ein Road-to-UFC-Event und eine Fight Night in der IG Arena in Nagoya, Japan. Kämpfe wurden noch nicht bekanntgegeben."
+     "title": "Offizielle Punktzettel | UFC 335: Oliveira vs Lopes",
+     "sum": "UFC.com veröffentlicht die offiziellen Punktzettel der Kampfrichter für die Kämpfe von UFC 335: Oliveira vs Lopes am 12. Dezember 2026 in der T-Mobile Arena in Las Vegas."
     }
    },
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "r5cb265d1b1",
