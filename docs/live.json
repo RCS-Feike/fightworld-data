@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-15T18:52:44+00:00",
+ "at": "2026-12-15T20:04:06+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-15T18:52:44+00:00",
-  "cards": "2026-12-15T16:44:49+00:00",
+  "news": "2026-12-15T20:04:06+00:00",
+  "cards": "2026-12-15T19:49:31+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8533,6 +8533,48 @@
  },
  "news": [
   {
+   "id": "r1b857a25f8",
+   "org": "UFC",
+   "date": "2026-12-15",
+   "ts": 1797363332.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/ufc/charles-oliveiras-mindset-questioned-by-dustin-poirier-following-ufc-335-loss-sometimes-he-doesnt-want-to-be-there/?utm_source=rss&utm_medium=rss&utm_campaign=charles-oliveiras-mindset-questioned-by-dustin-poirier-following-ufc-335-loss-sometimes-he-doesnt-want-to-be-there",
+   "title": "Charles Oliveira’s mindset questioned by Dustin Poirier following UFC 335 loss: “Sometimes he doesn’t want to be there”",
+   "spoiler": false,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "r73e0be0dcb",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797362957.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/features/nonito-donaire-on-training-edwards/",
+   "title": "How Nonito Donaire is rebuilding Charlie Edwards from the inside out",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r94cafde093",
+   "org": "UFC",
+   "date": "2026-12-15",
+   "ts": 1797361625.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/ufc/kayla-harrison-apologizes-for-awkward-gesture-following-ufc-335-fighters-injury-that-was-never-our-intention/?utm_source=rss&utm_medium=rss&utm_campaign=kayla-harrison-apologizes-for-awkward-gesture-following-ufc-335-fighters-injury-that-was-never-our-intention",
+   "title": "Kayla Harrison apologizes for awkward gesture following UFC 335 fighter’s injury: “That was never our intention”",
+   "spoiler": false,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
    "id": "reae37cff88",
    "org": "UFC",
    "date": "2026-12-15",
@@ -8570,20 +8612,6 @@
    "url": "https://www.boxingscene.com/articles/tyson-fury-sparring-partner-jarrell-miller-suspects-injury-affected-anthony-joshua-defeat",
    "title": "Tyson Fury sparring partner Jarrell Miller suspects injury affected Anthony Joshua defeat",
    "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r02f4f74e2f",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797356957.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/george-foreman-son-higher-ko-ratio/",
-   "title": "George Foreman’s 18-0 Son Has a Higher KO Ratio Than His Dad",
-   "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
@@ -8690,34 +8718,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "rbfe8fe5eb3",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797347636.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/netflix-fury-joshua-viewing-figures/",
-   "title": "Netflix Sets Hollow UK Record as Fury vs Joshua Flops Worldwide",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rd06fa14c06",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797343727.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/deontay-wilder-bridgerweight-world-title/",
-   "title": "Deontay Wilder Has World Title Option as 83lb Gap Is Questioned",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r9239a352b6",
@@ -8854,20 +8854,6 @@
    "lang": "en",
    "url": "https://www.boxingscene.com/articles/claressa-shields-serious-about-winning-historic-third-olympic-gold-medal",
    "title": "Claressa Shields 'serious' about winning historic third Olympic gold medal",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "ra5b895d9bb",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797335478.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/adrien-broner-broke-again-23-left/",
-   "title": "Adrien Broner Claims He’s Lost Millions Again, Has Only $23 Left",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -9084,20 +9070,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rce3d9d6cd6",
-   "org": "UFC",
-   "date": "2026-12-14",
-   "ts": 1797289824.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/sergey-pavlovich/sergei-pavlovich-social-media-silence-wild-ko-ufc-335/?utm_source=rss&utm_medium=rss&utm_campaign=sergei-pavlovich-social-media-silence-wild-ko-ufc-335",
-   "title": "Sergei Pavlovich breaks social media silence after wild KO loss at UFC 335",
-   "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
    "id": "raf80dc5775",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -9106,20 +9078,6 @@
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/tyson-fury-still-owes-saudi-arabia-one-more-fight-after-joshua-loss/",
    "title": "Tyson Fury Still Owes Saudi Arabia One More Fight After Joshua Loss",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r5fb7ec1719",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797286575.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/canelo-responds-to-champs-threat/",
-   "title": "Canelo Alvarez responds to world champion who threatened to ‘chop him down’",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -9138,20 +9096,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r45bd038aa7",
-   "org": "UFC",
-   "date": "2026-12-14",
-   "ts": 1797279641.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/ufc/alex-pereiras-next-fight-after-ufc-335-win-could-depend-on-tom-aspinalls-status-says-longtime-commentator/?utm_source=rss&utm_medium=rss&utm_campaign=alex-pereiras-next-fight-after-ufc-335-win-could-depend-on-tom-aspinalls-status-says-longtime-commentator",
-   "title": "Alex Pereira’s next fight after UFC 335 win could depend on Tom Aspinall’s status, says longtime commentator",
-   "spoiler": true,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "rb4e2f6b711",
@@ -9196,20 +9140,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r88b3904908",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797271582.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/dana-white-vanhouter-first-defeat/",
-   "title": "Dana White’s US Heavyweight Hope Humbled by First Defeat",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r374a8a203d",
    "org": "UFC",
    "date": "2026-12-14",
@@ -9222,20 +9152,6 @@
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "r3a54c3d2fb",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797266188.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/deontay-wilder-hall-of-fame-debate/",
-   "title": "Deontay Wilder Getting Wiped Out Again Fuels Hall of Fame Debate",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r525b656862",
