@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-15T21:14:55+00:00",
+ "at": "2026-12-15T22:25:59+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-15T21:14:55+00:00",
+  "news": "2026-12-15T22:25:59+00:00",
   "cards": "2026-12-15T19:49:31+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
@@ -8533,6 +8533,76 @@
  },
  "news": [
   {
+   "id": "r63c8e77941",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797373074.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/new-champion-promised-hes-next-for-davis/",
+   "title": "New champion has been promised Gervonta Davis fight next after latest KO win",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r0832b81d54",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797372658.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/naoya-inoue-bruce-carrington-set-for-march-9-at-tokyo-dome",
+   "title": "Naoya Inoue-Bruce Carrington set for March 9 at Tokyo Dome",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r34ac620987",
+   "org": "UFC",
+   "date": "2026-12-15",
+   "ts": 1797372076.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/15/charles-jourdain-apologizes-books-date-with-rob-font-ufc-337/",
+   "title": "Charles Jourdain Apologizes for Last Performance, Books Date with Rob Font at UFC 337",
+   "spoiler": false,
+   "img": "img/5eba07c602c3.jpg",
+   "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
+  },
+  {
+   "id": "r7a87ac9522",
+   "org": "UFC",
+   "date": "2026-12-15",
+   "ts": 1797370604.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/rob-font/rob-font-ufc-337-return-added-sean-strickland-nassourdine-imavov-2/?utm_source=rss&utm_medium=rss&utm_campaign=rob-font-ufc-337-return-added-sean-strickland-nassourdine-imavov-2",
+   "title": "Rob Font’s UFC 337 return added to Sean Strickland vs. Nassourdine Imavov 2 undercard",
+   "spoiler": false,
+   "img": "img/5eba07c602c3.jpg",
+   "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
+  },
+  {
+   "id": "r49e1168e89",
+   "org": "BKFC",
+   "date": "2026-12-15",
+   "ts": 1797369370.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/ben-rothwell/ben-rothwell-headlines-bkfc-knucklemania-vii-mike-tyson-bare-knuckle/?utm_source=rss&utm_medium=rss&utm_campaign=ben-rothwell-headlines-bkfc-knucklemania-vii-mike-tyson-bare-knuckle",
+   "title": "Ben Rothwell headlines BKFC: KnuckleMania VII against ‘Mike Tyson of Bare Knuckle’",
+   "spoiler": false,
+   "img": "img/2e8ddd576c75.jpg",
+   "cred": "Dmoore5556 · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Seminole_Hard_Rock_Hotel_%26_Casino_Hollywood_2_(June_2019).jpg"
+  },
+  {
    "id": "r292e6c0b31",
    "org": "Boksen",
    "date": "2026-12-15",
@@ -8958,34 +9028,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r56a3a11bb1",
-   "org": "UFC",
-   "date": "2026-12-15",
-   "ts": 1797331475.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/alex-pereira/alex-pereira-hit-back-at-his-brazilian-critics-following-ufc-335-triumph/?utm_source=rss&utm_medium=rss&utm_campaign=alex-pereira-hit-back-at-his-brazilian-critics-following-ufc-335-triumph",
-   "title": "Alex Pereira hit back at his Brazilian critics following UFC 335 triumph",
-   "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "r22a2b27443",
-   "org": "UFC",
-   "date": "2026-12-15",
-   "ts": 1797331072.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/alexander-volkov/alexander-volkov-explains-why-he-was-impressed-by-alex-pereiras-win-at-ufc-335/?utm_source=rss&utm_medium=rss&utm_campaign=alexander-volkov-explains-why-he-was-impressed-by-alex-pereiras-win-at-ufc-335",
-   "title": "Alexander Volkov explains why he was impressed by Alex Pereira’s win at UFC 335",
-   "spoiler": true,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
    "id": "r2b98ada941",
    "org": "ONE",
    "date": "2026-12-15",
@@ -9009,20 +9051,6 @@
    "url": "https://boxingnewsonline.net/news/dave-allen-on-itauma-makhmudov/",
    "title": "Dave Allen predicts KO in Moses Itauma vs Makhmudov after losing to the Russian: “Very tough”",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rf90591dbca",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797327135.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/ngannou-on-fury-performance-joshua/",
-   "title": "Francis Ngannou sums up Tyson Fury’s performance in defeat to Anthony Joshua having faced both men",
-   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
@@ -9098,20 +9126,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "r58e1703d36",
-   "org": "UFC",
-   "date": "2026-12-15",
-   "ts": 1797300532.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/14/whats-next-ufc-335-winners/",
-   "title": "What’s Next: UFC 335 Winners",
-   "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
    "id": "rcb8e5fe267",
    "org": "Boksen",
    "date": "2026-12-15",
@@ -9180,20 +9194,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "rb7fcb5b464",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797273107.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/moses-itauma-on-joshua-fury-have-you-ever-had-a-tear-up-at-3am",
-   "title": "Moses Itauma on Joshua-Fury: 'Have you ever had a tear-up at 3am?'",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r88b3904908",
