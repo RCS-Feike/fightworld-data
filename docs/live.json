@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-15T15:19:30+00:00",
+ "at": "2026-12-15T16:30:51+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-15T15:19:30+00:00",
+  "news": "2026-12-15T16:30:51+00:00",
   "cards": "2026-12-15T13:40:07+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
@@ -8594,32 +8594,18 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "rbfe8fe5eb3",
-   "org": "Boksen",
+   "id": "r95b49a5205",
+   "org": "ONE",
    "date": "2026-12-15",
-   "ts": 1797347636.0,
-   "src": "World Boxing News",
+   "ts": 1797349555.0,
+   "src": "ONE Championship",
    "lang": "en",
-   "url": "https://www.worldboxingnews.com/netflix-fury-joshua-viewing-figures/",
-   "title": "Netflix Sets Hollow UK Record as Fury vs Joshua Flops Worldwide",
+   "url": "https://www.onefc.com/news/hell-run-into-a-wall-ricardo-bravo-sends-warning-to-bampara-kouyate-ahead-of-one-fight-night-50-main-event/",
+   "title": "‘He’ll Run Into A Wall’ – Ricardo Bravo Sends Warning To Bampara Kouyate Ahead Of ONE Fight Night 50 Main Event",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rd06fa14c06",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797343727.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/deontay-wilder-bridgerweight-world-title/",
-   "title": "Deontay Wilder Has World Title Option as 83lb Gap Is Questioned",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r9239a352b6",
@@ -8756,20 +8742,6 @@
    "lang": "en",
    "url": "https://www.boxingscene.com/articles/claressa-shields-serious-about-winning-historic-third-olympic-gold-medal",
    "title": "Claressa Shields 'serious' about winning historic third Olympic gold medal",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "ra5b895d9bb",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797335478.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/adrien-broner-broke-again-23-left/",
-   "title": "Adrien Broner Claims He’s Lost Millions Again, Has Only $23 Left",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8986,20 +8958,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rab943fdd9d",
-   "org": "ONE",
-   "date": "2026-12-15",
-   "ts": 1797299217.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/this-is-my-final-test-antonio-cesar-eyes-fast-finish-over-viet-anh-do-to-cement-world-title-case/",
-   "title": "‘This Is My Final Test’ – Antonio Cesar Eyes Fast Finish Over Viet Anh Do To Cement World Title Case",
-   "spoiler": true,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
    "id": "r232aa9c724",
    "org": "UFC",
    "date": "2026-12-15",
@@ -9154,20 +9112,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r88b3904908",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797271582.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/dana-white-vanhouter-first-defeat/",
-   "title": "Dana White’s US Heavyweight Hope Humbled by First Defeat",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rce378b4965",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -9208,34 +9152,6 @@
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "r3a54c3d2fb",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797266188.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/deontay-wilder-hall-of-fame-debate/",
-   "title": "Deontay Wilder Getting Wiped Out Again Fuels Hall of Fame Debate",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r676aa572f3",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797253679.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/dmitriy-salita-white-house/",
-   "title": "Dmitriy Salita Caps Record-Breaking Year With White House Invite",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r5bc1f4369d",
@@ -9650,6 +9566,20 @@
    "url": "https://www.badlefthook.com/boxing-news/121207/dana-white-expects-to-claim-eventual-win-over-rival-eddie-hearn-boxing-news-2026",
    "title": "‘I’m going to wipe him out’: Dana White says he’ll claim eventual win over rival Eddie Hearn",
    "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rc854c3c8f9",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121203/tim-tszyu-says-hes-still-determined-to-carry-on-after-knockout-loss-to-erislandy-lara-boxing-news-2026",
+   "title": "‘So close, yet so far’: Tim Tszyu says he’s still determined to carry on after knockout loss to Erislandy Lara",
+   "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
