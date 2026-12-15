@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-15T17:41:56+00:00",
+ "at": "2026-12-15T18:52:44+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-15T17:41:56+00:00",
+  "news": "2026-12-15T18:52:44+00:00",
   "cards": "2026-12-15T16:44:49+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
@@ -8533,6 +8533,62 @@
  },
  "news": [
   {
+   "id": "reae37cff88",
+   "org": "UFC",
+   "date": "2026-12-15",
+   "ts": 1797359644.0,
+   "src": "Combat Press",
+   "lang": "en",
+   "url": "https://combatpress.com/2026/12/what-the-ufc-has-to-offer-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=what-the-ufc-has-to-offer-in-2027",
+   "title": "What The UFC Has To Offer In 2027",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "r2cef6881b9",
+   "org": "UFC",
+   "date": "2026-12-15",
+   "ts": 1797358889.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/ufc/alex-pereira-showed-nothing-at-ufc-335-to-prove-he-can-beat-ciryl-gane-says-ex-ufc-slugger/?utm_source=rss&utm_medium=rss&utm_campaign=alex-pereira-showed-nothing-at-ufc-335-to-prove-he-can-beat-ciryl-gane-says-ex-ufc-slugger",
+   "title": "Alex Pereira showed nothing at UFC 335 to prove he can beat Ciryl Gane, says ex-UFC slugger",
+   "spoiler": true,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "r6623847a7e",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797358166.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/tyson-fury-sparring-partner-jarrell-miller-suspects-injury-affected-anthony-joshua-defeat",
+   "title": "Tyson Fury sparring partner Jarrell Miller suspects injury affected Anthony Joshua defeat",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r02f4f74e2f",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797356957.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/george-foreman-son-higher-ko-ratio/",
+   "title": "George Foreman’s 18-0 Son Has a Higher KO Ratio Than His Dad",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rf4fba3e812",
    "org": "UFC",
    "date": "2026-12-15",
@@ -8634,6 +8690,34 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "rbfe8fe5eb3",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797347636.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/netflix-fury-joshua-viewing-figures/",
+   "title": "Netflix Sets Hollow UK Record as Fury vs Joshua Flops Worldwide",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rd06fa14c06",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797343727.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/deontay-wilder-bridgerweight-world-title/",
+   "title": "Deontay Wilder Has World Title Option as 83lb Gap Is Questioned",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r9239a352b6",
@@ -8770,6 +8854,20 @@
    "lang": "en",
    "url": "https://www.boxingscene.com/articles/claressa-shields-serious-about-winning-historic-third-olympic-gold-medal",
    "title": "Claressa Shields 'serious' about winning historic third Olympic gold medal",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "ra5b895d9bb",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797335478.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/adrien-broner-broke-again-23-left/",
+   "title": "Adrien Broner Claims He’s Lost Millions Again, Has Only $23 Left",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8944,20 +9042,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
-   "id": "r68787e65da",
-   "org": "UFC",
-   "date": "2026-12-15",
-   "ts": 1797300197.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/14/whats-next-ufc-335-losers/",
-   "title": "What’s Next: UFC 335 Losers",
-   "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
    "id": "rcb8e5fe267",
    "org": "Boksen",
    "date": "2026-12-15",
@@ -9084,20 +9168,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "re184ce4cab",
-   "org": "UFC",
-   "date": "2026-12-14",
-   "ts": 1797277676.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/ufc/mike-perry-promises-violent-show-in-ufc-337-return-against-jorge-masvidal-i-want-everyone-to-be-entertained/?utm_source=rss&utm_medium=rss&utm_campaign=mike-perry-promises-violent-show-in-ufc-337-return-against-jorge-masvidal-i-want-everyone-to-be-entertained",
-   "title": "Mike Perry promises ‘violent show’ in UFC 337 return against Jorge Masvidal: “I want everyone to be entertained”",
-   "spoiler": false,
-   "img": "img/5eba07c602c3.jpg",
-   "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
-  },
-  {
    "id": "r53a8496b8e",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -9126,32 +9196,18 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rce378b4965",
+   "id": "r88b3904908",
    "org": "Boksen",
    "date": "2026-12-14",
-   "ts": 1797267600.0,
-   "src": "BoxingScene",
+   "ts": 1797271582.0,
+   "src": "World Boxing News",
    "lang": "en",
-   "url": "https://www.boxingscene.com/articles/frank-warren-blames-referee-howard-foster-for-awful-joshua-fury-fight",
-   "title": "Frank Warren blames referee Howard Foster for 'awful' Joshua-Fury fight",
-   "spoiler": false,
+   "url": "https://www.worldboxingnews.com/dana-white-vanhouter-first-defeat/",
+   "title": "Dana White’s US Heavyweight Hope Humbled by First Defeat",
+   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r3154cb436f",
-   "org": "UFC",
-   "date": "2026-12-14",
-   "ts": 1797267588.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/14/jacqueline-cavalcanti-responds-lack-humanity-montague-harrison/",
-   "title": "Jacqueline Cavalcanti Responds to Lack of “Basic Humanity” Shown by Montague, Harrison Following UFC 335 Injury",
-   "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "r374a8a203d",
@@ -9166,6 +9222,20 @@
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "r3a54c3d2fb",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797266188.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/deontay-wilder-hall-of-fame-debate/",
+   "title": "Deontay Wilder Getting Wiped Out Again Fuels Hall of Fame Debate",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r525b656862",
@@ -9438,20 +9508,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r47aa93682e",
-   "org": "UFC",
-   "date": "2026-12-11",
-   "ts": 1796957940.0,
-   "src": "Combat Press",
-   "lang": "en",
-   "url": "https://combatpress.com/2026/12/five-womens-flyweight-prospects-the-ufc-should-sign-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=five-womens-flyweight-prospects-the-ufc-should-sign-in-2027",
-   "title": "Five Women’s Flyweight Prospects the UFC Should Sign in 2027",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
    "id": "rce94ac4527",
