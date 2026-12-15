@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-15T11:46:26+00:00",
+ "at": "2026-12-15T12:57:24+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-15T11:46:26+00:00",
+  "news": "2026-12-15T12:57:24+00:00",
   "cards": "2026-12-15T10:35:30+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
@@ -8594,6 +8594,118 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "ra82b721ed8",
+   "org": "UFC",
+   "date": "2026-12-15",
+   "ts": 1797339600.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/ufc-and-us-army-announce-official-marketing-partnership",
+   "title": "UFC And U.S. Army Announce Official Marketing Partnership",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "r8f2d010f7f",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797338843.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/tyson-fury-vs-anthony-joshua-pulls-only-21-million-viewers-on-netflix/",
+   "title": "Tyson Fury vs. Anthony Joshua Pulls Only 21 Million Viewers on Netflix",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rad967df0a6",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797337570.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/teddy-atlas-urges-deontay-wilders-team-to-take-responsibility-and-retire-him",
+   "title": "Teddy Atlas urges Deontay Wilder’s team to take 'responsibility' and retire him",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r1b5f998ff4",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797336479.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/moses-itauma-verdict-dubois-vs-parker/",
+   "title": "Moses Itauma delivers KO verdict on Daniel Dubois vs Joseph Parker: “I feel like he might do it”",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rbd2448c2ff",
+   "org": "ONE",
+   "date": "2026-12-15",
+   "ts": 1797336205.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/features/make-this-generation-better-why-diogo-reis-wants-to-be-remembered-for-more-than-gold-at-one-fight-night-50/",
+   "title": "‘Make This Generation Better’ – Why Diogo Reis Wants To Be Remembered For More Than Gold At ONE Fight Night 50",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "rfbfab5cd1a",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797336114.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/atlas-on-wilders-performance-vs-bakole/",
+   "title": "Teddy Atlas sums up Deontay Wilder’s current ability after vicious Martin Bakole KO",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r50ad9c3f1e",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797335837.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/claressa-shields-serious-about-winning-historic-third-olympic-gold-medal",
+   "title": "Claressa Shields 'serious' about winning historic third Olympic gold medal",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "ra5b895d9bb",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797335478.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/adrien-broner-broke-again-23-left/",
+   "title": "Adrien Broner Claims He’s Lost Millions Again, Has Only $23 Left",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r42cbf7c0bd",
    "org": "Boksen",
    "date": "2026-12-15",
@@ -8972,20 +9084,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r18ddf9dead",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797273424.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/itauma-verdict-on-fury-losing-to-joshua/",
-   "title": "Moses Itauma delivers honest verdict on Tyson Fury losing one-sided fight to Anthony Joshua",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rb7fcb5b464",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -9008,20 +9106,6 @@
    "lang": "en",
    "url": "https://www.worldboxingnews.com/dana-white-vanhouter-first-defeat/",
    "title": "Dana White’s US Heavyweight Hope Humbled by First Defeat",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r75688151a2",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797270813.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/judah-on-wilder-ko-defeat-to-bakole/",
-   "title": "Zab Judah sum’s up Deontay Wilder’s third round knockout defeat to Martin Bakole",
    "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -9084,20 +9168,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r0659d9ec49",
-   "org": "ONE",
-   "date": "2026-12-14",
-   "ts": 1797263264.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/one-day-hell-become-a-champion-superbon-confident-johan-ghazalis-future-after-the-inner-circle-42-setback/",
-   "title": "‘One Day He’ll Become A Champion’ – Superbon Confident Johan Ghazali’s Future After The Inner Circle 42 Setback",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
    "id": "r8b2afcccdb",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -9112,20 +9182,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rf3d280edd1",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797258210.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/eddie-hearn-predicts-bombastic-and-outrageous-next-fight-for-anthony-joshua",
-   "title": "Eddie Hearn predicts ‘bombastic and outrageous’ next fight for Anthony Joshua",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r676aa572f3",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -9134,20 +9190,6 @@
    "lang": "en",
    "url": "https://www.worldboxingnews.com/dmitriy-salita-white-house/",
    "title": "Dmitriy Salita Caps Record-Breaking Year With White House Invite",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r8b3abdbfc6",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797252607.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/unimpressed-murat-gassiev-wants-anthony-joshua-fight-in-april-or-may",
-   "title": "Unimpressed Murat Gassiev wants Anthony Joshua fight in April or May",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -9222,67 +9264,6 @@
     "de": {
      "title": "Anthony Joshua ist dreifacher Champion, aber „der Gürtel ist egal“",
      "sum": "Nach seinem Sieg über Tyson Fury in Cardiff um den vakanten WBA-Schwergewichtstitel ist Anthony Joshua dreifacher Weltmeister. Promoter Eddie Hearn spielte eine Pflichtverteidigung gegen Murat Gassiev herunter."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r5433381a19",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797230082.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/canelo-alvarez-ignores-erislandy-lara-again-as-jermall-charlo-gets-tokyo-spot/",
-   "title": "Canelo Alvarez Ignores Erislandy Lara Again as Jermall Charlo Gets Tokyo Spot",
-   "spoiler": false,
-   "sum": "After Erislandy Lara's knockout of Tim Tszyu, Canelo Alvarez is again linked with other opponents, with Jermall Charlo reportedly lined up for a bout in Tokyo in March 2027 backed by Turki Alalshikh.",
-   "tr": {
-    "nl": {
-     "title": "Canelo Alvarez negeert Erislandy Lara opnieuw terwijl Jermall Charlo plek in Tokio krijgt",
-     "sum": "Na de knock-out van Erislandy Lara op Tim Tszyu wordt Canelo Alvarez opnieuw aan andere tegenstanders gekoppeld. Jermall Charlo staat volgens berichten klaar voor een gevecht in Tokio in maart 2027, gesteund door Turki Alalshikh."
-    },
-    "es": {
-     "title": "Canelo Alvarez vuelve a ignorar a Erislandy Lara mientras Jermall Charlo obtiene el puesto en Tokio",
-     "sum": "Tras el nocaut de Erislandy Lara a Tim Tszyu, Canelo Alvarez vuelve a vincularse con otros rivales: según los informes, Jermall Charlo sería su oponente en Tokio en marzo de 2027, con respaldo de Turki Alalshikh."
-    },
-    "zh": {
-     "title": "Canelo Alvarez 再次无视 Erislandy Lara，Jermall Charlo 获得东京之战席位",
-     "sum": "Erislandy Lara 击倒 Tim Tszyu 后，Canelo Alvarez 仍与其他对手挂钩。据报道，Jermall Charlo 将于2027年3月在东京与其交手，该赛事由 Turki Alalshikh 推动。"
-    },
-    "ar": {
-     "title": "Canelo Alvarez يتجاهل Erislandy Lara مجدداً بينما ينال Jermall Charlo مكان طوكيو",
-     "sum": "بعد فوز Erislandy Lara بالضربة القاضية على Tim Tszyu، يُربط Canelo Alvarez مجدداً بمنافسين آخرين، إذ تفيد التقارير بأن Jermall Charlo مرشح لنزال في طوكيو في مارس 2027 بدعم من Turki Alalshikh."
-    },
-    "pt": {
-     "title": "Canelo Alvarez ignora Erislandy Lara de novo e Jermall Charlo fica com a vaga em Tóquio",
-     "sum": "Após o nocaute de Erislandy Lara sobre Tim Tszyu, Canelo Alvarez volta a ser ligado a outros rivais; segundo relatos, Jermall Charlo deve enfrentá-lo em Tóquio em março de 2027, com apoio de Turki Alalshikh."
-    },
-    "id": {
-     "title": "Canelo Alvarez kembali abaikan Erislandy Lara, Jermall Charlo dapat jatah di Tokyo",
-     "sum": "Setelah KO Erislandy Lara atas Tim Tszyu, Canelo Alvarez kembali dikaitkan dengan lawan lain; Jermall Charlo dikabarkan disiapkan untuk laga di Tokyo pada Maret 2027 yang didukung Turki Alalshikh."
-    },
-    "fr": {
-     "title": "Canelo Alvarez ignore encore Erislandy Lara, Jermall Charlo obtient la place à Tokyo",
-     "sum": "Après le KO d'Erislandy Lara sur Tim Tszyu, Canelo Alvarez reste associé à d'autres adversaires : Jermall Charlo serait prévu pour un combat à Tokyo en mars 2027, soutenu par Turki Alalshikh."
-    },
-    "ja": {
-     "title": "Canelo Alvarez がまたも Erislandy Lara を無視、東京の枠は Jermall Charlo に",
-     "sum": "Erislandy Lara が Tim Tszyu を KO した後も、Canelo Alvarez は別の相手と結び付けられている。報道によれば Turki Alalshikh の後押しで2027年3月に東京で Jermall Charlo と対戦する見込み。"
-    },
-    "ru": {
-     "title": "Canelo Alvarez снова игнорирует Erislandy Lara, а Jermall Charlo получает место в Токио",
-     "sum": "После нокаута Erislandy Lara над Tim Tszyu Canelo Alvarez снова связывают с другими соперниками: по данным СМИ, Jermall Charlo намечен на бой в Токио в марте 2027 года при поддержке Turki Alalshikh."
-    },
-    "th": {
-     "title": "Canelo Alvarez เมิน Erislandy Lara อีกครั้ง ขณะที่ Jermall Charlo ได้ตำแหน่งที่โตเกียว",
-     "sum": "หลัง Erislandy Lara น็อก Tim Tszyu ชื่อของ Canelo Alvarez ยังถูกโยงกับคู่ชกคนอื่น มีรายงานว่า Jermall Charlo จะได้ชกที่โตเกียวในเดือนมีนาคม 2027 โดยมี Turki Alalshikh หนุนหลัง"
-    },
-    "de": {
-     "title": "Canelo Alvarez ignoriert Erislandy Lara erneut, Jermall Charlo erhält den Platz in Tokio",
-     "sum": "Nach Erislandy Laras K.-o.-Sieg über Tim Tszyu wird Canelo Alvarez erneut mit anderen Gegnern verbunden: Berichten zufolge ist Jermall Charlo für einen Kampf in Tokio im März 2027 vorgesehen, unterstützt von Turki Alalshikh."
     }
    },
    "img": "img/b3df6f0165cf.jpg",
@@ -9595,67 +9576,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r54aead0a51",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 1797173448.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/deontay-wilder-brain-switched-off/",
-   "title": "Fears for Deontay Wilder After ‘Brain Switched Off’ During KO",
-   "spoiler": false,
-   "sum": "Martin Bakole knocked out former WBC heavyweight champion Deontay Wilder at the Principality Stadium in Cardiff on 11 December. It was the fourth stoppage defeat of Wilder's professional career.",
-   "tr": {
-    "nl": {
-     "title": "Zorgen om Deontay Wilder na knock-out",
-     "sum": "Martin Bakole sloeg voormalig WBC-zwaargewichtkampioen Deontay Wilder knock-out in het Principality Stadium in Cardiff op 11 december. Het was de vierde nederlaag door stopzetting in Wilders profcarrière."
-    },
-    "es": {
-     "title": "Preocupación por Deontay Wilder tras su derrota por KO",
-     "sum": "Martin Bakole noqueó al excampeón pesado del CMB Deontay Wilder en el Principality Stadium de Cardiff el 11 de diciembre. Fue la cuarta derrota por detención en la carrera profesional de Wilder."
-    },
-    "zh": {
-     "title": "Deontay Wilder被KO后引发担忧",
-     "sum": "12月11日在加的夫Principality Stadium，Martin Bakole击倒了前WBC重量级拳王Deontay Wilder。这是Wilder职业生涯第四次被终止比赛落败。"
-    },
-    "ar": {
-     "title": "مخاوف على Deontay Wilder بعد خسارته بالضربة القاضية",
-     "sum": "أسقط Martin Bakole بطل WBC السابق للوزن الثقيل Deontay Wilder بالضربة القاضية على ملعب Principality في كارديف يوم 11 ديسمبر، في رابع خسارة بالإيقاف في مسيرة Wilder الاحترافية."
-    },
-    "pt": {
-     "title": "Preocupação com Deontay Wilder após nocaute",
-     "sum": "Martin Bakole nocauteou o ex-campeão peso-pesado do CMB Deontay Wilder no Principality Stadium, em Cardiff, em 11 de dezembro. Foi a quarta derrota por interrupção da carreira profissional de Wilder."
-    },
-    "id": {
-     "title": "Kekhawatiran untuk Deontay Wilder usai kalah KO",
-     "sum": "Martin Bakole meng-KO mantan juara kelas berat WBC Deontay Wilder di Principality Stadium, Cardiff, 11 Desember. Itu kekalahan keempat lewat penghentian dalam karier profesional Wilder."
-    },
-    "fr": {
-     "title": "Inquiétudes pour Deontay Wilder après son KO",
-     "sum": "Martin Bakole a mis KO l'ancien champion WBC des lourds Deontay Wilder au Principality Stadium de Cardiff le 11 décembre. C'est la quatrième défaite avant la limite de la carrière professionnelle de Wilder."
-    },
-    "ja": {
-     "title": "KO負けのDeontay Wilderを心配する声",
-     "sum": "12月11日、カーディフのPrincipality StadiumでMartin Bakoleが元WBCヘビー級王者Deontay WilderをKOした。Wilderにとってプロ4度目のストップ負けとなった。"
-    },
-    "ru": {
-     "title": "Опасения за Deontay Wilder после нокаута",
-     "sum": "Martin Bakole нокаутировал бывшего чемпиона WBC в супертяжёлом весе Deontay Wilder на Principality Stadium в Кардиффе 11 декабря. Это четвёртое досрочное поражение в профессиональной карьере Wilder."
-    },
-    "th": {
-     "title": "ความกังวลต่อ Deontay Wilder หลังแพ้น็อก",
-     "sum": "Martin Bakole น็อกอดีตแชมป์เฮฟวีเวต WBC Deontay Wilder ที่ Principality Stadium คาร์ดิฟฟ์ เมื่อ 11 ธันวาคม นับเป็นการแพ้ถูกหยุดครั้งที่สี่ในอาชีพนักมวยอาชีพของ Wilder"
-    },
-    "de": {
-     "title": "Sorge um Deontay Wilder nach K.o.",
-     "sum": "Martin Bakole schlug den früheren WBC-Schwergewichtsweltmeister Deontay Wilder am 11. Dezember im Principality Stadium in Cardiff k.o. Es war die vierte vorzeitige Niederlage in Wilders Profikarriere."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r959cd40534",
    "org": "UFC",
    "date": "2026-12-13",
@@ -9715,67 +9635,6 @@
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "rb3363793ce",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797138000.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/ufc-returns-japan-first-time-10-years",
-   "title": "UFC RETURNS TO JAPAN FOR THE FIRST TIME IN 10 YEARS",
-   "spoiler": false,
-   "sum": "The UFC holds a Road to UFC event and a Fight Night at IG Arena in Nagoya, Japan, on 27 and 28 March 2027. Bouts for the cards have not been announced yet.",
-   "tr": {
-    "nl": {
-     "title": "UFC KEERT VOOR HET EERST IN 10 JAAR TERUG NAAR JAPAN",
-     "sum": "De UFC organiseert op 27 en 28 maart 2027 een Road to UFC-evenement en een Fight Night in de IG Arena in Nagoya, Japan. De gevechten zijn nog niet bekendgemaakt."
-    },
-    "es": {
-     "title": "LA UFC REGRESA A JAPÓN POR PRIMERA VEZ EN 10 AÑOS",
-     "sum": "La UFC celebra un evento Road to UFC y una Fight Night en el IG Arena de Nagoya, Japón, el 27 y 28 de marzo de 2027. Los combates aún no se han anunciado."
-    },
-    "zh": {
-     "title": "UFC十年来首次重返日本",
-     "sum": "UFC将于2027年3月27日和28日在日本名古屋IG Arena举办Road to UFC赛事和一场Fight Night。具体对阵尚未公布。"
-    },
-    "ar": {
-     "title": "UFC يعود إلى اليابان لأول مرة منذ 10 سنوات",
-     "sum": "ينظم UFC حدث Road to UFC وأمسية Fight Night في IG Arena بمدينة ناغويا اليابانية يومي 27 و28 مارس 2027. لم يُعلن عن النزالات بعد."
-    },
-    "pt": {
-     "title": "UFC VOLTA AO JAPÃO PELA PRIMEIRA VEZ EM 10 ANOS",
-     "sum": "O UFC realiza um evento Road to UFC e um Fight Night na IG Arena, em Nagoya, no Japão, em 27 e 28 de março de 2027. As lutas ainda não foram anunciadas."
-    },
-    "id": {
-     "title": "UFC KEMBALI KE JEPANG UNTUK PERTAMA KALINYA DALAM 10 TAHUN",
-     "sum": "UFC menggelar ajang Road to UFC dan Fight Night di IG Arena, Nagoya, Jepang, pada 27 dan 28 Maret 2027. Daftar pertarungan belum diumumkan."
-    },
-    "fr": {
-     "title": "L'UFC REVIENT AU JAPON POUR LA PREMIÈRE FOIS EN 10 ANS",
-     "sum": "L'UFC organise un événement Road to UFC et une Fight Night à l'IG Arena de Nagoya, au Japon, les 27 et 28 mars 2027. Les combats n'ont pas encore été annoncés."
-    },
-    "ja": {
-     "title": "UFC、10年ぶりに日本へ帰還",
-     "sum": "UFCは2027年3月27日と28日、愛知県名古屋市のIGアリーナでRoad to UFCとFight Nightを開催する。対戦カードはまだ発表されていない。"
-    },
-    "ru": {
-     "title": "UFC ВПЕРВЫЕ ЗА 10 ЛЕТ ВОЗВРАЩАЕТСЯ В ЯПОНИЮ",
-     "sum": "UFC проведёт турнир Road to UFC и Fight Night на IG Arena в японской Нагое 27 и 28 марта 2027 года. Бои пока не объявлены."
-    },
-    "th": {
-     "title": "UFC กลับสู่ญี่ปุ่นครั้งแรกในรอบ 10 ปี",
-     "sum": "UFC จะจัดศึก Road to UFC และ Fight Night ที่ IG Arena เมืองนาโงยา ญี่ปุ่น วันที่ 27 และ 28 มีนาคม 2027 ยังไม่มีการประกาศคู่ชก"
-    },
-    "de": {
-     "title": "UFC KEHRT ERSTMALS SEIT 10 JAHREN NACH JAPAN ZURÜCK",
-     "sum": "Die UFC veranstaltet am 27. und 28. März 2027 ein Road-to-UFC-Event und eine Fight Night in der IG Arena in Nagoya, Japan. Kämpfe wurden noch nicht bekanntgegeben."
-    }
-   },
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
    "id": "r5cb265d1b1",
