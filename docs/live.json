@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-15T02:18:11+00:00",
+ "at": "2026-12-15T03:29:14+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-15T02:18:11+00:00",
+  "news": "2026-12-15T03:29:14+00:00",
   "cards": "2026-12-15T01:21:34+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
@@ -8594,6 +8594,48 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "r28fa0cfaf1",
+   "org": "ONE",
+   "date": "2026-12-15",
+   "ts": 1797304922.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/features/under-the-hood-how-tinkering-with-classic-cars-rewired-viet-anh-dos-fighting-mindset/",
+   "title": "Under The Hood: How Tinkering With Classic Cars Rewired Viet Anh Do’s Fighting Mindset",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "r0d19108a0d",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797303164.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/abel-sanchez-calls-liam-paro-a-live-dog-against-devin-haney/",
+   "title": "Abel Sanchez Calls Liam Paro a Live Dog Against Devin Haney",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "ra49d83a1e3",
+   "org": "UFC",
+   "date": "2026-12-15",
+   "ts": 1797302393.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/14/ufc-zuffa-boxing-debut-kazakhstan-in-2027/",
+   "title": "UFC, Zuffa Boxing to Debut in Kazakhstan in 2027",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
    "id": "r58e1703d36",
    "org": "UFC",
    "date": "2026-12-15",
@@ -8620,6 +8662,20 @@
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "rcb8e5fe267",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797300048.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/wba-ko-drugs-delivers-a-boxing-festival-in-brazil/202689",
+   "title": "WBA KO Drugs Delivers A Boxing Festival In Brazil",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rab943fdd9d",
@@ -9084,20 +9140,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
-   "id": "r0b6e637c24",
-   "org": "ONE",
-   "date": "2026-12-14",
-   "ts": 1797243500.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/pawel-jaworski-claims-double-gold-helena-crevar-repeats-at-2026-ibjjf-no-gi-world-championship/",
-   "title": "Pawel Jaworski Claims Double Gold, Helena Crevar Repeats At 2026 IBJJF No-Gi World Championship",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
    "id": "r68b16c5d2d",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -9403,67 +9445,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r60cf2b984c",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797208098.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/eddie-hearn-targets-beterbiev-trilogy-or-canelo-for-bivol/",
-   "title": "Eddie Hearn Targets Beterbiev Trilogy or Canelo for Bivol",
-   "spoiler": false,
-   "sum": "After Dmitry Bivol beat Callum Smith by unanimous decision in Yekaterinburg, Russia, promoter Eddie Hearn named a third fight with Artur Beterbiev or a rematch with Canelo Alvarez as the next options.",
-   "tr": {
-    "nl": {
-     "title": "Eddie Hearn mikt op trilogie met Beterbiev of Canelo voor Bivol",
-     "sum": "Nadat Dmitry Bivol Callum Smith unaniem op punten versloeg in Jekaterinenburg, Rusland, noemde promotor Eddie Hearn een derde gevecht met Artur Beterbiev of een revanche met Canelo Alvarez als volgende opties."
-    },
-    "es": {
-     "title": "Eddie Hearn apunta a la trilogía con Beterbiev o a Canelo para Bivol",
-     "sum": "Tras la victoria de Dmitry Bivol por decisión unánime sobre Callum Smith en Ekaterimburgo, Rusia, el promotor Eddie Hearn citó una tercera pelea con Artur Beterbiev o una revancha con Canelo Alvarez como próximas opciones."
-    },
-    "zh": {
-     "title": "Eddie Hearn 为 Bivol 瞄准与 Beterbiev 三番战或对阵 Canelo",
-     "sum": "Dmitry Bivol 在俄罗斯叶卡捷琳堡一致判定击败 Callum Smith 后，推广人 Eddie Hearn 表示下一步可选择与 Artur Beterbiev 第三战或与 Canelo Alvarez 再战。"
-    },
-    "ar": {
-     "title": "Eddie Hearn يستهدف ثلاثية Beterbiev أو Canelo لـ Bivol",
-     "sum": "بعد فوز Dmitry Bivol بقرار إجماعي على Callum Smith في يكاترينبورغ بروسيا، طرح المروّج Eddie Hearn نزالاً ثالثاً مع Artur Beterbiev أو مواجهة ثانية مع Canelo Alvarez كخيارين تاليين."
-    },
-    "pt": {
-     "title": "Eddie Hearn mira trilogia com Beterbiev ou Canelo para Bivol",
-     "sum": "Depois de Dmitry Bivol vencer Callum Smith por decisão unânime em Ecaterimburgo, na Rússia, o promotor Eddie Hearn citou uma terceira luta com Artur Beterbiev ou uma revanche com Canelo Alvarez como próximas opções."
-    },
-    "id": {
-     "title": "Eddie Hearn incar trilogi Beterbiev atau Canelo untuk Bivol",
-     "sum": "Setelah Dmitry Bivol mengalahkan Callum Smith dengan angka mutlak di Yekaterinburg, Rusia, promotor Eddie Hearn menyebut laga ketiga melawan Artur Beterbiev atau tanding ulang dengan Canelo Alvarez sebagai opsi berikutnya."
-    },
-    "fr": {
-     "title": "Eddie Hearn vise une trilogie avec Beterbiev ou Canelo pour Bivol",
-     "sum": "Après la victoire de Dmitry Bivol aux points à l'unanimité sur Callum Smith à Iekaterinbourg, en Russie, le promoteur Eddie Hearn a évoqué un troisième combat contre Artur Beterbiev ou une revanche contre Canelo Alvarez."
-    },
-    "ja": {
-     "title": "Eddie Hearn、Bivol の次戦に Beterbiev との第3戦か Canelo を視野",
-     "sum": "ロシア・エカテリンブルクで Dmitry Bivol が Callum Smith に判定3-0で勝利した後、プロモーター Eddie Hearn は次の選択肢として Artur Beterbiev との第3戦か Canelo Alvarez との再戦を挙げた。"
-    },
-    "ru": {
-     "title": "Eddie Hearn нацелен на трилогию с Beterbiev или бой с Canelo для Bivol",
-     "sum": "После победы Dmitry Bivol над Callum Smith единогласным решением в Екатеринбурге промоутер Eddie Hearn назвал следующими вариантами третий бой с Artur Beterbiev или реванш с Canelo Alvarez."
-    },
-    "th": {
-     "title": "Eddie Hearn เล็งไตรภาคกับ Beterbiev หรือ Canelo ให้ Bivol",
-     "sum": "หลัง Dmitry Bivol ชนะคะแนนเอกฉันท์ Callum Smith ที่เยคาเตรินบุร์ก รัสเซีย โปรโมเตอร์ Eddie Hearn ระบุว่าตัวเลือกต่อไปคือไฟต์ที่สามกับ Artur Beterbiev หรือรีแมตช์กับ Canelo Alvarez"
-    },
-    "de": {
-     "title": "Eddie Hearn peilt für Bivol Beterbiev-Trilogie oder Canelo an",
-     "sum": "Nach Dmitry Bivols einstimmigem Punktsieg über Callum Smith in Jekaterinburg, Russland, nannte Promoter Eddie Hearn einen dritten Kampf gegen Artur Beterbiev oder ein Rematch mit Canelo Alvarez als nächste Optionen."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r132300d821",
    "org": "UFC",
    "date": "2026-12-14",
@@ -9518,67 +9499,6 @@
     "de": {
      "title": "UFC 335: John Yannis will als Nächstes ein volles Trainingslager",
      "sum": "Nach seinem Kampf bei UFC 335 in Las Vegas am 12. Dezember sagte John Yannis, er wolle vor seinem nächsten Kampf ein vollständiges Trainingslager absolvieren."
-    }
-   },
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "rc41636fe24",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797198128.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/13/angela-hill-anime-tinged-ufc-335-face-off/",
-   "title": "Angela Hill Opens Up on Anime-Tinged UFC 335 Face-Off",
-   "spoiler": false,
-   "sum": "Angela Hill talked about her anime-themed face-off ahead of her bout at UFC 335 in Las Vegas on 12 December.",
-   "tr": {
-    "nl": {
-     "title": "Angela Hill over haar anime-getinte face-off op UFC 335",
-     "sum": "Angela Hill sprak over haar face-off in animestijl voorafgaand aan haar partij op UFC 335 in Las Vegas op 12 december."
-    },
-    "es": {
-     "title": "Angela Hill habla de su cara a cara con toque anime en UFC 335",
-     "sum": "Angela Hill habló de su cara a cara de estilo anime antes de su combate en UFC 335, en Las Vegas, el 12 de diciembre."
-    },
-    "zh": {
-     "title": "Angela Hill 谈 UFC 335 动漫风格的对峙",
-     "sum": "Angela Hill 谈到了她在12月12日拉斯维加斯 UFC 335 比赛前那场动漫风格的赛前对峙。"
-    },
-    "ar": {
-     "title": "Angela Hill تتحدث عن مواجهتها بطابع الأنمي في UFC 335",
-     "sum": "تحدثت Angela Hill عن مواجهتها ذات الطابع الأنمي قبل نزالها في UFC 335 بلاس فيغاس يوم 12 ديسمبر."
-    },
-    "pt": {
-     "title": "Angela Hill fala sobre a encarada com toque de anime no UFC 335",
-     "sum": "Angela Hill falou sobre sua encarada no estilo anime antes da luta no UFC 335, em Las Vegas, em 12 de dezembro."
-    },
-    "id": {
-     "title": "Angela Hill bicara soal face-off bernuansa anime di UFC 335",
-     "sum": "Angela Hill membahas face-off bergaya anime menjelang laganya di UFC 335 di Las Vegas pada 12 Desember."
-    },
-    "fr": {
-     "title": "Angela Hill revient sur son face-à-face aux accents d'anime à l'UFC 335",
-     "sum": "Angela Hill a parlé de son face-à-face inspiré des animes avant son combat à l'UFC 335 à Las Vegas, le 12 décembre."
-    },
-    "ja": {
-     "title": "Angela Hill、UFC 335 のアニメ風フェイスオフについて語る",
-     "sum": "Angela Hill が、12月12日にラスベガスで行われた UFC 335 の試合前に見せたアニメ風のフェイスオフについて語った。"
-    },
-    "ru": {
-     "title": "Angela Hill рассказала о битве взглядов в стиле аниме на UFC 335",
-     "sum": "Angela Hill рассказала о своей битве взглядов в стиле аниме перед боем на UFC 335 в Лас-Вегасе 12 декабря."
-    },
-    "th": {
-     "title": "Angela Hill เล่าถึงการเผชิญหน้าสไตล์อนิเมะใน UFC 335",
-     "sum": "Angela Hill เล่าถึงการเผชิญหน้าสไตล์อนิเมะก่อนไฟต์ของเธอในศึก UFC 335 ที่ลาสเวกัส เมื่อ 12 ธันวาคม"
-    },
-    "de": {
-     "title": "Angela Hill über ihr Anime-angehauchtes Face-off bei UFC 335",
-     "sum": "Angela Hill sprach über ihr Face-off im Anime-Stil vor ihrem Kampf bei UFC 335 in Las Vegas am 12. Dezember."
     }
    },
    "img": "img/7b90ddf73046.jpg",
@@ -10055,70 +9975,56 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "rfce1ae95f5",
+   "id": "r6111d1ef28",
    "org": "Boksen",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "ts": 0,
    "src": "Bad Left Hook",
    "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-schedule/121197/how-to-watch-devin-haney-liam-paro-tony-yoka-miller-cacace-ball-khyzhiak-streaming-tv-schedule-boxing-news-2026",
-   "title": "Devin Haney vs Liam Paro, Yoka-Miller, Cacace-Ball, Khyzhniak, and more: Boxing schedule and previews for December 18-20, 2026",
+   "url": "https://www.badlefthook.com/boxing-news/121220/moses-itauma-vs-arslanbek-makhmudov-official-for-february-6th-in-london",
+   "title": "Moses Itauma vs Arslanbek Makhmudov official for February 6th in London",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r44a3d309ab",
+   "id": "re24e1a56da",
    "org": "Boksen",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "ts": 0,
    "src": "Bad Left Hook",
    "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121186/erislandy-lara-still-packs-punch-but-are-his-days-numbered-boxing-news-2026",
-   "title": "Erislandy Lara proves he still packs a punch, but are his days numbered?",
+   "url": "https://www.badlefthook.com/boxing-news/121211/turki-alalshikh-targets-oleksandr-usyk-vs-david-benavidez-fight-in-mexico-boxing-news-2026",
+   "title": "Turki Alalshikh targets Mexico for proposed Oleksandr Usyk vs David Benavidez fight",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r90537562eb",
+   "id": "r20c4468c02",
    "org": "Boksen",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "ts": 0,
    "src": "Bad Left Hook",
    "lang": "en",
-   "url": "https://www.badlefthook.com/live-boxing-updates/121085/erislandy-lara-vs-tim-tszyu-live-blog-round-by-round-results-boxing-news-2026",
-   "title": "Erislandy Lara vs Tim Tszyu: Live blog, round-by-round and results",
+   "url": "https://www.badlefthook.com/boxing-news/121207/dana-white-expects-to-claim-eventual-win-over-rival-eddie-hearn-boxing-news-2026",
+   "title": "‘I’m going to wipe him out’: Dana White says he’ll claim eventual win over rival Eddie Hearn",
    "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r3d655dbd8f",
+   "id": "rc854c3c8f9",
    "org": "Boksen",
-   "date": "2026-12-12",
+   "date": "2026-12-14",
    "ts": 0,
    "src": "Bad Left Hook",
    "lang": "en",
-   "url": "https://www.badlefthook.com/live-boxing-updates/121080/dmitry-bivol-vs-callum-smith-live-blog-round-by-round-results-dazn-boxing-news-2026",
-   "title": "Dmitry Bivol vs Callum Smith: Live blog, round-by-round and results",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r7bdfdb524e",
-   "org": "Boksen",
-   "date": "2026-12-12",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-results/121105/dmitry-bivol-routs-callum-smith-watch-full-fight-video-highlights-boxing-news-2026",
-   "title": "Dmitry Bivol routs Callum Smith, watch full fight video highlights",
+   "url": "https://www.badlefthook.com/boxing-news/121203/tim-tszyu-says-hes-still-determined-to-carry-on-after-knockout-loss-to-erislandy-lara-boxing-news-2026",
+   "title": "‘So close, yet so far’: Tim Tszyu says he’s still determined to carry on after knockout loss to Erislandy Lara",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
