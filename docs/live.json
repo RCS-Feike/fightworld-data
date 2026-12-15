@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-15T12:57:24+00:00",
+ "at": "2026-12-15T14:08:29+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-15T12:57:24+00:00",
-  "cards": "2026-12-15T10:35:30+00:00",
+  "news": "2026-12-15T14:08:29+00:00",
+  "cards": "2026-12-15T13:40:07+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8594,6 +8594,48 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "r9239a352b6",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797343442.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/tyson-fury-vs-anthony-joshua-watched-by-21-million-viewers-on-netflix",
+   "title": "Tyson Fury vs. Anthony Joshua watched by 21 million viewers on Netflix",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r186962fe8c",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797342321.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/fury-was-injured-for-joshua-says-trainer/",
+   "title": "Tyson Fury was injured in camp for Anthony Joshua fight says top trainer: “It had a major affect”",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r86bd7d94dd",
+   "org": "BKFC",
+   "date": "2026-12-15",
+   "ts": 1797339692.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/lineker-stops-brandao-as-nicholson-halts-kalinin-at-iba-bare-knuckle-7-in-miami/202702",
+   "title": "Lineker Stops Brandao As Nicholson Halts Kalinin At IBA Bare Knuckle 7 In Miami",
+   "spoiler": true,
+   "img": "img/2e8ddd576c75.jpg",
+   "cred": "Dmoore5556 · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Seminole_Hard_Rock_Hotel_%26_Casino_Hollywood_2_(June_2019).jpg"
+  },
+  {
    "id": "ra82b721ed8",
    "org": "UFC",
    "date": "2026-12-15",
@@ -9000,20 +9042,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r3328440792",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797285892.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/romero-on-davis-comeback-vs-kambosos/",
-   "title": "Rolly Romero delivers honest verdict on Gervonta Davis comeback fight against George Kambosos",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rb2e5995798",
    "org": "UFC",
    "date": "2026-12-14",
@@ -9168,20 +9196,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r8b2afcccdb",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797260053.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/tim-tszyus-heartbreak-on-a-sobering-day-for-australian-boxing",
-   "title": "Tim Tszyu’s heartbreak on a sobering day for Australian boxing",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r676aa572f3",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -9194,20 +9208,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rac98f5b012",
-   "org": "UFC",
-   "date": "2026-12-14",
-   "ts": 1797244291.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/results-from-ufc-335-in-las-vegas/202664",
-   "title": "Results From UFC 335 In Las Vegas",
-   "spoiler": true,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "r68b16c5d2d",
@@ -9325,67 +9325,6 @@
     "de": {
      "title": "Junior Tafa schildert sein Opfer für den Kampf bei UFC 335",
      "sum": "Schwergewicht Junior Tafa sprach darüber, was er aufgab, um bei UFC 335 am 12. Dezember in der T-Mobile Arena in Las Vegas zu kämpfen."
-    }
-   },
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "r132300d821",
-   "org": "UFC",
-   "date": "2026-12-14",
-   "ts": 1797207110.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/13/ufc-335-john-yannis-wants-full-camp-next/",
-   "title": "UFC 335: John Yannis Wants a Full Camp Next",
-   "spoiler": false,
-   "sum": "After his fight at UFC 335 in Las Vegas on 12 December, John Yannis said he wants a full training camp before his next bout.",
-   "tr": {
-    "nl": {
-     "title": "UFC 335: John Yannis wil volgende keer een volledig trainingskamp",
-     "sum": "Na zijn gevecht op UFC 335 in Las Vegas op 12 december zei John Yannis dat hij vóór zijn volgende partij een volledig trainingskamp wil."
-    },
-    "es": {
-     "title": "UFC 335: John Yannis quiere un campamento completo la próxima vez",
-     "sum": "Tras su pelea en UFC 335, en Las Vegas, el 12 de diciembre, John Yannis dijo que quiere un campamento de entrenamiento completo antes de su próximo combate."
-    },
-    "zh": {
-     "title": "UFC 335：John Yannis 希望下次有完整的训练营",
-     "sum": "John Yannis 在12月12日拉斯维加斯 UFC 335 比赛后表示，希望下一场比赛前能进行完整的备战训练营。"
-    },
-    "ar": {
-     "title": "UFC 335: John Yannis يريد معسكراً كاملاً في المرة القادمة",
-     "sum": "بعد نزاله في UFC 335 بلاس فيغاس يوم 12 ديسمبر، قال John Yannis إنه يريد معسكر تدريب كاملاً قبل نزاله المقبل."
-    },
-    "pt": {
-     "title": "UFC 335: John Yannis quer um camp completo na próxima",
-     "sum": "Após sua luta no UFC 335, em Las Vegas, em 12 de dezembro, John Yannis disse que quer um camp de treinamento completo antes da próxima luta."
-    },
-    "id": {
-     "title": "UFC 335: John Yannis ingin kamp latihan penuh berikutnya",
-     "sum": "Setelah bertarung di UFC 335 di Las Vegas pada 12 Desember, John Yannis mengatakan ingin menjalani kamp latihan penuh sebelum laga berikutnya."
-    },
-    "fr": {
-     "title": "UFC 335 : John Yannis veut un camp complet la prochaine fois",
-     "sum": "Après son combat à l'UFC 335 à Las Vegas le 12 décembre, John Yannis a dit vouloir un camp d'entraînement complet avant son prochain combat."
-    },
-    "ja": {
-     "title": "UFC 335：John Yannis、次はフルキャンプを希望",
-     "sum": "12月12日にラスベガスで行われた UFC 335 での試合後、John Yannis は次の試合前にはフルの練習キャンプを積みたいと語った。"
-    },
-    "ru": {
-     "title": "UFC 335: John Yannis хочет полноценный лагерь перед следующим боем",
-     "sum": "После боя на UFC 335 в Лас-Вегасе 12 декабря John Yannis заявил, что перед следующим поединком хочет провести полноценный тренировочный лагерь."
-    },
-    "th": {
-     "title": "UFC 335: John Yannis ต้องการแคมป์ฝึกเต็มรูปแบบในไฟต์หน้า",
-     "sum": "หลังขึ้นชกในศึก UFC 335 ที่ลาสเวกัสเมื่อ 12 ธันวาคม John Yannis กล่าวว่าต้องการแคมป์ฝึกซ้อมเต็มรูปแบบก่อนไฟต์ถัดไป"
-    },
-    "de": {
-     "title": "UFC 335: John Yannis will als Nächstes ein volles Trainingslager",
-     "sum": "Nach seinem Kampf bei UFC 335 in Las Vegas am 12. Dezember sagte John Yannis, er wolle vor seinem nächsten Kampf ein vollständiges Trainingslager absolvieren."
     }
    },
    "img": "img/7b90ddf73046.jpg",
@@ -9740,6 +9679,34 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "rce94ac4527",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121227/devin-haney-talks-vada-testing-for-liam-paro-fight-boxing-news-2026",
+   "title": "‘It all worked itself out’: Devin Haney talks VADA testing for Liam Paro fight",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rf3b66aff83",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121223/frank-warren-reacts-to-anthony-joshuas-win-over-tyson-fury-boxing-news-2026",
+   "title": "‘Very much an anticlimax’: Frank Warren reacts to Anthony Joshua’s win over Tyson Fury",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r6111d1ef28",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -9777,20 +9744,6 @@
    "url": "https://www.badlefthook.com/boxing-news/121207/dana-white-expects-to-claim-eventual-win-over-rival-eddie-hearn-boxing-news-2026",
    "title": "‘I’m going to wipe him out’: Dana White says he’ll claim eventual win over rival Eddie Hearn",
    "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rc854c3c8f9",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121203/tim-tszyu-says-hes-still-determined-to-carry-on-after-knockout-loss-to-erislandy-lara-boxing-news-2026",
-   "title": "‘So close, yet so far’: Tim Tszyu says he’s still determined to carry on after knockout loss to Erislandy Lara",
-   "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
