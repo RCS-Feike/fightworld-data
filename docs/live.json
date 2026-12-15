@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-15T16:30:51+00:00",
+ "at": "2026-12-15T17:41:56+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-15T16:30:51+00:00",
-  "cards": "2026-12-15T13:40:07+00:00",
+  "news": "2026-12-15T17:41:56+00:00",
+  "cards": "2026-12-15T16:44:49+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8533,6 +8533,34 @@
  },
  "news": [
   {
+   "id": "rf4fba3e812",
+   "org": "UFC",
+   "date": "2026-12-15",
+   "ts": 1797355822.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/15/manon-fiorot-wang-cong-announced-ufc-cleveland/",
+   "title": "Manon Fiorot vs. Wang Cong Title Challenger Battle Announced for UFC Cleveland",
+   "spoiler": false,
+   "img": "img/6edf73e678b8.jpg",
+   "cred": "Dietmar Rabich · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_(Nevada,_USA),_The_Strip_--_2012_--_6232.jpg"
+  },
+  {
+   "id": "rf6074d2604",
+   "org": "ONE",
+   "date": "2026-12-15",
+   "ts": 1797354678.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/this-is-the-moment-abdallah-ondash-chases-historic-world-title-against-aliff-at-the-inner-circle-43/",
+   "title": "‘This Is The Moment’ – Abdallah Ondash Chases Historic World Title Against Aliff At The Inner Circle 43",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "r653e8135b4",
    "org": "UFC",
    "date": "2026-12-15",
@@ -8874,20 +8902,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "r28fa0cfaf1",
-   "org": "ONE",
-   "date": "2026-12-15",
-   "ts": 1797304922.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/features/under-the-hood-how-tinkering-with-classic-cars-rewired-viet-anh-dos-fighting-mindset/",
-   "title": "Under The Hood: How Tinkering With Classic Cars Rewired Viet Anh Do’s Fighting Mindset",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
    "id": "r0d19108a0d",
    "org": "Boksen",
    "date": "2026-12-15",
@@ -9149,67 +9163,6 @@
    "url": "https://www.ufc.com/news/dana-white-ufc-335-thoughts-2026-zuffa-boxings-first-year-more",
    "title": "Dana White On UFC 335, Thoughts On 2026, Zuffa Boxing’s First Year + More",
    "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "r5bc1f4369d",
-   "org": "UFC",
-   "date": "2026-12-14",
-   "ts": 1797216420.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/13/ufc-335-junior-tafa-sacrifice/",
-   "title": "Junior Tafa Outlines Sacrifice He Made to Fight at UFC 335",
-   "spoiler": false,
-   "sum": "Heavyweight Junior Tafa spoke about what he gave up to take his fight at UFC 335, held on 12 December at T-Mobile Arena in Las Vegas.",
-   "tr": {
-    "nl": {
-     "title": "Junior Tafa vertelt welk offer hij bracht om te vechten op UFC 335",
-     "sum": "Zwaargewicht Junior Tafa vertelde wat hij opgaf om te vechten op UFC 335, op 12 december in de T-Mobile Arena in Las Vegas."
-    },
-    "es": {
-     "title": "Junior Tafa explica el sacrificio que hizo para pelear en UFC 335",
-     "sum": "El peso pesado Junior Tafa habló de lo que tuvo que dejar para pelear en UFC 335, celebrado el 12 de diciembre en la T-Mobile Arena de Las Vegas."
-    },
-    "zh": {
-     "title": "Junior Tafa 讲述为参加 UFC 335 所做的牺牲",
-     "sum": "重量级选手 Junior Tafa 谈到了为出战12月12日在拉斯维加斯 T-Mobile Arena 举行的 UFC 335 所放弃的东西。"
-    },
-    "ar": {
-     "title": "Junior Tafa يشرح التضحية التي قدمها للقتال في UFC 335",
-     "sum": "تحدث مقاتل الوزن الثقيل Junior Tafa عمّا تخلّى عنه لخوض نزاله في UFC 335، الذي أقيم في 12 ديسمبر في T-Mobile Arena بلاس فيغاس."
-    },
-    "pt": {
-     "title": "Junior Tafa explica o sacrifício que fez para lutar no UFC 335",
-     "sum": "O peso-pesado Junior Tafa falou sobre o que abriu mão para lutar no UFC 335, realizado em 12 de dezembro na T-Mobile Arena, em Las Vegas."
-    },
-    "id": {
-     "title": "Junior Tafa ungkap pengorbanannya untuk tampil di UFC 335",
-     "sum": "Petarung kelas berat Junior Tafa bercerita tentang apa yang ia korbankan untuk bertarung di UFC 335, yang digelar 12 Desember di T-Mobile Arena, Las Vegas."
-    },
-    "fr": {
-     "title": "Junior Tafa détaille le sacrifice consenti pour combattre à l'UFC 335",
-     "sum": "Le poids lourd Junior Tafa a évoqué ce à quoi il a renoncé pour combattre à l'UFC 335, le 12 décembre à la T-Mobile Arena de Las Vegas."
-    },
-    "ja": {
-     "title": "Junior Tafa、UFC 335 出場のために払った犠牲を語る",
-     "sum": "ヘビー級の Junior Tafa が、12月12日にラスベガスの T-Mobile Arena で開催された UFC 335 に出場するために手放したものについて語った。"
-    },
-    "ru": {
-     "title": "Junior Tafa рассказал, чем пожертвовал ради боя на UFC 335",
-     "sum": "Тяжеловес Junior Tafa рассказал, от чего ему пришлось отказаться ради боя на UFC 335, прошедшем 12 декабря на T-Mobile Arena в Лас-Вегасе."
-    },
-    "th": {
-     "title": "Junior Tafa เล่าถึงสิ่งที่เสียสละเพื่อขึ้นชกใน UFC 335",
-     "sum": "นักสู้รุ่นเฮฟวีเวท Junior Tafa เล่าถึงสิ่งที่เขายอมสละเพื่อขึ้นชกในศึก UFC 335 เมื่อ 12 ธันวาคม ที่ T-Mobile Arena ลาสเวกัส"
-    },
-    "de": {
-     "title": "Junior Tafa schildert sein Opfer für den Kampf bei UFC 335",
-     "sum": "Schwergewicht Junior Tafa sprach darüber, was er aufgab, um bei UFC 335 am 12. Dezember in der T-Mobile Arena in Las Vegas zu kämpfen."
-    }
-   },
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
