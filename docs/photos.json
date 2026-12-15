@@ -38,12 +38,5 @@
   "cred": "Dmoore5556 · CC BY-SA 4.0",
   "credUrl": "https://commons.wikimedia.org/wiki/File:Seminole_Hard_Rock_Hotel_%26_Casino_Hollywood_2_(June_2019).jpg"
  },
- "zaal:anb Arena": null,
- "stad:Riyadh": {
-  "file": "File:Riyadh Skyline.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "cred": "B.alotaby · CC BY-SA 4.0",
-  "credUrl": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
-  "img": "img/631a5734737b.jpg"
- }
+ "zaal:anb Arena": null
 }
