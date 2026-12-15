@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-15T20:04:06+00:00",
+ "at": "2026-12-15T21:14:55+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-15T20:04:06+00:00",
+  "news": "2026-12-15T21:14:55+00:00",
   "cards": "2026-12-15T19:49:31+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
@@ -8533,6 +8533,34 @@
  },
  "news": [
   {
+   "id": "r292e6c0b31",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797367989.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/andy-hiraoka-gets-recycled-opponent-ricardo-salas-as-zuffa-protects-hitchins/",
+   "title": "Andy Hiraoka Gets Recycled Opponent Ricardo Salas as Zuffa Protects Hitchins",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r9880b26426",
+   "org": "UFC",
+   "date": "2026-12-15",
+   "ts": 1797365463.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/ufc/usman-nurmagomedov-might-have-news-to-share-amid-ufc-rumors-all-the-better-for-me/?utm_source=rss&utm_medium=rss&utm_campaign=usman-nurmagomedov-might-have-news-to-share-amid-ufc-rumors-all-the-better-for-me",
+   "title": "Usman Nurmagomedov might have news to share amid UFC rumors: “All the better for me”",
+   "spoiler": false,
+   "img": "img/f7435f0f04d8.jpg",
+   "cred": "钉钉 · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_Oriental_Sports_Center_12.jpg"
+  },
+  {
    "id": "r1b857a25f8",
    "org": "UFC",
    "date": "2026-12-15",
@@ -8612,6 +8640,20 @@
    "url": "https://www.boxingscene.com/articles/tyson-fury-sparring-partner-jarrell-miller-suspects-injury-affected-anthony-joshua-defeat",
    "title": "Tyson Fury sparring partner Jarrell Miller suspects injury affected Anthony Joshua defeat",
    "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r02f4f74e2f",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797356957.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/george-foreman-son-higher-ko-ratio/",
+   "title": "George Foreman’s 18-0 Son Has a Higher KO Ratio Than His Dad",
+   "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
@@ -8718,6 +8760,34 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "rbfe8fe5eb3",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797347636.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/netflix-fury-joshua-viewing-figures/",
+   "title": "Netflix Sets Hollow UK Record as Fury vs Joshua Flops Worldwide",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rd06fa14c06",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797343727.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/deontay-wilder-bridgerweight-world-title/",
+   "title": "Deontay Wilder Has World Title Option as 83lb Gap Is Questioned",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r9239a352b6",
@@ -8854,6 +8924,20 @@
    "lang": "en",
    "url": "https://www.boxingscene.com/articles/claressa-shields-serious-about-winning-historic-third-olympic-gold-medal",
    "title": "Claressa Shields 'serious' about winning historic third Olympic gold medal",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "ra5b895d9bb",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797335478.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/adrien-broner-broke-again-23-left/",
+   "title": "Adrien Broner Claims He’s Lost Millions Again, Has Only $23 Left",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -9042,20 +9126,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r232aa9c724",
-   "org": "UFC",
-   "date": "2026-12-15",
-   "ts": 1797295524.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/diego-lopes/whats-next-for-the-stars-of-ufc-335/?utm_source=rss&utm_medium=rss&utm_campaign=whats-next-for-the-stars-of-ufc-335",
-   "title": "What’s next for the stars of UFC 335?",
-   "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
    "id": "rebed95745f",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -9112,20 +9182,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "r53a8496b8e",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797273814.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/fans-react-to-moses-itauma-vs-arslanbek-makhmudov-mismatch-at-the-o2/",
-   "title": "Fans React to Moses Itauma vs. Arslanbek Makhmudov Mismatch at The O2",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rb7fcb5b464",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -9135,6 +9191,20 @@
    "url": "https://www.boxingscene.com/articles/moses-itauma-on-joshua-fury-have-you-ever-had-a-tear-up-at-3am",
    "title": "Moses Itauma on Joshua-Fury: 'Have you ever had a tear-up at 3am?'",
    "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r88b3904908",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797271582.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/dana-white-vanhouter-first-defeat/",
+   "title": "Dana White’s US Heavyweight Hope Humbled by First Defeat",
+   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
@@ -9152,6 +9222,20 @@
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "r3a54c3d2fb",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797266188.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/deontay-wilder-hall-of-fame-debate/",
+   "title": "Deontay Wilder Getting Wiped Out Again Fuels Hall of Fame Debate",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r525b656862",
