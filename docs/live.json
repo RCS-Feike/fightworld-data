@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-15T01:07:21+00:00",
+ "at": "2026-12-15T02:18:11+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-15T01:07:21+00:00",
-  "cards": "2026-12-14T22:17:02+00:00",
+  "news": "2026-12-15T02:18:11+00:00",
+  "cards": "2026-12-15T01:21:34+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8594,6 +8594,48 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "r58e1703d36",
+   "org": "UFC",
+   "date": "2026-12-15",
+   "ts": 1797300532.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/14/whats-next-ufc-335-winners/",
+   "title": "What’s Next: UFC 335 Winners",
+   "spoiler": false,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "r68787e65da",
+   "org": "UFC",
+   "date": "2026-12-15",
+   "ts": 1797300197.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/14/whats-next-ufc-335-losers/",
+   "title": "What’s Next: UFC 335 Losers",
+   "spoiler": false,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "rab943fdd9d",
+   "org": "ONE",
+   "date": "2026-12-15",
+   "ts": 1797299217.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/this-is-my-final-test-antonio-cesar-eyes-fast-finish-over-viet-anh-do-to-cement-world-title-case/",
+   "title": "‘This Is My Final Test’ – Antonio Cesar Eyes Fast Finish Over Viet Anh Do To Cement World Title Case",
+   "spoiler": true,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "r232aa9c724",
    "org": "UFC",
    "date": "2026-12-15",
@@ -9117,67 +9159,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rca0b33b62b",
-   "org": "ONE",
-   "date": "2026-12-14",
-   "ts": 1797230476.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/dont-lose-hope-or-faith-in-me-yet-songchainoi-reflects-on-turbulent-times-after-comeback-win/",
-   "title": "‘Don’t Lose Hope Or Faith In Me Yet’ – Songchainoi Reflects On Turbulent Times After Comeback Win",
-   "spoiler": true,
-   "sum": "Thai fighter Songchainoi Kiatsongrit ended a three-fight losing run with a unanimous decision over Rifdean Masdor at The Inner Circle 42 at Lumpinee Stadium, Bangkok, on 11 December. He hopes for a rematch with champion Nadaka Yoshinari.",
-   "tr": {
-    "nl": {
-     "title": "'Verlies de hoop of het vertrouwen in mij nog niet' – Songchainoi blikt terug op woelige tijden na comebackzege",
-     "sum": "De Thai Songchainoi Kiatsongrit beëindigde een reeks van drie nederlagen met een unanieme puntenzege op Rifdean Masdor bij The Inner Circle 42 in het Lumpinee Stadium in Bangkok op 11 december. Hij hoopt op een revanche tegen kampioen Nadaka Yoshinari."
-    },
-    "es": {
-     "title": "'No pierdan aún la esperanza ni la fe en mí': Songchainoi reflexiona sobre tiempos difíciles tras su victoria de regreso",
-     "sum": "El tailandés Songchainoi Kiatsongrit cortó una racha de tres derrotas con una decisión unánime sobre Rifdean Masdor en The Inner Circle 42, en el Lumpinee Stadium de Bangkok, el 11 de diciembre. Busca una revancha con el campeón Nadaka Yoshinari."
-    },
-    "zh": {
-     "title": "“先别对我失去希望和信心”——Songchainoi 复出取胜后回顾动荡时期",
-     "sum": "泰国选手 Songchainoi Kiatsongrit 于12月11日在曼谷 Lumpinee Stadium 举行的 The Inner Circle 42 上一致判定战胜 Rifdean Masdor，终结三连败。他希望与冠军 Nadaka Yoshinari 再战。"
-    },
-    "ar": {
-     "title": "«لا تفقدوا الأمل أو الثقة بي بعد» – Songchainoi يستعيد فترة صعبة بعد فوز العودة",
-     "sum": "أنهى المقاتل التايلاندي Songchainoi Kiatsongrit سلسلة من ثلاث هزائم بفوزه بقرار إجماعي على Rifdean Masdor في The Inner Circle 42 بملعب Lumpinee في بانكوك يوم 11 ديسمبر، ويأمل في مواجهة ثانية مع البطل Nadaka Yoshinari."
-    },
-    "pt": {
-     "title": "'Não percam a esperança nem a fé em mim ainda' – Songchainoi reflete sobre tempos turbulentos após vitória de retorno",
-     "sum": "O tailandês Songchainoi Kiatsongrit encerrou uma sequência de três derrotas com decisão unânime sobre Rifdean Masdor no The Inner Circle 42, no Lumpinee Stadium, em Bangkok, em 11 de dezembro. Ele quer revanche com o campeão Nadaka Yoshinari."
-    },
-    "id": {
-     "title": "'Jangan hilang harapan atau kepercayaan pada saya dulu' – Songchainoi merenungkan masa sulit setelah kemenangan comeback",
-     "sum": "Petarung Thailand Songchainoi Kiatsongrit mengakhiri tiga kekalahan beruntun dengan menang angka mutlak atas Rifdean Masdor di The Inner Circle 42, Lumpinee Stadium, Bangkok, pada 11 Desember. Ia berharap tanding ulang dengan juara Nadaka Yoshinari."
-    },
-    "fr": {
-     "title": "« Ne perdez pas encore espoir ni foi en moi » – Songchainoi revient sur une période agitée après sa victoire de retour",
-     "sum": "Le Thaïlandais Songchainoi Kiatsongrit a mis fin à une série de trois défaites en battant Rifdean Masdor par décision unanime lors de The Inner Circle 42 au Lumpinee Stadium de Bangkok, le 11 décembre. Il vise une revanche contre le champion Nadaka Yoshinari."
-    },
-    "ja": {
-     "title": "「まだ希望や信頼を失わないで」– Songchainoi、復活勝利後に激動の時期を振り返る",
-     "sum": "タイの Songchainoi Kiatsongrit が12月11日、バンコクの Lumpinee Stadium で行われた The Inner Circle 42 で Rifdean Masdor に判定3-0で勝利し、3連敗を止めた。王者 Nadaka Yoshinari との再戦を望んでいる。"
-    },
-    "ru": {
-     "title": "«Не теряйте пока надежду и веру в меня» – Songchainoi о трудном периоде после победного возвращения",
-     "sum": "Таец Songchainoi Kiatsongrit прервал серию из трёх поражений, победив Rifdean Masdor единогласным решением на The Inner Circle 42 на стадионе Lumpinee в Бангкоке 11 декабря. Он рассчитывает на реванш с чемпионом Nadaka Yoshinari."
-    },
-    "th": {
-     "title": "'อย่าเพิ่งหมดหวังหรือหมดศรัทธาในตัวผม' – Songchainoi ย้อนมองช่วงเวลาที่ยากลำบากหลังชัยชนะการคัมแบ็ก",
-     "sum": "นักชกไทย Songchainoi Kiatsongrit ยุติสถิติแพ้สามไฟต์ติด ด้วยการชนะคะแนนเอกฉันท์ Rifdean Masdor ในศึก The Inner Circle 42 ที่สนาม Lumpinee กรุงเทพฯ เมื่อ 11 ธันวาคม เขาหวังได้รีแมตช์กับแชมป์ Nadaka Yoshinari"
-    },
-    "de": {
-     "title": "„Verliert noch nicht die Hoffnung oder den Glauben an mich“ – Songchainoi blickt nach Comeback-Sieg auf turbulente Zeiten zurück",
-     "sum": "Der Thailänder Songchainoi Kiatsongrit beendete eine Serie von drei Niederlagen mit einem einstimmigen Punktsieg über Rifdean Masdor bei The Inner Circle 42 im Lumpinee Stadium in Bangkok am 11. Dezember. Er hofft auf ein Rematch mit Champion Nadaka Yoshinari."
-    }
-   },
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
    "id": "r5433381a19",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -9603,128 +9584,6 @@
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "re229faaeba",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797190270.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/13/mike-perry-books-jorge-masvidal-at-ufc-337/",
-   "title": "Mike Perry Books Return Fight Against Jorge Masvidal at UFC 337",
-   "spoiler": false,
-   "sum": "Mike Perry and Jorge Masvidal are booked to fight each other at UFC 337.",
-   "tr": {
-    "nl": {
-     "title": "Mike Perry neemt het bij zijn rentree op tegen Jorge Masvidal op UFC 337",
-     "sum": "Mike Perry en Jorge Masvidal staan tegenover elkaar op UFC 337."
-    },
-    "es": {
-     "title": "Mike Perry pacta su pelea de regreso ante Jorge Masvidal en UFC 337",
-     "sum": "Mike Perry y Jorge Masvidal se enfrentarán en UFC 337."
-    },
-    "zh": {
-     "title": "Mike Perry复出之战将在UFC 337对阵Jorge Masvidal",
-     "sum": "Mike Perry与Jorge Masvidal将在UFC 337上交手。"
-    },
-    "ar": {
-     "title": "Mike Perry يعود لمواجهة Jorge Masvidal في UFC 337",
-     "sum": "تقرر نزال بين Mike Perry وJorge Masvidal في UFC 337."
-    },
-    "pt": {
-     "title": "Mike Perry acerta luta de retorno contra Jorge Masvidal no UFC 337",
-     "sum": "Mike Perry e Jorge Masvidal vão se enfrentar no UFC 337."
-    },
-    "id": {
-     "title": "Mike Perry pastikan laga comeback melawan Jorge Masvidal di UFC 337",
-     "sum": "Mike Perry dan Jorge Masvidal dijadwalkan bertarung di UFC 337."
-    },
-    "fr": {
-     "title": "Mike Perry affrontera Jorge Masvidal pour son retour à l'UFC 337",
-     "sum": "Mike Perry et Jorge Masvidal s'affronteront à l'UFC 337."
-    },
-    "ja": {
-     "title": "Mike PerryがUFC 337での復帰戦でJorge Masvidalと対戦",
-     "sum": "Mike PerryとJorge MasvidalがUFC 337で対戦することが決まった。"
-    },
-    "ru": {
-     "title": "Mike Perry проведёт бой-возвращение против Jorge Masvidal на UFC 337",
-     "sum": "Mike Perry и Jorge Masvidal встретятся на UFC 337."
-    },
-    "th": {
-     "title": "Mike Perry คืนสังเวียนพบ Jorge Masvidal ที่ UFC 337",
-     "sum": "Mike Perry และ Jorge Masvidal มีกำหนดพบกันในศึก UFC 337"
-    },
-    "de": {
-     "title": "Mike Perry trifft bei seinem Comeback auf Jorge Masvidal bei UFC 337",
-     "sum": "Mike Perry und Jorge Masvidal treffen bei UFC 337 aufeinander."
-    }
-   },
-   "img": "img/5eba07c602c3.jpg",
-   "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
-  },
-  {
-   "id": "rff20865bcd",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797187007.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/13/strickland-vs-imavov-2-to-headline-ufc-337/",
-   "title": "Strickland vs. Imavov 2 to Headline UFC 337",
-   "spoiler": false,
-   "sum": "Sean Strickland will defend the UFC middleweight title against Nassourdine Imavov in a rematch that headlines UFC 337.",
-   "tr": {
-    "nl": {
-     "title": "Strickland vs. Imavov 2 wordt hoofdgevecht van UFC 337",
-     "sum": "Sean Strickland verdedigt de UFC-middengewichttitel tegen Nassourdine Imavov in een rematch die het hoofdgevecht van UFC 337 is."
-    },
-    "es": {
-     "title": "Strickland vs. Imavov 2 encabezará UFC 337",
-     "sum": "Sean Strickland defenderá el título de peso medio de UFC ante Nassourdine Imavov en una revancha que encabeza UFC 337."
-    },
-    "zh": {
-     "title": "Strickland对Imavov二番战将成为UFC 337主赛",
-     "sum": "Sean Strickland将在UFC 337主赛的复仇战中对阵Nassourdine Imavov，卫冕UFC中量级金腰带。"
-    },
-    "ar": {
-     "title": "Strickland ضد Imavov 2 يتصدر UFC 337",
-     "sum": "يدافع Sean Strickland عن لقب الوزن المتوسط في UFC أمام Nassourdine Imavov في نزال ثأري يتصدر UFC 337."
-    },
-    "pt": {
-     "title": "Strickland x Imavov 2 será a luta principal do UFC 337",
-     "sum": "Sean Strickland defenderá o cinturão peso-médio do UFC contra Nassourdine Imavov numa revanche que encabeça o UFC 337."
-    },
-    "id": {
-     "title": "Strickland vs. Imavov 2 jadi laga utama UFC 337",
-     "sum": "Sean Strickland akan mempertahankan gelar kelas menengah UFC melawan Nassourdine Imavov dalam laga ulang yang menjadi laga utama UFC 337."
-    },
-    "fr": {
-     "title": "Strickland contre Imavov 2 en tête d'affiche de l'UFC 337",
-     "sum": "Sean Strickland défendra le titre des poids moyens de l'UFC face à Nassourdine Imavov lors d'une revanche en tête d'affiche de l'UFC 337."
-    },
-    "ja": {
-     "title": "Strickland対Imavov 2がUFC 337のメインに",
-     "sum": "Sean StricklandがUFC 337のメインイベントとなる再戦でNassourdine Imavovを相手にUFCミドル級王座を防衛する。"
-    },
-    "ru": {
-     "title": "Strickland против Imavov 2 возглавит UFC 337",
-     "sum": "Sean Strickland будет защищать титул UFC в среднем весе в реванше с Nassourdine Imavov, который возглавит UFC 337."
-    },
-    "th": {
-     "title": "Strickland vs. Imavov 2 เป็นคู่เอก UFC 337",
-     "sum": "Sean Strickland จะป้องกันเข็มขัดรุ่นมิดเดิลเวต UFC พบ Nassourdine Imavov ในไฟต์รีแมตช์ซึ่งเป็นคู่เอกของ UFC 337"
-    },
-    "de": {
-     "title": "Strickland vs. Imavov 2 als Hauptkampf von UFC 337",
-     "sum": "Sean Strickland verteidigt den UFC-Mittelgewichtstitel in einem Rückkampf gegen Nassourdine Imavov, dem Hauptkampf von UFC 337."
-    }
-   },
-   "img": "img/5eba07c602c3.jpg",
-   "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
   },
   {
    "id": "r525b656862",
@@ -10196,62 +10055,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "r6111d1ef28",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121220/moses-itauma-vs-arslanbek-makhmudov-official-for-february-6th-in-london",
-   "title": "Moses Itauma vs Arslanbek Makhmudov official for February 6th in London",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "re24e1a56da",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121211/turki-alalshikh-targets-oleksandr-usyk-vs-david-benavidez-fight-in-mexico-boxing-news-2026",
-   "title": "Turki Alalshikh targets Mexico for proposed Oleksandr Usyk vs David Benavidez fight",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r20c4468c02",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121207/dana-white-expects-to-claim-eventual-win-over-rival-eddie-hearn-boxing-news-2026",
-   "title": "‘I’m going to wipe him out’: Dana White says he’ll claim eventual win over rival Eddie Hearn",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rc854c3c8f9",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121203/tim-tszyu-says-hes-still-determined-to-carry-on-after-knockout-loss-to-erislandy-lara-boxing-news-2026",
-   "title": "‘So close, yet so far’: Tim Tszyu says he’s still determined to carry on after knockout loss to Erislandy Lara",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rfce1ae95f5",
    "org": "Boksen",
    "date": "2026-12-13",
@@ -10260,6 +10063,62 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-schedule/121197/how-to-watch-devin-haney-liam-paro-tony-yoka-miller-cacace-ball-khyzhiak-streaming-tv-schedule-boxing-news-2026",
    "title": "Devin Haney vs Liam Paro, Yoka-Miller, Cacace-Ball, Khyzhniak, and more: Boxing schedule and previews for December 18-20, 2026",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r44a3d309ab",
+   "org": "Boksen",
+   "date": "2026-12-13",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121186/erislandy-lara-still-packs-punch-but-are-his-days-numbered-boxing-news-2026",
+   "title": "Erislandy Lara proves he still packs a punch, but are his days numbered?",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r90537562eb",
+   "org": "Boksen",
+   "date": "2026-12-13",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/live-boxing-updates/121085/erislandy-lara-vs-tim-tszyu-live-blog-round-by-round-results-boxing-news-2026",
+   "title": "Erislandy Lara vs Tim Tszyu: Live blog, round-by-round and results",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r3d655dbd8f",
+   "org": "Boksen",
+   "date": "2026-12-12",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/live-boxing-updates/121080/dmitry-bivol-vs-callum-smith-live-blog-round-by-round-results-dazn-boxing-news-2026",
+   "title": "Dmitry Bivol vs Callum Smith: Live blog, round-by-round and results",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r7bdfdb524e",
+   "org": "Boksen",
+   "date": "2026-12-12",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-results/121105/dmitry-bivol-routs-callum-smith-watch-full-fight-video-highlights-boxing-news-2026",
+   "title": "Dmitry Bivol routs Callum Smith, watch full fight video highlights",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
