@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-15T22:25:59+00:00",
+ "at": "2026-12-15T23:36:59+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-15T22:25:59+00:00",
-  "cards": "2026-12-15T19:49:31+00:00",
+  "news": "2026-12-15T23:36:59+00:00",
+  "cards": "2026-12-15T22:54:31+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8533,6 +8533,62 @@
  },
  "news": [
   {
+   "id": "rc0f335b672",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797376837.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/shakur-stevenson-forced-into-raymond-muratalla-title-defense-after-zuffa-exit/",
+   "title": "Shakur Stevenson Forced Into Raymond Muratalla Title Defense After Zuffa Exit",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rd32d1f0fb9",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797375348.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/vasiliy-lomachenko-ranked-by-wbo-poised-to-pursue-undisputed",
+   "title": "Vasiliy Lomachenko ranked by WBO, poised to pursue undisputed",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rdf2256b8ed",
+   "org": "UFC",
+   "date": "2026-12-15",
+   "ts": 1797375077.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/jon-jones/jon-jones-praises-alex-pereira-ufc-335-fighter-learn-performance/?utm_source=rss&utm_medium=rss&utm_campaign=jon-jones-praises-alex-pereira-ufc-335-fighter-learn-performance",
+   "title": "Jon Jones praises Alex Pereira after UFC 335 KO, says fighters can ‘learn’ from his performance",
+   "spoiler": false,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "r4bbd862468",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797374327.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/skye-nicolson-signs-extension-with-most-valuable-promotions",
+   "title": "Skye Nicolson signs extension with Most Valuable Promotions",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r63c8e77941",
    "org": "Boksen",
    "date": "2026-12-15",
@@ -8685,20 +8741,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r2cef6881b9",
-   "org": "UFC",
-   "date": "2026-12-15",
-   "ts": 1797358889.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/ufc/alex-pereira-showed-nothing-at-ufc-335-to-prove-he-can-beat-ciryl-gane-says-ex-ufc-slugger/?utm_source=rss&utm_medium=rss&utm_campaign=alex-pereira-showed-nothing-at-ufc-335-to-prove-he-can-beat-ciryl-gane-says-ex-ufc-slugger",
-   "title": "Alex Pereira showed nothing at UFC 335 to prove he can beat Ciryl Gane, says ex-UFC slugger",
-   "spoiler": true,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "r6623847a7e",
@@ -8986,20 +9028,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r50ad9c3f1e",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797335837.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/claressa-shields-serious-about-winning-historic-third-olympic-gold-medal",
-   "title": "Claressa Shields 'serious' about winning historic third Olympic gold medal",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "ra5b895d9bb",
    "org": "Boksen",
    "date": "2026-12-15",
@@ -9134,34 +9162,6 @@
    "lang": "en",
    "url": "https://fightnews.com/wba-ko-drugs-delivers-a-boxing-festival-in-brazil/202689",
    "title": "WBA KO Drugs Delivers A Boxing Festival In Brazil",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rebed95745f",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797289861.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/brian-norman-jnr-intent-on-return-to-titleholder-status",
-   "title": "Brian Norman Jnr intent on return to titleholder status",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "raf80dc5775",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797288891.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/tyson-fury-still-owes-saudi-arabia-one-more-fight-after-joshua-loss/",
-   "title": "Tyson Fury Still Owes Saudi Arabia One More Fight After Joshua Loss",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -9494,20 +9494,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r2b18e94eda",
-   "org": "ONE",
-   "date": "2026-12-12",
-   "ts": 1797099845.0,
-   "src": "Combat Press",
-   "lang": "en",
-   "url": "https://combatpress.com/2026/12/one-friday-fights-182-the-inner-circle-42-results-tang-wins-di-bella-retains/?utm_source=rss&utm_medium=rss&utm_campaign=one-friday-fights-182-the-inner-circle-42-results-tang-wins-di-bella-retains",
-   "title": "ONE Friday Fights 182 & The Inner Circle 42 Results: Tang Wins, Di Bella Retains",
-   "spoiler": true,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "rce94ac4527",
