@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-15T05:51:18+00:00",
+ "at": "2026-12-15T07:02:13+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-15T05:51:18+00:00",
+  "news": "2026-12-15T07:02:13+00:00",
   "cards": "2026-12-15T04:26:10+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
@@ -8594,6 +8594,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "r4ef628d52e",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797316517.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/nobody-believes-eddie-hearn-will-let-anthony-joshua-face-daniel-dubois-again/",
+   "title": "Nobody Believes Eddie Hearn Will Let Anthony Joshua Face Daniel Dubois Again",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "raab2d344f2",
    "org": "ONE",
    "date": "2026-12-15",
@@ -9382,67 +9396,6 @@
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "rf96b96f654",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797215804.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/devin-haney-plans-to-handicap-liam-paro-offense-saturday/",
-   "title": "Devin Haney Plans to Handicap Liam Paro Offense Saturday",
-   "spoiler": false,
-   "sum": "WBO welterweight champion Devin Haney outlined his plan to neutralise IBF champion Liam Paro's left hand before their unification bout on Saturday 19 December at the Chase Center in San Francisco.",
-   "tr": {
-    "nl": {
-     "title": "Devin Haney wil aanval van Liam Paro zaterdag aan banden leggen",
-     "sum": "WBO-kampioen weltergewicht Devin Haney legde uit hoe hij de linkerhand van IBF-kampioen Liam Paro wil neutraliseren, voor hun unificatiegevecht op zaterdag 19 december in het Chase Center in San Francisco."
-    },
-    "es": {
-     "title": "Devin Haney planea limitar la ofensiva de Liam Paro el sábado",
-     "sum": "El campeón wélter de la WBO Devin Haney explicó su plan para neutralizar la mano izquierda del campeón de la IBF Liam Paro antes de su pelea de unificación del sábado 19 de diciembre en el Chase Center de San Francisco."
-    },
-    "zh": {
-     "title": "Devin Haney 计划周六限制 Liam Paro 的进攻",
-     "sum": "WBO 次中量级冠军 Devin Haney 阐述了如何化解 IBF 冠军 Liam Paro 的左手，两人将于12月19日周六在旧金山 Chase Center 进行统一战。"
-    },
-    "ar": {
-     "title": "Devin Haney يخطط لتقييد هجوم Liam Paro يوم السبت",
-     "sum": "شرح بطل WBO لوزن الويلتر Devin Haney خطته لتحييد اليد اليسرى لبطل IBF Liam Paro قبل نزال توحيد الألقاب يوم السبت 19 ديسمبر في Chase Center بسان فرانسيسكو."
-    },
-    "pt": {
-     "title": "Devin Haney planeja limitar o ataque de Liam Paro no sábado",
-     "sum": "O campeão meio-médio da WBO Devin Haney explicou seu plano para neutralizar a mão esquerda do campeão da IBF Liam Paro antes da luta de unificação no sábado, 19 de dezembro, no Chase Center, em San Francisco."
-    },
-    "id": {
-     "title": "Devin Haney berencana membatasi serangan Liam Paro pada Sabtu",
-     "sum": "Juara kelas welter WBO Devin Haney memaparkan rencananya meredam tangan kiri juara IBF Liam Paro jelang laga unifikasi pada Sabtu, 19 Desember, di Chase Center, San Francisco."
-    },
-    "fr": {
-     "title": "Devin Haney compte limiter l'attaque de Liam Paro samedi",
-     "sum": "Le champion WBO des welters Devin Haney a exposé son plan pour neutraliser la main gauche du champion IBF Liam Paro avant leur combat d'unification du samedi 19 décembre au Chase Center de San Francisco."
-    },
-    "ja": {
-     "title": "Devin Haney、土曜に Liam Paro の攻撃封じを狙う",
-     "sum": "WBO ウェルター級王者 Devin Haney が、12月19日（土）にサンフランシスコの Chase Center で行われる統一戦を前に、IBF 王者 Liam Paro の左を封じる作戦を語った。"
-    },
-    "ru": {
-     "title": "Devin Haney намерен сковать атаку Liam Paro в субботу",
-     "sum": "Чемпион WBO в полусреднем весе Devin Haney рассказал о плане нейтрализовать левую руку чемпиона IBF Liam Paro перед их объединительным боем в субботу, 19 декабря, в Chase Center в Сан-Франциско."
-    },
-    "th": {
-     "title": "Devin Haney วางแผนสกัดเกมรุกของ Liam Paro วันเสาร์นี้",
-     "sum": "แชมป์รุ่นเวลเตอร์เวท WBO Devin Haney เผยแผนสกัดหมัดซ้ายของแชมป์ IBF Liam Paro ก่อนไฟต์รวมเข็มขัดวันเสาร์ที่ 19 ธันวาคม ที่ Chase Center ซานฟรานซิสโก"
-    },
-    "de": {
-     "title": "Devin Haney will Liam Paros Offensive am Samstag ausbremsen",
-     "sum": "WBO-Weltergewichtschampion Devin Haney erläuterte, wie er die linke Hand von IBF-Champion Liam Paro neutralisieren will, vor ihrem Vereinigungskampf am Samstag, 19. Dezember, im Chase Center in San Francisco."
-    }
-   },
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r132300d821",
