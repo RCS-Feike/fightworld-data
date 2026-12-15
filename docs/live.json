@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-15T04:40:15+00:00",
+ "at": "2026-12-15T05:51:18+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-15T04:40:15+00:00",
+  "news": "2026-12-15T05:51:18+00:00",
   "cards": "2026-12-15T04:26:10+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
@@ -8594,6 +8594,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "raab2d344f2",
+   "org": "ONE",
+   "date": "2026-12-15",
+   "ts": 1797311838.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/how-to-watch-the-inner-circle-43-and-one-friday-fights-183-live-stream-start-times-full-fight-cards/",
+   "title": "How To Watch The Inner Circle 43 And ONE Friday Fights 183: Live Stream, Start Times, Full Fight Cards",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "r7a1a39ba11",
    "org": "ONE",
    "date": "2026-12-15",
@@ -9110,20 +9124,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r85e2108c7c",
-   "org": "ONE",
-   "date": "2026-12-14",
-   "ts": 1797251720.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/thought-i-had-him-out-jonathan-di-bella-reflects-on-explosive-world-title-defense-against-wang-junguang/",
-   "title": "‘Thought I Had Him Out’ – Jonathan Di Bella Reflects On Explosive World Title Defense Against Wang Junguang",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "rac98f5b012",
