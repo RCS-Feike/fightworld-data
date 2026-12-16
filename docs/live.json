@@ -1,12 +1,12 @@
 {
  "v": 1,
- "at": "2026-12-16T13:49:57+00:00",
+ "at": "2026-12-16T14:18:35+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
   "news": "2026-12-16T13:49:57+00:00",
-  "cards": "2026-12-16T11:13:14+00:00",
-  "events": "2026-12-16T01:59:21+00:00"
+  "cards": "2026-12-16T14:18:35+00:00",
+  "events": "2026-12-16T14:18:35+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
  "events": [
@@ -1631,18 +1631,33 @@
    "src": "2027 in Glory"
   },
   {
-   "id": "w-ufc-fight-night-302-0328",
-   "date": "2027-03-28",
+   "id": "w-ufc-fight-night-302-0320",
+   "date": "2027-03-20",
    "org": "UFC",
    "orgLabel": "UFC",
    "disc": "MMA",
    "title": "UFC Fight Night 302",
    "est": "19:00",
+   "venue": "The O2 Arena",
+   "city": "London",
+   "cc": "GB",
+   "tz": "Europe/London",
+   "wiki": "",
+   "src": "List of UFC events"
+  },
+  {
+   "id": "w-ufc-fight-night-303-0328",
+   "date": "2027-03-28",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC Fight Night 303",
+   "est": "19:00",
    "venue": "IG Arena",
    "city": "Nagoya",
    "cc": "JP",
    "tz": "Asia/Tokyo",
-   "wiki": "UFC Fight Night 302",
+   "wiki": "UFC Fight Night 303",
    "src": "List of UFC events"
   },
   {
@@ -2998,7 +3013,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-16T01:59:16+00:00"
+   "at": "2026-12-16T14:18:34+00:00"
   },
   "w-bkfsea-bruise-cruise-0123": {
    "fights": [
@@ -3096,7 +3111,7 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-16T01:59:16+00:00"
+   "at": "2026-12-16T14:18:34+00:00"
   },
   "w-k-1-dontaku-2026-0720": {
    "fights": [
@@ -6153,7 +6168,7 @@
    ],
    "done": false,
    "page": "2026 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-16T01:59:15+00:00"
+   "at": "2026-12-16T14:18:33+00:00"
   },
   "w-bkfc-95-newark-1017": {
    "fights": [
@@ -7827,7 +7842,7 @@
    ],
    "done": false,
    "page": "UFC 336",
-   "at": "2026-12-16T01:59:16+00:00"
+   "at": "2026-12-16T14:18:35+00:00"
   }
  },
  "champions": {
