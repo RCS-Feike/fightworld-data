@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-16T14:18:35+00:00",
+ "at": "2026-12-16T15:01:18+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-16T13:49:57+00:00",
+  "news": "2026-12-16T15:01:18+00:00",
   "cards": "2026-12-16T14:18:35+00:00",
   "events": "2026-12-16T14:18:35+00:00"
  },
@@ -8388,6 +8388,48 @@
  },
  "news": [
   {
+   "id": "r833f256dca",
+   "org": "UFC",
+   "date": "2026-12-16",
+   "ts": 1797433200.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/monthly-report-december-2026",
+   "title": "Monthly Report | December 2026",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "r19bdfdf566",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 1797431088.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/murat-gassiev-calls-for-an-end-to-the-wba-heavyweight-title-farce",
+   "title": "Murat Gassiev calls for an end to the WBA heavyweight title farce",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rd0f5c3adc7",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 1797429169.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/calzaghe-on-fury-performance-vs-joshua/",
+   "title": "Joe Calzaghe sums up Tyson Fury’s performance in Anthony Joshua defeat",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r5245ae39ee",
    "org": "Boksen",
    "date": "2026-12-16",
@@ -8738,20 +8780,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
-   "id": "r4bbd862468",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797374327.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/skye-nicolson-signs-extension-with-most-valuable-promotions",
-   "title": "Skye Nicolson signs extension with Most Valuable Promotions",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r63c8e77941",
    "org": "Boksen",
    "date": "2026-12-15",
@@ -8961,20 +8989,6 @@
    "lang": "en",
    "url": "https://www.worldboxingnews.com/deontay-wilder-bridgerweight-world-title/",
    "title": "Deontay Wilder Has World Title Option as 83lb Gap Is Questioned",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r186962fe8c",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797342321.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/fury-was-injured-for-joshua-says-trainer/",
-   "title": "Tyson Fury was injured in camp for Anthony Joshua fight says top trainer: “It had a major affect”",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -9215,67 +9229,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "r959cd40534",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797139980.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-results",
-   "title": "Main Card Results | UFC 335: Oliveira vs Lopes",
-   "spoiler": true,
-   "sum": "UFC.com overview of the main card results of UFC 335, headlined by Charles Oliveira vs Diego Lopes at T-Mobile Arena in Las Vegas on 12 December 2026.",
-   "tr": {
-    "nl": {
-     "title": "Uitslagen hoofdkaart | UFC 335: Oliveira vs Lopes",
-     "sum": "Overzicht van UFC.com met de uitslagen van de hoofdkaart van UFC 335, met Charles Oliveira tegen Diego Lopes als hoofdgevecht, in de T-Mobile Arena in Las Vegas op 12 december 2026."
-    },
-    "es": {
-     "title": "Resultados de la cartelera estelar | UFC 335: Oliveira vs Lopes",
-     "sum": "Resumen de UFC.com con los resultados de la cartelera estelar de UFC 335, encabezada por Charles Oliveira contra Diego Lopes, en el T-Mobile Arena de Las Vegas el 12 de diciembre de 2026."
-    },
-    "zh": {
-     "title": "主赛结果 | UFC 335：Oliveira vs Lopes",
-     "sum": "UFC.com汇总UFC 335主赛结果。该赛事于2026年12月12日在拉斯维加斯T-Mobile Arena举行，主赛为Charles Oliveira对阵Diego Lopes。"
-    },
-    "ar": {
-     "title": "نتائج البطاقة الرئيسية | UFC 335: Oliveira ضد Lopes",
-     "sum": "ملخص من UFC.com لنتائج البطاقة الرئيسية في UFC 335، التي تصدّرها نزال Charles Oliveira ضد Diego Lopes في T-Mobile Arena بلاس فيغاس يوم 12 ديسمبر 2026."
-    },
-    "pt": {
-     "title": "Resultados do card principal | UFC 335: Oliveira vs Lopes",
-     "sum": "Resumo do UFC.com com os resultados do card principal do UFC 335, com Charles Oliveira contra Diego Lopes na luta principal, na T-Mobile Arena, em Las Vegas, em 12 de dezembro de 2026."
-    },
-    "id": {
-     "title": "Hasil Main Card | UFC 335: Oliveira vs Lopes",
-     "sum": "Ringkasan UFC.com tentang hasil main card UFC 335, dengan laga utama Charles Oliveira melawan Diego Lopes, di T-Mobile Arena, Las Vegas, pada 12 Desember 2026."
-    },
-    "fr": {
-     "title": "Résultats de la carte principale | UFC 335 : Oliveira vs Lopes",
-     "sum": "Récapitulatif d'UFC.com des résultats de la carte principale de l'UFC 335, avec Charles Oliveira contre Diego Lopes en tête d'affiche, à la T-Mobile Arena de Las Vegas le 12 décembre 2026."
-    },
-    "ja": {
-     "title": "メインカード結果 | UFC 335：Oliveira vs Lopes",
-     "sum": "UFC.comによるUFC 335メインカードの結果まとめ。2026年12月12日、ラスベガスのT-Mobile Arenaで開催され、メインはCharles Oliveira対Diego Lopes。"
-    },
-    "ru": {
-     "title": "Результаты основного карда | UFC 335: Oliveira vs Lopes",
-     "sum": "Обзор UFC.com с результатами основного карда UFC 335 с главным боем Charles Oliveira против Diego Lopes в T-Mobile Arena в Лас-Вегасе 12 декабря 2026 года."
-    },
-    "th": {
-     "title": "ผลการแข่งขันคู่หลัก | UFC 335: Oliveira vs Lopes",
-     "sum": "สรุปผลการแข่งขันคู่หลักของ UFC 335 จาก UFC.com ซึ่งมีคู่เอก Charles Oliveira พบ Diego Lopes ที่ T-Mobile Arena ลาสเวกัส วันที่ 12 ธันวาคม 2026"
-    },
-    "de": {
-     "title": "Ergebnisse der Main Card | UFC 335: Oliveira vs Lopes",
-     "sum": "Überblick von UFC.com über die Ergebnisse der Main Card von UFC 335 mit Charles Oliveira gegen Diego Lopes als Hauptkampf in der T-Mobile Arena in Las Vegas am 12. Dezember 2026."
-    }
-   },
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
    "id": "r5cb265d1b1",
    "org": "UFC",
    "date": "2026-12-12",
@@ -9351,6 +9304,34 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "rce94ac4527",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121227/devin-haney-talks-vada-testing-for-liam-paro-fight-boxing-news-2026",
+   "title": "‘It all worked itself out’: Devin Haney talks VADA testing for Liam Paro fight",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rf3b66aff83",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121223/frank-warren-reacts-to-anthony-joshuas-win-over-tyson-fury-boxing-news-2026",
+   "title": "‘Very much an anticlimax’: Frank Warren reacts to Anthony Joshua’s win over Tyson Fury",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r6111d1ef28",
    "org": "Boksen",
    "date": "2026-12-14",
@@ -9401,34 +9382,6 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-news/121203/tim-tszyu-says-hes-still-determined-to-carry-on-after-knockout-loss-to-erislandy-lara-boxing-news-2026",
    "title": "‘So close, yet so far’: Tim Tszyu says he’s still determined to carry on after knockout loss to Erislandy Lara",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rfce1ae95f5",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-schedule/121197/how-to-watch-devin-haney-liam-paro-tony-yoka-miller-cacace-ball-khyzhiak-streaming-tv-schedule-boxing-news-2026",
-   "title": "Devin Haney vs Liam Paro, Yoka-Miller, Cacace-Ball, Khyzhniak, and more: Boxing schedule and previews for December 18-20, 2026",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r44a3d309ab",
-   "org": "Boksen",
-   "date": "2026-12-13",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121186/erislandy-lara-still-packs-punch-but-are-his-days-numbered-boxing-news-2026",
-   "title": "Erislandy Lara proves he still packs a punch, but are his days numbered?",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
