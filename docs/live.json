@@ -1,12 +1,12 @@
 {
  "v": 1,
- "at": "2026-12-16T16:12:21+00:00",
+ "at": "2026-12-16T17:23:31+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-16T16:12:21+00:00",
-  "cards": "2026-12-16T14:18:35+00:00",
-  "events": "2026-12-16T14:18:35+00:00"
+  "news": "2026-12-16T17:23:31+00:00",
+  "cards": "2026-12-16T17:23:31+00:00",
+  "events": "2026-12-16T17:23:31+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
  "events": [
@@ -1616,6 +1616,21 @@
    "src": "List of UFC events"
   },
   {
+   "id": "w-ufc-338-0313",
+   "date": "2027-03-13",
+   "org": "UFC",
+   "orgLabel": "UFC",
+   "disc": "MMA",
+   "title": "UFC 338",
+   "est": "19:00",
+   "venue": "Honda Center",
+   "city": "Anaheim",
+   "cc": "US",
+   "tz": "America/Los_Angeles",
+   "wiki": "",
+   "src": "List of UFC events"
+  },
+  {
    "id": "w-glory-rivals-8-0320",
    "date": "2027-03-20",
    "org": "Glory",
@@ -1642,7 +1657,7 @@
    "city": "London",
    "cc": "GB",
    "tz": "Europe/London",
-   "wiki": "",
+   "wiki": "UFC Fight Night 302",
    "src": "List of UFC events"
   },
   {
@@ -3013,7 +3028,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-16T14:18:34+00:00"
+   "at": "2026-12-16T17:23:27+00:00"
   },
   "w-bkfsea-bruise-cruise-0123": {
    "fights": [
@@ -3111,7 +3126,7 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-16T14:18:34+00:00"
+   "at": "2026-12-16T17:23:27+00:00"
   },
   "w-k-1-dontaku-2026-0720": {
    "fights": [
@@ -7842,7 +7857,7 @@
    ],
    "done": false,
    "page": "UFC 336",
-   "at": "2026-12-16T14:18:35+00:00"
+   "at": "2026-12-16T17:23:28+00:00"
   }
  },
  "champions": {
@@ -8388,6 +8403,104 @@
  },
  "news": [
   {
+   "id": "r9a66ef569b",
+   "org": "UFC",
+   "date": "2026-12-16",
+   "ts": 1797440663.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/16/borralho-vs-robocop-barber-vs-judice-announced-for-ufc-337/",
+   "title": "Borralho vs. Robocop, Barber vs. Judice Announced for UFC 337",
+   "spoiler": false,
+   "img": "img/5eba07c602c3.jpg",
+   "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
+  },
+  {
+   "id": "r7395379317",
+   "org": "ONE",
+   "date": "2026-12-16",
+   "ts": 1797440007.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/a-shark-in-the-water-olivia-bahsous-hunting-knockout-showcase-against-rabiatul-yunus-at-the-inner-circle-43/",
+   "title": "‘A Shark In The Water’ – Olivia Bahsous Hunting Knockout Showcase Against Rabiatul Yunus At The Inner Circle 43",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "rc1f8df4b63",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 1797439620.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/pasillas-tsutsumi-judging-review/",
+   "title": "Pasillas Demands Review of ‘Serious Injustice’ in Tsutsumi Loss",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rdffa28a944",
+   "org": "UFC",
+   "date": "2026-12-16",
+   "ts": 1797437861.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/16/ufc-returns-to-londons-o2-arena-on-march-20-2027/",
+   "title": "UFC Returns to London’s O2 Arena on March 20, 2027",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "r7cd830818f",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 1797437697.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/merhy-to-defend-wbc-bridgerweight-title-april-10/202732",
+   "title": "Merhy To Defend WBC Bridgerweight Title April 10",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rf9d33f4b4b",
+   "org": "BKFC",
+   "date": "2026-12-16",
+   "ts": 1797437637.0,
+   "src": "Combat Press",
+   "lang": "en",
+   "url": "https://combatpress.com/2026/12/lt-smash-nelson-found-his-home-in-bkb-bare-knuckle/?utm_source=rss&utm_medium=rss&utm_campaign=lt-smash-nelson-found-his-home-in-bkb-bare-knuckle",
+   "title": "LT ‘Smash’ Nelson Found His Home in BKB Bare Knuckle",
+   "spoiler": false,
+   "img": "img/2e8ddd576c75.jpg",
+   "cred": "Dmoore5556 · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Seminole_Hard_Rock_Hotel_%26_Casino_Hollywood_2_(June_2019).jpg"
+  },
+  {
+   "id": "r3b09b4b34c",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 1797437473.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/awsn-announces-live-boxing-broadcast-from-africa-on-christmas-eve/202729",
+   "title": "AWSN Announces Live Boxing Broadcast From Africa On Christmas Eve",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rd48d1d1d77",
    "org": "UFC",
    "date": "2026-12-16",
@@ -8696,20 +8809,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "rbd464e6482",
-   "org": "ONE",
-   "date": "2026-12-16",
-   "ts": 1797399496.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/i-will-protect-my-belt-aliff-aims-to-usher-in-undisputed-reign-against-abdallah-ondash-at-the-inner-circle-43/",
-   "title": "‘I Will Protect My Belt’ – Aliff Aims To Usher In Undisputed Reign Against Abdallah Ondash At The Inner Circle 43",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
    "id": "r7e621b3cff",
    "org": "Boksen",
    "date": "2026-12-16",
@@ -9009,20 +9108,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r86bd7d94dd",
-   "org": "BKFC",
-   "date": "2026-12-15",
-   "ts": 1797339692.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/lineker-stops-brandao-as-nicholson-halts-kalinin-at-iba-bare-knuckle-7-in-miami/202702",
-   "title": "Lineker Stops Brandao As Nicholson Halts Kalinin At IBA Bare Knuckle 7 In Miami",
-   "spoiler": true,
-   "img": "img/2e8ddd576c75.jpg",
-   "cred": "Dmoore5556 · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Seminole_Hard_Rock_Hotel_%26_Casino_Hollywood_2_(June_2019).jpg"
-  },
-  {
    "id": "ra82b721ed8",
    "org": "UFC",
    "date": "2026-12-15",
@@ -9045,20 +9130,6 @@
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/tyson-fury-vs-anthony-joshua-pulls-only-21-million-viewers-on-netflix/",
    "title": "Tyson Fury vs. Anthony Joshua Pulls Only 21 Million Viewers on Netflix",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "ra5b895d9bb",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797335478.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/adrien-broner-broke-again-23-left/",
-   "title": "Adrien Broner Claims He’s Lost Millions Again, Has Only $23 Left",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -9229,34 +9300,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
-   "id": "r5900392084",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121235/tyson-fury-vs-anthony-joshua-underwhelms-on-netflix-boxing-news-2026",
-   "title": "Tyson Fury vs Anthony Joshua underwhelms on Netflix when compared to their other boxing events",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r05d517e492",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121231/deontay-wilder-says-hes-still-affected-by-2020-fight-boxing-news-2026",
-   "title": "‘It changed my life’: Deontay Wilder says he’s still affected by 2020 Tyson Fury fight",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rce94ac4527",
    "org": "Boksen",
    "date": "2026-12-15",
@@ -9307,6 +9350,34 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-news/121211/turki-alalshikh-targets-oleksandr-usyk-vs-david-benavidez-fight-in-mexico-boxing-news-2026",
    "title": "Turki Alalshikh targets Mexico for proposed Oleksandr Usyk vs David Benavidez fight",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r20c4468c02",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121207/dana-white-expects-to-claim-eventual-win-over-rival-eddie-hearn-boxing-news-2026",
+   "title": "‘I’m going to wipe him out’: Dana White says he’ll claim eventual win over rival Eddie Hearn",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rc854c3c8f9",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121203/tim-tszyu-says-hes-still-determined-to-carry-on-after-knockout-loss-to-erislandy-lara-boxing-news-2026",
+   "title": "‘So close, yet so far’: Tim Tszyu says he’s still determined to carry on after knockout loss to Erislandy Lara",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
