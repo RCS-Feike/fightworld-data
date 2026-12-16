@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-16T06:43:04+00:00",
+ "at": "2026-12-16T07:54:23+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-16T06:43:04+00:00",
+  "news": "2026-12-16T07:54:23+00:00",
   "cards": "2026-12-16T05:03:54+00:00",
   "events": "2026-12-16T01:59:21+00:00"
  },
@@ -8373,6 +8373,20 @@
  },
  "news": [
   {
+   "id": "r26990730e7",
+   "org": "ONE",
+   "date": "2026-12-16",
+   "ts": 1797403759.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/3-under-the-radar-bouts-that-could-steal-the-show-at-one-fight-night-50/",
+   "title": "3 Under The Radar Bouts That Could Steal The Show At ONE Fight Night 50",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "rbd464e6482",
    "org": "ONE",
    "date": "2026-12-16",
@@ -8695,20 +8709,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r02f4f74e2f",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797356957.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/george-foreman-son-higher-ko-ratio/",
-   "title": "George Foreman’s 18-0 Son Has a Higher KO Ratio Than His Dad",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rf4fba3e812",
    "org": "UFC",
    "date": "2026-12-15",
@@ -8812,34 +8812,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "rbfe8fe5eb3",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797347636.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/netflix-fury-joshua-viewing-figures/",
-   "title": "Netflix Sets Hollow UK Record as Fury vs Joshua Flops Worldwide",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rd06fa14c06",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797343727.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/deontay-wilder-bridgerweight-world-title/",
-   "title": "Deontay Wilder Has World Title Option as 83lb Gap Is Questioned",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r186962fe8c",
    "org": "Boksen",
    "date": "2026-12-15",
@@ -8910,20 +8882,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rbd2448c2ff",
-   "org": "ONE",
-   "date": "2026-12-15",
-   "ts": 1797336205.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/features/make-this-generation-better-why-diogo-reis-wants-to-be-remembered-for-more-than-gold-at-one-fight-night-50/",
-   "title": "‘Make This Generation Better’ – Why Diogo Reis Wants To Be Remembered For More Than Gold At ONE Fight Night 50",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
    "id": "rfbfab5cd1a",
    "org": "Boksen",
    "date": "2026-12-15",
@@ -8932,20 +8890,6 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/atlas-on-wilders-performance-vs-bakole/",
    "title": "Teddy Atlas sums up Deontay Wilder’s current ability after vicious Martin Bakole KO",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "ra5b895d9bb",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797335478.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/adrien-broner-broke-again-23-left/",
-   "title": "Adrien Broner Claims He’s Lost Millions Again, Has Only $23 Left",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -9036,20 +8980,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "r88b3904908",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797271582.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/dana-white-vanhouter-first-defeat/",
-   "title": "Dana White’s US Heavyweight Hope Humbled by First Defeat",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r374a8a203d",
    "org": "UFC",
    "date": "2026-12-14",
@@ -9062,20 +8992,6 @@
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "r3a54c3d2fb",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 1797266188.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/deontay-wilder-hall-of-fame-debate/",
-   "title": "Deontay Wilder Getting Wiped Out Again Fuels Hall of Fame Debate",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r525b656862",
