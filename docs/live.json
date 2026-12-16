@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-16T11:27:29+00:00",
+ "at": "2026-12-16T12:38:28+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-16T11:27:29+00:00",
+  "news": "2026-12-16T12:38:28+00:00",
   "cards": "2026-12-16T11:13:14+00:00",
   "events": "2026-12-16T01:59:21+00:00"
  },
@@ -8373,6 +8373,76 @@
  },
  "news": [
   {
+   "id": "rf463e24e23",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 1797423824.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/joe-calzaghe-reveals-he-rejected-career-high-payday-to-return-against-chris-eubank-jnr",
+   "title": "Joe Calzaghe reveals he rejected career-high payday to return against Chris Eubank Jnr",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rb40cb46d64",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 1797423269.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/resultados-del-festival-wba-ko-drugs-organizado-en-brasil/202719",
+   "title": "Resultados del Festival WBA KO Drugs organizado en Brasil.",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rc93a49b55d",
+   "org": "ONE",
+   "date": "2026-12-16",
+   "ts": 1797422525.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/stay-one-step-ahead-diogo-reis-plans-to-outmaneuver-bebeto-oliveira-in-first-title-defense-at-one-fight-night-50/",
+   "title": "‘Stay One Step Ahead’ – Diogo Reis Plans To Outmaneuver Bebeto Oliveira In First Title Defense At ONE Fight Night 50",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "r577d63d0b5",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 1797421388.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/video-devin-haney-vs-liam-paro-preview-who-unifies-the-welterweight-titles/",
+   "title": "VIDEO: Devin Haney vs. Liam Paro Preview, Who Unifies the Welterweight Titles?",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r74ce9696f4",
+   "org": "ONE",
+   "date": "2026-12-16",
+   "ts": 1797420653.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/were-going-to-smash-each-other-viet-anh-do-promises-all-out-war-against-antonio-cesar-at-one-fight-night-50/",
+   "title": "‘We’re Going To Smash Each Other’ – Viet Anh Do Promises ‘All-Out War’ Against Antonio Cesar At ONE Fight Night 50",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "r3aae414858",
    "org": "Boksen",
    "date": "2026-12-16",
@@ -8553,20 +8623,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rcf12f9de37",
-   "org": "ONE",
-   "date": "2026-12-16",
-   "ts": 1797385262.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/features/carrillo-vs-anane-ii-4-keys-to-victory-in-one-featherweight-muay-thai-world-title-rematch-at-the-inner-circle-43/",
-   "title": "Carrillo Vs. Anane II: 4 Keys To Victory In ONE Featherweight Muay Thai World Title Rematch At The Inner Circle 43",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "raff5d184db",
@@ -8765,20 +8821,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "r6623847a7e",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797358166.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/tyson-fury-sparring-partner-jarrell-miller-suspects-injury-affected-anthony-joshua-defeat",
-   "title": "Tyson Fury sparring partner Jarrell Miller suspects injury affected Anthony Joshua defeat",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r02f4f74e2f",
    "org": "Boksen",
    "date": "2026-12-15",
@@ -8805,20 +8847,6 @@
    "img": "img/6edf73e678b8.jpg",
    "cred": "Dietmar Rabich · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_(Nevada,_USA),_The_Strip_--_2012_--_6232.jpg"
-  },
-  {
-   "id": "rf6074d2604",
-   "org": "ONE",
-   "date": "2026-12-15",
-   "ts": 1797354678.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/this-is-the-moment-abdallah-ondash-chases-historic-world-title-against-aliff-at-the-inner-circle-43/",
-   "title": "‘This Is The Moment’ – Abdallah Ondash Chases Historic World Title Against Aliff At The Inner Circle 43",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r653e8135b4",
@@ -8980,20 +9008,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r42cbf7c0bd",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797333866.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/tim-tszyu-promises-return-after-brutal-erislandy-lara-knockout/",
-   "title": "Tim Tszyu Promises Return After Brutal Erislandy Lara Knockout",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "ra49d83a1e3",
    "org": "UFC",
    "date": "2026-12-15",
@@ -9006,20 +9020,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "rcb8e5fe267",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797300048.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/wba-ko-drugs-delivers-a-boxing-festival-in-brazil/202689",
-   "title": "WBA KO Drugs Delivers A Boxing Festival In Brazil",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rb2e5995798",
