@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-16T09:05:08+00:00",
+ "at": "2026-12-16T10:16:12+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-16T09:05:08+00:00",
+  "news": "2026-12-16T10:16:12+00:00",
   "cards": "2026-12-16T08:08:22+00:00",
   "events": "2026-12-16T01:59:21+00:00"
  },
@@ -8373,6 +8373,20 @@
  },
  "news": [
   {
+   "id": "r11760eef33",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 1797415546.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/bellew-on-only-man-who-will-beat-dubois/",
+   "title": "Tony Bellew names the only heavyweight who will defeat Daniel Dubois in his current form",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "raa16a12737",
    "org": "Boksen",
    "date": "2026-12-16",
@@ -8946,20 +8960,6 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/moses-itauma-verdict-dubois-vs-parker/",
    "title": "Moses Itauma delivers KO verdict on Daniel Dubois vs Joseph Parker: “I feel like he might do it”",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rfbfab5cd1a",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797336114.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/atlas-on-wilders-performance-vs-bakole/",
-   "title": "Teddy Atlas sums up Deontay Wilder’s current ability after vicious Martin Bakole KO",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
