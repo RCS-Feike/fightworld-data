@@ -15,25 +15,11 @@
   "cards": "2026-12-16T20:28:37+00:00",
   "events": "2026-12-16T17:23:31+00:00"
  },
- "last_run": "2026-12-16T20:56:55+00:00",
- "last_changes": [
-  "news"
- ],
+ "last_run": "2026-12-16T21:11:04+00:00",
+ "last_changes": [],
  "errors": [],
  "log": [
-  "20:56:51 kaarten: 0 op wedstrijddag bekeken, 35 kaarten in totaal",
-  "20:56:51 news UFC.com: 6",
-  "20:56:51 news ONE Championship: 6",
-  "20:56:52 news Cageside Press: 5",
-  "20:56:52 news Boxing News: 6",
-  "20:56:52 news BoxingScene: 6",
-  "20:56:53 news World Boxing News: 6",
-  "20:56:53 news Boxing News 24: 6",
-  "20:56:53 news Fightnews: 3",
-  "20:56:54 news Combat Press: 4",
-  "20:56:55 news BJPenn.com: 6",
-  "20:56:55 news Bad Left Hook: 6",
-  "20:56:55 foto's: 7 bij evenement, 53 standaard, 2 nieuw gezocht",
-  "20:56:55 live.json bijgewerkt"
+  "21:11:04 kaarten: 0 op wedstrijddag bekeken, 35 kaarten in totaal",
+  "21:11:04 foto's: 7 bij evenement, 53 standaard, 0 nieuw gezocht"
  ]
 }
