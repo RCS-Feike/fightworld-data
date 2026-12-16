@@ -1,90 +1,15 @@
 {
  "v": 1,
- "at": "2026-12-16T00:48:11+00:00",
+ "at": "2026-12-16T01:59:21+00:00",
  "changed": {
-  "fighters": "2026-12-13T12:26:02+00:00",
+  "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-16T00:48:11+00:00",
-  "cards": "2026-12-15T22:54:31+00:00",
-  "events": "2026-12-14T00:44:11+00:00"
+  "news": "2026-12-16T01:59:21+00:00",
+  "cards": "2026-12-16T01:59:21+00:00",
+  "events": "2026-12-16T01:59:21+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
  "events": [
-  {
-   "id": "w-bkfc-91-naples-0718",
-   "date": "2026-07-18",
-   "org": "BKFC",
-   "orgLabel": "BKFC",
-   "disc": "Boksen",
-   "title": "BKFC 91 Naples: Hunt vs. Pugliesi",
-   "est": "20:00",
-   "venue": "Arena Flegrea",
-   "city": "Naples",
-   "cc": "IT",
-   "tz": "Europe/Rome",
-   "wiki": "2026 in Bare Knuckle Fighting Championship#BKFC 91 Naples: Hunt vs. Pugliesi",
-   "src": "2026 in Bare Knuckle Fighting Championship"
-  },
-  {
-   "id": "w-xtb-ksw-120-0718",
-   "date": "2026-07-18",
-   "org": "KSW",
-   "orgLabel": "KSW",
-   "disc": "MMA",
-   "title": "XTB KSW 120: Haratyk vs. Leśko 2",
-   "est": "20:00",
-   "venue": "Polsat Plus Arena",
-   "city": "Gdynia",
-   "cc": "PL",
-   "tz": "Europe/Warsaw",
-   "wiki": "2026 in Konfrontacja Sztuk Walki#XTB KSW 120: Haratyk vs. Leśko 2",
-   "src": "2026 in Konfrontacja Sztuk Walki"
-  },
-  {
-   "id": "w-pfl-austin-0718",
-   "date": "2026-07-18",
-   "org": "PFL",
-   "orgLabel": "PFL",
-   "disc": "MMA",
-   "title": "PFL Austin: Eblen vs. Kasanganay 2",
-   "est": "20:00",
-   "venue": "Moody Center",
-   "city": "Austin",
-   "cc": "US",
-   "tz": "America/Chicago",
-   "wiki": "",
-   "src": "List of Professional Fighters League events"
-  },
-  {
-   "id": "w-rizin-landmark-15-0718",
-   "date": "2026-07-18",
-   "org": "RIZIN",
-   "orgLabel": "RIZIN",
-   "disc": "MMA",
-   "title": "Rizin Landmark 15",
-   "est": "14:00",
-   "venue": "Hiroshima Prefectural Sports Center",
-   "city": "Hiroshima",
-   "cc": "JP",
-   "tz": "Asia/Tokyo",
-   "wiki": "2026 in Rizin Fighting Federation#Rizin Landmark 15",
-   "src": "2026 in Rizin Fighting Federation"
-  },
-  {
-   "id": "w-ufc-fight-night-0718",
-   "date": "2026-07-18",
-   "org": "UFC",
-   "orgLabel": "UFC",
-   "disc": "MMA",
-   "title": "UFC Fight Night: du Plessis vs. Usman",
-   "est": "19:00",
-   "venue": "Paycom Center",
-   "city": "Oklahoma City",
-   "cc": "US",
-   "tz": "America/Chicago",
-   "wiki": "",
-   "src": "List of UFC events"
-  },
   {
    "id": "w-k-1-dontaku-2026-0720",
    "date": "2026-07-20",
@@ -3006,6 +2931,17 @@
     {
      "sec": "main",
      "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 65
+     },
+     "a": "Jousef Moujahid",
+     "b": "Petru Morari",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
       "c": "H",
       "w": false,
       "kg": 95,
@@ -3062,7 +2998,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-15T10:35:27+00:00"
+   "at": "2026-12-16T01:59:16+00:00"
   },
   "w-bkfsea-bruise-cruise-0123": {
    "fights": [
@@ -3160,209 +3096,7 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-15T10:35:27+00:00"
-  },
-  "w-bkfc-91-naples-0718": {
-   "fights": [
-    {
-     "sec": "main",
-     "cls": {
-      "c": "",
-      "w": false,
-      "raw": "Ironweight 102 kg",
-      "kg": 102
-     },
-     "a": "Lorenzo Hunt",
-     "b": "Walter Pugliesi",
-     "awp": "Lorenzo Hunt",
-     "title": true,
-     "role": "main",
-     "m": "KO",
-     "r": 4,
-     "tm": "1:09",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "CR",
-      "w": false,
-      "kg": 93
-     },
-     "a": "Jindrich Byrtus",
-     "b": "Ernesto Papa",
-     "title": true,
-     "role": "co",
-     "m": "TKO",
-     "r": 2,
-     "tm": "2:00",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "LH",
-      "w": false,
-      "kg": 84
-     },
-     "a": "Tomas Melis",
-     "b": "Toni Estorer",
-     "title": true,
-     "role": "",
-     "m": "TKO",
-     "r": 2,
-     "tm": "0:25",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "M",
-      "w": false,
-      "kg": 79
-     },
-     "a": "Danny Christie",
-     "b": "Enzo Tobbia",
-     "role": ""
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "L",
-      "w": false,
-      "kg": 70
-     },
-     "a": "Jimmy Sweeney",
-     "b": "Nicholas Vescio",
-     "role": "",
-     "m": "TKO",
-     "r": 2,
-     "tm": "0:22",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "LH",
-      "w": false,
-      "kg": 84
-     },
-     "a": "Leonardo Damiani",
-     "b": "Andrea Bicchi",
-     "role": "",
-     "m": "TKO",
-     "r": 3,
-     "tm": "2:00",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "F",
-      "w": false,
-      "kg": 66
-     },
-     "a": "Dan Chapman",
-     "b": "Marco Giustarini",
-     "role": "",
-     "m": "KO",
-     "r": 2,
-     "tm": "0:08",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "CR",
-      "w": false,
-      "kg": 93
-     },
-     "a": "Arbi Chakaev",
-     "b": "Dominik Herold",
-     "role": "",
-     "m": "TKO",
-     "r": 1,
-     "tm": "0:44",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "LH",
-      "w": false,
-      "kg": 84
-     },
-     "a": "Gianni Melillo",
-     "b": "Dawid Chylinski",
-     "role": "",
-     "m": "TKO",
-     "r": 2,
-     "tm": "0:47",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "LH",
-      "w": false,
-      "kg": 84
-     },
-     "a": "Pawel Werszynin",
-     "b": "Ramy Elsayes",
-     "role": "",
-     "m": "KO",
-     "r": 1,
-     "tm": "1:04",
-     "win": "a"
-    },
-    {
-     "sec": "pre",
-     "cls": {
-      "c": "L",
-      "w": false,
-      "kg": 70
-     },
-     "a": "Cristian Sabbatini",
-     "b": "Charli Marta",
-     "m": "DEC",
-     "dt": "U",
-     "r": 5,
-     "tm": "2:00",
-     "win": "a"
-    },
-    {
-     "sec": "pre",
-     "cls": {
-      "c": "M",
-      "w": false,
-      "kg": 79
-     },
-     "a": "Cristian Brinzan",
-     "b": "Marco Saccaro",
-     "m": "KO",
-     "r": 1,
-     "tm": "1:12",
-     "win": "a"
-    },
-    {
-     "sec": "pre",
-     "cls": {
-      "c": "F",
-      "w": false,
-      "kg": 66
-     },
-     "a": "Guglielmo Gicco",
-     "b": "Antonio Moscatiello",
-     "m": "DEC",
-     "dt": "U",
-     "r": 5,
-     "tm": "2:00",
-     "win": "a"
-    }
-   ],
-   "done": true,
-   "page": "2026 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-12T23:40:32+00:00"
+   "at": "2026-12-16T01:59:16+00:00"
   },
   "w-k-1-dontaku-2026-0720": {
    "fights": [
@@ -6419,7 +6153,7 @@
    ],
    "done": false,
    "page": "2026 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-14T19:12:16+00:00"
+   "at": "2026-12-16T01:59:15+00:00"
   },
   "w-bkfc-95-newark-1017": {
    "fights": [
@@ -7988,6 +7722,112 @@
    "done": true,
    "page": "2026 in Glory",
    "at": "2026-12-12T23:40:40+00:00"
+  },
+  "w-ufc-336-0130": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "FL",
+      "w": false
+     },
+     "a": "Joshua Van",
+     "b": "Manel Kape",
+     "awp": "Joshua Van",
+     "bwp": "Manel Kape",
+     "title": true,
+     "role": "main"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false
+     },
+     "a": "Carlos Prates",
+     "b": "Michael Morales",
+     "awp": "Carlos Prates",
+     "bwp": "Michael Morales (fighter)",
+     "role": "co"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false
+     },
+     "a": "Lance Gibson Jr.",
+     "b": "Michael Johnson",
+     "bwp": "Michael Johnson (fighter)",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false
+     },
+     "a": "Tanner Boser",
+     "b": "José Montanha",
+     "awp": "Tanner Boser",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false
+     },
+     "a": "Marc-André Barriault",
+     "b": "Tresean Gore",
+     "awp": "Marc-André Barriault",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false
+     },
+     "a": "Gable Steveson",
+     "b": "Terrance Chatman",
+     "awp": "Gable Steveson",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "B",
+      "w": false
+     },
+     "a": "Serhiy Sidey",
+     "b": "Louis Lee Scott",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false
+     },
+     "a": "Cameron Nelson",
+     "b": "Sean Clancy Jr.",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false
+     },
+     "a": "Julien Leblanc",
+     "b": "Vlasto Čepo",
+     "role": ""
+    }
+   ],
+   "done": false,
+   "page": "UFC 336",
+   "at": "2026-12-16T01:59:16+00:00"
   }
  },
  "champions": {
@@ -8532,6 +8372,20 @@
   ]
  },
  "news": [
+  {
+   "id": "rcf12f9de37",
+   "org": "ONE",
+   "date": "2026-12-16",
+   "ts": 1797385262.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/features/carrillo-vs-anane-ii-4-keys-to-victory-in-one-featherweight-muay-thai-world-title-rematch-at-the-inner-circle-43/",
+   "title": "Carrillo Vs. Anane II: 4 Keys To Victory In ONE Featherweight Muay Thai World Title Rematch At The Inner Circle 43",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
   {
    "id": "raff5d184db",
    "org": "Boksen",
@@ -9106,20 +8960,6 @@
    "lang": "en",
    "url": "https://www.onefc.com/news/how-to-watch-the-inner-circle-43-and-one-friday-fights-183-live-stream-start-times-full-fight-cards/",
    "title": "How To Watch The Inner Circle 43 And ONE Friday Fights 183: Live Stream, Start Times, Full Fight Cards",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r7a1a39ba11",
-   "org": "ONE",
-   "date": "2026-12-15",
-   "ts": 1797305704.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/we-did-great-today-johan-estupinan-recaps-wild-rematch-with-johan-ghazali-at-the-inner-circle-42/",
-   "title": "‘We Did Great Today’ – Johan Estupinan Recaps Wild Rematch With Johan Ghazali At The Inner Circle 42",
    "spoiler": false,
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
@@ -10737,6 +10577,38 @@
   "Aliff Sor.Dechapan": {
    "wp": "Aliff_Sor.Dechapan",
    "born": "2004-02-04"
+  },
+  "Manel Kape": {
+   "wp": "Manel_Kape",
+   "cc": "AO",
+   "born": "1993-11-14"
+  },
+  "Carlos Prates": {
+   "wp": "Carlos_Prates",
+   "cc": "BR",
+   "born": "1993-08-17"
+  },
+  "Michael Morales": {
+   "wp": "Michael_Morales_(fighter)",
+   "cc": "EC",
+   "born": "1999-06-24",
+   "h": 190
+  },
+  "Michael Johnson": {
+   "wp": "Michael_Johnson_(fighter)",
+   "cc": "US",
+   "born": "1986-06-04",
+   "h": 178
+  },
+  "Tanner Boser": {
+   "wp": "Tanner_Boser",
+   "cc": "CA",
+   "born": "1991-08-02"
+  },
+  "Marc-André Barriault": {
+   "wp": "Marc-André_Barriault",
+   "cc": "CA",
+   "born": "1990-02-18"
   }
  },
  "tickets": []
