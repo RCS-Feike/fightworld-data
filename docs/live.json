@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-16T22:08:05+00:00",
+ "at": "2026-12-16T23:18:59+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-16T22:08:05+00:00",
+  "news": "2026-12-16T23:18:59+00:00",
   "cards": "2026-12-16T20:28:37+00:00",
   "events": "2026-12-16T17:23:31+00:00"
  },
@@ -8403,6 +8403,48 @@
  },
  "news": [
   {
+   "id": "r908ba2bdb4",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 1797462802.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/holly-holm/coach-holly-holm-done-with-boxing-uncertain-if-shell-fight-again/?utm_source=rss&utm_medium=rss&utm_campaign=coach-holly-holm-done-with-boxing-uncertain-if-shell-fight-again",
+   "title": "Coach: Holly Holm done with boxing, uncertain if she’ll fight again",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rb8b2f8f2c9",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 1797459909.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/deontay-wilder-blames-2020-tyson-fury-rematch-for-destroying-his-career/",
+   "title": "Deontay Wilder Blames 2020 Tyson Fury Rematch for Destroying His Career",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r126f8bffea",
+   "org": "UFC",
+   "date": "2026-12-16",
+   "ts": 1797459559.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/michelle-montague/michelle-montague-responds-critics-ufc-335-celebration-injury/?utm_source=rss&utm_medium=rss&utm_campaign=michelle-montague-responds-critics-ufc-335-celebration-injury",
+   "title": "Michelle Montague responds to critics of UFC 335 celebration after opponent’s injury",
+   "spoiler": false,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
    "id": "r9ffa6ac28b",
    "org": "UFC",
    "date": "2026-12-16",
@@ -8949,34 +8991,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rec45dfc625",
-   "org": "UFC",
-   "date": "2026-12-16",
-   "ts": 1797417791.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/alex-pereira/alex-pereira-admits-sergei-pavlovich-rocked-him-badly-at-ufc-335/?utm_source=rss&utm_medium=rss&utm_campaign=alex-pereira-admits-sergei-pavlovich-rocked-him-badly-at-ufc-335",
-   "title": "Alex Pereira admits Sergei Pavlovich rocked him badly at UFC 335",
-   "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "r38503ec236",
-   "org": "UFC",
-   "date": "2026-12-16",
-   "ts": 1797417369.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/bo-nickal/bo-nickal-pictures-big-next-fight-if-he-can-defeat-joe-pyfer-at-ufc-cleveland/?utm_source=rss&utm_medium=rss&utm_campaign=bo-nickal-pictures-big-next-fight-if-he-can-defeat-joe-pyfer-at-ufc-cleveland",
-   "title": "Bo Nickal pictures big next fight if he can defeat Joe Pyfer at UFC Cleveland",
-   "spoiler": true,
-   "img": "img/c57e01bd9104.jpg",
-   "cred": "Cards84664 · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Rocket_Mortgage_FieldHouse_(2).jpg"
-  },
-  {
    "id": "r11760eef33",
    "org": "Boksen",
    "date": "2026-12-16",
@@ -9083,20 +9097,6 @@
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/shane-fury-calls-tyson-fury-shot-to-bits-after-joshua-loss/",
    "title": "Shane Fury Calls Tyson Fury Shot to Bits After Joshua Loss",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rc0f335b672",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797376837.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/shakur-stevenson-forced-into-raymond-muratalla-title-defense-after-zuffa-exit/",
-   "title": "Shakur Stevenson Forced Into Raymond Muratalla Title Defense After Zuffa Exit",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
