@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-16T17:23:31+00:00",
+ "at": "2026-12-16T18:34:54+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-16T17:23:31+00:00",
+  "news": "2026-12-16T18:34:54+00:00",
   "cards": "2026-12-16T17:23:31+00:00",
   "events": "2026-12-16T17:23:31+00:00"
  },
@@ -8403,6 +8403,34 @@
  },
  "news": [
   {
+   "id": "r4eabcb65d9",
+   "org": "UFC",
+   "date": "2026-12-16",
+   "ts": 1797442140.0,
+   "src": "Combat Press",
+   "lang": "en",
+   "url": "https://combatpress.com/2026/12/ufc-zuffa-boxing-to-make-kazakhstan-debuts-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=ufc-zuffa-boxing-to-make-kazakhstan-debuts-in-2027",
+   "title": "UFC, Zuffa Boxing to Make Kazakhstan Debuts in 2027",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "r2a6d74be0f",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 1797442097.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/jarrell-miller-carries-tyson-furys-water-with-mystery-injury-claim/",
+   "title": "Jarrell Miller Carries Tyson Fury’s Water With Mystery Injury Claim",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r9a66ef569b",
    "org": "UFC",
    "date": "2026-12-16",
@@ -9122,20 +9150,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "r8f2d010f7f",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797338843.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/tyson-fury-vs-anthony-joshua-pulls-only-21-million-viewers-on-netflix/",
-   "title": "Tyson Fury vs. Anthony Joshua Pulls Only 21 Million Viewers on Netflix",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rb2e5995798",
    "org": "UFC",
    "date": "2026-12-14",
@@ -9239,65 +9253,32 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "r5cb265d1b1",
-   "org": "UFC",
-   "date": "2026-12-12",
-   "ts": 1797109140.0,
-   "src": "Combat Press",
+   "id": "r5900392084",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 0,
+   "src": "Bad Left Hook",
    "lang": "en",
-   "url": "https://combatpress.com/2026/12/ufc-335-oliveira-vs-lopes-results/?utm_source=rss&utm_medium=rss&utm_campaign=ufc-335-oliveira-vs-lopes-results",
-   "title": "UFC 335 Results: Lopes Starches Oliveira; Pereira Crushes Pavlovich",
-   "spoiler": true,
-   "sum": "At UFC 335 in Las Vegas on 12 December, Diego Lopes knocked out Charles Oliveira in the first round to take the BMF title, and Alex Pereira knocked out Sergei Pavlovich in round two.",
-   "tr": {
-    "nl": {
-     "title": "Uitslagen UFC 335: Lopes slaat Oliveira neer; Pereira verplettert Pavlovich",
-     "sum": "Op UFC 335 in Las Vegas op 12 december sloeg Diego Lopes Charles Oliveira in ronde één knock-out en pakte de BMF-titel; Alex Pereira sloeg Sergei Pavlovich in ronde twee knock-out."
-    },
-    "es": {
-     "title": "Resultados de UFC 335: Lopes tumba a Oliveira; Pereira aplasta a Pavlovich",
-     "sum": "En UFC 335, en Las Vegas, el 12 de diciembre, Diego Lopes noqueó a Charles Oliveira en el primer asalto y ganó el título BMF, y Alex Pereira noqueó a Sergei Pavlovich en el segundo."
-    },
-    "zh": {
-     "title": "UFC 335 赛果：Lopes 击倒 Oliveira；Pereira 重创 Pavlovich",
-     "sum": "12月12日拉斯维加斯 UFC 335 上，Diego Lopes 首回合 KO Charles Oliveira 夺得 BMF 金腰带，Alex Pereira 第二回合 KO Sergei Pavlovich。"
-    },
-    "ar": {
-     "title": "نتائج UFC 335: Lopes يسقط Oliveira وPereira يسحق Pavlovich",
-     "sum": "في UFC 335 بلاس فيغاس يوم 12 ديسمبر، أسقط Diego Lopes منافسه Charles Oliveira بالضربة القاضية في الجولة الأولى ونال لقب BMF، فيما أسقط Alex Pereira منافسه Sergei Pavlovich في الجولة الثانية."
-    },
-    "pt": {
-     "title": "Resultados do UFC 335: Lopes apaga Oliveira; Pereira esmaga Pavlovich",
-     "sum": "No UFC 335, em Las Vegas, em 12 de dezembro, Diego Lopes nocauteou Charles Oliveira no 1º round e ficou com o título BMF, e Alex Pereira nocauteou Sergei Pavlovich no 2º round."
-    },
-    "id": {
-     "title": "Hasil UFC 335: Lopes tumbangkan Oliveira; Pereira hancurkan Pavlovich",
-     "sum": "Di UFC 335 di Las Vegas pada 12 Desember, Diego Lopes meng-KO Charles Oliveira di ronde pertama dan merebut gelar BMF, sementara Alex Pereira meng-KO Sergei Pavlovich di ronde kedua."
-    },
-    "fr": {
-     "title": "Résultats UFC 335 : Lopes foudroie Oliveira, Pereira écrase Pavlovich",
-     "sum": "À l'UFC 335 à Las Vegas le 12 décembre, Diego Lopes a mis KO Charles Oliveira au premier round pour remporter le titre BMF, et Alex Pereira a mis KO Sergei Pavlovich au deuxième round."
-    },
-    "ja": {
-     "title": "UFC 335 結果：Lopes が Oliveira を沈め、Pereira が Pavlovich を粉砕",
-     "sum": "12月12日にラスベガスで行われた UFC 335 で、Diego Lopes が Charles Oliveira を1回 KO し BMF 王座を獲得、Alex Pereira が Sergei Pavlovich を2回 KO した。"
-    },
-    "ru": {
-     "title": "Итоги UFC 335: Lopes вырубил Oliveira, Pereira сокрушил Pavlovich",
-     "sum": "На UFC 335 в Лас-Вегасе 12 декабря Diego Lopes нокаутировал Charles Oliveira в первом раунде и завоевал титул BMF, а Alex Pereira нокаутировал Sergei Pavlovich во втором раунде."
-    },
-    "th": {
-     "title": "ผล UFC 335: Lopes น็อก Oliveira; Pereira ถล่ม Pavlovich",
-     "sum": "ในศึก UFC 335 ที่ลาสเวกัสเมื่อ 12 ธันวาคม Diego Lopes น็อก Charles Oliveira ในยกแรกคว้าเข็มขัด BMF และ Alex Pereira น็อก Sergei Pavlovich ในยกสอง"
-    },
-    "de": {
-     "title": "UFC-335-Ergebnisse: Lopes schickt Oliveira zu Boden, Pereira zerlegt Pavlovich",
-     "sum": "Bei UFC 335 in Las Vegas am 12. Dezember schlug Diego Lopes Charles Oliveira in Runde eins k.o. und holte den BMF-Titel; Alex Pereira schlug Sergei Pavlovich in Runde zwei k.o."
-    }
-   },
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+   "url": "https://www.badlefthook.com/boxing-news/121235/tyson-fury-vs-anthony-joshua-underwhelms-on-netflix-boxing-news-2026",
+   "title": "Tyson Fury vs Anthony Joshua underwhelms on Netflix when compared to their other boxing events",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r05d517e492",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121231/deontay-wilder-says-hes-still-affected-by-2020-fight-boxing-news-2026",
+   "title": "‘It changed my life’: Deontay Wilder says he’s still affected by 2020 Tyson Fury fight",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rce94ac4527",
@@ -9350,34 +9331,6 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-news/121211/turki-alalshikh-targets-oleksandr-usyk-vs-david-benavidez-fight-in-mexico-boxing-news-2026",
    "title": "Turki Alalshikh targets Mexico for proposed Oleksandr Usyk vs David Benavidez fight",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r20c4468c02",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121207/dana-white-expects-to-claim-eventual-win-over-rival-eddie-hearn-boxing-news-2026",
-   "title": "‘I’m going to wipe him out’: Dana White says he’ll claim eventual win over rival Eddie Hearn",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rc854c3c8f9",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121203/tim-tszyu-says-hes-still-determined-to-carry-on-after-knockout-loss-to-erislandy-lara-boxing-news-2026",
-   "title": "‘So close, yet so far’: Tim Tszyu says he’s still determined to carry on after knockout loss to Erislandy Lara",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
