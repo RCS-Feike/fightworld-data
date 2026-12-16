@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-16T15:01:18+00:00",
+ "at": "2026-12-16T16:12:21+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-16T15:01:18+00:00",
+  "news": "2026-12-16T16:12:21+00:00",
   "cards": "2026-12-16T14:18:35+00:00",
   "events": "2026-12-16T14:18:35+00:00"
  },
@@ -8388,6 +8388,62 @@
  },
  "news": [
   {
+   "id": "rd48d1d1d77",
+   "org": "UFC",
+   "date": "2026-12-16",
+   "ts": 1797436174.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/ufc-returns-london-electric-night-o2-march-20",
+   "title": "UFC RETURNS TO LONDON FOR AN ELECTRIC NIGHT AT THE O2 ON MARCH 20",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "r4eb79827ee",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 1797435883.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/inoue-looks-to-confirm-march-opponent/",
+   "title": "Naoya Inoue says he ‘doesn’t fear risk’ as he is set to move up and face unbeaten champion",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "ra73a3a88bb",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 1797435515.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/malik-scott-identifies-the-next-great-american-heavyweight",
+   "title": "Malik Scott identifies the next great American heavyweight",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r644bf4b09f",
+   "org": "ONE",
+   "date": "2026-12-16",
+   "ts": 1797434585.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/this-time-its-different-nico-carrillo-ready-to-rewrite-the-ending-against-nabil-anane-at-the-inner-circle-43/",
+   "title": "‘This Time It’s Different’ – Nico Carrillo Ready To Rewrite The Ending Against Nabil Anane At The Inner Circle 43",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "r833f256dca",
    "org": "UFC",
    "date": "2026-12-16",
@@ -8682,20 +8738,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rb79f435aaa",
-   "org": "ONE",
-   "date": "2026-12-16",
-   "ts": 1797395613.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/finish-her-with-a-single-strike-kana-yu-yau-pui-fire-shots-ahead-of-heated-rematch-at-one-fight-night-50/",
-   "title": "‘Finish Her With A Single Strike’ – Kana, Yu Yau Pui Fire Shots Ahead Of Heated Rematch At ONE Fight Night 50",
-   "spoiler": true,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
    "id": "r776f8a9126",
    "org": "Boksen",
    "date": "2026-12-16",
@@ -8746,20 +8788,6 @@
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/shakur-stevenson-forced-into-raymond-muratalla-title-defense-after-zuffa-exit/",
    "title": "Shakur Stevenson Forced Into Raymond Muratalla Title Defense After Zuffa Exit",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rd32d1f0fb9",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797375348.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/vasiliy-lomachenko-ranked-by-wbo-poised-to-pursue-undisputed",
-   "title": "Vasiliy Lomachenko ranked by WBO, poised to pursue undisputed",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8844,20 +8872,6 @@
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/andy-hiraoka-gets-recycled-opponent-ricardo-salas-as-zuffa-protects-hitchins/",
    "title": "Andy Hiraoka Gets Recycled Opponent Ricardo Salas as Zuffa Protects Hitchins",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r73e0be0dcb",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797362957.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/features/nonito-donaire-on-training-edwards/",
-   "title": "How Nonito Donaire is rebuilding Charlie Edwards from the inside out",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -9051,20 +9065,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "ra49d83a1e3",
-   "org": "UFC",
-   "date": "2026-12-15",
-   "ts": 1797302393.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/14/ufc-zuffa-boxing-debut-kazakhstan-in-2027/",
-   "title": "UFC, Zuffa Boxing to Debut in Kazakhstan in 2027",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
    "id": "rb2e5995798",
    "org": "UFC",
    "date": "2026-12-14",
@@ -9102,67 +9102,6 @@
    "url": "https://www.ufc.com/news/dana-white-ufc-335-thoughts-2026-zuffa-boxings-first-year-more",
    "title": "Dana White On UFC 335, Thoughts On 2026, Zuffa Boxing’s First Year + More",
    "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "r525b656862",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797186780.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/the-bigger-picture-ufc-335-oliveira-vs-lopes",
-   "title": "The Bigger Picture | UFC 335: Oliveira vs Lopes",
-   "spoiler": false,
-   "sum": "UFC.com's photo recap of UFC 335 at T-Mobile Arena in Las Vegas on 12 December, headlined by Charles Oliveira vs Diego Lopes, with Alex Pereira vs Sergei Pavlovich as the co-main event.",
-   "tr": {
-    "nl": {
-     "title": "Het grotere plaatje | UFC 335: Oliveira vs Lopes",
-     "sum": "Fotoverslag van UFC.com van UFC 335 in de T-Mobile Arena in Las Vegas op 12 december, met Charles Oliveira tegen Diego Lopes als hoofdgevecht en Alex Pereira tegen Sergei Pavlovich als co-main event."
-    },
-    "es": {
-     "title": "La imagen completa | UFC 335: Oliveira vs Lopes",
-     "sum": "Resumen fotográfico de UFC.com de UFC 335 en el T-Mobile Arena de Las Vegas el 12 de diciembre, con Charles Oliveira vs Diego Lopes como estelar y Alex Pereira vs Sergei Pavlovich como coestelar."
-    },
-    "zh": {
-     "title": "全景回顾 | UFC 335：Oliveira对Lopes",
-     "sum": "UFC.com对12月12日在拉斯维加斯T-Mobile Arena举行的UFC 335的图片回顾，主赛为Charles Oliveira对Diego Lopes，联合主赛为Alex Pereira对Sergei Pavlovich。"
-    },
-    "ar": {
-     "title": "الصورة الأكبر | UFC 335: Oliveira ضد Lopes",
-     "sum": "ملخص مصور من UFC.com لحدث UFC 335 في T-Mobile Arena بلاس فيغاس يوم 12 ديسمبر، بنزال رئيسي بين Charles Oliveira وDiego Lopes ونزال مشارك بين Alex Pereira وSergei Pavlovich."
-    },
-    "pt": {
-     "title": "O panorama completo | UFC 335: Oliveira x Lopes",
-     "sum": "Resumo em fotos do UFC.com do UFC 335 na T-Mobile Arena, em Las Vegas, em 12 de dezembro, com Charles Oliveira x Diego Lopes na luta principal e Alex Pereira x Sergei Pavlovich na co-principal."
-    },
-    "id": {
-     "title": "Gambaran besar | UFC 335: Oliveira vs Lopes",
-     "sum": "Rangkuman foto UFC.com dari UFC 335 di T-Mobile Arena, Las Vegas, 12 Desember, dengan laga utama Charles Oliveira vs Diego Lopes dan laga co-main Alex Pereira vs Sergei Pavlovich."
-    },
-    "fr": {
-     "title": "Vue d'ensemble | UFC 335 : Oliveira contre Lopes",
-     "sum": "Récap photo d'UFC.com de l'UFC 335 à la T-Mobile Arena de Las Vegas le 12 décembre, avec Charles Oliveira contre Diego Lopes en tête d'affiche et Alex Pereira contre Sergei Pavlovich en co-main event."
-    },
-    "ja": {
-     "title": "ビガー・ピクチャー | UFC 335：Oliveira対Lopes",
-     "sum": "12月12日にラスベガスのT-Mobile Arenaで行われたUFC 335のUFC.comによる写真リポート。メインはCharles Oliveira対Diego Lopes、セミメインはAlex Pereira対Sergei Pavlovich。"
-    },
-    "ru": {
-     "title": "Общая картина | UFC 335: Oliveira против Lopes",
-     "sum": "Фоторепортаж UFC.com с UFC 335 на T-Mobile Arena в Лас-Вегасе 12 декабря: главный бой Charles Oliveira против Diego Lopes, со-главный — Alex Pereira против Sergei Pavlovich."
-    },
-    "th": {
-     "title": "ภาพรวม | UFC 335: Oliveira vs Lopes",
-     "sum": "ภาพสรุปจาก UFC.com ของศึก UFC 335 ที่ T-Mobile Arena ลาสเวกัส 12 ธันวาคม คู่เอก Charles Oliveira พบ Diego Lopes และคู่รอง Alex Pereira พบ Sergei Pavlovich"
-    },
-    "de": {
-     "title": "Das große Ganze | UFC 335: Oliveira vs Lopes",
-     "sum": "Fotorückblick von UFC.com auf UFC 335 in der T-Mobile Arena in Las Vegas am 12. Dezember, mit Charles Oliveira gegen Diego Lopes als Hauptkampf und Alex Pereira gegen Sergei Pavlovich als Co-Main-Event."
-    }
-   },
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
@@ -9290,18 +9229,32 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
-   "id": "r215c2b211c",
-   "org": "UFC",
-   "date": "2026-12-12",
-   "ts": 1797102096.0,
-   "src": "Combat Press",
+   "id": "r5900392084",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 0,
+   "src": "Bad Left Hook",
    "lang": "en",
-   "url": "https://combatpress.com/2026/12/five-mens-flyweight-prospects-the-ufc-should-sign-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=five-mens-flyweight-prospects-the-ufc-should-sign-in-2027",
-   "title": "Five Men’s Flyweight Prospects the UFC Should Sign in 2027",
+   "url": "https://www.badlefthook.com/boxing-news/121235/tyson-fury-vs-anthony-joshua-underwhelms-on-netflix-boxing-news-2026",
+   "title": "Tyson Fury vs Anthony Joshua underwhelms on Netflix when compared to their other boxing events",
    "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r05d517e492",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121231/deontay-wilder-says-hes-still-affected-by-2020-fight-boxing-news-2026",
+   "title": "‘It changed my life’: Deontay Wilder says he’s still affected by 2020 Tyson Fury fight",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rce94ac4527",
@@ -9354,34 +9307,6 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-news/121211/turki-alalshikh-targets-oleksandr-usyk-vs-david-benavidez-fight-in-mexico-boxing-news-2026",
    "title": "Turki Alalshikh targets Mexico for proposed Oleksandr Usyk vs David Benavidez fight",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r20c4468c02",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121207/dana-white-expects-to-claim-eventual-win-over-rival-eddie-hearn-boxing-news-2026",
-   "title": "‘I’m going to wipe him out’: Dana White says he’ll claim eventual win over rival Eddie Hearn",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rc854c3c8f9",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121203/tim-tszyu-says-hes-still-determined-to-carry-on-after-knockout-loss-to-erislandy-lara-boxing-news-2026",
-   "title": "‘So close, yet so far’: Tim Tszyu says he’s still determined to carry on after knockout loss to Erislandy Lara",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
