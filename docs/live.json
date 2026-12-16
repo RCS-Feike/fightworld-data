@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-16T07:54:23+00:00",
+ "at": "2026-12-16T09:05:08+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-16T07:54:23+00:00",
-  "cards": "2026-12-16T05:03:54+00:00",
+  "news": "2026-12-16T09:05:08+00:00",
+  "cards": "2026-12-16T08:08:22+00:00",
   "events": "2026-12-16T01:59:21+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8373,6 +8373,48 @@
  },
  "news": [
   {
+   "id": "raa16a12737",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 1797411453.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/deontay-wilder-emotional-livestream/",
+   "title": "Deontay Wilder Reopens Deep Wounds in Emotional Livestream",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r100da6c857",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 1797408693.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/wilder-on-retirement-after-bakole/",
+   "title": "Deontay Wilder addresses retirement after devastating Martin Bakole KO defeat",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r2c6684416b",
+   "org": "ONE",
+   "date": "2026-12-16",
+   "ts": 1797407962.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/how-to-watch-one-fight-night-50-bravo-vs-kouyate-live-stream-start-time-full-fight-card/",
+   "title": "How To Watch ONE Fight Night 50: Bravo Vs. Kouyate – Live Stream, Start Time, Full Fight Card",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "r26990730e7",
    "org": "ONE",
    "date": "2026-12-16",
@@ -8709,6 +8751,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
+   "id": "r02f4f74e2f",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797356957.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/george-foreman-son-higher-ko-ratio/",
+   "title": "George Foreman’s 18-0 Son Has a Higher KO Ratio Than His Dad",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rf4fba3e812",
    "org": "UFC",
    "date": "2026-12-15",
@@ -8798,18 +8854,32 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "r95b49a5205",
-   "org": "ONE",
+   "id": "rbfe8fe5eb3",
+   "org": "Boksen",
    "date": "2026-12-15",
-   "ts": 1797349555.0,
-   "src": "ONE Championship",
+   "ts": 1797347636.0,
+   "src": "World Boxing News",
    "lang": "en",
-   "url": "https://www.onefc.com/news/hell-run-into-a-wall-ricardo-bravo-sends-warning-to-bampara-kouyate-ahead-of-one-fight-night-50-main-event/",
-   "title": "‘He’ll Run Into A Wall’ – Ricardo Bravo Sends Warning To Bampara Kouyate Ahead Of ONE Fight Night 50 Main Event",
+   "url": "https://www.worldboxingnews.com/netflix-fury-joshua-viewing-figures/",
+   "title": "Netflix Sets Hollow UK Record as Fury vs Joshua Flops Worldwide",
    "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rd06fa14c06",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797343727.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/deontay-wilder-bridgerweight-world-title/",
+   "title": "Deontay Wilder Has World Title Option as 83lb Gap Is Questioned",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r186962fe8c",
@@ -8896,6 +8966,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
+   "id": "ra5b895d9bb",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797335478.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/adrien-broner-broke-again-23-left/",
+   "title": "Adrien Broner Claims He’s Lost Millions Again, Has Only $23 Left",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r42cbf7c0bd",
    "org": "Boksen",
    "date": "2026-12-15",
@@ -8904,20 +8988,6 @@
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/tim-tszyu-promises-return-after-brutal-erislandy-lara-knockout/",
    "title": "Tim Tszyu Promises Return After Brutal Erislandy Lara Knockout",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r69036fe86f",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797328476.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/dave-allen-on-itauma-makhmudov/",
-   "title": "Dave Allen predicts KO in Moses Itauma vs Makhmudov after losing to the Russian: “Very tough”",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8978,6 +9048,20 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "r88b3904908",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 1797271582.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/dana-white-vanhouter-first-defeat/",
+   "title": "Dana White’s US Heavyweight Hope Humbled by First Defeat",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r374a8a203d",
