@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-16T19:45:52+00:00",
+ "at": "2026-12-16T20:56:55+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-16T19:45:52+00:00",
-  "cards": "2026-12-16T17:23:31+00:00",
+  "news": "2026-12-16T20:56:55+00:00",
+  "cards": "2026-12-16T20:28:37+00:00",
   "events": "2026-12-16T17:23:31+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8403,6 +8403,76 @@
  },
  "news": [
   {
+   "id": "r14bc55205f",
+   "org": "UFC",
+   "date": "2026-12-16",
+   "ts": 1797454481.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/16/undefeated-contender-series-stars-added-ufc-337-card/",
+   "title": "Pair of Undefeated Contender Series Stars Added to UFC 337",
+   "spoiler": false,
+   "img": "img/5eba07c602c3.jpg",
+   "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
+  },
+  {
+   "id": "rfb525fdd5d",
+   "org": "UFC",
+   "date": "2026-12-16",
+   "ts": 1797453024.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/ufc/arman-tsarukyan-promises-ufc-title-fight-will-be-announced-soon-they-just-gotta-confirm-it/?utm_source=rss&utm_medium=rss&utm_campaign=arman-tsarukyan-promises-ufc-title-fight-will-be-announced-soon-they-just-gotta-confirm-it",
+   "title": "Arman Tsarukyan promises UFC title fight will be announced soon: “They just gotta confirm it”",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "rd186d5e799",
+   "org": "UFC",
+   "date": "2026-12-16",
+   "ts": 1797452719.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/16/despite-scary-ufc-335-finish-jacqueline-cavalcanti-escapes-injury-questions-harrisons-denial/",
+   "title": "Despite Scary UFC 335 Finish, Jacqueline Cavalcanti Escapes Injury, Questions Harrison’s Denial",
+   "spoiler": true,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "r46dd1fa726",
+   "org": "UFC",
+   "date": "2026-12-16",
+   "ts": 1797451200.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/ufc-returns-orlando-action-packed-card",
+   "title": "UFC RETURNS TO ORLANDO WITH ACTION-PACKED CARD",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "r52c192678f",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 1797450647.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/matchroom-takes-control-of-shakur-stevenson-vs-raymond-muratalla-for-march-in-the-u-s/",
+   "title": "Matchroom Takes Control of Shakur Stevenson vs. Raymond Muratalla for March in the U.S.",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r3df22cfb07",
    "org": "UFC",
    "date": "2026-12-16",
@@ -8411,6 +8481,20 @@
    "lang": "en",
    "url": "https://www.bjpenn.com/mma-news/ufc/rising-ufc-ko-artist-welcomes-fight-with-old-marvin-vettori-if-they-want-to-see-me-kill-him/?utm_source=rss&utm_medium=rss&utm_campaign=rising-ufc-ko-artist-welcomes-fight-with-old-marvin-vettori-if-they-want-to-see-me-kill-him",
    "title": "Rising UFC KO artist welcomes fight with ‘old’ Marvin Vettori: “If they want to see me kill him”",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "r19973ebbab",
+   "org": "UFC",
+   "date": "2026-12-16",
+   "ts": 1797449400.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/ufc-partners-brands-and-nonprofit-organizations-support-youth-and-veterans-part-ufc-334-fight",
+   "title": "UFC Partners With Brands And Nonprofit Organizations To Support Youth And Veterans As Part Of UFC 334 Fight Week",
    "spoiler": false,
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
@@ -8963,20 +9047,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rdf2256b8ed",
-   "org": "UFC",
-   "date": "2026-12-15",
-   "ts": 1797375077.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/jon-jones/jon-jones-praises-alex-pereira-ufc-335-fighter-learn-performance/?utm_source=rss&utm_medium=rss&utm_campaign=jon-jones-praises-alex-pereira-ufc-335-fighter-learn-performance",
-   "title": "Jon Jones praises Alex Pereira after UFC 335 KO, says fighters can ‘learn’ from his performance",
-   "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
    "id": "r63c8e77941",
    "org": "Boksen",
    "date": "2026-12-15",
@@ -9005,20 +9075,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
   },
   {
-   "id": "r292e6c0b31",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797367989.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/andy-hiraoka-gets-recycled-opponent-ricardo-salas-as-zuffa-protects-hitchins/",
-   "title": "Andy Hiraoka Gets Recycled Opponent Ricardo Salas as Zuffa Protects Hitchins",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "reae37cff88",
    "org": "UFC",
    "date": "2026-12-15",
@@ -9045,20 +9101,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rf4fba3e812",
-   "org": "UFC",
-   "date": "2026-12-15",
-   "ts": 1797355822.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/15/manon-fiorot-wang-cong-announced-ufc-cleveland/",
-   "title": "Manon Fiorot vs. Wang Cong Title Challenger Battle Announced for UFC Cleveland",
-   "spoiler": false,
-   "img": "img/6edf73e678b8.jpg",
-   "cred": "Dietmar Rabich · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_(Nevada,_USA),_The_Strip_--_2012_--_6232.jpg"
   },
   {
    "id": "r653e8135b4",
@@ -9164,123 +9206,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "rb4e2f6b711",
-   "org": "UFC",
-   "date": "2026-12-14",
-   "ts": 1797278891.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/ufc-and-zuffa-boxing-stage-first-events-kazakhstan-under-new-multi-year-partnership",
-   "title": "UFC AND ZUFFA BOXING TO STAGE FIRST EVENTS IN KAZAKHSTAN UNDER NEW MULTI-YEAR PARTNERSHIP",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r374a8a203d",
-   "org": "UFC",
-   "date": "2026-12-14",
-   "ts": 1797267351.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/dana-white-ufc-335-thoughts-2026-zuffa-boxings-first-year-more",
-   "title": "Dana White On UFC 335, Thoughts On 2026, Zuffa Boxing’s First Year + More",
-   "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "r57b90d1e86",
-   "org": "UFC",
-   "date": "2026-12-13",
-   "ts": 1797186350.0,
-   "src": "Combat Press",
-   "lang": "en",
-   "url": "https://combatpress.com/2026/12/ben-willeford-is-putting-everything-into-ufc-cleveland/?utm_source=rss&utm_medium=rss&utm_campaign=ben-willeford-is-putting-everything-into-ufc-cleveland",
-   "title": "Ben Willeford Is Putting Everything Into UFC Cleveland",
-   "spoiler": false,
-   "sum": "Unbeaten flyweight Ben Willeford (7-0), who trains at Strong Style in Cleveland, wants to make his UFC debut at UFC Cleveland at Rocket Arena on 13 February 2027. He has no bout booked yet.",
-   "tr": {
-    "nl": {
-     "title": "Ben Willeford zet alles op UFC Cleveland",
-     "sum": "De ongeslagen vlieggewicht Ben Willeford (7-0), die traint bij Strong Style in Cleveland, wil zijn UFC-debuut maken op UFC Cleveland in de Rocket Arena op 13 februari 2027. Hij heeft nog geen gevecht."
-    },
-    "es": {
-     "title": "Ben Willeford lo apuesta todo a UFC Cleveland",
-     "sum": "El peso mosca invicto Ben Willeford (7-0), que entrena en Strong Style en Cleveland, quiere debutar en UFC en UFC Cleveland, en el Rocket Arena, el 13 de febrero de 2027. Aún no tiene pelea pactada."
-    },
-    "zh": {
-     "title": "Ben Willeford全力争取UFC克利夫兰站",
-     "sum": "在克利夫兰Strong Style训练的不败蝇量级选手Ben Willeford（7-0）希望于2027年2月13日在Rocket Arena举行的UFC克利夫兰站完成UFC首秀。他目前尚无对手。"
-    },
-    "ar": {
-     "title": "Ben Willeford يضع كل شيء في UFC Cleveland",
-     "sum": "يريد مقاتل وزن الذبابة غير المهزوم Ben Willeford (7-0)، الذي يتدرب في Strong Style بكليفلاند، خوض أول نزال له في UFC ضمن UFC Cleveland في Rocket Arena يوم 13 فبراير 2027. لم يُحدَّد له نزال بعد."
-    },
-    "pt": {
-     "title": "Ben Willeford aposta tudo no UFC Cleveland",
-     "sum": "O peso-mosca invicto Ben Willeford (7-0), que treina na Strong Style, em Cleveland, quer estrear no UFC no UFC Cleveland, na Rocket Arena, em 13 de fevereiro de 2027. Ele ainda não tem luta marcada."
-    },
-    "id": {
-     "title": "Ben Willeford curahkan segalanya untuk UFC Cleveland",
-     "sum": "Petarung kelas terbang tak terkalahkan Ben Willeford (7-0), yang berlatih di Strong Style Cleveland, ingin debut UFC di UFC Cleveland, Rocket Arena, 13 Februari 2027. Ia belum punya lawan."
-    },
-    "fr": {
-     "title": "Ben Willeford mise tout sur l'UFC Cleveland",
-     "sum": "Le poids mouche invaincu Ben Willeford (7-0), qui s'entraîne chez Strong Style à Cleveland, veut faire ses débuts à l'UFC Cleveland, à la Rocket Arena, le 13 février 2027. Il n'a pas encore de combat."
-    },
-    "ja": {
-     "title": "Ben WillefordがUFCクリーブランド大会にすべてを懸ける",
-     "sum": "クリーブランドのStrong Styleで練習する無敗のフライ級Ben Willeford（7-0）は、2027年2月13日にRocket Arenaで開催されるUFCクリーブランド大会でのUFCデビューを目指している。対戦はまだ決まっていない。"
-    },
-    "ru": {
-     "title": "Ben Willeford делает всё ради UFC Cleveland",
-     "sum": "Непобеждённый боец наилегчайшего веса Ben Willeford (7-0), тренирующийся в Strong Style в Кливленде, хочет дебютировать в UFC на турнире UFC Cleveland в Rocket Arena 13 февраля 2027 года. Боя у него пока нет."
-    },
-    "th": {
-     "title": "Ben Willeford ทุ่มสุดตัวเพื่อ UFC Cleveland",
-     "sum": "Ben Willeford นักสู้รุ่นฟลายเวตไร้พ่าย (7-0) ที่ซ้อมกับ Strong Style ในคลีฟแลนด์ ต้องการเปิดตัวใน UFC ที่ศึก UFC Cleveland ณ Rocket Arena 13 กุมภาพันธ์ 2027 ยังไม่มีคู่ชก"
-    },
-    "de": {
-     "title": "Ben Willeford setzt alles auf UFC Cleveland",
-     "sum": "Der ungeschlagene Fliegengewichtler Ben Willeford (7-0), der bei Strong Style in Cleveland trainiert, will bei UFC Cleveland in der Rocket Arena am 13. Februar 2027 sein UFC-Debüt geben. Einen Gegner hat er noch nicht."
-    }
-   },
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r5900392084",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121235/tyson-fury-vs-anthony-joshua-underwhelms-on-netflix-boxing-news-2026",
-   "title": "Tyson Fury vs Anthony Joshua underwhelms on Netflix when compared to their other boxing events",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r05d517e492",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121231/deontay-wilder-says-hes-still-affected-by-2020-fight-boxing-news-2026",
-   "title": "‘It changed my life’: Deontay Wilder says he’s still affected by 2020 Tyson Fury fight",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rce94ac4527",
    "org": "Boksen",
    "date": "2026-12-15",
@@ -9331,6 +9256,34 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-news/121211/turki-alalshikh-targets-oleksandr-usyk-vs-david-benavidez-fight-in-mexico-boxing-news-2026",
    "title": "Turki Alalshikh targets Mexico for proposed Oleksandr Usyk vs David Benavidez fight",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r20c4468c02",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121207/dana-white-expects-to-claim-eventual-win-over-rival-eddie-hearn-boxing-news-2026",
+   "title": "‘I’m going to wipe him out’: Dana White says he’ll claim eventual win over rival Eddie Hearn",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rc854c3c8f9",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121203/tim-tszyu-says-hes-still-determined-to-carry-on-after-knockout-loss-to-erislandy-lara-boxing-news-2026",
+   "title": "‘So close, yet so far’: Tim Tszyu says he’s still determined to carry on after knockout loss to Erislandy Lara",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
