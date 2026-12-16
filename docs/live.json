@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-16T01:59:21+00:00",
+ "at": "2026-12-16T03:10:08+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-16T01:59:21+00:00",
+  "news": "2026-12-16T03:10:08+00:00",
   "cards": "2026-12-16T01:59:21+00:00",
   "events": "2026-12-16T01:59:21+00:00"
  },
@@ -8373,6 +8373,20 @@
  },
  "news": [
   {
+   "id": "r776f8a9126",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 1797389341.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/shane-fury-calls-tyson-fury-shot-to-bits-after-joshua-loss/",
+   "title": "Shane Fury Calls Tyson Fury Shot to Bits After Joshua Loss",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rcf12f9de37",
    "org": "ONE",
    "date": "2026-12-16",
@@ -8964,20 +8978,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r0d19108a0d",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797303164.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/abel-sanchez-calls-liam-paro-a-live-dog-against-devin-haney/",
-   "title": "Abel Sanchez Calls Liam Paro a Live Dog Against Devin Haney",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "ra49d83a1e3",
