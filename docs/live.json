@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-16T05:32:05+00:00",
+ "at": "2026-12-16T06:43:04+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-16T05:32:05+00:00",
+  "news": "2026-12-16T06:43:04+00:00",
   "cards": "2026-12-16T05:03:54+00:00",
   "events": "2026-12-16T01:59:21+00:00"
  },
@@ -8373,6 +8373,34 @@
  },
  "news": [
   {
+   "id": "rbd464e6482",
+   "org": "ONE",
+   "date": "2026-12-16",
+   "ts": 1797399496.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/i-will-protect-my-belt-aliff-aims-to-usher-in-undisputed-reign-against-abdallah-ondash-at-the-inner-circle-43/",
+   "title": "‘I Will Protect My Belt’ – Aliff Aims To Usher In Undisputed Reign Against Abdallah Ondash At The Inner Circle 43",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "r7e621b3cff",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 1797399050.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/erislandy-lara-doesnt-owe-tim-tszyu-a-rematch",
+   "title": "Erislandy Lara doesn't owe Tim Tszyu a rematch",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r188d5e21c7",
    "org": "Boksen",
    "date": "2026-12-16",
@@ -8812,20 +8840,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r9239a352b6",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797343442.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/tyson-fury-vs-anthony-joshua-watched-by-21-million-viewers-on-netflix",
-   "title": "Tyson Fury vs. Anthony Joshua watched by 21 million viewers on Netflix",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r186962fe8c",
    "org": "Boksen",
    "date": "2026-12-15",
@@ -8950,20 +8964,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r2b98ada941",
-   "org": "ONE",
-   "date": "2026-12-15",
-   "ts": 1797329720.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/im-here-to-win-the-title-bebeto-oliveira-chases-long-awaited-gold-against-diogo-reis-at-one-fight-night-50/",
-   "title": "‘I’m Here To Win The Title’ – Bebeto Oliveira Chases Long-Awaited Gold Against Diogo Reis At ONE Fight Night 50",
-   "spoiler": true,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r69036fe86f",
