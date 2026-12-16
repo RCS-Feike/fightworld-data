@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-15T23:36:59+00:00",
+ "at": "2026-12-16T00:48:11+00:00",
  "changed": {
   "fighters": "2026-12-13T12:26:02+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-15T23:36:59+00:00",
+  "news": "2026-12-16T00:48:11+00:00",
   "cards": "2026-12-15T22:54:31+00:00",
   "events": "2026-12-14T00:44:11+00:00"
  },
@@ -8533,6 +8533,34 @@
  },
  "news": [
   {
+   "id": "raff5d184db",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 1797379919.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/shakur-stevenson-finally-back-at-it-versus-raymond-muratalla",
+   "title": "Shakur Stevenson finally back at it versus Raymond Muratalla",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rc55384f1d2",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 1797377842.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/sean-omalley/sean-omalley-interested-in-boxing-match-but-no-longer-wants-ryan-garcia-bout/?utm_source=rss&utm_medium=rss&utm_campaign=sean-omalley-interested-in-boxing-match-but-no-longer-wants-ryan-garcia-bout",
+   "title": "Sean O’Malley interested in boxing match but no longer wants Ryan Garcia bout",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rc0f335b672",
    "org": "Boksen",
    "date": "2026-12-15",
@@ -8713,20 +8741,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r94cafde093",
-   "org": "UFC",
-   "date": "2026-12-15",
-   "ts": 1797361625.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/ufc/kayla-harrison-apologizes-for-awkward-gesture-following-ufc-335-fighters-injury-that-was-never-our-intention/?utm_source=rss&utm_medium=rss&utm_campaign=kayla-harrison-apologizes-for-awkward-gesture-following-ufc-335-fighters-injury-that-was-never-our-intention",
-   "title": "Kayla Harrison apologizes for awkward gesture following UFC 335 fighter’s injury: “That was never our intention”",
-   "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "reae37cff88",
@@ -8966,20 +8980,6 @@
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/tyson-fury-vs-anthony-joshua-pulls-only-21-million-viewers-on-netflix/",
    "title": "Tyson Fury vs. Anthony Joshua Pulls Only 21 Million Viewers on Netflix",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rad967df0a6",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797337570.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/teddy-atlas-urges-deontay-wilders-team-to-take-responsibility-and-retire-him",
-   "title": "Teddy Atlas urges Deontay Wilder’s team to take 'responsibility' and retire him",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
