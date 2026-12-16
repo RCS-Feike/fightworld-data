@@ -40,18 +40,18 @@
   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_(Nevada,_USA),_The_Strip_--_2012_--_6232.jpg",
   "img": "img/6edf73e678b8.jpg"
  },
- "zaal:SPD Bank Oriental Sports Center": {
-  "file": "File:Shanghai Oriental Sports Center 12.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Shanghai_Oriental_Sports_Center_12.jpg/960px-Shanghai_Oriental_Sports_Center_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "cred": "钉钉 · CC BY-SA 4.0",
-  "credUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_Oriental_Sports_Center_12.jpg",
-  "img": "img/f7435f0f04d8.jpg"
- },
  "zaal:Kia Center": {
   "file": "File:Amway Center.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Amway_Center.jpg/960px-Amway_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
   "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg",
   "img": "img/5eba07c602c3.jpg"
+ },
+ "zaal:Rocket Arena": {
+  "file": "File:Rocket Mortgage FieldHouse (2).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Rocket_Mortgage_FieldHouse_%282%29.jpg/960px-Rocket_Mortgage_FieldHouse_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "cred": "Cards84664 · CC BY-SA 4.0",
+  "credUrl": "https://commons.wikimedia.org/wiki/File:Rocket_Mortgage_FieldHouse_(2).jpg",
+  "img": "img/c57e01bd9104.jpg"
  }
 }
