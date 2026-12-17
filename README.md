@@ -24,3 +24,9 @@ Mislukt een bron, of ziet de nieuwe stand er verdacht uit, dan blijft de vorige 
 - Scripts: MIT.
 
 FightWorld is onafhankelijk en niet verbonden aan de genoemde organisaties.
+
+## De app (testversie)
+
+De FightWorld-app staat in `docs/app/` en draait op `https://rcs-feike.github.io/fightworld-data/app/`. De robot raakt
+`docs/app` niet aan. Updaten = nieuwe bestanden in `docs/app` zetten en naar `main` pushen; de workflow "App publiceren"
+zet ze online.
