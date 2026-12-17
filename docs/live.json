@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-17T00:29:59+00:00",
+ "at": "2026-12-17T01:41:05+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-17T00:29:59+00:00",
+  "news": "2026-12-17T01:41:05+00:00",
   "cards": "2026-12-16T23:33:11+00:00",
   "events": "2026-12-16T17:23:31+00:00"
  },
@@ -8403,6 +8403,20 @@
  },
  "news": [
   {
+   "id": "r7a9bd35f7f",
+   "org": "UFC",
+   "date": "2026-12-17",
+   "ts": 1797469140.0,
+   "src": "Combat Press",
+   "lang": "en",
+   "url": "https://combatpress.com/2026/12/five-featherweight-prospects-the-ufc-should-sign-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=five-featherweight-prospects-the-ufc-should-sign-in-2027",
+   "title": "Five Featherweight Prospects the UFC Should Sign in 2027",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
    "id": "r4bfb170fd4",
    "org": "Boksen",
    "date": "2026-12-17",
@@ -9220,6 +9234,34 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
+   "id": "r5900392084",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121235/tyson-fury-vs-anthony-joshua-underwhelms-on-netflix-boxing-news-2026",
+   "title": "Tyson Fury vs Anthony Joshua underwhelms on Netflix when compared to their other boxing events",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r05d517e492",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121231/deontay-wilder-says-hes-still-affected-by-2020-fight-boxing-news-2026",
+   "title": "‘It changed my life’: Deontay Wilder says he’s still affected by 2020 Tyson Fury fight",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rce94ac4527",
    "org": "Boksen",
    "date": "2026-12-15",
@@ -9242,48 +9284,6 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-news/121223/frank-warren-reacts-to-anthony-joshuas-win-over-tyson-fury-boxing-news-2026",
    "title": "‘Very much an anticlimax’: Frank Warren reacts to Anthony Joshua’s win over Tyson Fury",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r6111d1ef28",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121220/moses-itauma-vs-arslanbek-makhmudov-official-for-february-6th-in-london",
-   "title": "Moses Itauma vs Arslanbek Makhmudov official for February 6th in London",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "re24e1a56da",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121211/turki-alalshikh-targets-oleksandr-usyk-vs-david-benavidez-fight-in-mexico-boxing-news-2026",
-   "title": "Turki Alalshikh targets Mexico for proposed Oleksandr Usyk vs David Benavidez fight",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r20c4468c02",
-   "org": "Boksen",
-   "date": "2026-12-14",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121207/dana-white-expects-to-claim-eventual-win-over-rival-eddie-hearn-boxing-news-2026",
-   "title": "‘I’m going to wipe him out’: Dana White says he’ll claim eventual win over rival Eddie Hearn",
    "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
