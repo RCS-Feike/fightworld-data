@@ -134,5 +134,38 @@
   "credUrl": "https://commons.wikimedia.org/wiki/File:Rocket_Mortgage_FieldHouse_(2).jpg",
   "kind": "buiten",
   "src": "File:Rocket Mortgage FieldHouse (2).jpg"
+ },
+ {
+  "id": "gl5",
+  "file": "gl5.jpg",
+  "discs": [
+   "Boksen"
+  ],
+  "cred": "Danielaarceo123 · CC BY-SA 4.0",
+  "credUrl": "https://commons.wikimedia.org/wiki/File:Lace_Up_Boxing_Gloves.jpg",
+  "kind": "sfeer",
+  "src": "File:Lace Up Boxing Gloves.jpg"
+ },
+ {
+  "id": "gl7",
+  "file": "gl7.jpg",
+  "discs": [
+   "Boksen"
+  ],
+  "cred": "Petey21 · CC0",
+  "credUrl": "https://commons.wikimedia.org/wiki/File:Pair_of_boxing_gloves.jpg",
+  "kind": "sfeer",
+  "src": "File:Pair of boxing gloves.jpg"
+ },
+ {
+  "id": "gl6",
+  "file": "gl6.jpg",
+  "discs": [
+   "Boksen"
+  ],
+  "cred": "Airman 1st Class Kerelin Molina · Public domain",
+  "credUrl": "https://commons.wikimedia.org/wiki/File:Black_boxing_gloves.jpg",
+  "kind": "sfeer",
+  "src": "File:Black boxing gloves.jpg"
  }
 ]
