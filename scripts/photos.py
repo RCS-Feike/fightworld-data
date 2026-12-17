@@ -120,6 +120,23 @@ def photos(news, events, docs, log, max_new=12):
             ph = get('zaal:' + e['venue'], '"%s"' % e['venue'], e['venue'])
         if not ph and e and e.get('city'):
             ph = get('stad:' + e['city'], '%s skyline' % e['city'], e['city'])
+        if not ph and os.environ.get('PHOTO_STOCK') == '1':
+            # sfeerfoto uit gratis stockbron (Openverse/Pexels/Pixabay); standaard UIT: eerst door RCS goedgekeurde selectie
+            key = 'stock:' + it['id']
+            if key not in mem and new < max_new:
+                new += 1
+                try:
+                    from stock import stock
+                    r = stock(it.get('org'), it['id'])
+                    if r:
+                        fn = 'img/' + hashlib.sha1(r['file'].encode()).hexdigest()[:12] + '.jpg'
+                        if not os.path.exists(os.path.join(docs, fn)):
+                            _download(r['thumb'], os.path.join(docs, fn))
+                        r['img'] = fn
+                    mem[key] = r
+                except Exception as ex:  # noqa: BLE001
+                    log('stockfoto %s: %s' % (it['id'], ex))
+            ph = mem.get(key)
         if ph:
             n_ev += 1
         else:
