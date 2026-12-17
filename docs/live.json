@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-17T05:14:05+00:00",
+ "at": "2026-12-17T06:25:14+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-17T05:14:05+00:00",
-  "cards": "2026-12-17T02:38:03+00:00",
+  "news": "2026-12-17T06:25:14+00:00",
+  "cards": "2026-12-17T05:42:27+00:00",
   "events": "2026-12-16T17:23:31+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8403,6 +8403,20 @@
  },
  "news": [
   {
+   "id": "re6881cf909",
+   "org": "ONE",
+   "date": "2026-12-17",
+   "ts": 1797488043.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/features/aliff-vs-ondash-4-keys-to-victory-in-one-strawweight-muay-thai-world-title-fight-at-the-inner-circle-43/",
+   "title": "Aliff Vs. Ondash: 4 Keys To Victory In ONE Strawweight Muay Thai World Title Fight At The Inner Circle 43",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "r82f624360a",
    "org": "Boksen",
    "date": "2026-12-17",
@@ -9115,20 +9129,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r2c6684416b",
-   "org": "ONE",
-   "date": "2026-12-16",
-   "ts": 1797407962.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/how-to-watch-one-fight-night-50-bravo-vs-kouyate-live-stream-start-time-full-fight-card/",
-   "title": "How To Watch ONE Fight Night 50: Bravo Vs. Kouyate – Live Stream, Start Time, Full Fight Card",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r34ac620987",
