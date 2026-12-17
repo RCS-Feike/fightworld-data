@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-16T23:18:59+00:00",
+ "at": "2026-12-17T00:29:59+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-16T23:18:59+00:00",
-  "cards": "2026-12-16T20:28:37+00:00",
+  "news": "2026-12-17T00:29:59+00:00",
+  "cards": "2026-12-16T23:33:11+00:00",
   "events": "2026-12-16T17:23:31+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8403,6 +8403,62 @@
  },
  "news": [
   {
+   "id": "r4bfb170fd4",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797467150.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/devin-haney-roots-for-ryan-garcia-over-teofimo-lopez-ahead-of-liam-paro-fight/",
+   "title": "Devin Haney Roots for Ryan Garcia Over Teofimo Lopez Ahead of Liam Paro Fight",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r76c7dcc3e1",
+   "org": "ONE",
+   "date": "2026-12-17",
+   "ts": 1797465610.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/one-championship/ricardo-bravo-vows-to-knock-out-bampara-kouyate-at-one-fight-night-50/?utm_source=rss&utm_medium=rss&utm_campaign=ricardo-bravo-vows-to-knock-out-bampara-kouyate-at-one-fight-night-50",
+   "title": "Ricardo Bravo vows to knock out Bampara Kouyate at ONE Fight Night 50",
+   "spoiler": true,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "r2a82b812d5",
+   "org": "BKFC",
+   "date": "2026-12-16",
+   "ts": 1797465540.0,
+   "src": "Combat Press",
+   "lang": "en",
+   "url": "https://combatpress.com/2026/12/iba-bare-knuckle-7-results-john-lineker-stops-diego-brandao-in-miami/?utm_source=rss&utm_medium=rss&utm_campaign=iba-bare-knuckle-7-results-john-lineker-stops-diego-brandao-in-miami",
+   "title": "IBA Bare Knuckle 7 Results: John Lineker Stops Diego Brandao in Miami",
+   "spoiler": true,
+   "img": "img/2e8ddd576c75.jpg",
+   "cred": "Dmoore5556 · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Seminole_Hard_Rock_Hotel_%26_Casino_Hollywood_2_(June_2019).jpg"
+  },
+  {
+   "id": "re4cdfdcfcb",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 1797464137.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/crawford-offerd-old-belt-fight/",
+   "title": "Terence Crawford called out for a chance to win his old belt back but warned he’ll get ‘put down’",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r908ba2bdb4",
    "org": "Boksen",
    "date": "2026-12-16",
@@ -8625,20 +8681,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rb625f9ca8b",
-   "org": "UFC",
-   "date": "2026-12-16",
-   "ts": 1797447561.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/ufc/charles-oliveira-should-move-up-to-welterweight-after-ufc-335-loss-says-retired-two-division-champion/?utm_source=rss&utm_medium=rss&utm_campaign=charles-oliveira-should-move-up-to-welterweight-after-ufc-335-loss-says-retired-two-division-champion",
-   "title": "Charles Oliveira should move up to welterweight after UFC 335 loss, says retired two-division champion",
-   "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "r3f8ec0e96f",
@@ -9019,20 +9061,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r100da6c857",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 1797408693.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/wilder-on-retirement-after-bakole/",
-   "title": "Deontay Wilder addresses retirement after devastating Martin Bakole KO defeat",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r2c6684416b",
    "org": "ONE",
    "date": "2026-12-16",
@@ -9089,20 +9117,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r776f8a9126",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 1797389341.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/shane-fury-calls-tyson-fury-shot-to-bits-after-joshua-loss/",
-   "title": "Shane Fury Calls Tyson Fury Shot to Bits After Joshua Loss",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r34ac620987",
    "org": "UFC",
    "date": "2026-12-15",
@@ -9115,20 +9129,6 @@
    "img": "img/5eba07c602c3.jpg",
    "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
-  },
-  {
-   "id": "reae37cff88",
-   "org": "UFC",
-   "date": "2026-12-15",
-   "ts": 1797359644.0,
-   "src": "Combat Press",
-   "lang": "en",
-   "url": "https://combatpress.com/2026/12/what-the-ufc-has-to-offer-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=what-the-ufc-has-to-offer-in-2027",
-   "title": "What The UFC Has To Offer In 2027",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
    "id": "r02f4f74e2f",
@@ -9220,34 +9220,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r5900392084",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121235/tyson-fury-vs-anthony-joshua-underwhelms-on-netflix-boxing-news-2026",
-   "title": "Tyson Fury vs Anthony Joshua underwhelms on Netflix when compared to their other boxing events",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r05d517e492",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121231/deontay-wilder-says-hes-still-affected-by-2020-fight-boxing-news-2026",
-   "title": "‘It changed my life’: Deontay Wilder says he’s still affected by 2020 Tyson Fury fight",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rce94ac4527",
    "org": "Boksen",
    "date": "2026-12-15",
@@ -9285,6 +9257,34 @@
    "url": "https://www.badlefthook.com/boxing-news/121220/moses-itauma-vs-arslanbek-makhmudov-official-for-february-6th-in-london",
    "title": "Moses Itauma vs Arslanbek Makhmudov official for February 6th in London",
    "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "re24e1a56da",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121211/turki-alalshikh-targets-oleksandr-usyk-vs-david-benavidez-fight-in-mexico-boxing-news-2026",
+   "title": "Turki Alalshikh targets Mexico for proposed Oleksandr Usyk vs David Benavidez fight",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r20c4468c02",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121207/dana-white-expects-to-claim-eventual-win-over-rival-eddie-hearn-boxing-news-2026",
+   "title": "‘I’m going to wipe him out’: Dana White says he’ll claim eventual win over rival Eddie Hearn",
+   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
