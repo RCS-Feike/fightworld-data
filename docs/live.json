@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-17T18:16:43+00:00",
+ "at": "2026-12-17T19:27:51+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-17T18:16:43+00:00",
+  "news": "2026-12-17T19:27:51+00:00",
   "cards": "2026-12-17T18:02:34+00:00",
   "events": "2026-12-16T17:23:31+00:00"
  },
@@ -8403,6 +8403,76 @@
  },
  "news": [
   {
+   "id": "r474fbc09a3",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797534817.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/new-date-targeted-for-eubank-vs-brook/",
+   "title": "New date targeted for Chris Eubank Jr vs Kell Brook as co-main event agreed",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rc243673437",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797532855.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/heavyweight-sensation-martin-bakole-signs-with-zuffa-boxing/202801",
+   "title": "Heavyweight Sensation Martin Bakole Signs With Zuffa Boxing",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "re82a4e78c0",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797532724.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/zuffa-boxing-needs-285-pound-clause-for-martin-bakole/",
+   "title": "Zuffa Boxing Needs 285 Pound Clause For Martin Bakole",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rba559d17c0",
+   "org": "ONE",
+   "date": "2026-12-17",
+   "ts": 1797532655.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/features/im-gonna-make-this-worth-it-ricardo-bravos-journey-from-buenos-aires-to-the-brink-of-one-championship-gold/",
+   "title": "‘I’m Gonna Make This Worth It’ – Ricardo Bravo’s Journey From Buenos Aires To The Hunt For ONE Championship Gold",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "rbd1c1a2044",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797531794.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/martin-bakole-signs-multi-fight-deal-with-zuffa-boxing",
+   "title": "Martin Bakole signs multi-fight deal with Zuffa Boxing",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r589f2f2c4c",
    "org": "UFC",
    "date": "2026-12-17",
@@ -8439,20 +8509,6 @@
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/hamzah-sheeraz-faces-smaller-shakiel-thompson-in-contract-finale/",
    "title": "Hamzah Sheeraz Faces Smaller Shakiel Thompson In Contract Finale",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rb31f0eecbe",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 1797526499.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/heavyweight-sensation-martin-bakole-signs-zuffa-boxing",
-   "title": "HEAVYWEIGHT SENSATION MARTIN BAKOLE SIGNS WITH ZUFFA BOXING",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8823,20 +8879,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Seminole_Hard_Rock_Hotel_%26_Casino_Hollywood_2_(June_2019).jpg"
   },
   {
-   "id": "re4cdfdcfcb",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 1797464137.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/crawford-offerd-old-belt-fight/",
-   "title": "Terence Crawford called out for a chance to win his old belt back but warned he’ll get ‘put down’",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r908ba2bdb4",
    "org": "Boksen",
    "date": "2026-12-16",
@@ -8977,20 +9019,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "r52c192678f",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 1797450647.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/matchroom-takes-control-of-shakur-stevenson-vs-raymond-muratalla-for-march-in-the-u-s/",
-   "title": "Matchroom Takes Control of Shakur Stevenson vs. Raymond Muratalla for March in the U.S.",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r19973ebbab",
    "org": "UFC",
    "date": "2026-12-16",
@@ -9003,20 +9031,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r045427395c",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 1797448686.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/eddie-and-barry-hearn-exploring-1-billion-sale-of-matchroom",
-   "title": "Eddie and Barry Hearn exploring £1 billion sale of Matchroom",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r3f8ec0e96f",
@@ -9045,20 +9059,6 @@
    "img": "img/5eba07c602c3.jpg",
    "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
-  },
-  {
-   "id": "r7395379317",
-   "org": "ONE",
-   "date": "2026-12-16",
-   "ts": 1797440007.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/a-shark-in-the-water-olivia-bahsous-hunting-knockout-showcase-against-rabiatul-yunus-at-the-inner-circle-43/",
-   "title": "‘A Shark In The Water’ – Olivia Bahsous Hunting Knockout Showcase Against Rabiatul Yunus At The Inner Circle 43",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "rc1f8df4b63",
