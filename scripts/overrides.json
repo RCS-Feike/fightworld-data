@@ -1,6 +1,52 @@
 {
-  "_uitleg": "Handwerk dat de robot nooit overschrijft. Zie de docstring in overrides.py voor de vorm. Voorbeeld hieronder staat onder een naam met underscore en wordt niet gebruikt.",
-  "vechters": {},
-  "evenementen": {},
-  "kaarten": {}
+ "_uitleg": "Handwerk dat de robot nooit overschrijft. Zie de docstring in overrides.py voor de vorm. Voorbeeld hieronder staat onder een naam met underscore en wordt niet gebruikt. Vechters-landen hierboven: alleen die ik zeker weet (kennis, niet per bron gecontroleerd); de rest is nog open.",
+ "vechters": {
+  "Sergei Pavlovich": {
+   "cc": "RU"
+  },
+  "Chase Hooper": {
+   "cc": "US"
+  },
+  "Angela Hill": {
+   "cc": "US"
+  },
+  "Dmitry Bivol": {
+   "cc": "RU"
+  },
+  "Callum Smith": {
+   "cc": "GB"
+  },
+  "Antonio Plazibat": {
+   "cc": "HR"
+  },
+  "Kyoma Akimoto": {
+   "cc": "JP"
+  },
+  "Mikuru Asakura": {
+   "cc": "JP"
+  },
+  "Natasha Kuziutina": {
+   "cc": "RU"
+  },
+  "Kana Morimoto": {
+   "cc": "JP"
+  },
+  "Jordan Estupiñan": {
+   "cc": "EC"
+  },
+  "Taylor Lapilus": {
+   "cc": "FR"
+  },
+  "Mitch McKee": {
+   "cc": "US"
+  },
+  "Bryan Battle": {
+   "cc": "US"
+  },
+  "Fabian Edwards": {
+   "cc": "GB"
+  }
+ },
+ "evenementen": {},
+ "kaarten": {}
 }
