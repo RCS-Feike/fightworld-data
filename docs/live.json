@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-17T01:41:05+00:00",
+ "at": "2026-12-17T02:52:11+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-17T01:41:05+00:00",
-  "cards": "2026-12-16T23:33:11+00:00",
+  "news": "2026-12-17T02:52:11+00:00",
+  "cards": "2026-12-17T02:38:03+00:00",
   "events": "2026-12-16T17:23:31+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8403,6 +8403,48 @@
  },
  "news": [
   {
+   "id": "r6778a2e8ca",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797474500.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/imane-khelif-wins-professional-debut-after-two-year-layoff",
+   "title": "Imane Khelif wins professional debut after two-year layoff",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r3cac5d298d",
+   "org": "ONE",
+   "date": "2026-12-17",
+   "ts": 1797474444.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/look-for-the-knockout-rabiatul-yunus-eyes-a-perfect-start-against-olivia-bahsous-at-the-inner-circle-43/",
+   "title": "‘Look For The Knockout’ – Rabiatul Yunus Eyes A Perfect Start Against Olivia Bahsous At The Inner Circle 43",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "r7c4134ca09",
+   "org": "ONE",
+   "date": "2026-12-17",
+   "ts": 1797472740.0,
+   "src": "Combat Press",
+   "lang": "en",
+   "url": "https://combatpress.com/2026/12/one-fight-night-50-preview-bravo-and-kouyate-look-toward-gold/?utm_source=rss&utm_medium=rss&utm_campaign=one-fight-night-50-preview-bravo-and-kouyate-look-toward-gold",
+   "title": "ONE Fight Night 50 Preview: Bravo and Kouyate Look Toward Gold",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "r7a9bd35f7f",
    "org": "UFC",
    "date": "2026-12-17",
@@ -8809,20 +8851,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rf9d33f4b4b",
-   "org": "BKFC",
-   "date": "2026-12-16",
-   "ts": 1797437637.0,
-   "src": "Combat Press",
-   "lang": "en",
-   "url": "https://combatpress.com/2026/12/lt-smash-nelson-found-his-home-in-bkb-bare-knuckle/?utm_source=rss&utm_medium=rss&utm_campaign=lt-smash-nelson-found-his-home-in-bkb-bare-knuckle",
-   "title": "LT ‘Smash’ Nelson Found His Home in BKB Bare Knuckle",
-   "spoiler": false,
-   "img": "img/2e8ddd576c75.jpg",
-   "cred": "Dmoore5556 · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Seminole_Hard_Rock_Hotel_%26_Casino_Hollywood_2_(June_2019).jpg"
-  },
-  {
    "id": "r3b09b4b34c",
    "org": "Boksen",
    "date": "2026-12-16",
@@ -9089,34 +9117,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "r26990730e7",
-   "org": "ONE",
-   "date": "2026-12-16",
-   "ts": 1797403759.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/3-under-the-radar-bouts-that-could-steal-the-show-at-one-fight-night-50/",
-   "title": "3 Under The Radar Bouts That Could Steal The Show At ONE Fight Night 50",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r7e621b3cff",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 1797399050.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/erislandy-lara-doesnt-owe-tim-tszyu-a-rematch",
-   "title": "Erislandy Lara doesn't owe Tim Tszyu a rematch",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r188d5e21c7",
    "org": "Boksen",
    "date": "2026-12-16",
@@ -9234,6 +9234,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
+   "id": "rd2c72a9f96",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121247/naoya-inoue-vs-bruce-carrington-to-air-worldwide-on-netflix",
+   "title": "Naoya Inoue vs Bruce Carrington to air worldwide on Netflix",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r5900392084",
    "org": "Boksen",
    "date": "2026-12-16",
@@ -9271,20 +9285,6 @@
    "url": "https://www.badlefthook.com/boxing-news/121227/devin-haney-talks-vada-testing-for-liam-paro-fight-boxing-news-2026",
    "title": "‘It all worked itself out’: Devin Haney talks VADA testing for Liam Paro fight",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rf3b66aff83",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121223/frank-warren-reacts-to-anthony-joshuas-win-over-tyson-fury-boxing-news-2026",
-   "title": "‘Very much an anticlimax’: Frank Warren reacts to Anthony Joshua’s win over Tyson Fury",
-   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
