@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-17T04:03:08+00:00",
+ "at": "2026-12-17T05:14:05+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-17T04:03:08+00:00",
+  "news": "2026-12-17T05:14:05+00:00",
   "cards": "2026-12-17T02:38:03+00:00",
   "events": "2026-12-16T17:23:31+00:00"
  },
@@ -8403,6 +8403,34 @@
  },
  "news": [
   {
+   "id": "r82f624360a",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797483020.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/moses-itauma-lives-in-denial-over-filip-hrgovic-collapse-before-o2-fight/",
+   "title": "Moses Itauma Lives in Denial Over Filip Hrgovic Collapse Before O2 Fight",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rf31d0d9951",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797479608.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/round-12-2026-a-year-of-great-battles-and-emotions-for-world-boxing-part-1/202773",
+   "title": "Round 12: 2026, A Year Of Great Battles And Emotions For World Boxing (Part 1)",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r571f1d3623",
    "org": "Boksen",
    "date": "2026-12-17",
@@ -9019,20 +9047,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rb40cb46d64",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 1797423269.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/resultados-del-festival-wba-ko-drugs-organizado-en-brasil/202719",
-   "title": "Resultados del Festival WBA KO Drugs organizado en Brasil.",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rc93a49b55d",
    "org": "ONE",
    "date": "2026-12-16",
@@ -9045,20 +9059,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r577d63d0b5",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 1797421388.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/video-devin-haney-vs-liam-paro-preview-who-unifies-the-welterweight-titles/",
-   "title": "VIDEO: Devin Haney vs. Liam Paro Preview, Who Unifies the Welterweight Titles?",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r74ce9696f4",
@@ -9234,6 +9234,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
+   "id": "rd2c72a9f96",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121247/naoya-inoue-vs-bruce-carrington-to-air-worldwide-on-netflix",
+   "title": "Naoya Inoue vs Bruce Carrington to air worldwide on Netflix",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r5900392084",
    "org": "Boksen",
    "date": "2026-12-16",
@@ -9271,20 +9285,6 @@
    "url": "https://www.badlefthook.com/boxing-news/121227/devin-haney-talks-vada-testing-for-liam-paro-fight-boxing-news-2026",
    "title": "‘It all worked itself out’: Devin Haney talks VADA testing for Liam Paro fight",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rf3b66aff83",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121223/frank-warren-reacts-to-anthony-joshuas-win-over-tyson-fury-boxing-news-2026",
-   "title": "‘Very much an anticlimax’: Frank Warren reacts to Anthony Joshua’s win over Tyson Fury",
-   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
