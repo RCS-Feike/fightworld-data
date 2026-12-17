@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-17T19:27:51+00:00",
+ "at": "2026-12-17T20:39:29+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-17T19:27:51+00:00",
+  "news": "2026-12-17T20:39:29+00:00",
   "cards": "2026-12-17T18:02:34+00:00",
   "events": "2026-12-16T17:23:31+00:00"
  },
@@ -8403,6 +8403,90 @@
  },
  "news": [
   {
+   "id": "r1a605bda91",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797537849.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/froch-on-joshua-chance-in-dubois-rematch/",
+   "title": "Carl Froch sums up Anthony Joshua’s chances of beating Daniel Dubois in a rematch",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rf54702d70a",
+   "org": "UFC",
+   "date": "2026-12-17",
+   "ts": 1797537823.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/ufc/alex-pereira-is-not-ready-for-ciryl-gane-rematch-says-ex-ufc-champion-i-dont-want-to-see-that-yet-either/?utm_source=rss&utm_medium=rss&utm_campaign=alex-pereira-is-not-ready-for-ciryl-gane-rematch-says-ex-ufc-champion-i-dont-want-to-see-that-yet-either",
+   "title": "Alex Pereira is not ready for Ciryl Gane rematch, says ex-UFC champion: “I don’t want to see that yet either”",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "rbe3c52a477",
+   "org": "UFC",
+   "date": "2026-12-17",
+   "ts": 1797537641.0,
+   "src": "Combat Press",
+   "lang": "en",
+   "url": "https://combatpress.com/2026/12/five-middleweight-prospects-the-ufc-should-sign-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=five-middleweight-prospects-the-ufc-should-sign-in-2027",
+   "title": "Five Middleweight Prospects the UFC Should Sign in 2027",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "r1147903cbc",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797536562.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/features/machlan-arthur-interview/",
+   "title": "Machlan Arthur on pressure, faith and a famous father",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r55cfb3a65c",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797536515.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/next-mike-tyson-heavyweight-pressure/",
+   "title": "Young Heavyweights Crumble Under ‘Next Mike Tyson’ Pressure",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r0069818636",
+   "org": "UFC",
+   "date": "2026-12-17",
+   "ts": 1797536030.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/ufc/khamzat-chimaev-has-no-plans-to-attend-ufc-337-for-sean-strickland-vs-nassourdine-imavov-rematch/?utm_source=rss&utm_medium=rss&utm_campaign=khamzat-chimaev-has-no-plans-to-attend-ufc-337-for-sean-strickland-vs-nassourdine-imavov-rematch",
+   "title": "Khamzat Chimaev has no plans to attend UFC 337 for Sean Strickland vs. Nassourdine Imavov rematch",
+   "spoiler": false,
+   "img": "img/5eba07c602c3.jpg",
+   "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
+  },
+  {
    "id": "r474fbc09a3",
    "org": "Boksen",
    "date": "2026-12-17",
@@ -8415,6 +8499,20 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r1847ca2e2d",
+   "org": "PFL",
+   "date": "2026-12-17",
+   "ts": 1797533326.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/pfl-lyon-taylor-lapilus-vs-mitch-mckee-press-conference-quotes-photos/202804",
+   "title": "PFL Lyon: Taylor Lapilus Vs. Mitch Mckee Press Conference Quotes & Photos",
+   "spoiler": false,
+   "img": "img/94bc9df8bd5a.jpg",
+   "cred": "Chabe01 · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
   },
   {
    "id": "rc243673437",
@@ -8669,20 +8767,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "r8e145c5634",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 1797499785.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/allen-on-joshua-chance-in-dubois-rematch/",
-   "title": "Dave Allen sums up Anthony Joshua’s chances of beating Daniel Dubois in a rematch",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rdd9c12e40f",
    "org": "ONE",
    "date": "2026-12-17",
@@ -8695,20 +8779,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "rf6f345c9b1",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 1797496172.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/man-ordered-to-face-joshua-on-fight/",
-   "title": "Heavyweight ordered to face Anthony Joshua next says he will not step aside: “I am ready”",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "ree3a9b5e74",
@@ -8921,34 +8991,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
-   "id": "r9ffa6ac28b",
-   "org": "UFC",
-   "date": "2026-12-16",
-   "ts": 1797458340.0,
-   "src": "Combat Press",
-   "lang": "en",
-   "url": "https://combatpress.com/2026/12/five-welterweight-prospects-the-ufc-should-sign-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=five-welterweight-prospects-the-ufc-should-sign-in-2027",
-   "title": "Five Welterweight Prospects the UFC Should Sign in 2027",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r0993ea4110",
-   "org": "UFC",
-   "date": "2026-12-16",
-   "ts": 1797456911.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/anthony-wint/anthony-wint-added-ufc-337/?utm_source=rss&utm_medium=rss&utm_campaign=anthony-wint-added-ufc-337",
-   "title": "Heavyweight star Anthony Wint added to UFC 337 card headlined by Sean Strickland",
-   "spoiler": false,
-   "img": "img/5eba07c602c3.jpg",
-   "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
-  },
-  {
    "id": "r335e6b590a",
    "org": "UFC",
    "date": "2026-12-16",
@@ -8975,20 +9017,6 @@
    "img": "img/5eba07c602c3.jpg",
    "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
-  },
-  {
-   "id": "rfb525fdd5d",
-   "org": "UFC",
-   "date": "2026-12-16",
-   "ts": 1797453024.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/ufc/arman-tsarukyan-promises-ufc-title-fight-will-be-announced-soon-they-just-gotta-confirm-it/?utm_source=rss&utm_medium=rss&utm_campaign=arman-tsarukyan-promises-ufc-title-fight-will-be-announced-soon-they-just-gotta-confirm-it",
-   "title": "Arman Tsarukyan promises UFC title fight will be announced soon: “They just gotta confirm it”",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
    "id": "rd186d5e799",
@@ -9117,20 +9145,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "r78e7b62696",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 1797426231.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/imane-khelif-ko-streak/",
-   "title": "Imane Khelif KOs Boxer Never Stopped in 22 Previous Fights",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r34ac620987",
    "org": "UFC",
    "date": "2026-12-15",
@@ -9143,6 +9157,20 @@
    "img": "img/5eba07c602c3.jpg",
    "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
+  },
+  {
+   "id": "r691c077e24",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-commentary-opinion/121262/boxing-mailbag-what-if-showtime-survived-promoter-bachelor-parties-mascots-and-more",
+   "title": "Boxing Mailbag: What if Showtime survived? Promoter bachelor parties! Mascots! And more!",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r78662eb55f",
@@ -9209,20 +9237,6 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-news/121231/deontay-wilder-says-hes-still-affected-by-2020-fight-boxing-news-2026",
    "title": "‘It changed my life’: Deontay Wilder says he’s still affected by 2020 Tyson Fury fight",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rce94ac4527",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121227/devin-haney-talks-vada-testing-for-liam-paro-fight-boxing-news-2026",
-   "title": "‘It all worked itself out’: Devin Haney talks VADA testing for Liam Paro fight",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",

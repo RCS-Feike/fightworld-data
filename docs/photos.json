@@ -41,5 +41,13 @@
   "img": "img/5eba07c602c3.jpg"
  },
  "zaal:Madison Square Garden": null,
- "stad:New York City": null
+ "stad:New York City": null,
+ "zaal:LDLC Arena": null,
+ "stad:Décines-Charpieu": null,
+ "org:PFL": {
+  "file": "File:LDLC Arena - Décines-Charpieu (FR69) - 2025-02-07 - 1.jpg",
+  "img": "img/94bc9df8bd5a.jpg",
+  "cred": "Chabe01 · CC BY-SA 4.0",
+  "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
+ }
 }
