@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-17T17:05:13+00:00",
+ "at": "2026-12-17T18:16:43+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-17T17:05:13+00:00",
-  "cards": "2026-12-17T14:57:15+00:00",
+  "news": "2026-12-17T18:16:43+00:00",
+  "cards": "2026-12-17T18:02:34+00:00",
   "events": "2026-12-16T17:23:31+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8403,6 +8403,48 @@
  },
  "news": [
   {
+   "id": "r589f2f2c4c",
+   "org": "UFC",
+   "date": "2026-12-17",
+   "ts": 1797530406.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/ufc/conor-mcgregor-must-get-in-the-right-head-space-prior-to-ufc-return-says-dana-white-its-a-lot-harder-the-richer-you-get/?utm_source=rss&utm_medium=rss&utm_campaign=conor-mcgregor-must-get-in-the-right-head-space-prior-to-ufc-return-says-dana-white-its-a-lot-harder-the-richer-you-get",
+   "title": "Conor McGregor must get in the right head space prior to UFC return, says Dana White: “It’s a lot harder the richer you get”",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "rdb5996a761",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797529466.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/deontay-wilder-career-implosion/",
+   "title": "Deontay Wilder Pinpoints the Exact Moment His Career Imploded",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r7b2375ab68",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797528099.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/hamzah-sheeraz-faces-smaller-shakiel-thompson-in-contract-finale/",
+   "title": "Hamzah Sheeraz Faces Smaller Shakiel Thompson In Contract Finale",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rb31f0eecbe",
    "org": "Boksen",
    "date": "2026-12-17",
@@ -8879,20 +8921,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "rf8bf865a15",
-   "org": "UFC",
-   "date": "2026-12-16",
-   "ts": 1797454740.0,
-   "src": "Combat Press",
-   "lang": "en",
-   "url": "https://combatpress.com/2026/12/sean-strickland-faces-nassourdine-imavov-in-ufc-337-title-rematch/?utm_source=rss&utm_medium=rss&utm_campaign=sean-strickland-faces-nassourdine-imavov-in-ufc-337-title-rematch",
-   "title": "Sean Strickland Faces Nassourdine Imavov in UFC 337 Title Rematch",
-   "spoiler": false,
-   "img": "img/5eba07c602c3.jpg",
-   "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
-  },
-  {
    "id": "r14bc55205f",
    "org": "UFC",
    "date": "2026-12-16",
@@ -8963,20 +8991,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r3df22cfb07",
-   "org": "UFC",
-   "date": "2026-12-16",
-   "ts": 1797450106.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/ufc/rising-ufc-ko-artist-welcomes-fight-with-old-marvin-vettori-if-they-want-to-see-me-kill-him/?utm_source=rss&utm_medium=rss&utm_campaign=rising-ufc-ko-artist-welcomes-fight-with-old-marvin-vettori-if-they-want-to-see-me-kill-him",
-   "title": "Rising UFC KO artist welcomes fight with ‘old’ Marvin Vettori: “If they want to see me kill him”",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
    "id": "r19973ebbab",
    "org": "UFC",
    "date": "2026-12-16",
@@ -9013,20 +9027,6 @@
    "lang": "en",
    "url": "https://www.worldboxingnews.com/razor-ruddock-garbage-invention/",
    "title": "Mike Tyson Rival Badly KO’d at 51 After Garbage Invention Dispute",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r2a6d74be0f",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 1797442097.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/jarrell-miller-carries-tyson-furys-water-with-mystery-injury-claim/",
-   "title": "Jarrell Miller Carries Tyson Fury’s Water With Mystery Injury Claim",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -9131,20 +9131,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "raa16a12737",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 1797411453.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/deontay-wilder-emotional-livestream/",
-   "title": "Deontay Wilder Reopens Deep Wounds in Emotional Livestream",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r34ac620987",
    "org": "UFC",
    "date": "2026-12-15",
@@ -9157,6 +9143,20 @@
    "img": "img/5eba07c602c3.jpg",
    "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
+  },
+  {
+   "id": "r78662eb55f",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121257/junto-nakatani-vs-ramon-cardenas-three-more-title-fights-set-for-february-14th-in-tokyo",
+   "title": "Junto Nakatani vs Ramon Cardenas, three more title fights set for February 14th in Tokyo",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r10d86389b9",
@@ -9224,20 +9224,6 @@
    "url": "https://www.badlefthook.com/boxing-news/121227/devin-haney-talks-vada-testing-for-liam-paro-fight-boxing-news-2026",
    "title": "‘It all worked itself out’: Devin Haney talks VADA testing for Liam Paro fight",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rf3b66aff83",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121223/frank-warren-reacts-to-anthony-joshuas-win-over-tyson-fury-boxing-news-2026",
-   "title": "‘Very much an anticlimax’: Frank Warren reacts to Anthony Joshua’s win over Tyson Fury",
-   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
