@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-17T06:25:14+00:00",
+ "at": "2026-12-17T08:47:46+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-17T06:25:14+00:00",
-  "cards": "2026-12-17T05:42:27+00:00",
+  "news": "2026-12-17T08:47:46+00:00",
+  "cards": "2026-12-17T08:47:46+00:00",
   "events": "2026-12-16T17:23:31+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -3028,7 +3028,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-16T17:23:27+00:00"
+   "at": "2026-12-17T08:47:39+00:00"
   },
   "w-bkfsea-bruise-cruise-0123": {
    "fights": [
@@ -3126,7 +3126,7 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-16T17:23:27+00:00"
+   "at": "2026-12-17T08:47:39+00:00"
   },
   "w-k-1-dontaku-2026-0720": {
    "fights": [
@@ -6183,7 +6183,7 @@
    ],
    "done": false,
    "page": "2026 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-16T14:18:33+00:00"
+   "at": "2026-12-17T08:47:38+00:00"
   },
   "w-bkfc-95-newark-1017": {
    "fights": [
@@ -7857,7 +7857,7 @@
    ],
    "done": false,
    "page": "UFC 336",
-   "at": "2026-12-16T17:23:28+00:00"
+   "at": "2026-12-17T08:47:39+00:00"
   }
  },
  "champions": {
@@ -8402,6 +8402,34 @@
   ]
  },
  "news": [
+  {
+   "id": "rf6f345c9b1",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797496172.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/man-ordered-to-face-joshua-on-fight/",
+   "title": "Heavyweight ordered to face Anthony Joshua next says he will not step aside: “I am ready”",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "ree3a9b5e74",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797493378.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/floyd-mayewather-jnr-files-federal-suit-against-50-cent",
+   "title": "Floyd Mayweather Jnr files federal suit against 50 Cent",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
   {
    "id": "re6881cf909",
    "org": "ONE",
@@ -9047,20 +9075,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rf463e24e23",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 1797423824.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/joe-calzaghe-reveals-he-rejected-career-high-payday-to-return-against-chris-eubank-jnr",
-   "title": "Joe Calzaghe reveals he rejected career-high payday to return against Chris Eubank Jnr",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rc93a49b55d",
    "org": "ONE",
    "date": "2026-12-16",
@@ -9097,20 +9111,6 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/shane-fury-score-for-tyson-joshua/",
    "title": "Shane Fury reveals his honest scorecard for Anthony Joshua vs Tyson Fury: “I go for the quality”",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r11760eef33",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 1797415546.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/bellew-on-only-man-who-will-beat-dubois/",
-   "title": "Tony Bellew names the only heavyweight who will defeat Daniel Dubois in his current form",
    "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
