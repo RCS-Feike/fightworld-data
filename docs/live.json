@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-17T21:51:27+00:00",
+ "at": "2026-12-17T23:02:45+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-17T21:51:27+00:00",
+  "news": "2026-12-17T23:02:45+00:00",
   "cards": "2026-12-17T21:08:20+00:00",
   "events": "2026-12-16T17:23:31+00:00"
  },
@@ -8403,6 +8403,20 @@
  },
  "news": [
   {
+   "id": "r9d967b1b68",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797547933.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/dalton-smith-vs-gary-antuanne-russell-close-for-march-in-uk/",
+   "title": "Dalton Smith vs. Gary Antuanne Russell Close for March in UK",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r15deedf3ba",
    "org": "UFC",
    "date": "2026-12-17",
@@ -8919,20 +8933,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r4bfb170fd4",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 1797467150.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/devin-haney-roots-for-ryan-garcia-over-teofimo-lopez-ahead-of-liam-paro-fight/",
-   "title": "Devin Haney Roots for Ryan Garcia Over Teofimo Lopez Ahead of Liam Paro Fight",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r2a82b812d5",
