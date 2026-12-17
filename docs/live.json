@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-17T11:09:35+00:00",
+ "at": "2026-12-17T12:21:05+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-17T11:09:35+00:00",
-  "cards": "2026-12-17T08:47:46+00:00",
+  "news": "2026-12-17T12:21:05+00:00",
+  "cards": "2026-12-17T11:52:21+00:00",
   "events": "2026-12-16T17:23:31+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8403,6 +8403,20 @@
  },
  "news": [
   {
+   "id": "r8a757845ad",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797508988.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/lewis-on-wilder-performance-vs-bakole/",
+   "title": "Lennox Lewis sums up Deontay Wilder’s performance in brutal Martin Bakole KO loss",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r644396c0d8",
    "org": "ONE",
    "date": "2026-12-17",
@@ -8879,20 +8893,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r3f8ec0e96f",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 1797446723.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/razor-ruddock-garbage-invention/",
-   "title": "Mike Tyson Rival Badly KO’d at 51 After Garbage Invention Dispute",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r4eabcb65d9",
    "org": "UFC",
    "date": "2026-12-16",
@@ -8947,20 +8947,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "rc1f8df4b63",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 1797439620.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/pasillas-tsutsumi-judging-review/",
-   "title": "Pasillas Demands Review of ‘Serious Injustice’ in Tsutsumi Loss",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rdffa28a944",
@@ -9075,20 +9061,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rd0f5c3adc7",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 1797429169.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/calzaghe-on-fury-performance-vs-joshua/",
-   "title": "Joe Calzaghe sums up Tyson Fury’s performance in Anthony Joshua defeat",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r5245ae39ee",
    "org": "Boksen",
    "date": "2026-12-16",
@@ -9097,34 +9069,6 @@
    "lang": "en",
    "url": "https://www.boxingscene.com/articles/deontay-wilders-troubling-refusal-to-accept-the-end",
    "title": "Deontay Wilder’s troubling refusal to accept the end",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r78e7b62696",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 1797426231.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/imane-khelif-ko-streak/",
-   "title": "Imane Khelif KOs Boxer Never Stopped in 22 Previous Fights",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "raa16a12737",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 1797411453.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/deontay-wilder-emotional-livestream/",
-   "title": "Deontay Wilder Reopens Deep Wounds in Emotional Livestream",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -9143,20 +9087,6 @@
    "img": "img/5eba07c602c3.jpg",
    "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
-  },
-  {
-   "id": "r02f4f74e2f",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797356957.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/george-foreman-son-higher-ko-ratio/",
-   "title": "George Foreman’s 18-0 Son Has a Higher KO Ratio Than His Dad",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r653e8135b4",
@@ -9220,20 +9150,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "rbfe8fe5eb3",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797347636.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/netflix-fury-joshua-viewing-figures/",
-   "title": "Netflix Sets Hollow UK Record as Fury vs Joshua Flops Worldwide",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rd2c72a9f96",
    "org": "Boksen",
    "date": "2026-12-16",
@@ -9284,6 +9200,34 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-news/121227/devin-haney-talks-vada-testing-for-liam-paro-fight-boxing-news-2026",
    "title": "‘It all worked itself out’: Devin Haney talks VADA testing for Liam Paro fight",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rf3b66aff83",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121223/frank-warren-reacts-to-anthony-joshuas-win-over-tyson-fury-boxing-news-2026",
+   "title": "‘Very much an anticlimax’: Frank Warren reacts to Anthony Joshua’s win over Tyson Fury",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r6111d1ef28",
+   "org": "Boksen",
+   "date": "2026-12-14",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121220/moses-itauma-vs-arslanbek-makhmudov-official-for-february-6th-in-london",
+   "title": "Moses Itauma vs Arslanbek Makhmudov official for February 6th in London",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
