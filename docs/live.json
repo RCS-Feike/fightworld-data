@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-17T14:43:00+00:00",
+ "at": "2026-12-17T15:54:01+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-17T14:43:00+00:00",
-  "cards": "2026-12-17T11:52:21+00:00",
+  "news": "2026-12-17T15:54:01+00:00",
+  "cards": "2026-12-17T14:57:15+00:00",
   "events": "2026-12-16T17:23:31+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8403,6 +8403,48 @@
  },
  "news": [
   {
+   "id": "rf0895425ba",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797521907.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/haney-on-muratalla-chances-vs-stevenson/",
+   "title": "Devin Haney sums up Raymond Muratalla’s chances of spoiling Shakur Stevenson’s unbeaten record",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rfbf5f34f32",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797520737.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/barry-hearn-insists-eddie-hearn-is-staying-at-matchroom-no-matter-what",
+   "title": "Barry Hearn insists Eddie Hearn is staying at Matchroom ‘no matter what’",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rbe35e88de8",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797519743.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/hamzah-sheeraz-set-to-fight-shakiel-thompson-on-itauma-makhmudov-undercard",
+   "title": "Hamzah Sheeraz set to fight Shakiel Thompson on Itauma-Makhmudov undercard",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r8ca5b578db",
    "org": "Boksen",
    "date": "2026-12-17",
@@ -8795,20 +8837,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
   },
   {
-   "id": "r6b9dbf622b",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 1797456453.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/wilder-blames-one-man-for-his-downfall/",
-   "title": "Deontay Wilder blames one man for his downfall",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r335e6b590a",
    "org": "UFC",
    "date": "2026-12-16",
@@ -8963,20 +8991,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r4eabcb65d9",
-   "org": "UFC",
-   "date": "2026-12-16",
-   "ts": 1797442140.0,
-   "src": "Combat Press",
-   "lang": "en",
-   "url": "https://combatpress.com/2026/12/ufc-zuffa-boxing-to-make-kazakhstan-debuts-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=ufc-zuffa-boxing-to-make-kazakhstan-debuts-in-2027",
-   "title": "UFC, Zuffa Boxing to Make Kazakhstan Debuts in 2027",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
    "id": "r2a6d74be0f",
    "org": "Boksen",
    "date": "2026-12-16",
@@ -9061,20 +9075,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "ra73a3a88bb",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 1797435515.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/malik-scott-identifies-the-next-great-american-heavyweight",
-   "title": "Malik Scott identifies the next great American heavyweight",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r833f256dca",
    "org": "UFC",
    "date": "2026-12-16",
@@ -9087,20 +9087,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r19bdfdf566",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 1797431088.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/murat-gassiev-calls-for-an-end-to-the-wba-heavyweight-title-farce",
-   "title": "Murat Gassiev calls for an end to the WBA heavyweight title farce",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r78e7b62696",
@@ -9285,6 +9271,20 @@
    "url": "https://www.badlefthook.com/boxing-news/121227/devin-haney-talks-vada-testing-for-liam-paro-fight-boxing-news-2026",
    "title": "‘It all worked itself out’: Devin Haney talks VADA testing for Liam Paro fight",
    "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rf3b66aff83",
+   "org": "Boksen",
+   "date": "2026-12-15",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121223/frank-warren-reacts-to-anthony-joshuas-win-over-tyson-fury-boxing-news-2026",
+   "title": "‘Very much an anticlimax’: Frank Warren reacts to Anthony Joshua’s win over Tyson Fury",
+   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
