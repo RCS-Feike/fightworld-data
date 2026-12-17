@@ -12,7 +12,7 @@ import os
 from common import read_json
 
 PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'overrides.json')
-EV_KEYS = ('est', 'tz', 'venue', 'city', 'cc', 'tv', 'tkUrl')
+EV_KEYS = ('est', 'tz', 'venue', 'city', 'cc', 'tv', 'tkUrl', 'promo')
 FI_KEYS = ('cc', 'born', 'h')
 
 

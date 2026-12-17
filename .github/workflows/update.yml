@@ -36,6 +36,7 @@ jobs:
       - name: Ophalen
         env:
           TM_KEY: ${{ secrets.TM_KEY }}
+          ODDS_KEY: ${{ secrets.ODDS_KEY }}
         run: python3 scripts/run.py ${{ inputs.alles && '--alles' || '' }}
       - name: Opslaan
         id: opslaan

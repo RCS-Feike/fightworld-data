@@ -19,6 +19,9 @@ ORGS = [
     ('RIZIN', 'MMA', '14:00', ['%d in Rizin Fighting Federation' % Y, '%d in Rizin Fighting Federation' % (Y + 1)]),
     ('BKFC', 'Boksen', '20:00', ['%d in Bare Knuckle Fighting Championship' % Y, '%d in Bare Knuckle Fighting Championship' % (Y + 1)]),
     ('KSW', 'MMA', '20:00', ['%d in Konfrontacja Sztuk Walki' % Y, '%d in Konfrontacja Sztuk Walki' % (Y + 1)]),
+    ('Cage Warriors', 'MMA', '19:00', ['%d in Cage Warriors' % Y, '%d in Cage Warriors' % (Y + 1)]),
+    ('Brave CF', 'MMA', '20:00', ['%d in Brave Combat Federation' % Y, '%d in Brave Combat Federation' % (Y + 1)]),
+    ('Enfusion', 'Kickboksen', '19:30', ['Enfusion']),  # lijst staat op de hoofdpagina; onvolledig, aanvullen via overrides.json
     ('OKTAGON', 'MMA', '19:00', ['%d in Oktagon MMA' % Y, '%d in Oktagon MMA' % (Y + 1)]),
 ]
 LABEL = {'Glory': 'GLORY'}

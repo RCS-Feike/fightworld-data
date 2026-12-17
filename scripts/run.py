@@ -64,6 +64,12 @@ def main():
         def ev():
             from wiki_events import events
             new = events(log)
+            try:
+                from odds import odds_events
+                new += odds_events(new, log)
+                new.sort(key=lambda e: (e['date'], e['org']))
+            except Exception as ex:  # noqa: BLE001
+                log('boksen (Odds API): %s' % ex)
             old = data['events']
             if len(new) < max(5, len(old) // 2):
                 raise RuntimeError('verdacht weinig evenementen (%d, was %d): oude stand blijft' % (len(new), len(old)))

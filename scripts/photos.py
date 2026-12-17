@@ -15,6 +15,7 @@ from common import UA, api, clean, read_json
 
 COMMONS = 'https://commons.wikimedia.org/w/api.php'
 OK_LIC = re.compile(r'^(cc0|cc[ -]by(?:[ -]sa)?(?:[ -][\d.]+)?(?: [a-z]+)?|public domain|pd\b.*)$', re.I)
+BAD_WORDS = re.compile(r'\b(interior|inside|indoors?|basketball|nba|nhl|hockey|volleyball|concert|ship|cruise|boat|vessel|ferry|yacht|painting|illustration|drawing|print|etching|tattoo|logo|map)\b', re.I)
 NO_WORDS = re.compile(r'\b(vs\.?|versus|fight|fighter|boxer|boxing match|bout|portrait|kick|punch|weigh|face ?off|press conference|ring girl|referee|crowd)\b', re.I)
 STOP = {'ufc', 'pfl', 'one', 'glory', 'k-1', 'rizin', 'bkfc', 'ksw', 'oktagon', 'fight', 'night', 'vs', 'vs.', 'the', 'championship', 'world',
         'series', 'final', 'grand', 'prix', 'mena', 'africa', 'europe', 'event', 'collision', 'rivals', 'super', 'fighting', 'network'}
@@ -39,8 +40,8 @@ def _search(q, must):
             continue
         if ii.get('width', 0) < 800 or ii.get('width', 0) < ii.get('height', 1):
             continue  # alleen liggende foto's van redelijke grootte
-        if NO_WORDS.search(title) or NO_WORDS.search(desc[:300]):
-            continue
+        if NO_WORDS.search(title) or NO_WORDS.search(desc[:300]) or BAD_WORDS.search(title) or BAD_WORDS.search(desc[:300]):
+            continue  # geen binnenopnames van andere sporten, boten, schilderijen
         if words and not any(w in title.lower() for w in words):
             continue
         artist = _strip((md.get('Artist') or {}).get('value', '')) or 'Onbekend'
@@ -85,6 +86,8 @@ def photos(news, events, docs, log, max_new=12):
     """Zet img/cred/credUrl op de berichten in news (in-place). Houdt docs/photos.json bij als geheugen."""
     os.makedirs(os.path.join(docs, 'img'), exist_ok=True)
     mem = read_json(os.path.join(docs, 'photos.json'), {})
+    if mem.get('_v') != 2:
+        mem = {'_v': 2}  # nieuwe regels (alleen buitenopnames, geen boten/schilderijen): opnieuw zoeken
     org_def = read_json(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'org-fotos.json'), {})
     new = 0
 
@@ -113,57 +116,51 @@ def photos(news, events, docs, log, max_new=12):
         return r
 
     n_ev = n_org = 0
+    pool = read_json(os.path.join(docs, 'pool', 'pool.json'), [])
+    DISC = {'UFC': 'MMA', 'PFL': 'MMA', 'RIZIN': 'MMA', 'KSW': 'MMA', 'OKTAGON': 'MMA', 'Cage Warriors': 'MMA', 'Brave CF': 'MMA', 'Combate Global': 'MMA',
+            'Glory': 'Kickboksen', 'K-1': 'Kickboksen', 'Enfusion': 'Kickboksen', 'ONE': 'Gemengd', 'BKFC': 'Boksen'}
+
+    def cands(it):
+        d = DISC.get(it.get('org'), 'Boksen')
+        return [p for p in pool if p.get('kind') == 'sfeer' and d in p.get('discs', [])] or [p for p in pool if p.get('kind') == 'sfeer']
+
+    def pool_pick(it, k):
+        c = cands(it)
+        if not c:
+            return None
+        p = c[k % len(c)]
+        return {'img': 'pool/' + p['file'], 'cred': p['cred'], 'credUrl': p['credUrl'], 'file': 'pool:' + p['id']}
+    k = -1
     for it in news:
+        k += 1
         e = _event_for(it, events)
         ph = None
         if e and e.get('venue'):
             ph = get('zaal:' + e['venue'], '"%s"' % e['venue'], e['venue'])
         if not ph and e and e.get('city'):
             ph = get('stad:' + e['city'], '%s skyline' % e['city'], e['city'])
-        if not ph and os.environ.get('PHOTO_STOCK') == '1':
-            # sfeerfoto uit gratis stockbron (Openverse/Pexels/Pixabay); standaard UIT: eerst door RCS goedgekeurde selectie
-            key = 'stock:' + it['id']
-            if key not in mem and new < max_new:
-                new += 1
-                try:
-                    from stock import stock
-                    r = stock(it.get('org'), it['id'])
-                    if r:
-                        fn = 'img/' + hashlib.sha1(r['file'].encode()).hexdigest()[:12] + '.jpg'
-                        if not os.path.exists(os.path.join(docs, fn)):
-                            _download(r['thumb'], os.path.join(docs, fn))
-                        r['img'] = fn
-                    mem[key] = r
-                except Exception as ex:  # noqa: BLE001
-                    log('stockfoto %s: %s' % (it['id'], ex))
-            ph = mem.get(key)
         if ph:
             n_ev += 1
         else:
-            d = org_def.get(it.get('org'))
-            if d and d.get('file'):
-                ph = mem.get('org:' + it['org'])
-                if not ph or ph.get('file') != d['file']:
-                    try:
-                        j = api(COMMONS, action='query', titles=d['file'], prop='imageinfo', iiprop='url', iiurlwidth='640')
-                        ii = (j['query']['pages'][0].get('imageinfo') or [{}])[0]
-                        fn = 'img/' + hashlib.sha1(d['file'].encode()).hexdigest()[:12] + '.jpg'
-                        if not os.path.exists(os.path.join(docs, fn)):
-                            _download(ii.get('thumburl') or ii['url'], os.path.join(docs, fn))
-                        ph = {'file': d['file'], 'img': fn, 'cred': d.get('cred', ''), 'credUrl': d.get('credUrl', '')}
-                        mem['org:' + it['org']] = ph
-                    except Exception as ex:  # noqa: BLE001
-                        log('standaardfoto %s: %s' % (it['org'], ex))
+            ph = pool_pick(it, k)  # goedgekeurde sfeerfoto (pool), per bericht anders
             if ph:
                 n_org += 1
         if ph and ph.get('img'):
             it['img'], it['cred'], it['credUrl'] = ph['img'], ph['cred'], ph['credUrl']
+    # nooit dezelfde foto naast elkaar: wissel met een andere uit de pool
+    for i, it in enumerate(news):
+        nb = {news[j].get('img') for j in (i - 1, i + 1) if 0 <= j < len(news)}
+        if it.get('img') and it['img'] in nb:
+            alt = [p for p in cands(it) if 'pool/' + p['file'] not in nb and 'pool/' + p['file'] != it['img']]
+            if alt:
+                p = alt[i % len(alt)]
+                it['img'], it['cred'], it['credUrl'] = 'pool/' + p['file'], p['cred'], p['credUrl']
     # opruimen: foto's die geen bericht meer gebruikt en geen standaardfoto zijn
-    used = {it.get('img') for it in news} | {v['img'] for k, v in mem.items() if v and k.startswith('org:') and v.get('img')}
+    used = {it.get('img') for it in news}
     for f in os.listdir(os.path.join(docs, 'img')):
         if 'img/' + f not in used:
             os.remove(os.path.join(docs, 'img', f))
-    mem = {k: v for k, v in mem.items() if v is None or v.get('img') in used or k.startswith('org:')}
+    mem = {k: v for k, v in mem.items() if k == '_v' or v is None or v.get('img') in used}
     with open(os.path.join(docs, 'photos.json'), 'w', encoding='utf-8') as fh:
         json.dump(mem, fh, ensure_ascii=False, indent=1)
     log('foto\'s: %d bij evenement, %d standaard, %d nieuw gezocht' % (n_ev, n_org, new))
