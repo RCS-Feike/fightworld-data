@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-17T15:54:01+00:00",
+ "at": "2026-12-17T17:05:13+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-17T15:54:01+00:00",
+  "news": "2026-12-17T17:05:13+00:00",
   "cards": "2026-12-17T14:57:15+00:00",
   "events": "2026-12-16T17:23:31+00:00"
  },
@@ -8403,6 +8403,34 @@
  },
  "news": [
   {
+   "id": "rb31f0eecbe",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797526499.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/heavyweight-sensation-martin-bakole-signs-zuffa-boxing",
+   "title": "HEAVYWEIGHT SENSATION MARTIN BAKOLE SIGNS WITH ZUFFA BOXING",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rca85917e49",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797522606.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/turki-alalshikh-derby-takeover/",
+   "title": "Turki Plots Derby Takeover Amid Health and Boxing Exit Fears",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rf0895425ba",
    "org": "Boksen",
    "date": "2026-12-17",
@@ -9129,81 +9157,6 @@
    "img": "img/5eba07c602c3.jpg",
    "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
-  },
-  {
-   "id": "r02f4f74e2f",
-   "org": "Boksen",
-   "date": "2026-12-15",
-   "ts": 1797356957.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/george-foreman-son-higher-ko-ratio/",
-   "title": "George Foreman’s 18-0 Son Has a Higher KO Ratio Than His Dad",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r653e8135b4",
-   "org": "UFC",
-   "date": "2026-12-15",
-   "ts": 1797354000.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/inside-making-martial-war-aidan-whites-new-manga-inspired-by-mixed-martial-arts",
-   "title": "Inside The Making Of 'Martial War,' Aidan White's New Manga Inspired By MMA",
-   "spoiler": false,
-   "sum": "Aidan White and Will Carter created 'Martial War', a Dark Horse Comics manga about ninja in feudal Japan fighting in an Octagon tournament, made with Shaman King creator Hiroyuki Takei. Volume 1 comes out on 6 April 2027.",
-   "tr": {
-    "nl": {
-     "title": "Achter de schermen bij 'Martial War', de nieuwe manga van Aidan White geïnspireerd op MMA",
-     "sum": "Aidan White en Will Carter maakten 'Martial War', een manga van Dark Horse Comics over ninja's in feodaal Japan die vechten in een Octagon-toernooi, samen met Shaman King-maker Hiroyuki Takei. Deel 1 verschijnt op 6 april 2027."
-    },
-    "es": {
-     "title": "Así se creó 'Martial War', el nuevo manga de Aidan White inspirado en las MMA",
-     "sum": "Aidan White y Will Carter crearon 'Martial War', un manga de Dark Horse Comics sobre ninjas del Japón feudal que luchan en un torneo en el Octágono, junto a Hiroyuki Takei, creador de Shaman King. El volumen 1 sale el 6 de abril de 2027."
-    },
-    "zh": {
-     "title": "揭秘《Martial War》的创作：Aidan White受MMA启发的新漫画",
-     "sum": "Aidan White与Will Carter携手《Shaman King》作者Hiroyuki Takei创作了Dark Horse Comics漫画《Martial War》，讲述封建时代日本的忍者在八角笼锦标赛中格斗的故事。第1卷将于2027年4月6日发行。"
-    },
-    "ar": {
-     "title": "كواليس صناعة «Martial War»، مانغا Aidan White الجديدة المستوحاة من MMA",
-     "sum": "ابتكر Aidan White وWill Carter مانغا «Martial War» من Dark Horse Comics عن نينجا في اليابان الإقطاعية يتقاتلون في بطولة داخل الأوكتاغون، بمشاركة Hiroyuki Takei مبتكر Shaman King. يصدر المجلد الأول في 6 أبريل 2027."
-    },
-    "pt": {
-     "title": "Por dentro da criação de 'Martial War', o novo mangá de Aidan White inspirado no MMA",
-     "sum": "Aidan White e Will Carter criaram 'Martial War', mangá da Dark Horse Comics sobre ninjas no Japão feudal lutando num torneio no Octógono, com Hiroyuki Takei, criador de Shaman King. O volume 1 sai em 6 de abril de 2027."
-    },
-    "id": {
-     "title": "Di balik pembuatan 'Martial War', manga baru Aidan White yang terinspirasi MMA",
-     "sum": "Aidan White dan Will Carter membuat 'Martial War', manga Dark Horse Comics tentang ninja di Jepang feodal yang bertarung dalam turnamen Octagon, bersama pencipta Shaman King, Hiroyuki Takei. Volume 1 terbit 6 April 2027."
-    },
-    "fr": {
-     "title": "Dans les coulisses de 'Martial War', le nouveau manga d'Aidan White inspiré du MMA",
-     "sum": "Aidan White et Will Carter ont créé 'Martial War', un manga Dark Horse Comics sur des ninjas du Japon féodal combattant dans un tournoi dans l'Octogone, avec Hiroyuki Takei, créateur de Shaman King. Le tome 1 sort le 6 avril 2027."
-    },
-    "ja": {
-     "title": "MMAに着想を得たAidan Whiteの新作マンガ『Martial War』制作の舞台裏",
-     "sum": "Aidan WhiteとWill Carterは『Shaman King』の作者Hiroyuki Takeiと共に、封建時代の日本で忍者がオクタゴンのトーナメントで戦うDark Horse Comicsのマンガ『Martial War』を制作。第1巻は2027年4月6日発売。"
-    },
-    "ru": {
-     "title": "Как создавалась 'Martial War' — новая манга Aidan White, вдохновлённая ММА",
-     "sum": "Aidan White и Will Carter вместе с автором Shaman King Hiroyuki Takei создали мангу 'Martial War' от Dark Horse Comics о ниндзя феодальной Японии, сражающихся в турнире в октагоне. Первый том выйдет 6 апреля 2027 года."
-    },
-    "th": {
-     "title": "เบื้องหลัง 'Martial War' มังงะเรื่องใหม่ของ Aidan White ที่ได้แรงบันดาลใจจาก MMA",
-     "sum": "Aidan White และ Will Carter สร้าง 'Martial War' มังงะของ Dark Horse Comics เกี่ยวกับนินจาในญี่ปุ่นยุคศักดินาที่ต่อสู้ในทัวร์นาเมนต์ในกรงแปดเหลี่ยม ร่วมกับ Hiroyuki Takei ผู้สร้าง Shaman King เล่ม 1 วางจำหน่าย 6 เมษายน 2027"
-    },
-    "de": {
-     "title": "Hinter den Kulissen von 'Martial War', Aidan Whites neuem MMA-inspirierten Manga",
-     "sum": "Aidan White und Will Carter schufen mit Shaman-King-Schöpfer Hiroyuki Takei 'Martial War', einen Manga von Dark Horse Comics über Ninjas im feudalen Japan, die in einem Octagon-Turnier kämpfen. Band 1 erscheint am 6. April 2027."
-    }
-   },
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
    "id": "r10d86389b9",
