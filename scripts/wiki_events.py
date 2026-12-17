@@ -36,7 +36,7 @@ def _find(h, *names):
 
 
 def events(log):
-    out, lo, hi = [], (today() - dt.timedelta(days=150)).isoformat(), (today() + dt.timedelta(days=400)).isoformat()
+    out, lo, hi = [], (today() - dt.timedelta(days=300)).isoformat(), (today() + dt.timedelta(days=400)).isoformat()
     seen = set()
     for org, disc, est, pages in ORGS:
         n_org = 0
