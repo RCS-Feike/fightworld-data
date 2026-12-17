@@ -64,6 +64,12 @@ def main():
         def ev():
             from wiki_events import events
             new = events(log)
+            try:
+                from odds import odds_events
+                new += odds_events(new, log)
+                new.sort(key=lambda e: (e['date'], e['org']))
+            except Exception as ex:  # noqa: BLE001
+                log('boksen (Odds API): %s' % ex)
             old = data['events']
             if len(new) < max(5, len(old) // 2):
                 raise RuntimeError('verdacht weinig evenementen (%d, was %d): oude stand blijft' % (len(new), len(old)))
@@ -75,7 +81,7 @@ def main():
     # 2. kaarten + uitslagen per evenement met eigen Wikipedia-pagina
     t0 = today()
     live_lo, live_hi = (t0 - dt.timedelta(days=1)).isoformat(), (t0 + dt.timedelta(days=1)).isoformat()
-    old_lo, soon = (t0 - dt.timedelta(days=150)).isoformat(), (t0 + dt.timedelta(days=45)).isoformat()
+    old_lo, soon = (t0 - dt.timedelta(days=300)).isoformat(), (t0 + dt.timedelta(days=45)).isoformat()
     do_cards, do_old = due(meta, 'cards', force), due(meta, 'results_old', force)
     from wiki_events import card
     n_live = 0
@@ -85,6 +91,8 @@ def main():
         is_live = live_lo <= e['date'] <= live_hi
         want = is_live or (do_cards and live_hi < e['date'] <= soon) or (do_old and old_lo <= e['date'] < live_lo)
         prev = data['cards'].get(e['id'])
+        if prev and prev.get('hand'):
+            continue  # handwerk uit overrides.json
         if not want or (prev and prev.get('done') and e['date'] < live_lo):
             continue  # afgeronde oude uitslag hoeft niet opnieuw
         try:
@@ -157,6 +165,15 @@ def main():
                         names[r['name']] = r['wp']
             before = len(data['fighters'])
             data['fighters'] = fighters(names, data['fighters'], log)
+            # vechters zonder Wikipedia-link: zoeken op naam (alleen duidelijke treffers; land + geboortedatum)
+            from fighters import search_fighters
+            nowp = []
+            for c in data['cards'].values():
+                for f in c['fights']:
+                    for k, w in (('a', 'awp'), ('b', 'bwp')):
+                        if f.get(k) and not f.get(w) and f[k] not in names:
+                            nowp.append(f[k])
+            data['fighters'] = search_fighters(list(dict.fromkeys(nowp)), data['fighters'], log)
             if len(data['fighters']) != before:
                 changed.add('fighters')
         step('fighters', fi)
@@ -170,6 +187,14 @@ def main():
                 data['tickets'] = new
                 changed.add('tickets')
         step('tickets', tk)
+
+    # correctielijst (scripts/overrides.json): handwerk wint altijd van de robot
+    try:
+        from overrides import apply as apply_overrides
+        apply_overrides(data, log, changed)
+    except Exception as e:  # noqa: BLE001
+        errors.append('overrides: %s' % e)
+        log('FOUT overrides: %s' % e)
 
     # eigen samenvattingen (Claude-taak) bij het nieuws zetten
     summ = read_json(os.path.join(DOCS, 'summaries.json'), {})

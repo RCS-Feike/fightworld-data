@@ -1,0 +1,138 @@
+[
+ {
+  "id": "sf1",
+  "file": "sf1.jpg",
+  "discs": [
+   "Kickboksen"
+  ],
+  "cred": "Khusen Rustamov · CC0 1.0 (Openverse)",
+  "credUrl": "https://stocksnap.io/photo/girl-kickboxing-CBZ63WHPRO",
+  "kind": "sfeer",
+  "src": "openverse:ff7e5ae1-86ef-4658-bb23-0ff35ab3b703"
+ },
+ {
+  "id": "sf2",
+  "file": "sf2.jpg",
+  "discs": [
+   "Kickboksen",
+   "MMA"
+  ],
+  "cred": "Tiago Liel · CC BY 2.0 (Openverse)",
+  "credUrl": "https://www.flickr.com/photos/55274001@N07/51740060904",
+  "kind": "sfeer",
+  "src": "openverse:040beace-98e7-46dd-81b1-71a73132d37a"
+ },
+ {
+  "id": "sf3",
+  "file": "sf3.jpg",
+  "discs": [
+   "Kickboksen",
+   "MMA",
+   "Boksen"
+  ],
+  "cred": "Tiago Liel · CC BY 2.0 (Openverse)",
+  "credUrl": "https://www.flickr.com/photos/55274001@N07/51739419481",
+  "kind": "sfeer",
+  "src": "openverse:1581a401-ca5a-4e14-b309-367b34ffd064"
+ },
+ {
+  "id": "sf4",
+  "file": "sf4.jpg",
+  "discs": [
+   "Boksen",
+   "MMA"
+  ],
+  "cred": "Tiago Liel · CC BY 2.0 (Openverse)",
+  "credUrl": "https://www.flickr.com/photos/55274001@N07/51740039314",
+  "kind": "sfeer",
+  "src": "openverse:268dda40-a7f7-4e9a-9b37-05b3ac4df363"
+ },
+ {
+  "id": "sf5",
+  "file": "sf5.jpg",
+  "discs": [
+   "Gemengd",
+   "Kickboksen",
+   "Boksen"
+  ],
+  "cred": "Phillie Casablanca · CC BY 2.0 (Openverse)",
+  "credUrl": "https://www.flickr.com/photos/19451080@N00/52624276986",
+  "kind": "sfeer",
+  "src": "openverse:35112f4b-c075-4eb2-a45b-bb5f4ea5791e"
+ },
+ {
+  "id": "sf6",
+  "file": "sf6.jpg",
+  "discs": [
+   "Gemengd",
+   "Kickboksen",
+   "Boksen"
+  ],
+  "cred": "Phillie Casablanca · CC BY 2.0 (Openverse)",
+  "credUrl": "https://www.flickr.com/photos/19451080@N00/52624275551",
+  "kind": "sfeer",
+  "src": "openverse:e5324458-4a8a-48fc-9159-14b366449950"
+ },
+ {
+  "id": "sf7",
+  "file": "sf7.jpg",
+  "discs": [
+   "Gemengd",
+   "Kickboksen"
+  ],
+  "cred": "Flo Maderebner · CC0 1.0 (Openverse)",
+  "credUrl": "https://stocksnap.io/photo/boxing-ring-PPBG50NAWP",
+  "kind": "sfeer",
+  "src": "openverse:60e1fcec-5a85-4869-b266-168c016acccf"
+ },
+ {
+  "id": "lc8",
+  "file": "lc8.jpg",
+  "venue": "Gliwice Arena",
+  "city": "Gliwice",
+  "cred": "Pawel Niemczuk · CC BY-SA 4.0",
+  "credUrl": "https://commons.wikimedia.org/wiki/File:Hala-gliwice-20170620.jpg",
+  "kind": "buiten",
+  "src": "File:Hala-gliwice-20170620.jpg"
+ },
+ {
+  "id": "lc9",
+  "file": "lc9.jpg",
+  "venue": "Gliwice Arena",
+  "city": "Gliwice",
+  "cred": "Pawel Niemczuk · CC BY-SA 4.0",
+  "credUrl": "https://commons.wikimedia.org/wiki/File:Arena_Gliwice_(Gliwice,_POL).jpg",
+  "kind": "buiten",
+  "src": "File:Arena Gliwice (Gliwice, POL).jpg"
+ },
+ {
+  "id": "lc10",
+  "file": "lc10.jpg",
+  "venue": "Kia Center",
+  "city": "Orlando",
+  "cred": "Csab6482 · CC0",
+  "credUrl": "https://commons.wikimedia.org/wiki/File:Kia_Center_12-22-24.jpg",
+  "kind": "buiten",
+  "src": "File:Kia Center 12-22-24.jpg"
+ },
+ {
+  "id": "lc11",
+  "file": "lc11.jpg",
+  "venue": "Kia Center",
+  "city": "Orlando",
+  "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
+  "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg",
+  "kind": "buiten",
+  "src": "File:Amway Center.jpg"
+ },
+ {
+  "id": "lc12",
+  "file": "lc12.jpg",
+  "venue": "Rocket Arena",
+  "city": "Cleveland",
+  "cred": "Cards84664 · CC BY-SA 4.0",
+  "credUrl": "https://commons.wikimedia.org/wiki/File:Rocket_Mortgage_FieldHouse_(2).jpg",
+  "kind": "buiten",
+  "src": "File:Rocket Mortgage FieldHouse (2).jpg"
+ }
+]
