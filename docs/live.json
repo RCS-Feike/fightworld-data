@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-18T15:42:10+00:00",
+ "at": "2026-12-18T16:53:17+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-18T15:42:10+00:00",
+  "news": "2026-12-18T16:53:17+00:00",
   "cards": "2026-12-18T15:42:10+00:00",
   "events": "2026-12-18T06:24:22+00:00"
  },
@@ -8076,6 +8076,48 @@
  },
  "news": [
   {
+   "id": "r76b4b22306",
+   "org": "Boksen",
+   "date": "2026-12-18",
+   "ts": 1797612087.0,
+   "src": "Combat Press",
+   "lang": "en",
+   "url": "https://combatpress.com/2026/12/nico-ali-walsh-calls-on-boxing-world-to-help-save-iranian-champion/?utm_source=rss&utm_medium=rss&utm_campaign=nico-ali-walsh-calls-on-boxing-world-to-help-save-iranian-champion",
+   "title": "Nico Ali Walsh Calls on Boxing World to Help Save Iranian Champion",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r39432f928d",
+   "org": "ONE",
+   "date": "2026-12-18",
+   "ts": 1797611332.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/one-friday-fights-183-co-main-event-result-akram-hamidi-wrecks-teeyai-with-first-round-finish-to-win-us100000-contract/",
+   "title": "ONE Friday Fights 183 Co-Main Event Result: Akram Hamidi Wrecks Teeyai With First-Round Finish To Win US$100,000 Contract",
+   "spoiler": true,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "r15dcb59b8a",
+   "org": "Boksen",
+   "date": "2026-12-18",
+   "ts": 1797610622.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/tyson-furys-manager-talks-up-anthony-joshua-rematch-at-wembley",
+   "title": "Tyson Fury’s manager talks up Anthony Joshua rematch at Wembley",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "ra005dda5f2",
    "org": "Boksen",
    "date": "2026-12-18",
@@ -8099,6 +8141,20 @@
    "url": "https://boxingnewsonline.net/news/callum-smith-on-bivol-ability/",
    "title": "Callum Smith sums up Dmitry Bivol’s ability after defeat",
    "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rc27538cb07",
+   "org": "Boksen",
+   "date": "2026-12-18",
+   "ts": 1797605415.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/former-wbc-cruiserweight-champ-anaclet-wamba-found-dead/202871",
+   "title": "Former WBC Cruiserweight Champ Anaclet Wamba Found Dead",
+   "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
@@ -8158,6 +8214,20 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "r51544cc6f4",
+   "org": "Boksen",
+   "date": "2026-12-18",
+   "ts": 1797602166.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/deontay-wilder-pre-ko-footage/",
+   "title": "Concerns for Deontay Wilder’s Future as Pre-KO Footage Resurfaces",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "reff09b7832",
@@ -8249,6 +8319,20 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/nico-ali-walsh-calls-for-irans-sani-support/",
    "title": "Muhammad Ali’s grandson Nico Ali Walsh speaks out for Iranian boxer facing execution",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r86ecb92572",
+   "org": "Boksen",
+   "date": "2026-12-18",
+   "ts": 1797594910.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/tyson-fury-joshua-klitschko-punch-stats/",
+   "title": "Tyson Fury Landed Just 4 More Punches vs Joshua Than Klitschko",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8423,20 +8507,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "rcadf5ce14a",
-   "org": "ONE",
-   "date": "2026-12-18",
-   "ts": 1797572389.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/press-releases/one-fight-night-50-weigh-in-hydration-test-results/",
-   "title": "ONE Fight Night 50 Weigh-In & Hydration Test Results",
-   "spoiler": true,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
    "id": "r52a18ce33a",
    "org": "Boksen",
    "date": "2026-12-18",
@@ -8591,6 +8661,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "r55cfb3a65c",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797536515.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/next-mike-tyson-heavyweight-pressure/",
+   "title": "Young Heavyweights Crumble Under ‘Next Mike Tyson’ Pressure",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "re82a4e78c0",
    "org": "Boksen",
    "date": "2026-12-17",
@@ -8605,14 +8689,14 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rbd1c1a2044",
+   "id": "rdb5996a761",
    "org": "Boksen",
    "date": "2026-12-17",
-   "ts": 1797531794.0,
-   "src": "BoxingScene",
+   "ts": 1797529466.0,
+   "src": "World Boxing News",
    "lang": "en",
-   "url": "https://www.boxingscene.com/articles/martin-bakole-signs-multi-fight-deal-with-zuffa-boxing",
-   "title": "Martin Bakole signs multi-fight deal with Zuffa Boxing",
+   "url": "https://www.worldboxingnews.com/deontay-wilder-career-implosion/",
+   "title": "Deontay Wilder Pinpoints the Exact Moment His Career Imploded",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8633,6 +8717,34 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
+   "id": "rca85917e49",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797522606.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/turki-alalshikh-derby-takeover/",
+   "title": "Turki Plots Derby Takeover Amid Health and Boxing Exit Fears",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r1d0feb4872",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797506693.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/michael-alexander-fury-joshua-scorecard/",
+   "title": "Dissecting Michael Alexander’s 114-114 Fury vs Joshua Scorecard",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r7c4134ca09",
    "org": "ONE",
    "date": "2026-12-17",
@@ -8645,20 +8757,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r7a9bd35f7f",
-   "org": "UFC",
-   "date": "2026-12-17",
-   "ts": 1797469140.0,
-   "src": "Combat Press",
-   "lang": "en",
-   "url": "https://combatpress.com/2026/12/five-featherweight-prospects-the-ufc-should-sign-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=five-featherweight-prospects-the-ufc-should-sign-in-2027",
-   "title": "Five Featherweight Prospects the UFC Should Sign in 2027",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
    "id": "r335e6b590a",
@@ -8745,6 +8843,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "r86999b7b98",
+   "org": "Boksen",
+   "date": "2026-12-18",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121288/liam-paro-challenges-devin-haney-to-throw-down-in-unification-fight-boxing-news-2026",
+   "title": "‘Meet me in the middle of the ring’: Liam Paro challenges Devin Haney in unification fight",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rb0d3b42f0e",
    "org": "Boksen",
    "date": "2026-12-17",
@@ -8795,34 +8907,6 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-news/121257/junto-nakatani-vs-ramon-cardenas-three-more-title-fights-set-for-february-14th-in-tokyo",
    "title": "Junto Nakatani vs Ramon Cardenas, three more title fights set for February 14th in Tokyo",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r10d86389b9",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121250/barry-hearn-reacts-to-reports-of-matchroom-potentially-being-sold-boxing-news-2026",
-   "title": "‘We’ve won the game’: Barry Hearn reacts to reports of Matchroom potentially being sold",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rd2c72a9f96",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121247/naoya-inoue-vs-bruce-carrington-to-air-worldwide-on-netflix",
-   "title": "Naoya Inoue vs Bruce Carrington to air worldwide on Netflix",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
