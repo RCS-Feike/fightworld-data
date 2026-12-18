@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-18T00:13:37+00:00",
+ "at": "2026-12-18T01:24:42+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-18T00:13:37+00:00",
+  "news": "2026-12-18T01:24:42+00:00",
   "cards": "2026-12-18T00:13:37+00:00",
   "events": "2026-12-18T00:13:37+00:00"
  },
@@ -8076,6 +8076,20 @@
  },
  "news": [
   {
+   "id": "rde302c6277",
+   "org": "Boksen",
+   "date": "2026-12-18",
+   "ts": 1797553116.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/golden-boy-loses-floyd-schofield-bid-and-lowballs-jaime-munguia/",
+   "title": "Golden Boy Loses Floyd Schofield Bid and Lowballs Jaime Munguia",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r7953ff860f",
    "org": "UFC",
    "date": "2026-12-17",
@@ -8594,20 +8608,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r571f1d3623",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 1797477255.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/eddie-hearn-blasts-teofimo-lopez-for-calling-ryan-garcia-fight-a-unification/",
-   "title": "Eddie Hearn Blasts Teofimo Lopez for Calling Ryan Garcia Fight a Unification",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r6778a2e8ca",
    "org": "Boksen",
    "date": "2026-12-17",
@@ -8832,6 +8832,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
   },
   {
+   "id": "rb0d3b42f0e",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121283/lindolfo-delgado-vs-arthur-biyarslanov-vacant-title-fight-rescheduled-for-january-30th",
+   "title": "Lindolfo Delgado vs Arthur Biyarslanov vacant title fight rescheduled for January 30th",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r0b7bf04d17",
    "org": "Boksen",
    "date": "2026-12-17",
@@ -8896,20 +8910,6 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-news/121247/naoya-inoue-vs-bruce-carrington-to-air-worldwide-on-netflix",
    "title": "Naoya Inoue vs Bruce Carrington to air worldwide on Netflix",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r5900392084",
-   "org": "Boksen",
-   "date": "2026-12-16",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121235/tyson-fury-vs-anthony-joshua-underwhelms-on-netflix-boxing-news-2026",
-   "title": "Tyson Fury vs Anthony Joshua underwhelms on Netflix when compared to their other boxing events",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
