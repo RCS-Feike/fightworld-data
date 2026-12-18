@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-18T07:21:22+00:00",
+ "at": "2026-12-18T08:32:47+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-18T07:21:22+00:00",
+  "news": "2026-12-18T08:32:47+00:00",
   "cards": "2026-12-18T06:24:22+00:00",
   "events": "2026-12-18T06:24:22+00:00"
  },
@@ -8076,6 +8076,20 @@
  },
  "news": [
   {
+   "id": "raa8c024713",
+   "org": "Boksen",
+   "date": "2026-12-18",
+   "ts": 1797582266.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/hearn-on-potential-opponents-for-joshua/",
+   "title": "Eddie Hearn names 4 potential opponents for Anthony Joshua next",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r30446e7448",
    "org": "PFL",
    "date": "2026-12-18",
@@ -8560,20 +8574,6 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/benavidez-says-next-fight-is-undisputed/",
    "title": "David Benavidez says his next fight will be for undisputed title",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r8a757845ad",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 1797508988.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/lewis-on-wilder-performance-vs-bakole/",
-   "title": "Lennox Lewis sums up Deontay Wilder’s performance in brutal Martin Bakole KO loss",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
