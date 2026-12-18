@@ -1,25 +1,49 @@
 {
  "ran": {
-  "events": "2026-12-18T12:35:43+00:00",
-  "cards": "2026-12-18T12:35:44+00:00",
-  "results_old": "2026-12-18T09:30:02+00:00",
-  "news": "2026-12-18T14:29:56+00:00",
+  "events": "2026-12-18T15:41:48+00:00",
+  "cards": "2026-12-18T15:41:51+00:00",
+  "results_old": "2026-12-18T15:41:51+00:00",
+  "news": "2026-12-18T15:42:10+00:00",
   "champions": "2026-12-18T13:04:10+00:00",
-  "fighters": "2026-12-18T12:35:44+00:00",
+  "fighters": "2026-12-18T15:42:10+00:00",
   "tickets": "2026-12-18T13:04:10+00:00"
  },
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-18T14:29:56+00:00",
-  "cards": "2026-12-18T12:35:44+00:00",
+  "news": "2026-12-18T15:42:10+00:00",
+  "cards": "2026-12-18T15:42:10+00:00",
   "events": "2026-12-18T06:24:22+00:00"
  },
- "last_run": "2026-12-18T15:27:04+00:00",
- "last_changes": [],
+ "last_run": "2026-12-18T15:42:10+00:00",
+ "last_changes": [
+  "cards",
+  "news"
+ ],
  "errors": [],
  "log": [
-  "15:27:04 kaarten: 1 op wedstrijddag bekeken, 34 kaarten in totaal",
-  "15:27:04 foto's: 4 bij evenement, 55 standaard, 0 nieuw gezocht"
+  "15:41:41 events UFC: 31",
+  "15:41:42 events PFL: 11",
+  "15:41:43 events ONE: 5",
+  "15:41:43 events Glory: 7",
+  "15:41:45 events K-1: 19",
+  "15:41:46 events RIZIN: 5",
+  "15:41:47 events BKFC: 17",
+  "15:41:48 events KSW: 6",
+  "15:41:48 events OKTAGON: 17",
+  "15:41:51 kaarten: 1 op wedstrijddag bekeken, 34 kaarten in totaal",
+  "15:41:51 news UFC.com: 6",
+  "15:41:51 news ONE Championship: 6",
+  "15:41:51 news Cageside Press: 6",
+  "15:41:52 news Boxing News: 6",
+  "15:41:52 news BoxingScene: 6",
+  "15:42:08 news World Boxing News: ophalen mislukt: https://www.worldboxingnews.net/feed/ (HTTP Error 415: Unsupported Media Type)",
+  "15:42:08 news Boxing News 24: 6",
+  "15:42:08 news Fightnews: 2",
+  "15:42:09 news Combat Press: 4",
+  "15:42:10 news BJPenn.com: 6",
+  "15:42:10 news Bad Left Hook: 6",
+  "15:42:10 foto's: 4 bij evenement, 49 standaard, 0 nieuw gezocht",
+  "15:42:10 live.json bijgewerkt"
  ]
 }

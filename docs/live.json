@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-18T14:29:56+00:00",
+ "at": "2026-12-18T15:42:10+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-18T14:29:56+00:00",
-  "cards": "2026-12-18T12:35:44+00:00",
+  "news": "2026-12-18T15:42:10+00:00",
+  "cards": "2026-12-18T15:42:10+00:00",
   "events": "2026-12-18T06:24:22+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -3013,7 +3013,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-18T06:24:22+00:00"
+   "at": "2026-12-18T15:41:50+00:00"
   },
   "w-bkfsea-bruise-cruise-0123": {
    "fights": [
@@ -3111,7 +3111,7 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-18T06:24:22+00:00"
+   "at": "2026-12-18T15:41:50+00:00"
   },
   "w-bkfc-fight-night-uruguay-0725": {
    "fights": [
@@ -5856,7 +5856,7 @@
    ],
    "done": false,
    "page": "2026 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-17T08:47:38+00:00"
+   "at": "2026-12-18T15:41:49+00:00"
   },
   "w-bkfc-95-newark-1017": {
    "fights": [
@@ -7530,7 +7530,7 @@
    ],
    "done": false,
    "page": "UFC 336",
-   "at": "2026-12-18T06:24:22+00:00"
+   "at": "2026-12-18T15:41:51+00:00"
   }
  },
  "champions": {
@@ -8076,6 +8076,48 @@
  },
  "news": [
   {
+   "id": "ra005dda5f2",
+   "org": "Boksen",
+   "date": "2026-12-18",
+   "ts": 1797607020.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/boxing-streaming-and-piracy-the-true-cost-of-watching-for-free",
+   "title": "Boxing, streaming and piracy: The true cost of watching for free",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r74b4f87fb2",
+   "org": "Boksen",
+   "date": "2026-12-18",
+   "ts": 1797605433.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/callum-smith-on-bivol-ability/",
+   "title": "Callum Smith sums up Dmitry Bivol’s ability after defeat",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "re4a0843302",
+   "org": "Boksen",
+   "date": "2026-12-18",
+   "ts": 1797604361.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/muhammad-alis-grandson-nico-ali-walsh-calls-on-boxing-world-to-save-iranian-champion-from-execution/202868",
+   "title": "Muhammad Ali’s Grandson Nico Ali Walsh Calls On Boxing World To Save Iranian Champion From Execution",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r467b34c218",
    "org": "ONE",
    "date": "2026-12-18",
@@ -8090,6 +8132,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
+   "id": "r780a18f701",
+   "org": "Boksen",
+   "date": "2026-12-18",
+   "ts": 1797603218.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/boxxer-announces-exclusive-partnership-to-bring-world-class-championship-boxing-to-the-sultanate-of-oman/202862",
+   "title": "BOXXER Announces Exclusive Partnership To Bring World-Class Championship Boxing To The Sultanate Of Oman",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r76d1a81334",
    "org": "ONE",
    "date": "2026-12-18",
@@ -8102,20 +8158,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r51544cc6f4",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 1797602166.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/deontay-wilder-pre-ko-footage/",
-   "title": "Concerns for Deontay Wilder’s Future as Pre-KO Footage Resurfaces",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "reff09b7832",
@@ -8207,20 +8249,6 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/nico-ali-walsh-calls-for-irans-sani-support/",
    "title": "Muhammad Ali’s grandson Nico Ali Walsh speaks out for Iranian boxer facing execution",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r86ecb92572",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 1797594910.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/tyson-fury-joshua-klitschko-punch-stats/",
-   "title": "Tyson Fury Landed Just 4 More Punches vs Joshua Than Klitschko",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8563,62 +8591,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "r1147903cbc",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 1797536562.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/features/machlan-arthur-interview/",
-   "title": "Machlan Arthur on pressure, faith and a famous father",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r55cfb3a65c",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 1797536515.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/next-mike-tyson-heavyweight-pressure/",
-   "title": "Young Heavyweights Crumble Under ‘Next Mike Tyson’ Pressure",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r1847ca2e2d",
-   "org": "PFL",
-   "date": "2026-12-17",
-   "ts": 1797533326.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/pfl-lyon-taylor-lapilus-vs-mitch-mckee-press-conference-quotes-photos/202804",
-   "title": "PFL Lyon: Taylor Lapilus Vs. Mitch Mckee Press Conference Quotes & Photos",
-   "spoiler": false,
-   "img": "img/94bc9df8bd5a.jpg",
-   "cred": "Chabe01 · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
-  },
-  {
-   "id": "rc243673437",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 1797532855.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/heavyweight-sensation-martin-bakole-signs-with-zuffa-boxing/202801",
-   "title": "Heavyweight Sensation Martin Bakole Signs With Zuffa Boxing",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "re82a4e78c0",
    "org": "Boksen",
    "date": "2026-12-17",
@@ -8647,57 +8619,15 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rdb5996a761",
+   "id": "rb31f0eecbe",
    "org": "Boksen",
    "date": "2026-12-17",
-   "ts": 1797529466.0,
-   "src": "World Boxing News",
+   "ts": 1797526499.0,
+   "src": "UFC.com",
    "lang": "en",
-   "url": "https://www.worldboxingnews.com/deontay-wilder-career-implosion/",
-   "title": "Deontay Wilder Pinpoints the Exact Moment His Career Imploded",
+   "url": "https://www.ufc.com/news/heavyweight-sensation-martin-bakole-signs-zuffa-boxing",
+   "title": "HEAVYWEIGHT SENSATION MARTIN BAKOLE SIGNS WITH ZUFFA BOXING",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rca85917e49",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 1797522606.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/turki-alalshikh-derby-takeover/",
-   "title": "Turki Plots Derby Takeover Amid Health and Boxing Exit Fears",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rfbf5f34f32",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 1797520737.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/barry-hearn-insists-eddie-hearn-is-staying-at-matchroom-no-matter-what",
-   "title": "Barry Hearn insists Eddie Hearn is staying at Matchroom ‘no matter what’",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r1d0feb4872",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 1797506693.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/michael-alexander-fury-joshua-scorecard/",
-   "title": "Dissecting Michael Alexander’s 114-114 Fury vs Joshua Scorecard",
-   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
@@ -8729,20 +8659,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r2a82b812d5",
-   "org": "BKFC",
-   "date": "2026-12-16",
-   "ts": 1797465540.0,
-   "src": "Combat Press",
-   "lang": "en",
-   "url": "https://combatpress.com/2026/12/iba-bare-knuckle-7-results-john-lineker-stops-diego-brandao-in-miami/?utm_source=rss&utm_medium=rss&utm_campaign=iba-bare-knuckle-7-results-john-lineker-stops-diego-brandao-in-miami",
-   "title": "IBA Bare Knuckle 7 Results: John Lineker Stops Diego Brandao in Miami",
-   "spoiler": true,
-   "img": "img/2e8ddd576c75.jpg",
-   "cred": "Dmoore5556 · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Seminole_Hard_Rock_Hotel_%26_Casino_Hollywood_2_(June_2019).jpg"
   },
   {
    "id": "r335e6b590a",
