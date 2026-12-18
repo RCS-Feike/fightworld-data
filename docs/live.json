@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-18T13:18:56+00:00",
+ "at": "2026-12-18T14:29:56+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-18T13:18:56+00:00",
+  "news": "2026-12-18T14:29:56+00:00",
   "cards": "2026-12-18T12:35:44+00:00",
   "events": "2026-12-18T06:24:22+00:00"
  },
@@ -8076,6 +8076,62 @@
  },
  "news": [
   {
+   "id": "r467b34c218",
+   "org": "ONE",
+   "date": "2026-12-18",
+   "ts": 1797603979.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/the-inner-circle-43-main-event-result-nabil-anane-bulldozes-nico-carrillo-to-seize-one-featherweight-muay-thai-world-title/",
+   "title": "The Inner Circle 43 Main Event Result: Nabil Anane Bulldozes Nico Carrillo To Seize ONE Featherweight Muay Thai World Title",
+   "spoiler": true,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "r76d1a81334",
+   "org": "ONE",
+   "date": "2026-12-18",
+   "ts": 1797602571.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/the-inner-circle-43-co-main-event-result-abdallah-ondash-outpoints-aliff-to-claim-one-strawweight-muay-thai-world-title/",
+   "title": "The Inner Circle 43 Co-Main Event Result: Abdallah Ondash Outpoints Aliff To Claim ONE Strawweight Muay Thai World Title",
+   "spoiler": true,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "r51544cc6f4",
+   "org": "Boksen",
+   "date": "2026-12-18",
+   "ts": 1797602166.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/deontay-wilder-pre-ko-footage/",
+   "title": "Concerns for Deontay Wilder’s Future as Pre-KO Footage Resurfaces",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "reff09b7832",
+   "org": "UFC",
+   "date": "2026-12-18",
+   "ts": 1797601818.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/18/ufc-explains-glitch-diego-lopes-briefly-ranked-1/",
+   "title": "UFC Explains Glitch That Saw Diego Lopes Briefly Ranked #1 After BMF Win",
+   "spoiler": true,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
    "id": "r8e6623c452",
    "org": "UFC",
    "date": "2026-12-18",
@@ -8151,6 +8207,20 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/nico-ali-walsh-calls-for-irans-sani-support/",
    "title": "Muhammad Ali’s grandson Nico Ali Walsh speaks out for Iranian boxer facing execution",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r86ecb92572",
+   "org": "Boksen",
+   "date": "2026-12-18",
+   "ts": 1797594910.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/tyson-fury-joshua-klitschko-punch-stats/",
+   "title": "Tyson Fury Landed Just 4 More Punches vs Joshua Than Klitschko",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8353,34 +8423,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r8b02f44eff",
-   "org": "ONE",
-   "date": "2026-12-18",
-   "ts": 1797564961.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/thank-you-for-sharing-your-training-secrets-georges-st-pierre-soaks-up-a-kickboxing-masterclass-from-jonathan-di-bella/",
-   "title": "‘Thank You For Sharing Your Training Secrets’ – Georges St-Pierre Soaks Up A Kickboxing Masterclass From Jonathan Di Bella",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "rdb85f8fed4",
-   "org": "ONE",
-   "date": "2026-12-18",
-   "ts": 1797560876.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/strictly-a-knockout-jaradchai-and-sandro-bosi-chase-year-end-statement-in-one-friday-fights-183-main-event/",
-   "title": "‘Strictly A Knockout’ – Jaradchai And Sandro Bosi Chase Year-Ending Victory In ONE Friday Fights 183 Main Event",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
    "id": "rde302c6277",
    "org": "Boksen",
    "date": "2026-12-18",
@@ -8535,6 +8577,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
+   "id": "r55cfb3a65c",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797536515.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/next-mike-tyson-heavyweight-pressure/",
+   "title": "Young Heavyweights Crumble Under ‘Next Mike Tyson’ Pressure",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r1847ca2e2d",
    "org": "PFL",
    "date": "2026-12-17",
@@ -8591,6 +8647,34 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
+   "id": "rdb5996a761",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797529466.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/deontay-wilder-career-implosion/",
+   "title": "Deontay Wilder Pinpoints the Exact Moment His Career Imploded",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rca85917e49",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797522606.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/turki-alalshikh-derby-takeover/",
+   "title": "Turki Plots Derby Takeover Amid Health and Boxing Exit Fears",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rfbf5f34f32",
    "org": "Boksen",
    "date": "2026-12-17",
@@ -8600,6 +8684,20 @@
    "url": "https://www.boxingscene.com/articles/barry-hearn-insists-eddie-hearn-is-staying-at-matchroom-no-matter-what",
    "title": "Barry Hearn insists Eddie Hearn is staying at Matchroom ‘no matter what’",
    "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r1d0feb4872",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797506693.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/michael-alexander-fury-joshua-scorecard/",
+   "title": "Dissecting Michael Alexander’s 114-114 Fury vs Joshua Scorecard",
+   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
@@ -8673,20 +8771,6 @@
    "img": "img/5eba07c602c3.jpg",
    "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
-  },
-  {
-   "id": "rd186d5e799",
-   "org": "UFC",
-   "date": "2026-12-16",
-   "ts": 1797452719.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/16/despite-scary-ufc-335-finish-jacqueline-cavalcanti-escapes-injury-questions-harrisons-denial/",
-   "title": "Despite Scary UFC 335 Finish, Jacqueline Cavalcanti Escapes Injury, Questions Harrison’s Denial",
-   "spoiler": true,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "r46dd1fa726",
