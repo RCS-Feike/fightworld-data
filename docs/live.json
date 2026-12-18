@@ -1,30 +1,15 @@
 {
  "v": 1,
- "at": "2026-12-17T23:02:45+00:00",
+ "at": "2026-12-18T00:13:37+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-17T23:02:45+00:00",
-  "cards": "2026-12-17T21:08:20+00:00",
-  "events": "2026-12-16T17:23:31+00:00"
+  "news": "2026-12-18T00:13:37+00:00",
+  "cards": "2026-12-18T00:13:37+00:00",
+  "events": "2026-12-18T00:13:37+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
  "events": [
-  {
-   "id": "w-k-1-dontaku-2026-0720",
-   "date": "2026-07-20",
-   "org": "K-1",
-   "orgLabel": "K-1",
-   "disc": "Kickboksen",
-   "title": "K-1 Dontaku 2026",
-   "est": "18:00",
-   "venue": "Marine Messe Fukuoka Hall B",
-   "city": "Fukuoka",
-   "cc": "JP",
-   "tz": "Asia/Tokyo",
-   "wiki": "2026 in K-1#K-1 Dontaku 2026",
-   "src": "2026 in K-1"
-  },
   {
    "id": "w-bkfc-fight-night-uruguay-0725",
    "date": "2026-07-25",
@@ -3028,7 +3013,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-17T08:47:39+00:00"
+   "at": "2026-12-18T00:13:33+00:00"
   },
   "w-bkfsea-bruise-cruise-0123": {
    "fights": [
@@ -3126,319 +3111,7 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-17T08:47:39+00:00"
-  },
-  "w-k-1-dontaku-2026-0720": {
-   "fights": [
-    {
-     "sec": "main",
-     "cls": {
-      "c": "CR",
-      "w": false,
-      "kg": 90
-     },
-     "a": "Thian de Vries",
-     "b": "K-Jee",
-     "awp": "Thian de Vries",
-     "bwp": "K-Jee (kickboxer)",
-     "role": "main",
-     "m": "KO",
-     "r": 1,
-     "tm": "1:29",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "B",
-      "w": false,
-      "kg": 53
-     },
-     "a": "Neigo Katono",
-     "b": "Issei Ishii",
-     "awp": "Neigo Katono",
-     "bwp": "Issei Ishii",
-     "title": true,
-     "role": "co",
-     "m": "TKO",
-     "r": 2,
-     "tm": "2:46",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "H",
-      "w": false
-     },
-     "a": "Mahmoud Sattari",
-     "b": "Akira Jr",
-     "awp": "Mahmoud Sattari",
-     "role": "",
-     "m": "KO",
-     "r": 1,
-     "tm": "0:26",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "SW",
-      "w": false,
-      "kg": 70
-     },
-     "a": "Zhora Akopyan",
-     "b": "Kazuki Matsumoto",
-     "awp": "Zhora Akopyan",
-     "role": "",
-     "m": "DEC",
-     "dt": "U",
-     "r": 3,
-     "tm": "3:00",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "FL",
-      "w": true,
-      "kg": 52
-     },
-     "a": "SAHO",
-     "b": "Laysa Silva",
-     "awp": "Saho Yoshino",
-     "title": true,
-     "role": "",
-     "m": "DEC",
-     "dt": "U",
-     "r": 3,
-     "tm": "3:00",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "SL",
-      "w": false,
-      "kg": 65
-     },
-     "a": "Ayumu",
-     "b": "Kotaro",
-     "role": "",
-     "m": "DEC",
-     "dt": "U",
-     "r": 3,
-     "tm": "3:00",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "SW",
-      "w": false,
-      "kg": 70
-     },
-     "a": "Zack Pankhurst",
-     "b": "Achilleas Karapiperis",
-     "role": "",
-     "m": "DEC",
-     "dt": "U",
-     "r": 3,
-     "tm": "3:00",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "SW",
-      "w": false,
-      "kg": 70
-     },
-     "a": "Lorenzo Di Vara",
-     "b": "Sergio Sanchez",
-     "role": "",
-     "m": "DEC",
-     "r": 3,
-     "tm": "3:00",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "CW",
-      "w": false,
-      "kg": 66
-     },
-     "a": "Kohei Hatanaka",
-     "b": "Viktor Akimov",
-     "bwp": "Viktor Akimov",
-     "role": "",
-     "m": "DEC",
-     "dt": "U",
-     "r": 3,
-     "tm": "3:00",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "A",
-      "w": true,
-      "kg": 45
-     },
-     "a": "Aki Suematsu",
-     "b": "Veronica Rodriguez",
-     "awp": "Aki Suematsu",
-     "title": true,
-     "role": "",
-     "m": "DEC",
-     "dt": "U",
-     "r": 4,
-     "tm": "3:00",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "SB",
-      "w": false,
-      "kg": 55
-     },
-     "a": "Kengo Murata",
-     "b": "Isshi",
-     "role": "",
-     "m": "DEC",
-     "dt": "M",
-     "r": 3,
-     "tm": "3:00",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "SF",
-      "w": false,
-      "kg": 60
-     },
-     "a": "Dawsayam Wor.Wanchai",
-     "b": "Ryuya Nishimoto",
-     "role": "",
-     "m": "DEC",
-     "dt": "U",
-     "r": 3,
-     "tm": "3:00",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "B",
-      "w": false,
-      "kg": 53
-     },
-     "a": "Kakeru Nagano",
-     "b": "Toranosuke Higashi",
-     "role": "",
-     "m": "DEC",
-     "dt": "M",
-     "r": 3,
-     "tm": "3:00",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "B",
-      "w": false,
-      "kg": 53
-     },
-     "a": "Ryu Ohira",
-     "b": "Keito Ishigo",
-     "role": "",
-     "m": "DEC",
-     "dt": "U",
-     "r": 3,
-     "tm": "3!00",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "W",
-      "w": false,
-      "kg": 67.5
-     },
-     "a": "KONG Kosei",
-     "b": "KO-TA Bravely",
-     "role": "",
-     "m": "DEC",
-     "dt": "M",
-     "r": 3,
-     "tm": "3:00",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "F",
-      "w": false,
-      "kg": 57.5
-     },
-     "a": "Akuseru",
-     "b": "Ginji",
-     "role": "",
-     "m": "KO",
-     "r": 3,
-     "tm": "1:53",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "CW",
-      "w": false,
-      "kg": 51
-     },
-     "a": "Jinsei Yoshikawa",
-     "b": "Kohaku",
-     "role": "",
-     "m": "KO",
-     "r": 1,
-     "tm": "2:33",
-     "win": "a"
-    },
-    {
-     "sec": "pre",
-     "cls": {
-      "c": "B",
-      "w": false,
-      "kg": 53
-     },
-     "a": "Kenshin Tanabe",
-     "b": "Ritoru",
-     "m": "TKO",
-     "r": 1,
-     "tm": "1:58",
-     "win": "a"
-    },
-    {
-     "sec": "pre",
-     "cls": {
-      "c": "SF",
-      "w": false,
-      "kg": 60
-     },
-     "a": "Musashi",
-     "b": "Kazumi",
-     "m": "KO",
-     "r": 1,
-     "tm": "1:47",
-     "win": "a"
-    }
-   ],
-   "done": true,
-   "page": "2026 in K-1",
-   "at": "2026-12-12T23:40:32+00:00"
+   "at": "2026-12-18T00:13:33+00:00"
   },
   "w-bkfc-fight-night-uruguay-0725": {
    "fights": [
@@ -7857,7 +7530,7 @@
    ],
    "done": false,
    "page": "UFC 336",
-   "at": "2026-12-17T08:47:39+00:00"
+   "at": "2026-12-18T00:13:33+00:00"
   }
  },
  "champions": {
@@ -8403,6 +8076,20 @@
  },
  "news": [
   {
+   "id": "r7953ff860f",
+   "org": "UFC",
+   "date": "2026-12-17",
+   "ts": 1797551073.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/joe-rogan/joe-rogan-praises-israel-adesanya-fifth-straight-loss-good-as-ever/?utm_source=rss&utm_medium=rss&utm_campaign=joe-rogan-praises-israel-adesanya-fifth-straight-loss-good-as-ever",
+   "title": "Joe Rogan praises Israel Adesanya despite fifth-straight UFC loss: ‘As good as ever!’",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
    "id": "r9d967b1b68",
    "org": "Boksen",
    "date": "2026-12-17",
@@ -8557,6 +8244,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
+   "id": "r55cfb3a65c",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797536515.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/next-mike-tyson-heavyweight-pressure/",
+   "title": "Young Heavyweights Crumble Under ‘Next Mike Tyson’ Pressure",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r0069818636",
    "org": "UFC",
    "date": "2026-12-17",
@@ -8655,18 +8356,18 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r589f2f2c4c",
-   "org": "UFC",
+   "id": "rdb5996a761",
+   "org": "Boksen",
    "date": "2026-12-17",
-   "ts": 1797530406.0,
-   "src": "BJPenn.com",
+   "ts": 1797529466.0,
+   "src": "World Boxing News",
    "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/ufc/conor-mcgregor-must-get-in-the-right-head-space-prior-to-ufc-return-says-dana-white-its-a-lot-harder-the-richer-you-get/?utm_source=rss&utm_medium=rss&utm_campaign=conor-mcgregor-must-get-in-the-right-head-space-prior-to-ufc-return-says-dana-white-its-a-lot-harder-the-richer-you-get",
-   "title": "Conor McGregor must get in the right head space prior to UFC return, says Dana White: “It’s a lot harder the richer you get”",
+   "url": "https://www.worldboxingnews.com/deontay-wilder-career-implosion/",
+   "title": "Deontay Wilder Pinpoints the Exact Moment His Career Imploded",
    "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r7b2375ab68",
@@ -8677,6 +8378,20 @@
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/hamzah-sheeraz-faces-smaller-shakiel-thompson-in-contract-finale/",
    "title": "Hamzah Sheeraz Faces Smaller Shakiel Thompson In Contract Finale",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rca85917e49",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797522606.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/turki-alalshikh-derby-takeover/",
+   "title": "Turki Plots Derby Takeover Amid Health and Boxing Exit Fears",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8781,6 +8496,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
+   "id": "r1d0feb4872",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 1797506693.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/michael-alexander-fury-joshua-scorecard/",
+   "title": "Dissecting Michael Alexander’s 114-114 Fury vs Joshua Scorecard",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r644396c0d8",
    "org": "ONE",
    "date": "2026-12-17",
@@ -8859,20 +8588,6 @@
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/moses-itauma-lives-in-denial-over-filip-hrgovic-collapse-before-o2-fight/",
    "title": "Moses Itauma Lives in Denial Over Filip Hrgovic Collapse Before O2 Fight",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rf31d0d9951",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 1797479608.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/round-12-2026-a-year-of-great-battles-and-emotions-for-world-boxing-part-1/202773",
-   "title": "Round 12: 2026, A Year Of Great Battles And Emotions For World Boxing (Part 1)",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -9019,6 +8734,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "r3f8ec0e96f",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 1797446723.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/razor-ruddock-garbage-invention/",
+   "title": "Mike Tyson Rival Badly KO’d at 51 After Garbage Invention Dispute",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r9a66ef569b",
    "org": "UFC",
    "date": "2026-12-16",
@@ -9031,6 +8760,20 @@
    "img": "img/5eba07c602c3.jpg",
    "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
+  },
+  {
+   "id": "rc1f8df4b63",
+   "org": "Boksen",
+   "date": "2026-12-16",
+   "ts": 1797439620.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/pasillas-tsutsumi-judging-review/",
+   "title": "Pasillas Demands Review of ‘Serious Injustice’ in Tsutsumi Loss",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rdffa28a944",
