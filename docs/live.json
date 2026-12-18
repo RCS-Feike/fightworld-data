@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-18T20:27:38+00:00",
+ "at": "2026-12-18T21:39:21+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-18T20:27:38+00:00",
+  "news": "2026-12-18T21:39:21+00:00",
   "cards": "2026-12-18T18:47:51+00:00",
   "events": "2026-12-18T06:24:22+00:00"
  },
@@ -8076,6 +8076,48 @@
  },
  "news": [
   {
+   "id": "rd7e66d5c4c",
+   "org": "Boksen",
+   "date": "2026-12-18",
+   "ts": 1797628505.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/bradley-on-the-biggest-duck-of-2026/",
+   "title": "Tim Bradley names boxing’s ‘biggest duck’ of 2026: “There’s no excuse”",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rfc0eb262ce",
+   "org": "ONE",
+   "date": "2026-12-18",
+   "ts": 1797627647.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/one-championship/jaradchai-maxjandee-defends-perfect-one-record-against-sandro-bosi-at-one-friday-fights-183/?utm_source=rss&utm_medium=rss&utm_campaign=jaradchai-maxjandee-defends-perfect-one-record-against-sandro-bosi-at-one-friday-fights-183",
+   "title": "Jaradchai Maxjandee defends perfect ONE record against Sandro Bosi at ONE Friday Fights 183",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "r38ac6ee5a1",
+   "org": "ONE",
+   "date": "2026-12-18",
+   "ts": 1797627608.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/18/one-fight-night-50-bravo-vs-kouyate-results/",
+   "title": "ONE Fight Night 50: Bravo vs. Kouyate Results",
+   "spoiler": true,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "rbc9284831f",
    "org": "Boksen",
    "date": "2026-12-18",
@@ -8731,20 +8773,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_Oriental_Sports_Center_Indoor_Arena.jpg"
   },
   {
-   "id": "rc0441f2e6a",
-   "org": "UFC",
-   "date": "2026-12-17",
-   "ts": 1797541492.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/mike-perry/mike-perry-would-face-issues-returning-to-bare-knuckle-after-ufc-miami-comeback-per-bkb-63-headliner/?utm_source=rss&utm_medium=rss&utm_campaign=mike-perry-would-face-issues-returning-to-bare-knuckle-after-ufc-miami-comeback-per-bkb-63-headliner",
-   "title": "Mike Perry would face issues returning to bare knuckle after UFC Miami comeback, per BKB 63 headliner",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
    "id": "r7a9e455a45",
    "org": "PFL",
    "date": "2026-12-17",
@@ -8757,20 +8785,6 @@
    "img": "img/94bc9df8bd5a.jpg",
    "cred": "Chabe01 · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
-  },
-  {
-   "id": "r1a605bda91",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 1797537849.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/froch-on-joshua-chance-in-dubois-rematch/",
-   "title": "Carl Froch sums up Anthony Joshua’s chances of beating Daniel Dubois in a rematch",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rbe3c52a477",
@@ -8841,20 +8855,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r14bc55205f",
-   "org": "UFC",
-   "date": "2026-12-16",
-   "ts": 1797454481.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/16/undefeated-contender-series-stars-added-ufc-337-card/",
-   "title": "Pair of Undefeated Contender Series Stars Added to UFC 337",
-   "spoiler": false,
-   "img": "img/5eba07c602c3.jpg",
-   "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
   },
   {
    "id": "r86999b7b98",
