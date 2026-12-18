@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-18T03:47:12+00:00",
+ "at": "2026-12-18T06:10:06+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-18T03:47:12+00:00",
+  "news": "2026-12-18T06:10:06+00:00",
   "cards": "2026-12-18T03:18:45+00:00",
   "events": "2026-12-18T00:13:37+00:00"
  },
@@ -8076,6 +8076,34 @@
  },
  "news": [
   {
+   "id": "rcadf5ce14a",
+   "org": "ONE",
+   "date": "2026-12-18",
+   "ts": 1797572389.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/press-releases/one-fight-night-50-weigh-in-hydration-test-results/",
+   "title": "ONE Fight Night 50 Weigh-In & Hydration Test Results",
+   "spoiler": true,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "r52a18ce33a",
+   "org": "Boksen",
+   "date": "2026-12-18",
+   "ts": 1797571477.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/spencer-brown-claims-tyson-fury-vs-anthony-joshua-rematch-fills-wembley/",
+   "title": "Spencer Brown Claims Tyson Fury vs. Anthony Joshua Rematch Fills Wembley",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "re6881cf909",
    "org": "ONE",
    "date": "2026-12-18",
@@ -8398,20 +8426,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rba559d17c0",
-   "org": "ONE",
-   "date": "2026-12-17",
-   "ts": 1797532655.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/features/im-gonna-make-this-worth-it-ricardo-bravos-journey-from-buenos-aires-to-the-brink-of-one-championship-gold/",
-   "title": "‘I’m Gonna Make This Worth It’ – Ricardo Bravo’s Journey From Buenos Aires To The Hunt For ONE Championship Gold",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
    "id": "rbd1c1a2044",
    "org": "Boksen",
    "date": "2026-12-17",
@@ -8574,20 +8588,6 @@
    "lang": "en",
    "url": "https://www.boxingscene.com/articles/floyd-mayewather-jnr-files-federal-suit-against-50-cent",
    "title": "Floyd Mayweather Jnr files federal suit against 50 Cent",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r82f624360a",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 1797483020.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/moses-itauma-lives-in-denial-over-filip-hrgovic-collapse-before-o2-fight/",
-   "title": "Moses Itauma Lives in Denial Over Filip Hrgovic Collapse Before O2 Fight",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
