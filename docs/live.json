@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-18T06:24:22+00:00",
+ "at": "2026-12-18T07:21:22+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-18T06:10:06+00:00",
+  "news": "2026-12-18T07:21:22+00:00",
   "cards": "2026-12-18T06:24:22+00:00",
   "events": "2026-12-18T06:24:22+00:00"
  },
@@ -8076,6 +8076,48 @@
  },
  "news": [
   {
+   "id": "r30446e7448",
+   "org": "PFL",
+   "date": "2026-12-18",
+   "ts": 1797577227.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/18/pfl-lyon-lapilus-vs-mckee-weigh-in-results/",
+   "title": "PFL Lyon: Lapilus vs. McKee Weigh-In Results",
+   "spoiler": true,
+   "img": "img/94bc9df8bd5a.jpg",
+   "cred": "Chabe01 · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
+  },
+  {
+   "id": "re6881cf909",
+   "org": "ONE",
+   "date": "2026-12-18",
+   "ts": 1797574491.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/features/aliff-vs-ondash-4-keys-to-victory-in-one-strawweight-muay-thai-world-title-fight-at-the-inner-circle-43/",
+   "title": "Aliff Vs. Ondash: 4 Keys To Victory In ONE Strawweight Muay Thai World Title Fight At The Inner Circle 43",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "red9cdad009",
+   "org": "ONE",
+   "date": "2026-12-18",
+   "ts": 1797574469.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/features/reis-vs-oliveira-4-keys-to-victory-in-one-flyweight-submission-grappling-world-title-fight-at-one-fight-night-50/",
+   "title": "Reis Vs. Oliveira: 4 Keys To Victory In ONE Flyweight Submission Grappling World Title Fight At ONE Fight Night 50",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "rcadf5ce14a",
    "org": "ONE",
    "date": "2026-12-18",
@@ -8102,20 +8144,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "re6881cf909",
-   "org": "ONE",
-   "date": "2026-12-18",
-   "ts": 1797565053.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/features/aliff-vs-ondash-4-keys-to-victory-in-one-strawweight-muay-thai-world-title-fight-at-the-inner-circle-43/",
-   "title": "Aliff Vs. Ondash: 4 Keys To Victory In ONE Strawweight Muay Thai World Title Fight At The Inner Circle 43",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r8b02f44eff",
@@ -8228,20 +8256,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r5ad92980d0",
-   "org": "ONE",
-   "date": "2026-12-17",
-   "ts": 1797542473.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/one-championship-star-liam-harrisons-life-story-to-hit-the-big-screen-in-the-hitman/",
-   "title": "ONE Championship Star Liam Harrison’s Life Story To Hit The Big Screen In ‘The Hitman’",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "rc0441f2e6a",
@@ -8802,20 +8816,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r34ac620987",
-   "org": "UFC",
-   "date": "2026-12-15",
-   "ts": 1797372076.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/15/charles-jourdain-apologizes-books-date-with-rob-font-ufc-337/",
-   "title": "Charles Jourdain Apologizes for Last Performance, Books Date with Rob Font at UFC 337",
-   "spoiler": false,
-   "img": "img/5eba07c602c3.jpg",
-   "cred": "Ray Villalobos (e-mail: ray@planetoftheweb.com) · CC BY 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Amway_Center.jpg"
   },
   {
    "id": "rb0d3b42f0e",
