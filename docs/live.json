@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-18T01:24:42+00:00",
+ "at": "2026-12-18T02:35:51+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-18T01:24:42+00:00",
+  "news": "2026-12-18T02:35:51+00:00",
   "cards": "2026-12-18T00:13:37+00:00",
   "events": "2026-12-18T00:13:37+00:00"
  },
@@ -8076,6 +8076,20 @@
  },
  "news": [
   {
+   "id": "rdb85f8fed4",
+   "org": "ONE",
+   "date": "2026-12-18",
+   "ts": 1797560876.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/strictly-a-knockout-jaradchai-and-sandro-bosi-chase-year-end-statement-in-one-friday-fights-183-main-event/",
+   "title": "‘Strictly A Knockout’ – Jaradchai And Sandro Bosi Chase Year-Ending Victory In ONE Friday Fights 183 Main Event",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "rde302c6277",
    "org": "Boksen",
    "date": "2026-12-18",
@@ -8468,20 +8482,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r27fcfef51e",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 1797514490.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/japan-update-part-three-nakatani-cardenas-to-collide-for-vacant-interim-wbc-122lb-belt/202780",
-   "title": "Japan Update Part Three Nakatani, Cardenas To Collide For Vacant Interim WBC 122lb Belt",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r2ced53656e",
    "org": "Boksen",
    "date": "2026-12-17",
@@ -8578,20 +8578,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "re6881cf909",
-   "org": "ONE",
-   "date": "2026-12-17",
-   "ts": 1797488043.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/features/aliff-vs-ondash-4-keys-to-victory-in-one-strawweight-muay-thai-world-title-fight-at-the-inner-circle-43/",
-   "title": "Aliff Vs. Ondash: 4 Keys To Victory In ONE Strawweight Muay Thai World Title Fight At The Inner Circle 43",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r82f624360a",
