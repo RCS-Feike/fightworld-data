@@ -1,12 +1,12 @@
 {
  "v": 1,
- "at": "2026-12-18T06:10:06+00:00",
+ "at": "2026-12-18T06:24:22+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
   "news": "2026-12-18T06:10:06+00:00",
-  "cards": "2026-12-18T03:18:45+00:00",
-  "events": "2026-12-18T00:13:37+00:00"
+  "cards": "2026-12-18T06:24:22+00:00",
+  "events": "2026-12-18T06:24:22+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
  "events": [
@@ -1411,7 +1411,7 @@
    "org": "UFC",
    "orgLabel": "UFC",
    "disc": "MMA",
-   "title": "UFC Fight Night: Bonfim vs. Brady",
+   "title": "UFC Fight Night: Brady vs. Bonfim",
    "est": "19:00",
    "venue": "Meta Apex",
    "city": "Las Vegas",
@@ -3013,7 +3013,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-18T00:13:33+00:00"
+   "at": "2026-12-18T06:24:22+00:00"
   },
   "w-bkfsea-bruise-cruise-0123": {
    "fights": [
@@ -3111,7 +3111,7 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-18T00:13:33+00:00"
+   "at": "2026-12-18T06:24:22+00:00"
   },
   "w-bkfc-fight-night-uruguay-0725": {
    "fights": [
@@ -7530,7 +7530,7 @@
    ],
    "done": false,
    "page": "UFC 336",
-   "at": "2026-12-18T00:13:33+00:00"
+   "at": "2026-12-18T06:24:22+00:00"
   }
  },
  "champions": {
