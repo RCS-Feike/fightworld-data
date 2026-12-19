@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-19T21:27:18+00:00",
+ "at": "2026-12-19T22:38:46+00:00",
  "changed": {
-  "fighters": "2026-12-19T19:33:18+00:00",
+  "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-19T13:07:40+00:00",
-  "news": "2026-12-19T21:27:18+00:00",
-  "cards": "2026-12-19T19:33:18+00:00",
+  "news": "2026-12-19T22:38:46+00:00",
+  "cards": "2026-12-19T22:38:46+00:00",
   "events": "2026-12-18T06:24:22+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -3013,7 +3013,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-19T07:10:43+00:00"
+   "at": "2026-12-19T22:38:42+00:00"
   },
   "w-bkfsea-bruise-cruise-0123": {
    "fights": [
@@ -3111,7 +3111,7 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-19T07:10:43+00:00"
+   "at": "2026-12-19T22:38:42+00:00"
   },
   "w-bkfc-fight-night-uruguay-0725": {
    "fights": [
@@ -5856,7 +5856,7 @@
    ],
    "done": false,
    "page": "2026 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-18T15:41:49+00:00"
+   "at": "2026-12-19T22:38:41+00:00"
   },
   "w-bkfc-95-newark-1017": {
    "fights": [
@@ -7530,7 +7530,7 @@
    ],
    "done": false,
    "page": "UFC 336",
-   "at": "2026-12-19T07:10:43+00:00"
+   "at": "2026-12-19T22:38:42+00:00"
   }
  },
  "champions": {
@@ -8076,6 +8076,48 @@
  },
  "news": [
   {
+   "id": "r9832c27e64",
+   "org": "ONE",
+   "date": "2026-12-19",
+   "ts": 1797718310.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/features/the-best-pictures-from-the-inner-circle-43/",
+   "title": "The Best Pictures From The Inner Circle 43",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "r57b8ccc3c2",
+   "org": "PFL",
+   "date": "2026-12-19",
+   "ts": 1797717024.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/19/pfl-lyon-battle-tested-victorious-lapilus-blitzes-mckee/",
+   "title": "PFL Lyon Sees Battle Tested but Victorious, Lapilus Blitzes McKee",
+   "spoiler": false,
+   "img": "img/94bc9df8bd5a.jpg",
+   "cred": "Chabe01 · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
+  },
+  {
+   "id": "re02c088f5e",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797716751.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/abel-sanchez-on-who-will-beat-ennis/",
+   "title": "Top trainer Abel Sanchez names the man who will be first to beat Jaron Ennis",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r8b581cba58",
    "org": "Boksen",
    "date": "2026-12-19",
@@ -8083,7 +8125,7 @@
    "src": "Boxing News 24",
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/jursly-vargas-faces-isaac-masembe-on-the-showdown-ll-undercard/",
-   "title": "Jursly Vargas Faces Isaac Masembe On The Showdown ll Undercard",
+   "title": "Jursly Vargas Faces Isaac Masembe On The Showdown LI Undercard",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8353,20 +8395,6 @@
    "spoiler": true
   },
   {
-   "id": "r1135365b17",
-   "org": "UFC",
-   "date": "2026-12-19",
-   "ts": 1797681895.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/19/misfits-wwe-ufc-matt-riddle-nxt-demoor-decisions-arlovski/",
-   "title": "Misfits: Former WWE/UFC Star Matt Riddle Floors NXT Alum, DeMoor Decisions Arlovski",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
    "id": "re8e7cc6a88",
    "org": "Boksen",
    "date": "2026-12-19",
@@ -8403,20 +8431,6 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/bakole-on-who-wants-next-after-wilder/",
    "title": "Martin Bakole already named who he wants next after vicious Wilder KO: “I have three fights I need”",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r02041d7da3",
-   "org": "Boksen",
-   "date": "2026-12-19",
-   "ts": 1797670844.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/hrgovic-wants-one-fight-above-others/",
-   "title": "Filip Hrgovic wants one fight above all others: “It’s the most important for me”",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8687,20 +8701,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r467b34c218",
-   "org": "ONE",
-   "date": "2026-12-18",
-   "ts": 1797614562.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/the-inner-circle-43-main-event-result-nabil-anane-bulldozes-nico-carrillo-to-seize-one-featherweight-muay-thai-world-title/",
-   "title": "The Inner Circle 43 Main Event Result: Nabil Anane Bulldozes Nico Carrillo To Seize ONE Featherweight Muay Thai World Title",
-   "spoiler": true,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r4ac13d1673",
@@ -10102,6 +10102,12 @@
    "wp": "Marc-André_Barriault",
    "cc": "CA",
    "born": "1990-02-18"
+  },
+  "Nabil Anane": {
+   "wp": "Nabil_Anane",
+   "cc": "TH",
+   "born": "2004-04-30",
+   "h": 193
   }
  },
  "tickets": []
