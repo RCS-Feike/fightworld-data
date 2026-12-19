@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-19T17:53:19+00:00",
+ "at": "2026-12-19T19:04:15+00:00",
  "changed": {
   "fighters": "2026-12-19T16:27:14+00:00",
   "champions": "2026-12-19T13:07:40+00:00",
-  "news": "2026-12-19T17:53:19+00:00",
+  "news": "2026-12-19T19:04:15+00:00",
   "cards": "2026-12-19T16:27:14+00:00",
   "events": "2026-12-18T06:24:22+00:00"
  },
@@ -8076,6 +8076,48 @@
  },
  "news": [
   {
+   "id": "r0eeaafe346",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797705367.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/free-agent-anthony-joshua-runs-out-of-saudi-money/",
+   "title": "Free Agent Anthony Joshua Runs Out Of Saudi Money",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r4e9f52cb26",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797703264.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/marquez-says-benavidez-must-beat-two-men/",
+   "title": "Juan Manuel Marquez names the two men David Benavidez must beat to become the face of boxing",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r5e7836eed6",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797702342.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/floyd-mayweather-comments-19m-chase/",
+   "title": "Floyd Mayweather Turns Off Comments Amid $1M Bet and $19M Chase",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r3d3c7da8da",
    "org": "Boksen",
    "date": "2026-12-19",
@@ -8116,6 +8158,20 @@
    "img": "img/f40fe9ee3f23.jpg",
    "cred": "KKPCW（Kyu3） · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
+  },
+  {
+   "id": "r15b1ba8d03",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797695533.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/cacace-vs-ball-scorecard/",
+   "title": "Cacace vs Ball Live Scorecard",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r8f2ca70f10",
@@ -8230,6 +8286,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
   },
   {
+   "id": "r67209b5137",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797688685.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/joshua-fury-rematch-heavy-price/",
+   "title": "Joshua vs Fury Rematch Could Cost Millions and a World Title",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r1886dc2e3d",
    "org": "UFC",
    "date": "2026-12-19",
@@ -8269,6 +8339,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "re8e7cc6a88",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797681651.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/cacace-vs-ball-results/",
+   "title": "Cacace vs Ball Live Results from Belfast",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r59d96d22ec",
    "org": "Boksen",
    "date": "2026-12-19",
@@ -8305,20 +8389,6 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/hrgovic-wants-one-fight-above-others/",
    "title": "Filip Hrgovic wants one fight above all others: “It’s the most important for me”",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "ra8c9f1b0f4",
-   "org": "Boksen",
-   "date": "2026-12-19",
-   "ts": 1797667041.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/fury-manager-on-injury-rumour-for-joshua/",
-   "title": "Tyson Fury’s manager has final say on rumours that he was injured before Anthony Joshua fight",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8493,6 +8563,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
+   "id": "rbc9284831f",
+   "org": "Boksen",
+   "date": "2026-12-18",
+   "ts": 1797622958.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/floyd-mayweather-thailand-19m-fight/",
+   "title": "Floyd Mayweather Should Be in Thailand but Faces a $19M Fight",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rab6da1ce0f",
    "org": "Boksen",
    "date": "2026-12-18",
@@ -8563,14 +8647,14 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rd8c43fd8dc",
+   "id": "r308cc66bfe",
    "org": "Boksen",
    "date": "2026-12-18",
-   "ts": 1797618550.0,
-   "src": "Boxing News 24",
+   "ts": 1797615841.0,
+   "src": "World Boxing News",
    "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/martin-bakole-and-johnny-fisher-set-for-separate-fights-at-zuffa-boxing-17/",
-   "title": "Martin Bakole and Johnny Fisher Set for Separate Fights at Zuffa Boxing 17",
+   "url": "https://www.worldboxingnews.com/victor-pasillas-tsutsumi-rematch/",
+   "title": "Victor Pasillas Demands Tsutsumi Rematch on American Soil",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
