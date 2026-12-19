@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-19T13:07:40+00:00",
+ "at": "2026-12-19T14:18:51+00:00",
  "changed": {
-  "fighters": "2026-12-16T01:59:21+00:00",
+  "fighters": "2026-12-19T13:21:57+00:00",
   "champions": "2026-12-19T13:07:40+00:00",
-  "news": "2026-12-19T13:07:40+00:00",
-  "cards": "2026-12-19T10:16:04+00:00",
+  "news": "2026-12-19T14:18:51+00:00",
+  "cards": "2026-12-19T13:21:57+00:00",
   "events": "2026-12-18T06:24:22+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8076,6 +8076,48 @@
  },
  "news": [
   {
+   "id": "ra44333d5f7",
+   "org": "PFL",
+   "date": "2026-12-19",
+   "ts": 1797688832.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/19/pfl-lyon-lapilus-vs-mckee-results/",
+   "title": "PFL Lyon: Lapilus vs. McKee Results",
+   "spoiler": true,
+   "img": "img/94bc9df8bd5a.jpg",
+   "cred": "Chabe01 · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
+  },
+  {
+   "id": "r67209b5137",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797688685.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/joshua-fury-rematch-heavy-price/",
+   "title": "Joshua vs Fury Rematch Could Cost Millions and a World Title",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r1886dc2e3d",
+   "org": "UFC",
+   "date": "2026-12-19",
+   "ts": 1797688604.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/19/ufc-star-tommy-mcmillen-three-doses-narcan-two-baggies-cocaine/",
+   "title": "UFC Star Tommy McMillen Received Three Doses of Narcan, Had Two Baggies of Suspected Cocaine During OD: Report",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
    "id": "ra0ad44f528",
    "org": "KSW",
    "date": "2026-12-19",
@@ -8675,20 +8717,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
-   "id": "r646d6a02f9",
-   "org": "UFC",
-   "date": "2026-12-18",
-   "ts": 1797599295.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/18/dana-white-announces-dwcs-style-format-road-ufc/",
-   "title": "Dana White Announces New, DWCS-Style Format for Road to UFC",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
    "id": "r66eca8c309",
    "org": "Boksen",
    "date": "2026-12-18",
@@ -8701,17 +8729,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r4e2c5e6493",
-   "org": "KSW",
-   "date": "2026-12-18",
-   "ts": 1797596295.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/18/ksw-124-weigh-ins-bout-cancelled/",
-   "title": "Fighter Fails to Appear at KSW 124 Weigh-Ins, Bout Cancelled",
-   "spoiler": false
   },
   {
    "id": "r86ecb92572",
@@ -8782,20 +8799,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r55cfb3a65c",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 1797536515.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/next-mike-tyson-heavyweight-pressure/",
-   "title": "Young Heavyweights Crumble Under ‘Next Mike Tyson’ Pressure",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rb31f0eecbe",
