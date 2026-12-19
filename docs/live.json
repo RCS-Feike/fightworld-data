@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-18T22:50:38+00:00",
+ "at": "2026-12-19T00:02:13+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-18T22:50:38+00:00",
+  "news": "2026-12-19T00:02:13+00:00",
   "cards": "2026-12-18T21:53:39+00:00",
   "events": "2026-12-18T06:24:22+00:00"
  },
@@ -8076,6 +8076,34 @@
  },
  "news": [
   {
+   "id": "r2ce4f2b661",
+   "org": "ONE",
+   "date": "2026-12-18",
+   "ts": 1797637789.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/one-fight-night-50-bravo-vs-kouyate-results-and-highlights-for-every-match/",
+   "title": "ONE Fight Night 50: Bravo Vs. Kouyate – Results And Highlights For Every Match",
+   "spoiler": true,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "red93945936",
+   "org": "Boksen",
+   "date": "2026-12-18",
+   "ts": 1797634590.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/fallece-el-excampeon-de-peso-crucero-del-wbc-anaclet-wamba/202914",
+   "title": "Fallece el excampeón de peso crucero del WBC, Anaclet Wamba",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r27c14c3176",
    "org": "Boksen",
    "date": "2026-12-18",
@@ -8214,20 +8242,6 @@
    "img": "img/94bc9df8bd5a.jpg",
    "cred": "Chabe01 · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
-  },
-  {
-   "id": "rade02eb748",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 1797621750.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/february-27-martin-bakole-johnny-fisher-to-co-headline-massive-zuffa-boxing-17-bill-at-copper-box-arena/202886",
-   "title": "February 27: Martin Bakole & Johnny Fisher to Co-Headline Massive Zuffa Boxing 17 Bill At Copper Box Arena",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rab6da1ce0f",
@@ -8715,20 +8729,6 @@
    "img": "img/94bc9df8bd5a.jpg",
    "cred": "Chabe01 · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
-  },
-  {
-   "id": "re6881cf909",
-   "org": "ONE",
-   "date": "2026-12-18",
-   "ts": 1797574491.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/features/aliff-vs-ondash-4-keys-to-victory-in-one-strawweight-muay-thai-world-title-fight-at-the-inner-circle-43/",
-   "title": "Aliff Vs. Ondash: 4 Keys To Victory In ONE Strawweight Muay Thai World Title Fight At The Inner Circle 43",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r52a18ce33a",
