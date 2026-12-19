@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-19T03:36:53+00:00",
+ "at": "2026-12-19T04:48:22+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-19T03:36:53+00:00",
-  "cards": "2026-12-19T00:59:15+00:00",
+  "news": "2026-12-19T04:48:22+00:00",
+  "cards": "2026-12-19T04:05:31+00:00",
   "events": "2026-12-18T06:24:22+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8076,6 +8076,34 @@
  },
  "news": [
   {
+   "id": "r4ab63d65b8",
+   "org": "ONE",
+   "date": "2026-12-19",
+   "ts": 1797655358.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/one-fight-night-50-muay-thai-and-kickboxing-results-suablack-yu-and-souza-jr-prevail-in-bangkok/",
+   "title": "ONE Fight Night 50 Muay Thai And Kickboxing Results: Suablack, Yu, And Souza Jr. Prevail In Bangkok",
+   "spoiler": true,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "rda46f23d78",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797654163.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/cahman-anderson-dominates-coria-to-win-wbc-international-silver-middleweight-title/202941",
+   "title": "“Ca$hman” Anderson Dominates Coria To Win WBC International Silver Middleweight Title",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "re954b1cefd",
    "org": "Boksen",
    "date": "2026-12-19",
@@ -8216,20 +8244,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "rbc9284831f",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 1797622958.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/floyd-mayweather-thailand-19m-fight/",
-   "title": "Floyd Mayweather Should Be in Thailand but Faces a $19M Fight",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rab6da1ce0f",
    "org": "Boksen",
    "date": "2026-12-18",
@@ -8322,20 +8336,6 @@
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/hearn-uses-dubois-and-kabayel-as-tyson-fury-rematch-leverage/",
    "title": "Hearn Uses Dubois And Kabayel As Tyson Fury Rematch Leverage",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r308cc66bfe",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 1797615841.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/victor-pasillas-tsutsumi-rematch/",
-   "title": "Victor Pasillas Demands Tsutsumi Rematch on American Soil",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8496,20 +8496,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "r51544cc6f4",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 1797602166.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/deontay-wilder-pre-ko-footage/",
-   "title": "Concerns for Deontay Wilder’s Future as Pre-KO Footage Resurfaces",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "reff09b7832",
    "org": "UFC",
    "date": "2026-12-18",
@@ -8605,20 +8591,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r86ecb92572",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 1797594910.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/tyson-fury-joshua-klitschko-punch-stats/",
-   "title": "Tyson Fury Landed Just 4 More Punches vs Joshua Than Klitschko",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r3aac4f04db",
    "org": "Boksen",
    "date": "2026-12-18",
@@ -8631,20 +8603,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r5551b979c4",
-   "org": "ONE",
-   "date": "2026-12-18",
-   "ts": 1797593184.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/the-inner-circle-43-and-one-friday-fights-183-results-and-highlights-for-every-match/",
-   "title": "The Inner Circle 43 And ONE Friday Fights 183 – Results And Highlights For Every Match",
-   "spoiler": true,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r08c680bf25",
@@ -8757,34 +8715,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r55cfb3a65c",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 1797536515.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/next-mike-tyson-heavyweight-pressure/",
-   "title": "Young Heavyweights Crumble Under ‘Next Mike Tyson’ Pressure",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rdb5996a761",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 1797529466.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/deontay-wilder-career-implosion/",
-   "title": "Deontay Wilder Pinpoints the Exact Moment His Career Imploded",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rb31f0eecbe",
