@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-19T05:59:25+00:00",
+ "at": "2026-12-19T07:10:47+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-19T05:59:25+00:00",
-  "cards": "2026-12-19T04:05:31+00:00",
+  "news": "2026-12-19T07:10:47+00:00",
+  "cards": "2026-12-19T07:10:47+00:00",
   "events": "2026-12-18T06:24:22+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -3013,7 +3013,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-18T15:41:50+00:00"
+   "at": "2026-12-19T07:10:43+00:00"
   },
   "w-bkfsea-bruise-cruise-0123": {
    "fights": [
@@ -3111,7 +3111,7 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-18T15:41:50+00:00"
+   "at": "2026-12-19T07:10:43+00:00"
   },
   "w-bkfc-fight-night-uruguay-0725": {
    "fights": [
@@ -7530,7 +7530,7 @@
    ],
    "done": false,
    "page": "UFC 336",
-   "at": "2026-12-18T15:41:51+00:00"
+   "at": "2026-12-19T07:10:43+00:00"
   }
  },
  "champions": {
@@ -8076,6 +8076,48 @@
  },
  "news": [
   {
+   "id": "rbac5e470f7",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797664151.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/jarrell-miller-calls-tony-yoka-a-golden-goose-vows-to-fry-him-in-ghana/",
+   "title": "Jarrell Miller Calls Tony Yoka a “Golden Goose,” Vows to Fry Him in Ghana",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r760bd69454",
+   "org": "ONE",
+   "date": "2026-12-19",
+   "ts": 1797661998.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/one-fight-night-50-main-event-result-ricardo-bravo-stops-bampara-kouyate-via-third-round-tko/",
+   "title": "ONE Fight Night 50 Main Event Result: Ricardo Bravo Stops Bampara Kouyate Via Third-Round TKO",
+   "spoiler": true,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "r6688ea4235",
+   "org": "ONE",
+   "date": "2026-12-19",
+   "ts": 1797661015.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/diogo-reis-defeats-bebeto-oliveira-retains-one-flyweight-submission-grappling-world-title-at-one-fight-night-50/",
+   "title": "ONE Fight Night 50 Co-Main Event Result: Diogo Reis Defeats Bebeto Oliveira, Retains Submission Grappling Gold",
+   "spoiler": true,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "r31b6cb4a27",
    "org": "ONE",
    "date": "2026-12-19",
@@ -8370,20 +8412,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rc2d64f302c",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 1797616312.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/hearn-uses-dubois-and-kabayel-as-tyson-fury-rematch-leverage/",
-   "title": "Hearn Uses Dubois And Kabayel As Tyson Fury Rematch Leverage",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r308cc66bfe",
    "org": "Boksen",
    "date": "2026-12-18",
@@ -8440,20 +8468,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "rde8144e0cb",
-   "org": "ONE",
-   "date": "2026-12-18",
-   "ts": 1797614523.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/one-friday-fights-183-main-event-result-sandro-bosi-edges-jaradchai-maxjandee-in-back-and-forth-battle/",
-   "title": "ONE Friday Fights 183 Main Event Result: Sandro Bosi Edges Jaradchai Maxjandee In Back-And-Forth Battle",
-   "spoiler": true,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
    "id": "r4ac13d1673",
    "org": "Boksen",
    "date": "2026-12-18",
@@ -8480,20 +8494,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r39432f928d",
-   "org": "ONE",
-   "date": "2026-12-18",
-   "ts": 1797611332.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/one-friday-fights-183-co-main-event-result-akram-hamidi-wrecks-teeyai-with-first-round-finish-to-win-us100000-contract/",
-   "title": "ONE Friday Fights 183 Co-Main Event Result: Akram Hamidi Wrecks Teeyai With First-Round Finish To Win US$100,000 Contract",
-   "spoiler": true,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r15dcb59b8a",
