@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-19T08:22:02+00:00",
+ "at": "2026-12-19T09:33:18+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-19T08:22:02+00:00",
+  "news": "2026-12-19T09:33:18+00:00",
   "cards": "2026-12-19T07:10:47+00:00",
   "events": "2026-12-18T06:24:22+00:00"
  },
@@ -8076,6 +8076,20 @@
  },
  "news": [
   {
+   "id": "r02041d7da3",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797670844.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/hrgovic-wants-one-fight-above-others/",
+   "title": "Filip Hrgovic wants one fight above all others: “It’s the most important for me”",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "ra8c9f1b0f4",
    "org": "Boksen",
    "date": "2026-12-19",
@@ -8675,20 +8689,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r08c680bf25",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 1797591772.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/lennox-lewis-on-joshua-dubois-2/",
-   "title": "Lennox Lewis sums up Anthony Joshua’s chances of beating Daniel Dubois in a rematch",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r46855e10f4",
    "org": "ONE",
    "date": "2026-12-18",
@@ -8829,6 +8829,34 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "r26eb97b1ec",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/live-boxing-updates/121295/devin-haney-vs-liam-paro-live-blog-round-by-round-and-results",
+   "title": "Devin Haney vs Liam Paro: Live blog, round-by-round and results",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r0d7125b4a1",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/live-boxing-updates/121293/anthony-cacace-vs-nick-ball-live-blog-round-by-round-results-dazn-boxing-news-2026",
+   "title": "Anthony Cacace vs Nick Ball: Live blog, round-by-round and results",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r86999b7b98",
    "org": "Boksen",
    "date": "2026-12-18",
@@ -8880,34 +8908,6 @@
    "url": "https://www.badlefthook.com/boxing-commentary-opinion/121262/boxing-mailbag-what-if-showtime-survived-promoter-bachelor-parties-mascots-and-more",
    "title": "Boxing Mailbag: What if Showtime survived? Promoter bachelor parties! Mascots! And more!",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r78662eb55f",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121257/junto-nakatani-vs-ramon-cardenas-three-more-title-fights-set-for-february-14th-in-tokyo",
-   "title": "Junto Nakatani vs Ramon Cardenas, three more title fights set for February 14th in Tokyo",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r10d86389b9",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121250/barry-hearn-reacts-to-reports-of-matchroom-potentially-being-sold-boxing-news-2026",
-   "title": "‘We’ve won the game’: Barry Hearn reacts to reports of Matchroom potentially being sold",
-   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
