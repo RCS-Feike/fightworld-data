@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-19T16:41:27+00:00",
+ "at": "2026-12-19T17:53:19+00:00",
  "changed": {
   "fighters": "2026-12-19T16:27:14+00:00",
   "champions": "2026-12-19T13:07:40+00:00",
-  "news": "2026-12-19T16:41:27+00:00",
+  "news": "2026-12-19T17:53:19+00:00",
   "cards": "2026-12-19T16:27:14+00:00",
   "events": "2026-12-18T06:24:22+00:00"
  },
@@ -8076,6 +8076,20 @@
  },
  "news": [
   {
+   "id": "r3d3c7da8da",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797701756.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/devin-haney-vs-liam-paro-live-results-and-round-by-round-updates/",
+   "title": "Devin Haney vs. Liam Paro Live Results and Round-by-Round Updates",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r8924a9f024",
    "org": "ONE",
    "date": "2026-12-19",
@@ -8102,20 +8116,6 @@
    "img": "img/f40fe9ee3f23.jpg",
    "cred": "KKPCW（Kyu3） · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
-  },
-  {
-   "id": "r15b1ba8d03",
-   "org": "Boksen",
-   "date": "2026-12-19",
-   "ts": 1797695533.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/cacace-vs-ball-scorecard/",
-   "title": "Cacace vs Ball Live Scorecard",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r8f2ca70f10",
@@ -8230,20 +8230,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
   },
   {
-   "id": "r67209b5137",
-   "org": "Boksen",
-   "date": "2026-12-19",
-   "ts": 1797688685.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/joshua-fury-rematch-heavy-price/",
-   "title": "Joshua vs Fury Rematch Could Cost Millions and a World Title",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r1886dc2e3d",
    "org": "UFC",
    "date": "2026-12-19",
@@ -8281,20 +8267,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "re8e7cc6a88",
-   "org": "Boksen",
-   "date": "2026-12-19",
-   "ts": 1797681651.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/cacace-vs-ball-results/",
-   "title": "Cacace vs Ball Live Results from Belfast",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r59d96d22ec",
@@ -8409,20 +8381,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "r3f2d2bcdb4",
-   "org": "Boksen",
-   "date": "2026-12-19",
-   "ts": 1797656499.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/liam-paro-calls-devin-haneys-knockout-bluff-ahead-of-saturday-unification/",
-   "title": "Liam Paro Calls Devin Haney’s Knockout Bluff Ahead of Saturday Unification",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r4ab63d65b8",
    "org": "ONE",
    "date": "2026-12-19",
@@ -8493,20 +8451,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "red93945936",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 1797634590.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/fallece-el-excampeon-de-peso-crucero-del-wbc-anaclet-wamba/202914",
-   "title": "Fallece el excampeón de peso crucero del WBC, Anaclet Wamba",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r8c8b6b0407",
    "org": "Boksen",
    "date": "2026-12-18",
@@ -8547,20 +8491,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "rbc9284831f",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 1797622958.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/floyd-mayweather-thailand-19m-fight/",
-   "title": "Floyd Mayweather Should Be in Thailand but Faces a $19M Fight",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rab6da1ce0f",
@@ -8647,20 +8577,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r308cc66bfe",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 1797615841.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/victor-pasillas-tsutsumi-rematch/",
-   "title": "Victor Pasillas Demands Tsutsumi Rematch on American Soil",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "re68832a6d3",
    "org": "Boksen",
    "date": "2026-12-18",
@@ -8725,20 +8641,6 @@
    "lang": "en",
    "url": "https://combatpress.com/2026/12/nico-ali-walsh-calls-on-boxing-world-to-help-save-iranian-champion/?utm_source=rss&utm_medium=rss&utm_campaign=nico-ali-walsh-calls-on-boxing-world-to-help-save-iranian-champion",
    "title": "Nico Ali Walsh Calls on Boxing World to Help Save Iranian Champion",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r51544cc6f4",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 1797602166.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/deontay-wilder-pre-ko-footage/",
-   "title": "Concerns for Deontay Wilder’s Future as Pre-KO Footage Resurfaces",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8907,6 +8809,20 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-news/121279/purse-bid-day-zuffa-snags-schofield-vs-valenzuela-gbp-gets-munguia-vs-melikuziev",
    "title": "Purse Bid Day: Zuffa snags Schofield vs Valenzuela, GBP gets Munguia vs Melikuziev",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r691c077e24",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-commentary-opinion/121262/boxing-mailbag-what-if-showtime-survived-promoter-bachelor-parties-mascots-and-more",
+   "title": "Boxing Mailbag: What if Showtime survived? Promoter bachelor parties! Mascots! And more!",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
