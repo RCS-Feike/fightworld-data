@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-19T22:38:46+00:00",
+ "at": "2026-12-19T23:49:51+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-19T13:07:40+00:00",
-  "news": "2026-12-19T22:38:46+00:00",
+  "news": "2026-12-19T23:49:51+00:00",
   "cards": "2026-12-19T22:38:46+00:00",
   "events": "2026-12-18T06:24:22+00:00"
  },
@@ -8076,6 +8076,34 @@
  },
  "news": [
   {
+   "id": "r61e5fa1712",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797723129.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/anthony-cacace-defeats-nick-the-wrecking-ball/",
+   "title": "Anthony Cacace Defeats Nick ‘The Wrecking’ Ball",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r1f7bea3f1a",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797720018.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/lewis-crocker-demolishes-owen-cooper-in-three-rounds-on-belfast-return",
+   "title": "Lewis Crocker demolishes Owen Cooper in three rounds on Belfast return",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r9832c27e64",
    "org": "ONE",
    "date": "2026-12-19",
@@ -8237,7 +8265,7 @@
    "src": "World Boxing News",
    "lang": "en",
    "url": "https://www.worldboxingnews.com/cacace-vs-ball-scorecard/",
-   "title": "Cacace vs Ball Live Scorecard",
+   "title": "Cacace vs Ball Scorecard",
    "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8402,7 +8430,7 @@
    "src": "World Boxing News",
    "lang": "en",
    "url": "https://www.worldboxingnews.com/cacace-vs-ball-results/",
-   "title": "Cacace vs Ball Live Results from Belfast",
+   "title": "Cacace vs Ball Results from Belfast",
    "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8535,20 +8563,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r6669e17f3a",
-   "org": "Boksen",
-   "date": "2026-12-19",
-   "ts": 1797643630.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/selling-before-joshua-leaves-eddie-hearn-puts-2-billion-price-tag-on-matchroom/",
-   "title": "Selling Before Joshua Leaves? Eddie Hearn Puts £2 Billion Price Tag on Matchroom",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r2ce4f2b661",
    "org": "ONE",
    "date": "2026-12-18",
@@ -8670,20 +8684,6 @@
    "url": "https://www.worldboxingnews.com/victor-pasillas-tsutsumi-rematch/",
    "title": "Victor Pasillas Demands Tsutsumi Rematch on American Soil",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "re68832a6d3",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 1797615456.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/ernesto-mercado-takes-aim-at-dalton-smith-and-eddie-hearn-he-wont-put-his-boy-in-with-me",
-   "title": "Ernesto Mercado takes aim at Dalton Smith and Eddie Hearn: ‘He won't put his boy in with me’",
-   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
