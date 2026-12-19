@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-19T09:33:18+00:00",
+ "at": "2026-12-19T10:44:31+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-19T09:33:18+00:00",
-  "cards": "2026-12-19T07:10:47+00:00",
+  "news": "2026-12-19T10:44:31+00:00",
+  "cards": "2026-12-19T10:16:04+00:00",
   "events": "2026-12-18T06:24:22+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8076,6 +8076,20 @@
  },
  "news": [
   {
+   "id": "r7222f84089",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797675541.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/bakole-on-who-wants-next-after-wilder/",
+   "title": "Martin Bakole already named who he wants next after vicious Wilder KO: “I have three fights I need”",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r02041d7da3",
    "org": "Boksen",
    "date": "2026-12-19",
@@ -8659,20 +8673,6 @@
    "url": "https://cagesidepress.com/2026/12/18/ksw-124-weigh-ins-bout-cancelled/",
    "title": "Fighter Fails to Appear at KSW 124 Weigh-Ins, Bout Cancelled",
    "spoiler": false
-  },
-  {
-   "id": "r53010d7f87",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 1797595299.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/nico-ali-walsh-calls-for-irans-sani-support/",
-   "title": "Muhammad Ali’s grandson Nico Ali Walsh speaks out for Iranian boxer facing execution",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r86ecb92572",
