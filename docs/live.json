@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-19T10:44:31+00:00",
+ "at": "2026-12-19T11:56:21+00:00",
  "changed": {
   "fighters": "2026-12-16T01:59:21+00:00",
   "champions": "2026-12-13T12:26:02+00:00",
-  "news": "2026-12-19T10:44:31+00:00",
+  "news": "2026-12-19T11:56:21+00:00",
   "cards": "2026-12-19T10:16:04+00:00",
   "events": "2026-12-18T06:24:22+00:00"
  },
@@ -8076,6 +8076,20 @@
  },
  "news": [
   {
+   "id": "r59d96d22ec",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797680074.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/atlas-on-devin-haney-paro/",
+   "title": "Teddy Atlas sums up Liam Paro’s chances of beating Devin Haney",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r7222f84089",
    "org": "Boksen",
    "date": "2026-12-19",
@@ -8356,20 +8370,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "rbc9284831f",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 1797622958.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/floyd-mayweather-thailand-19m-fight/",
-   "title": "Floyd Mayweather Should Be in Thailand but Faces a $19M Fight",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rab6da1ce0f",
    "org": "Boksen",
    "date": "2026-12-18",
@@ -8448,20 +8448,6 @@
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/martin-bakole-and-johnny-fisher-set-for-separate-fights-at-zuffa-boxing-17/",
    "title": "Martin Bakole and Johnny Fisher Set for Separate Fights at Zuffa Boxing 17",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r308cc66bfe",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 1797615841.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/victor-pasillas-tsutsumi-rematch/",
-   "title": "Victor Pasillas Demands Tsutsumi Rematch on American Soil",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8566,34 +8552,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r74b4f87fb2",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 1797605433.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/callum-smith-on-bivol-ability/",
-   "title": "Callum Smith sums up Dmitry Bivol’s ability after defeat",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r51544cc6f4",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 1797602166.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/deontay-wilder-pre-ko-footage/",
-   "title": "Concerns for Deontay Wilder’s Future as Pre-KO Footage Resurfaces",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "reff09b7832",
    "org": "UFC",
    "date": "2026-12-18",
@@ -8673,20 +8631,6 @@
    "url": "https://cagesidepress.com/2026/12/18/ksw-124-weigh-ins-bout-cancelled/",
    "title": "Fighter Fails to Appear at KSW 124 Weigh-Ins, Bout Cancelled",
    "spoiler": false
-  },
-  {
-   "id": "r86ecb92572",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 1797594910.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/tyson-fury-joshua-klitschko-punch-stats/",
-   "title": "Tyson Fury Landed Just 4 More Punches vs Joshua Than Klitschko",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r46855e10f4",
@@ -8771,34 +8715,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r55cfb3a65c",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 1797536515.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/next-mike-tyson-heavyweight-pressure/",
-   "title": "Young Heavyweights Crumble Under ‘Next Mike Tyson’ Pressure",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rdb5996a761",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 1797529466.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/deontay-wilder-career-implosion/",
-   "title": "Deontay Wilder Pinpoints the Exact Moment His Career Imploded",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rb31f0eecbe",
