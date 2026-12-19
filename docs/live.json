@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-19T14:18:51+00:00",
+ "at": "2026-12-19T15:30:14+00:00",
  "changed": {
   "fighters": "2026-12-19T13:21:57+00:00",
   "champions": "2026-12-19T13:07:40+00:00",
-  "news": "2026-12-19T14:18:51+00:00",
+  "news": "2026-12-19T15:30:14+00:00",
   "cards": "2026-12-19T13:21:57+00:00",
   "events": "2026-12-18T06:24:22+00:00"
  },
@@ -8076,6 +8076,76 @@
  },
  "news": [
   {
+   "id": "r8d26fc1145",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797693474.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/anthony-joshua-plots-revenge-with-undisputed-status-the-dream",
+   "title": "Anthony Joshua plots revenge with undisputed status the dream",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rbc80ac98e7",
+   "org": "RIZIN",
+   "date": "2026-12-19",
+   "ts": 1797691982.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/19/memorial-rizin-sho-sekihara-never-fought-alone/",
+   "title": "Memorial Held for RIZIN’s Sho Sekihara: “My Son Knows Now That He Never Fought Alone”",
+   "spoiler": false,
+   "img": "img/f40fe9ee3f23.jpg",
+   "cred": "KKPCW（Kyu3） · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
+  },
+  {
+   "id": "r12ab8c87fe",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797691292.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/usyk-condition-for-benavidez-fight/",
+   "title": "Oleksandr Usyk names his one condition to fight David Benavidez",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r4a7754ceee",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797691212.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/devin-haney-vs-liam-paro-how-to-watch-ring-walk-time-who-wins-and-full-undercard",
+   "title": "Devin Haney vs Liam Paro: How to watch, ring walk time, who wins and full undercard",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r5dbf638e1c",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797690117.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/jarrell-miller-anthony-joshua-leapfrogging-me-is-salt-in-the-wound",
+   "title": "Jarrell Miller: Anthony Joshua leapfrogging me is salt in the wound",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "ra44333d5f7",
    "org": "PFL",
    "date": "2026-12-19",
@@ -8409,20 +8479,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rd7e66d5c4c",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 1797628505.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/bradley-on-the-biggest-duck-of-2026/",
-   "title": "Tim Bradley names boxing’s ‘biggest duck’ of 2026: “There’s no excuse”",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rfc0eb262ce",
    "org": "ONE",
    "date": "2026-12-18",
@@ -8633,34 +8689,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r15dcb59b8a",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 1797610622.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/tyson-furys-manager-talks-up-anthony-joshua-rematch-at-wembley",
-   "title": "Tyson Fury’s manager talks up Anthony Joshua rematch at Wembley",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "ra005dda5f2",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 1797607020.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/boxing-streaming-and-piracy-the-true-cost-of-watching-for-free",
-   "title": "Boxing, streaming and piracy: The true cost of watching for free",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r51544cc6f4",
    "org": "Boksen",
    "date": "2026-12-18",
@@ -8673,20 +8701,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "reff09b7832",
-   "org": "UFC",
-   "date": "2026-12-18",
-   "ts": 1797601818.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/18/ufc-explains-glitch-diego-lopes-briefly-ranked-1/",
-   "title": "UFC Explains Glitch That Saw Diego Lopes Briefly Ranked #1 After BMF Win",
-   "spoiler": true,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "r8e6623c452",
@@ -8715,20 +8729,6 @@
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "r66eca8c309",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 1797598693.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/boxxer-announces-long-term-deal-to-stage-boxing-in-oman",
-   "title": "Boxxer announces long-term deal to stage boxing in Oman",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r86ecb92572",
