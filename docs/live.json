@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-20T13:10:12+00:00",
+ "at": "2026-12-20T15:10:28+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-20T13:10:12+00:00",
-  "news": "2026-12-20T11:44:27+00:00",
-  "cards": "2026-12-20T11:01:42+00:00",
+  "news": "2026-12-20T15:10:28+00:00",
+  "cards": "2026-12-20T14:13:18+00:00",
   "events": "2026-12-18T06:24:22+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8076,6 +8076,34 @@
  },
  "news": [
   {
+   "id": "rbbcd87e0b9",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 1797779045.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/porter-verdict-on-garcia-vs-lopez/",
+   "title": "Shawn Porter predicts Ryan Garcia vs Teofimo Lopez: “He has a problem”",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r0eb72ca9ed",
+   "org": "ONE",
+   "date": "2026-12-20",
+   "ts": 1797776318.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/suakim-vs-nontachai-set-for-thrilling-bantamweight-muay-thai-clash-at-one-friday-fights-184/",
+   "title": "Suakim Vs. Nontachai Set For Thrilling Bantamweight Muay Thai Clash At ONE Friday Fights 184",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "r6935e847cd",
    "org": "Boksen",
    "date": "2026-12-20",
@@ -8454,20 +8482,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r8f2ca70f10",
-   "org": "Boksen",
-   "date": "2026-12-19",
-   "ts": 1797695080.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/bradley-on-if-wilder-should-retire/",
-   "title": "Tim Bradley delivers verdict on whether Deontay Wilder should now retire",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r279bebd2fc",
    "org": "UFC",
    "date": "2026-12-19",
@@ -8613,20 +8627,6 @@
    "lang": "en",
    "url": "https://www.onefc.com/news/one-fight-night-50-mma-results-umarov-scores-debut-knockout-do-stays-unbeaten-ok-bounces-back-in-bangkok/",
    "title": "ONE Fight Night 50 MMA Results: Umarov Scores Debut Knockout, Do Stays Unbeaten, Ok Bounces Back In Bangkok",
-   "spoiler": true,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r4ab63d65b8",
-   "org": "ONE",
-   "date": "2026-12-19",
-   "ts": 1797655358.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/one-fight-night-50-muay-thai-and-kickboxing-results-suablack-yu-and-souza-jr-prevail-in-bangkok/",
-   "title": "ONE Fight Night 50 Muay Thai And Kickboxing Results: Suablack, Yu, And Souza Jr. Prevail In Bangkok",
    "spoiler": true,
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
