@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-20T10:33:08+00:00",
+ "at": "2026-12-20T11:44:27+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-19T13:07:40+00:00",
-  "news": "2026-12-20T10:33:08+00:00",
-  "cards": "2026-12-20T07:55:52+00:00",
+  "news": "2026-12-20T11:44:27+00:00",
+  "cards": "2026-12-20T11:01:42+00:00",
   "events": "2026-12-18T06:24:22+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8076,6 +8076,20 @@
  },
  "news": [
   {
+   "id": "r6935e847cd",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 1797762951.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/ryan-garcia-on-haney-paro/",
+   "title": "Ryan Garcia sums up Devin Haney’s performance to beat Liam Paro in title unification",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r3d5e39bbe5",
    "org": "Boksen",
    "date": "2026-12-20",
@@ -8494,20 +8508,6 @@
    "img": "img/f40fe9ee3f23.jpg",
    "cred": "KKPCW（Kyu3） · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
-  },
-  {
-   "id": "r12ab8c87fe",
-   "org": "Boksen",
-   "date": "2026-12-19",
-   "ts": 1797691292.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/usyk-condition-for-benavidez-fight/",
-   "title": "Oleksandr Usyk names his one condition to fight David Benavidez",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "ra44333d5f7",
