@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-20T01:01:24+00:00",
+ "at": "2026-12-20T02:12:33+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-19T13:07:40+00:00",
-  "news": "2026-12-20T01:01:24+00:00",
-  "cards": "2026-12-19T22:38:46+00:00",
+  "news": "2026-12-20T02:12:33+00:00",
+  "cards": "2026-12-20T01:44:06+00:00",
   "events": "2026-12-18T06:24:22+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8181,7 +8181,7 @@
    "src": "Boxing News 24",
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/jursly-vargas-faces-isaac-masembe-on-the-showdown-ll-undercard/",
-   "title": "Jursly Vargas Faces Isaac Masembe On The Showdown LI Undercard",
+   "title": "Jursly Vargas Faces Isaac Masembe On The Showdown II Undercard",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8843,20 +8843,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r0d7125b4a1",
-   "org": "Boksen",
-   "date": "2026-12-19",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/live-boxing-updates/121293/anthony-cacace-vs-nick-ball-live-blog-round-by-round-results-dazn-boxing-news-2026",
-   "title": "Anthony Cacace vs Nick Ball: Live blog, round-by-round and results",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r26eb97b1ec",
    "org": "Boksen",
    "date": "2026-12-19",
@@ -8865,6 +8851,20 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/live-boxing-updates/121295/devin-haney-vs-liam-paro-live-blog-round-by-round-and-results",
    "title": "Devin Haney vs Liam Paro: Live blog, round-by-round and results",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r0d7125b4a1",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/live-boxing-updates/121293/anthony-cacace-vs-nick-ball-live-blog-round-by-round-results-dazn-boxing-news-2026",
+   "title": "Anthony Cacace vs Nick Ball: Live blog, round-by-round and results",
    "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
