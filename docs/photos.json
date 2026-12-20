@@ -58,5 +58,12 @@
   "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
  },
  "zaal:LaLa Arena Tokyo-Bay": null,
- "stad:Funabashi": null
+ "stad:Funabashi": null,
+ "zaal:Gliwice Arena": {
+  "file": "File:Hala-gliwice-20170620.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Hala-gliwice-20170620.jpg/960px-Hala-gliwice-20170620.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "cred": "Pawel Niemczuk · CC BY-SA 4.0",
+  "credUrl": "https://commons.wikimedia.org/wiki/File:Hala-gliwice-20170620.jpg",
+  "img": "img/2f9b9c5ceb21.jpg"
+ }
 }

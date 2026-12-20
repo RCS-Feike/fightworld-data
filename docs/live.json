@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-20T15:10:28+00:00",
+ "at": "2026-12-20T16:19:49+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-20T13:10:12+00:00",
-  "news": "2026-12-20T15:10:28+00:00",
+  "news": "2026-12-20T16:19:49+00:00",
   "cards": "2026-12-20T14:13:18+00:00",
   "events": "2026-12-18T06:24:22+00:00"
  },
@@ -8076,6 +8076,48 @@
  },
  "news": [
   {
+   "id": "r85d0d2417d",
+   "org": "KSW",
+   "date": "2026-12-20",
+   "ts": 1797782340.0,
+   "src": "Combat Press",
+   "lang": "en",
+   "url": "https://combatpress.com/2026/12/ksw-124-results-and-video-kuberski-szpilka-earn-titles-with-brutal-finishes/?utm_source=rss&utm_medium=rss&utm_campaign=ksw-124-results-and-video-kuberski-szpilka-earn-titles-with-brutal-finishes",
+   "title": "KSW 124 Results and Video: Kuberski, Szpilka Earn Titles With Brutal Finishes",
+   "spoiler": true,
+   "img": "img/2f9b9c5ceb21.jpg",
+   "cred": "Pawel Niemczuk · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Hala-gliwice-20170620.jpg"
+  },
+  {
+   "id": "r9586300dbc",
+   "org": "UFC",
+   "date": "2026-12-20",
+   "ts": 1797779477.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/20/michal-oleksiejczuk-joins-brother-ufc-cleveland-vicente-luque/",
+   "title": "Michal Oleksiejczuk Joins Brother on UFC Cleveland Card, Draws Vicente Luque",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "rb2dff94f62",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 1797779412.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/ramos-jr-vence-a-hogan-y-retiene-el-campeonato-mundial-interino-mediano-del-wbc/203065",
+   "title": "Ramos Jr. vence a Hogan y retiene el campeonato mundial interino mediano del WBC",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rbbcd87e0b9",
    "org": "Boksen",
    "date": "2026-12-20",
@@ -8566,17 +8608,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "ra0ad44f528",
-   "org": "KSW",
-   "date": "2026-12-19",
-   "ts": 1797685254.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/19/ksw-124-full-results/",
-   "title": "KSW 124 Full Results",
-   "spoiler": true
-  },
-  {
    "id": "re8e7cc6a88",
    "org": "Boksen",
    "date": "2026-12-19",
@@ -8631,20 +8662,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "rda46f23d78",
-   "org": "Boksen",
-   "date": "2026-12-19",
-   "ts": 1797654163.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/cahman-anderson-dominates-coria-to-win-wbc-international-silver-middleweight-title/202941",
-   "title": "“Ca$hman” Anderson Dominates Coria To Win WBC International Silver Middleweight Title",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rfc0eb262ce",
@@ -8841,20 +8858,6 @@
    "img": "img/94bc9df8bd5a.jpg",
    "cred": "Chabe01 · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
-  },
-  {
-   "id": "rbe3c52a477",
-   "org": "UFC",
-   "date": "2026-12-17",
-   "ts": 1797537641.0,
-   "src": "Combat Press",
-   "lang": "en",
-   "url": "https://combatpress.com/2026/12/five-middleweight-prospects-the-ufc-should-sign-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=five-middleweight-prospects-the-ufc-should-sign-in-2027",
-   "title": "Five Middleweight Prospects the UFC Should Sign in 2027",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
    "id": "rb31f0eecbe",
