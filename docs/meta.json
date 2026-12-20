@@ -1,25 +1,38 @@
 {
  "ran": {
-  "events": "2026-12-20T14:13:17+00:00",
-  "cards": "2026-12-20T14:13:18+00:00",
+  "events": "2026-12-20T17:16:45+00:00",
+  "cards": "2026-12-20T17:16:46+00:00",
   "results_old": "2026-12-20T16:48:16+00:00",
   "news": "2026-12-20T16:19:48+00:00",
   "champions": "2026-12-20T13:10:12+00:00",
-  "fighters": "2026-12-20T16:48:16+00:00",
+  "fighters": "2026-12-20T17:16:46+00:00",
   "tickets": "2026-12-20T13:10:12+00:00"
  },
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-20T13:10:12+00:00",
   "news": "2026-12-20T16:19:49+00:00",
-  "cards": "2026-12-20T16:48:16+00:00",
-  "events": "2026-12-18T06:24:22+00:00"
+  "cards": "2026-12-20T17:16:46+00:00",
+  "events": "2026-12-20T17:16:46+00:00"
  },
- "last_run": "2026-12-20T17:02:27+00:00",
- "last_changes": [],
+ "last_run": "2026-12-20T17:16:46+00:00",
+ "last_changes": [
+  "cards",
+  "events"
+ ],
  "errors": [],
  "log": [
-  "17:02:27 kaarten: 1 op wedstrijddag bekeken, 34 kaarten in totaal",
-  "17:02:27 foto's: 3 bij evenement, 57 standaard, 0 nieuw gezocht"
+  "17:16:41 events UFC: 31",
+  "17:16:42 events PFL: 11",
+  "17:16:42 events ONE: 5",
+  "17:16:43 events Glory: 7",
+  "17:16:43 events K-1: 19",
+  "17:16:44 events RIZIN: 5",
+  "17:16:44 events BKFC: 17",
+  "17:16:45 events KSW: 6",
+  "17:16:45 events OKTAGON: 17",
+  "17:16:46 kaarten: 1 op wedstrijddag bekeken, 34 kaarten in totaal",
+  "17:16:46 foto's: 3 bij evenement, 57 standaard, 0 nieuw gezocht",
+  "17:16:46 live.json bijgewerkt"
  ]
 }

@@ -1,12 +1,12 @@
 {
  "v": 1,
- "at": "2026-12-20T16:19:49+00:00",
+ "at": "2026-12-20T17:16:46+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-20T13:10:12+00:00",
   "news": "2026-12-20T16:19:49+00:00",
-  "cards": "2026-12-20T14:13:18+00:00",
-  "events": "2026-12-18T06:24:22+00:00"
+  "cards": "2026-12-20T17:16:46+00:00",
+  "events": "2026-12-20T17:16:46+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
  "events": [
@@ -1426,13 +1426,13 @@
    "org": "OKTAGON",
    "orgLabel": "OKTAGON",
    "disc": "MMA",
-   "title": "Oktagon 102: Kincl vs. Humburger",
+   "title": "Oktagon 102: Smolková vs. Menezes",
    "est": "19:00",
    "venue": "Home Credit Arena",
    "city": "Liberec",
    "cc": "CZ",
    "tz": "Europe/Prague",
-   "wiki": "2027 in Oktagon MMA#Oktagon 102: Kincl vs. Humburger",
+   "wiki": "2027 in Oktagon MMA#Oktagon 102: Smolková vs. Menezes",
    "src": "2027 in Oktagon MMA"
   },
   {
@@ -1516,13 +1516,13 @@
    "org": "KSW",
    "orgLabel": "KSW",
    "disc": "MMA",
-   "title": "KSW 126",
+   "title": "KSW 126: Bartosiński vs. Łopaczyk",
    "est": "20:00",
-   "venue": "",
+   "venue": "Hala Orbita",
    "city": "Wrocław",
    "cc": "PL",
    "tz": "Europe/Warsaw",
-   "wiki": "2027 in Konfrontacja Sztuk Walki#KSW 126",
+   "wiki": "2027 in Konfrontacja Sztuk Walki#KSW 126: Bartosiński vs. Łopaczyk",
    "src": "2027 in Konfrontacja Sztuk Walki"
   },
   {
@@ -1531,13 +1531,13 @@
    "org": "OKTAGON",
    "orgLabel": "OKTAGON",
    "disc": "MMA",
-   "title": "Oktagon 103: Vienna",
+   "title": "Oktagon 103: Machaev vs. Mågård",
    "est": "19:00",
    "venue": "Wiener Stadthalle",
    "city": "Vienna",
    "cc": "AT",
    "tz": "Europe/Vienna",
-   "wiki": "2027 in Oktagon MMA#Oktagon 103: Vienna",
+   "wiki": "2027 in Oktagon MMA#Oktagon 103: Machaev vs. Mågård",
    "src": "2027 in Oktagon MMA"
   },
   {
@@ -3013,7 +3013,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-19T22:38:42+00:00"
+   "at": "2026-12-20T17:16:45+00:00"
   },
   "w-bkfsea-bruise-cruise-0123": {
    "fights": [
@@ -3111,7 +3111,7 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-19T22:38:42+00:00"
+   "at": "2026-12-20T17:16:45+00:00"
   },
   "w-bkfc-fight-night-uruguay-0725": {
    "fights": [
@@ -7530,7 +7530,7 @@
    ],
    "done": false,
    "page": "UFC 336",
-   "at": "2026-12-19T22:38:42+00:00"
+   "at": "2026-12-20T17:16:46+00:00"
   }
  },
  "champions": {
