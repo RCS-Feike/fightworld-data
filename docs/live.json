@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-20T17:30:59+00:00",
+ "at": "2026-12-20T19:53:44+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-20T13:10:12+00:00",
-  "news": "2026-12-20T17:30:59+00:00",
+  "news": "2026-12-20T19:53:44+00:00",
   "cards": "2026-12-20T17:16:46+00:00",
   "events": "2026-12-20T17:16:46+00:00"
  },
@@ -8076,6 +8076,76 @@
  },
  "news": [
   {
+   "id": "rb551ea560e",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 1797796204.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/abel-sanchez-on-usyk-vs-benavidez/",
+   "title": "Filip Hrgovic trainer Abel Sanchez predicts Oleksandr Usyk vs David Benavidez: “He’s more active”",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rcf71ffbbdc",
+   "org": "UFC",
+   "date": "2026-12-20",
+   "ts": 1797795537.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/ufc/khamzat-chimaev-detests-ufc-rule-following-dominant-raf-16-win-i-dont-know-whats-the-problem-with-that/?utm_source=rss&utm_medium=rss&utm_campaign=khamzat-chimaev-detests-ufc-rule-following-dominant-raf-16-win-i-dont-know-whats-the-problem-with-that",
+   "title": "Khamzat Chimaev detests UFC rule following dominant RAF 16 win: “I don’t know what’s the problem with that”",
+   "spoiler": true,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "rff6d4c3347",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 1797795016.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/miller-vs-yoka-scorecard/",
+   "title": "Miller vs Yoka Scorecard and Updates from Ghana",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rf3dd1d8000",
+   "org": "UFC",
+   "date": "2026-12-20",
+   "ts": 1797793140.0,
+   "src": "Combat Press",
+   "lang": "en",
+   "url": "https://combatpress.com/2026/12/five-heavyweight-prospects-the-ufc-should-sign-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=five-heavyweight-prospects-the-ufc-should-sign-in-2027",
+   "title": "Five Heavyweight Prospects the UFC Should Sign in 2027",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "r2d4a3b3b70",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 1797792149.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/hearn-reveals-benavidez-team-wants-anthony-joshua-heavyweight-fight/",
+   "title": "Hearn Reveals Benavidez Team Wants Anthony Joshua Heavyweight Fight",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r3bc56cfec1",
    "org": "Boksen",
    "date": "2026-12-20",
@@ -8482,34 +8552,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r8b581cba58",
-   "org": "Boksen",
-   "date": "2026-12-19",
-   "ts": 1797710997.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/jursly-vargas-faces-isaac-masembe-on-the-showdown-ll-undercard/",
-   "title": "Jursly Vargas Faces Isaac Masembe On The Showdown 2 Undercard",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r4e9f52cb26",
-   "org": "Boksen",
-   "date": "2026-12-19",
-   "ts": 1797703264.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/marquez-says-benavidez-must-beat-two-men/",
-   "title": "Juan Manuel Marquez names the two men David Benavidez must beat to become the face of boxing",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r5e7836eed6",
    "org": "Boksen",
    "date": "2026-12-19",
@@ -8522,20 +8564,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r8924a9f024",
-   "org": "ONE",
-   "date": "2026-12-19",
-   "ts": 1797696987.0,
-   "src": "Combat Press",
-   "lang": "en",
-   "url": "https://combatpress.com/2026/12/one-fight-night-50-results-bravo-wins-by-injury-reis-retains/?utm_source=rss&utm_medium=rss&utm_campaign=one-fight-night-50-results-bravo-wins-by-injury-reis-retains",
-   "title": "ONE Fight Night 50 Results: Bravo Wins By Injury; Reis Retains",
-   "spoiler": true,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "rdec8f63684",
@@ -8636,20 +8664,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "re8e7cc6a88",
-   "org": "Boksen",
-   "date": "2026-12-19",
-   "ts": 1797681651.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/cacace-vs-ball-results/",
-   "title": "Cacace vs Ball Results from Belfast",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r760bd69454",
    "org": "ONE",
    "date": "2026-12-19",
@@ -8701,20 +8715,6 @@
    "url": "https://www.bjpenn.com/mma-news/one-championship/jaradchai-maxjandee-defends-perfect-one-record-against-sandro-bosi-at-one-friday-fights-183/?utm_source=rss&utm_medium=rss&utm_campaign=jaradchai-maxjandee-defends-perfect-one-record-against-sandro-bosi-at-one-friday-fights-183",
    "title": "Jaradchai Maxjandee defends perfect ONE record against Sandro Bosi at ONE Friday Fights 183",
    "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r120ed5cf0a",
-   "org": "ONE",
-   "date": "2026-12-18",
-   "ts": 1797620340.0,
-   "src": "Combat Press",
-   "lang": "en",
-   "url": "https://combatpress.com/2026/12/one-friday-fights-183-the-inner-circle-43-results-anane-ondash-win-titles/?utm_source=rss&utm_medium=rss&utm_campaign=one-friday-fights-183-the-inner-circle-43-results-anane-ondash-win-titles",
-   "title": "ONE Friday Fights 183 & The Inner Circle 43 Results: Anane, Ondash Win Titles",
-   "spoiler": true,
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
@@ -8832,20 +8832,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "r15deedf3ba",
-   "org": "UFC",
-   "date": "2026-12-17",
-   "ts": 1797543647.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/merab-dvalishvili/merab-dvalishvili-reacts-usman-nurmagomedov-rumored-ufc-signing/?utm_source=rss&utm_medium=rss&utm_campaign=merab-dvalishvili-reacts-usman-nurmagomedov-rumored-ufc-signing",
-   "title": "Merab Dvalishvili reacts to Usman Nurmagomedov’s rumored UFC signing after viral brawl",
-   "spoiler": false,
-   "img": "img/836dc692044a.jpg",
-   "cred": "Luodingyu · CC BY-SA 3.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_Oriental_Sports_Center_Indoor_Arena.jpg"
-  },
-  {
    "id": "rb31f0eecbe",
    "org": "Boksen",
    "date": "2026-12-17",
@@ -8911,6 +8897,20 @@
    "url": "https://www.badlefthook.com/live-boxing-updates/121293/anthony-cacace-vs-nick-ball-live-blog-round-by-round-results-dazn-boxing-news-2026",
    "title": "Anthony Cacace vs Nick Ball: Live blog, round-by-round and results",
    "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r86999b7b98",
+   "org": "Boksen",
+   "date": "2026-12-18",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121288/liam-paro-challenges-devin-haney-to-throw-down-in-unification-fight-boxing-news-2026",
+   "title": "‘Meet me in the middle of the ring’: Liam Paro challenges Devin Haney in unification fight",
+   "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
