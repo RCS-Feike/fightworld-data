@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-20T08:10:07+00:00",
+ "at": "2026-12-20T10:33:08+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-19T13:07:40+00:00",
-  "news": "2026-12-20T08:10:07+00:00",
+  "news": "2026-12-20T10:33:08+00:00",
   "cards": "2026-12-20T07:55:52+00:00",
   "events": "2026-12-18T06:24:22+00:00"
  },
@@ -8076,6 +8076,48 @@
  },
  "news": [
   {
+   "id": "r3d5e39bbe5",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 1797762201.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/devin-haney-ryan-garcia-rematch/",
+   "title": "Devin Haney Unifies, Wants Ryan Garcia With or Without Titles",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "re4327f88c5",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 1797761180.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/martin-bakole-and-johnny-fisher-to-feature-on-zuffa-boxings-london-show",
+   "title": "Martin Bakole and Johnny Fisher to feature on Zuffa Boxing’s London show",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r108975e683",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 1797759666.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/rival-says-itauma-was-exposed-vs-hrgovic/",
+   "title": "Rival heavyweight says Moses Itauma was ‘exposed’ in Filip Hrgovic defeat",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r7a8d487276",
    "org": "Boksen",
    "date": "2026-12-20",
@@ -8468,20 +8510,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r4a7754ceee",
-   "org": "Boksen",
-   "date": "2026-12-19",
-   "ts": 1797691212.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/devin-haney-vs-liam-paro-how-to-watch-ring-walk-time-who-wins-and-full-undercard",
-   "title": "Devin Haney vs Liam Paro: How to watch, ring walk time, who wins and full undercard",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "ra44333d5f7",
    "org": "PFL",
    "date": "2026-12-19",
@@ -8544,20 +8572,6 @@
    "url": "https://www.worldboxingnews.com/cacace-vs-ball-results/",
    "title": "Cacace vs Ball Results from Belfast",
    "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r59d96d22ec",
-   "org": "Boksen",
-   "date": "2026-12-19",
-   "ts": 1797680074.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/atlas-on-devin-haney-paro/",
-   "title": "Teddy Atlas sums up Liam Paro’s chances of beating Devin Haney",
-   "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
@@ -8711,20 +8725,6 @@
    "lang": "en",
    "url": "https://www.ufc.com/news/understanding-boxing-weight-classes",
    "title": "Understanding Boxing Weight Classes",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r308cc66bfe",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 1797615841.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/victor-pasillas-tsutsumi-rematch/",
-   "title": "Victor Pasillas Demands Tsutsumi Rematch on American Soil",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
