@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-20T05:46:34+00:00",
+ "at": "2026-12-20T06:58:32+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-19T13:07:40+00:00",
-  "news": "2026-12-20T05:46:34+00:00",
+  "news": "2026-12-20T06:58:32+00:00",
   "cards": "2026-12-20T04:49:20+00:00",
   "events": "2026-12-18T06:24:22+00:00"
  },
@@ -8076,6 +8076,20 @@
  },
  "news": [
   {
+   "id": "rf192dfd232",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 1797745109.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/haney-unifies-wbo-ibf-titles-against-paro/203053",
+   "title": "Haney Unifies WBO/IBF Titles Against Paro",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rc413e9624e",
    "org": "Boksen",
    "date": "2026-12-20",
@@ -8894,20 +8908,6 @@
    "url": "https://www.badlefthook.com/live-boxing-updates/121293/anthony-cacace-vs-nick-ball-live-blog-round-by-round-results-dazn-boxing-news-2026",
    "title": "Anthony Cacace vs Nick Ball: Live blog, round-by-round and results",
    "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r86999b7b98",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121288/liam-paro-challenges-devin-haney-to-throw-down-in-unification-fight-boxing-news-2026",
-   "title": "‘Meet me in the middle of the ring’: Liam Paro challenges Devin Haney in unification fight",
-   "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
