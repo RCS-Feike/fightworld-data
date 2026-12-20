@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-20T02:12:33+00:00",
+ "at": "2026-12-20T03:23:42+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-19T13:07:40+00:00",
-  "news": "2026-12-20T02:12:33+00:00",
+  "news": "2026-12-20T03:23:42+00:00",
   "cards": "2026-12-20T01:44:06+00:00",
   "events": "2026-12-18T06:24:22+00:00"
  },
@@ -8076,6 +8076,20 @@
  },
  "news": [
   {
+   "id": "rff15f41ad7",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 1797735506.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/devin-haney-vs-liam-paro-strategic-analysis/",
+   "title": "Devin Haney vs. Liam Paro: Strategic Analysis",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r1b0ee262f3",
    "org": "Boksen",
    "date": "2026-12-20",
@@ -8181,7 +8195,7 @@
    "src": "Boxing News 24",
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/jursly-vargas-faces-isaac-masembe-on-the-showdown-ll-undercard/",
-   "title": "Jursly Vargas Faces Isaac Masembe On The Showdown II Undercard",
+   "title": "Jursly Vargas Faces Isaac Masembe On The Showdown 2 Undercard",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8487,20 +8501,6 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/bakole-on-who-wants-next-after-wilder/",
    "title": "Martin Bakole already named who he wants next after vicious Wilder KO: “I have three fights I need”",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rbac5e470f7",
-   "org": "Boksen",
-   "date": "2026-12-19",
-   "ts": 1797664151.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/jarrell-miller-calls-tony-yoka-a-golden-goose-vows-to-fry-him-in-ghana/",
-   "title": "Jarrell Miller Calls Tony Yoka a “Golden Goose,” Vows to Fry Him in Ghana",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
