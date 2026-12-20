@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-20T17:16:46+00:00",
+ "at": "2026-12-20T17:30:59+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-20T13:10:12+00:00",
-  "news": "2026-12-20T16:19:49+00:00",
+  "news": "2026-12-20T17:30:59+00:00",
   "cards": "2026-12-20T17:16:46+00:00",
   "events": "2026-12-20T17:16:46+00:00"
  },
@@ -8076,6 +8076,48 @@
  },
  "news": [
   {
+   "id": "r3bc56cfec1",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 1797786431.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/ben-shalom-brands-zuffa-boxing-dodgy-over-martin-bakole-signing",
+   "title": "Ben Shalom brands Zuffa Boxing ‘dodgy’ over Martin Bakole signing",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r0a38c04ccc",
+   "org": "PFL",
+   "date": "2026-12-20",
+   "ts": 1797785940.0,
+   "src": "Combat Press",
+   "lang": "en",
+   "url": "https://combatpress.com/2026/12/pfl-lyon-results-lapilus-stops-mckee-in-16-seconds-to-retain/?utm_source=rss&utm_medium=rss&utm_campaign=pfl-lyon-results-lapilus-stops-mckee-in-16-seconds-to-retain",
+   "title": "PFL Lyon Results: Lapilus Stops McKee in 16 Seconds, Earns Title",
+   "spoiler": true,
+   "img": "img/94bc9df8bd5a.jpg",
+   "cred": "Chabe01 · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
+  },
+  {
+   "id": "r38c0ecd4eb",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 1797785181.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/deontay-wilder-cant-accept-defeat/",
+   "title": "Deontay Wilder Still Can’t Accept Defeat After Another Bad KO",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r85d0d2417d",
    "org": "KSW",
    "date": "2026-12-20",
@@ -8538,20 +8580,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "r8d26fc1145",
-   "org": "Boksen",
-   "date": "2026-12-19",
-   "ts": 1797693474.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/anthony-joshua-plots-revenge-with-undisputed-status-the-dream",
-   "title": "Anthony Joshua plots revenge with undisputed status the dream",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rbc80ac98e7",
    "org": "RIZIN",
    "date": "2026-12-19",
@@ -8678,20 +8706,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "rbc9284831f",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 1797622958.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/floyd-mayweather-thailand-19m-fight/",
-   "title": "Floyd Mayweather Should Be in Thailand but Faces a $19M Fight",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r120ed5cf0a",
    "org": "ONE",
    "date": "2026-12-18",
@@ -8776,20 +8790,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r76b4b22306",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 1797612087.0,
-   "src": "Combat Press",
-   "lang": "en",
-   "url": "https://combatpress.com/2026/12/nico-ali-walsh-calls-on-boxing-world-to-help-save-iranian-champion/?utm_source=rss&utm_medium=rss&utm_campaign=nico-ali-walsh-calls-on-boxing-world-to-help-save-iranian-champion",
-   "title": "Nico Ali Walsh Calls on Boxing World to Help Save Iranian Champion",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r8e6623c452",
    "org": "UFC",
    "date": "2026-12-18",
@@ -8846,20 +8846,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_Oriental_Sports_Center_Indoor_Arena.jpg"
   },
   {
-   "id": "r7a9e455a45",
-   "org": "PFL",
-   "date": "2026-12-17",
-   "ts": 1797541140.0,
-   "src": "Combat Press",
-   "lang": "en",
-   "url": "https://combatpress.com/2026/12/pfl-lyon-press-conference-lapilus-mckee-ready-to-make-history/?utm_source=rss&utm_medium=rss&utm_campaign=pfl-lyon-press-conference-lapilus-mckee-ready-to-make-history",
-   "title": "PFL Lyon Press Conference: Lapilus, McKee Ready to Make History",
-   "spoiler": false,
-   "img": "img/94bc9df8bd5a.jpg",
-   "cred": "Chabe01 · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
-  },
-  {
    "id": "rb31f0eecbe",
    "org": "Boksen",
    "date": "2026-12-17",
@@ -8868,6 +8854,20 @@
    "lang": "en",
    "url": "https://www.ufc.com/news/heavyweight-sensation-martin-bakole-signs-zuffa-boxing",
    "title": "HEAVYWEIGHT SENSATION MARTIN BAKOLE SIGNS WITH ZUFFA BOXING",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rffa85c9588",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-schedule/121437/how-to-watch-jake-paul-doumbe-mayer-cameron-nicholson-valle-streaming-tv-schedule-boxing-news-2026",
+   "title": "Jake Paul, Cameron-Mayer 2, Skye Nicholson, Yoka Valle, and more: Boxing schedule and previews for December 24, 2026",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
