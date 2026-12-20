@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-20T19:53:44+00:00",
+ "at": "2026-12-20T21:05:28+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-20T13:10:12+00:00",
-  "news": "2026-12-20T19:53:44+00:00",
-  "cards": "2026-12-20T17:16:46+00:00",
+  "news": "2026-12-20T21:05:28+00:00",
+  "cards": "2026-12-20T20:22:26+00:00",
   "events": "2026-12-20T17:16:46+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8076,6 +8076,48 @@
  },
  "news": [
   {
+   "id": "r1d11a3f79f",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 1797799775.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/pacquiao-still-on-champions-hit-list/",
+   "title": "Manny Pacquiao still on two-time world champion’s hit list for next fight",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "ra8e614cff4",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 1797798589.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/boxing-news/devin-haney-seeks-revenge-on-ryan-garcia-after-defeating-liam-paro-its-the-biggest-fight-in-boxing/?utm_source=rss&utm_medium=rss&utm_campaign=devin-haney-seeks-revenge-on-ryan-garcia-after-defeating-liam-paro-its-the-biggest-fight-in-boxing",
+   "title": "Devin Haney seeks revenge on Ryan Garcia after defeating Liam Paro: “It’s the biggest fight in boxing”",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r84995e9b4f",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 1797796653.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/odel-kamara-amateur-record-explains-his-lack-of-power/",
+   "title": "Odel Kamara Amateur Record Explains His Lack Of Power",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rb551ea560e",
    "org": "Boksen",
    "date": "2026-12-20",
@@ -8482,20 +8524,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r61e5fa1712",
-   "org": "Boksen",
-   "date": "2026-12-19",
-   "ts": 1797723129.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/anthony-cacace-defeats-nick-the-wrecking-ball/",
-   "title": "Anthony Cacace Defeats Nick ‘The Wrecking’ Ball",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r1f7bea3f1a",
    "org": "Boksen",
    "date": "2026-12-19",
@@ -8536,20 +8564,6 @@
    "img": "img/94bc9df8bd5a.jpg",
    "cred": "Chabe01 · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
-  },
-  {
-   "id": "re02c088f5e",
-   "org": "Boksen",
-   "date": "2026-12-19",
-   "ts": 1797716751.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/abel-sanchez-on-who-will-beat-ennis/",
-   "title": "Top trainer Abel Sanchez names the man who will be first to beat Jaron Ennis",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r5e7836eed6",
@@ -8818,20 +8832,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
-   "id": "r7953ff860f",
-   "org": "UFC",
-   "date": "2026-12-17",
-   "ts": 1797551073.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/joe-rogan/joe-rogan-praises-israel-adesanya-fifth-straight-loss-good-as-ever/?utm_source=rss&utm_medium=rss&utm_campaign=joe-rogan-praises-israel-adesanya-fifth-straight-loss-good-as-ever",
-   "title": "Joe Rogan praises Israel Adesanya despite fifth-straight UFC loss: ‘As good as ever!’",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
    "id": "rb31f0eecbe",
    "org": "Boksen",
    "date": "2026-12-17",
@@ -8840,20 +8840,6 @@
    "lang": "en",
    "url": "https://www.ufc.com/news/heavyweight-sensation-martin-bakole-signs-zuffa-boxing",
    "title": "HEAVYWEIGHT SENSATION MARTIN BAKOLE SIGNS WITH ZUFFA BOXING",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rffa85c9588",
-   "org": "Boksen",
-   "date": "2026-12-20",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-schedule/121437/how-to-watch-jake-paul-doumbe-mayer-cameron-nicholson-valle-streaming-tv-schedule-boxing-news-2026",
-   "title": "Jake Paul, Cameron-Mayer 2, Skye Nicholson, Yoka Valle, and more: Boxing schedule and previews for December 24, 2026",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8910,6 +8896,20 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-news/121288/liam-paro-challenges-devin-haney-to-throw-down-in-unification-fight-boxing-news-2026",
    "title": "‘Meet me in the middle of the ring’: Liam Paro challenges Devin Haney in unification fight",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rb0d3b42f0e",
+   "org": "Boksen",
+   "date": "2026-12-17",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121283/lindolfo-delgado-vs-arthur-biyarslanov-vacant-title-fight-rescheduled-for-january-30th",
+   "title": "Lindolfo Delgado vs Arthur Biyarslanov vacant title fight rescheduled for January 30th",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
