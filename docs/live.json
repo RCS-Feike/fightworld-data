@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-19T23:49:51+00:00",
+ "at": "2026-12-20T01:01:24+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-19T13:07:40+00:00",
-  "news": "2026-12-19T23:49:51+00:00",
+  "news": "2026-12-20T01:01:24+00:00",
   "cards": "2026-12-19T22:38:46+00:00",
   "events": "2026-12-18T06:24:22+00:00"
  },
@@ -8076,6 +8076,34 @@
  },
  "news": [
   {
+   "id": "r1b0ee262f3",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 1797725105.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/cacace-edges-ball-retains-wba-super-featherweight-title/202978",
+   "title": "Cacace Edges Ball, Retains WBA Super Featherweight Title",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r771b56cdec",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 1797725041.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/anthony-cacace-outpoints-nick-ball-to-set-sights-on-oshaquie-foster",
+   "title": "Anthony Cacace outpoints Nick Ball to set sights on O’Shaquie Foster",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r61e5fa1712",
    "org": "Boksen",
    "date": "2026-12-19",
@@ -8577,20 +8605,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "r8c8b6b0407",
-   "org": "Boksen",
-   "date": "2026-12-18",
-   "ts": 1797631119.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/devin-haney-liam-paro-on-weight-for-title-unification-fight",
-   "title": "Devin Haney, Liam Paro on weight for title unification fight",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rfc0eb262ce",
    "org": "ONE",
    "date": "2026-12-18",
@@ -8893,20 +8907,6 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-news/121279/purse-bid-day-zuffa-snags-schofield-vs-valenzuela-gbp-gets-munguia-vs-melikuziev",
    "title": "Purse Bid Day: Zuffa snags Schofield vs Valenzuela, GBP gets Munguia vs Melikuziev",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r691c077e24",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-commentary-opinion/121262/boxing-mailbag-what-if-showtime-survived-promoter-bachelor-parties-mascots-and-more",
-   "title": "Boxing Mailbag: What if Showtime survived? Promoter bachelor parties! Mascots! And more!",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
