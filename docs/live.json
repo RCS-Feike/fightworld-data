@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-20T04:35:14+00:00",
+ "at": "2026-12-20T05:46:34+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-19T13:07:40+00:00",
-  "news": "2026-12-20T04:35:14+00:00",
-  "cards": "2026-12-20T01:44:06+00:00",
+  "news": "2026-12-20T05:46:34+00:00",
+  "cards": "2026-12-20T04:49:20+00:00",
   "events": "2026-12-18T06:24:22+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8076,6 +8076,48 @@
  },
  "news": [
   {
+   "id": "rc413e9624e",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 1797744998.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/devin-haney-takes-wide-decision-over-paro-brian-norman-jr-beats-abel-ramos-at-chase-center/",
+   "title": "Devin Haney Takes Wide Decision Over Paro; Brian Norman Jr. Beats Abel Ramos at Chase Center",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "red2efa560d",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 1797743745.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/devin-haney-dominates-liam-paro-to-unify-welterweight-titles",
+   "title": "Devin Haney dominates Liam Paro to unify welterweight titles",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rc342fc73da",
+   "org": "ONE",
+   "date": "2026-12-20",
+   "ts": 1797742714.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/features/the-best-pictures-from-one-fight-night-50-bravo-vs-kouyate/",
+   "title": "The Best Pictures From ONE Fight Night 50: Bravo Vs. Kouyate",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "r73c2100658",
    "org": "Boksen",
    "date": "2026-12-20",
@@ -8258,20 +8300,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r0eeaafe346",
-   "org": "Boksen",
-   "date": "2026-12-19",
-   "ts": 1797705367.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/free-agent-anthony-joshua-runs-out-of-saudi-money/",
-   "title": "Free Agent Anthony Joshua Runs Out Of Saudi Money",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r4e9f52cb26",
    "org": "Boksen",
    "date": "2026-12-19",
@@ -8281,6 +8309,20 @@
    "url": "https://boxingnewsonline.net/news/marquez-says-benavidez-must-beat-two-men/",
    "title": "Juan Manuel Marquez names the two men David Benavidez must beat to become the face of boxing",
    "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r5e7836eed6",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797702342.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/floyd-mayweather-comments-19m-chase/",
+   "title": "Floyd Mayweather Turns Off Comments Amid $1M Bet and $19M Chase",
+   "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
@@ -8312,6 +8354,20 @@
    "img": "img/f40fe9ee3f23.jpg",
    "cred": "KKPCW（Kyu3） · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
+  },
+  {
+   "id": "r15b1ba8d03",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797695533.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/cacace-vs-ball-scorecard/",
+   "title": "Cacace vs Ball Scorecard",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r8f2ca70f10",
@@ -8398,20 +8454,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r5dbf638e1c",
-   "org": "Boksen",
-   "date": "2026-12-19",
-   "ts": 1797690117.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/jarrell-miller-anthony-joshua-leapfrogging-me-is-salt-in-the-wound",
-   "title": "Jarrell Miller: Anthony Joshua leapfrogging me is salt in the wound",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "ra44333d5f7",
    "org": "PFL",
    "date": "2026-12-19",
@@ -8424,6 +8466,20 @@
    "img": "img/94bc9df8bd5a.jpg",
    "cred": "Chabe01 · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
+  },
+  {
+   "id": "r67209b5137",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797688685.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/joshua-fury-rematch-heavy-price/",
+   "title": "Joshua vs Fury Rematch Could Cost Millions and a World Title",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r1886dc2e3d",
@@ -8449,6 +8505,20 @@
    "url": "https://cagesidepress.com/2026/12/19/ksw-124-full-results/",
    "title": "KSW 124 Full Results",
    "spoiler": true
+  },
+  {
+   "id": "re8e7cc6a88",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797681651.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/cacace-vs-ball-results/",
+   "title": "Cacace vs Ball Results from Belfast",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r59d96d22ec",
@@ -8549,20 +8619,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r2ce4f2b661",
-   "org": "ONE",
-   "date": "2026-12-18",
-   "ts": 1797637789.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/one-fight-night-50-bravo-vs-kouyate-results-and-highlights-for-every-match/",
-   "title": "ONE Fight Night 50: Bravo Vs. Kouyate – Results And Highlights For Every Match",
-   "spoiler": true,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
    "id": "rfc0eb262ce",
    "org": "ONE",
    "date": "2026-12-18",
@@ -8575,6 +8631,20 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "rbc9284831f",
+   "org": "Boksen",
+   "date": "2026-12-18",
+   "ts": 1797622958.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/floyd-mayweather-thailand-19m-fight/",
+   "title": "Floyd Mayweather Should Be in Thailand but Faces a $19M Fight",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r120ed5cf0a",
@@ -8627,6 +8697,20 @@
    "lang": "en",
    "url": "https://www.ufc.com/news/understanding-boxing-weight-classes",
    "title": "Understanding Boxing Weight Classes",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r308cc66bfe",
+   "org": "Boksen",
+   "date": "2026-12-18",
+   "ts": 1797615841.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/victor-pasillas-tsutsumi-rematch/",
+   "title": "Victor Pasillas Demands Tsutsumi Rematch on American Soil",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8773,9 +8857,23 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
+   "id": "r1dba68f396",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121433/devin-haney-says-ryan-garcia-still-his-preferred-target-boxing-news-2026",
+   "title": "With two titles in hand, Devin Haney says Ryan Garcia still his preferred target",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r26eb97b1ec",
    "org": "Boksen",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "ts": 0,
    "src": "Bad Left Hook",
    "lang": "en",
@@ -8809,48 +8907,6 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-news/121288/liam-paro-challenges-devin-haney-to-throw-down-in-unification-fight-boxing-news-2026",
    "title": "‘Meet me in the middle of the ring’: Liam Paro challenges Devin Haney in unification fight",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rb0d3b42f0e",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121283/lindolfo-delgado-vs-arthur-biyarslanov-vacant-title-fight-rescheduled-for-january-30th",
-   "title": "Lindolfo Delgado vs Arthur Biyarslanov vacant title fight rescheduled for January 30th",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r0b7bf04d17",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121279/purse-bid-day-zuffa-snags-schofield-vs-valenzuela-gbp-gets-munguia-vs-melikuziev",
-   "title": "Purse Bid Day: Zuffa snags Schofield vs Valenzuela, GBP gets Munguia vs Melikuziev",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r691c077e24",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-commentary-opinion/121262/boxing-mailbag-what-if-showtime-survived-promoter-bachelor-parties-mascots-and-more",
-   "title": "Boxing Mailbag: What if Showtime survived? Promoter bachelor parties! Mascots! And more!",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
