@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-21T14:59:38+00:00",
+ "at": "2026-12-21T16:10:41+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-20T13:10:12+00:00",
-  "news": "2026-12-21T14:59:38+00:00",
+  "news": "2026-12-21T16:10:41+00:00",
   "cards": "2026-12-21T14:59:38+00:00",
   "events": "2026-12-21T02:34:27+00:00"
  },
@@ -8076,6 +8076,48 @@
  },
  "news": [
   {
+   "id": "r62bb61339b",
+   "org": "Boksen",
+   "date": "2026-12-21",
+   "ts": 1797868495.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/molly-mccann-to-face-chloe-watson-for-commonwealth-title-in-liverpool",
+   "title": "Molly McCann to face Chloe Watson for Commonwealth title in Liverpool",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rbdec565a1f",
+   "org": "ONE",
+   "date": "2026-12-21",
+   "ts": 1797868337.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/i-didnt-come-here-to-play-abdallah-ondash-breaks-down-historic-world-title-win-at-the-inner-circle-43/",
+   "title": "‘I Didn’t Come Here To Play’ – Abdallah Ondash Breaks Down Historic World Title Win At The Inner Circle 43",
+   "spoiler": true,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "r2ba1690692",
+   "org": "Boksen",
+   "date": "2026-12-21",
+   "ts": 1797865389.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/germanys-arminius-rolle-16-becomes-youngest-wba-youth-world-champion-ever/203135",
+   "title": "Germany’s Arminius Rolle, 16, Becomes Youngest WBA Youth World Champion Ever",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rf5602c33dc",
    "org": "Boksen",
    "date": "2026-12-21",
@@ -8622,34 +8664,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rf192dfd232",
-   "org": "Boksen",
-   "date": "2026-12-20",
-   "ts": 1797745109.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/haney-unifies-wbo-ibf-titles-against-paro/203053",
-   "title": "Haney Unifies WBO/IBF Titles Against Paro",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "red2efa560d",
-   "org": "Boksen",
-   "date": "2026-12-20",
-   "ts": 1797743745.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/devin-haney-dominates-liam-paro-to-unify-welterweight-titles",
-   "title": "Devin Haney dominates Liam Paro to unify welterweight titles",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rc342fc73da",
    "org": "ONE",
    "date": "2026-12-20",
@@ -8658,20 +8672,6 @@
    "lang": "en",
    "url": "https://www.onefc.com/features/the-best-pictures-from-one-fight-night-50-bravo-vs-kouyate/",
    "title": "The Best Pictures From ONE Fight Night 50: Bravo Vs. Kouyate",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r9832c27e64",
-   "org": "ONE",
-   "date": "2026-12-19",
-   "ts": 1797718310.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/features/the-best-pictures-from-the-inner-circle-43/",
-   "title": "The Best Pictures From The Inner Circle 43",
    "spoiler": false,
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
