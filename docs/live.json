@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-21T20:56:19+00:00",
+ "at": "2026-12-21T22:08:05+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-20T13:10:12+00:00",
-  "news": "2026-12-21T20:56:19+00:00",
-  "cards": "2026-12-21T18:04:54+00:00",
+  "news": "2026-12-21T22:08:05+00:00",
+  "cards": "2026-12-21T21:11:01+00:00",
   "events": "2026-12-21T02:34:27+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8076,6 +8076,34 @@
  },
  "news": [
   {
+   "id": "rf2d0291e56",
+   "org": "UFC",
+   "date": "2026-12-21",
+   "ts": 1797888313.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/georges-st-pierre/georges-st-pierre-real-american-freestyle-deal/?utm_source=rss&utm_medium=rss&utm_campaign=georges-st-pierre-real-american-freestyle-deal",
+   "title": "UFC legend Georges St-Pierre nearing Real American Freestyle deal according to top executive",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "ref98c965b2",
+   "org": "ONE",
+   "date": "2026-12-21",
+   "ts": 1797886846.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/one-championship/liam-harrison-biopic-the-hitman-to-bring-one-championship-muay-thai-legends-story-to-film/?utm_source=rss&utm_medium=rss&utm_campaign=liam-harrison-biopic-the-hitman-to-bring-one-championship-muay-thai-legends-story-to-film",
+   "title": "Liam Harrison biopic ‘The Hitman’ to bring ONE Championship Muay Thai legend’s story to film",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "r25fb87a3de",
    "org": "Boksen",
    "date": "2026-12-21",
@@ -8606,34 +8634,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r1cc565ad3f",
-   "org": "UFC",
-   "date": "2026-12-20",
-   "ts": 1797809551.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/ufc/sean-omalley-wants-to-grapple-with-ufc-legends-after-raf-16-win-theres-some-fun-guys-out-there/?utm_source=rss&utm_medium=rss&utm_campaign=sean-omalley-wants-to-grapple-with-ufc-legends-after-raf-16-win-theres-some-fun-guys-out-there",
-   "title": "Sean O’Malley wants to grapple with UFC legends after RAF 16 win: “There’s some fun guys out there”",
-   "spoiler": true,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "ref3f6e94d1",
-   "org": "UFC",
-   "date": "2026-12-20",
-   "ts": 1797802748.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/ufc/sergei-pavlovichs-fight-iq-called-into-question-by-jon-anik-amid-ufc-335-loss-to-alex-pereira/?utm_source=rss&utm_medium=rss&utm_campaign=sergei-pavlovichs-fight-iq-called-into-question-by-jon-anik-amid-ufc-335-loss-to-alex-pereira",
-   "title": "Sergei Pavlovich’s fight IQ called into question by Jon Anik amid UFC 335 loss to Alex Pereira",
-   "spoiler": false,
-   "img": "img/7b90ddf73046.jpg",
-   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
   },
   {
    "id": "rff6d4c3347",
