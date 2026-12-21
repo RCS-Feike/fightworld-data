@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-21T09:01:51+00:00",
+ "at": "2026-12-21T10:13:36+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-20T13:10:12+00:00",
-  "news": "2026-12-21T09:01:51+00:00",
+  "news": "2026-12-21T10:13:36+00:00",
   "cards": "2026-12-21T08:47:37+00:00",
   "events": "2026-12-21T02:34:27+00:00"
  },
@@ -8076,6 +8076,48 @@
  },
  "news": [
   {
+   "id": "r85c0ede0fe",
+   "org": "ONE",
+   "date": "2026-12-21",
+   "ts": 1797846616.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/uncategorized/kurosawa-vs-tanoue-ishii-vs-petnamkhong-plus-two-more-bouts-added-to-one-samurai-7/",
+   "title": "Kurosawa Vs. Tanoue, Ishii Vs. Petnamkhong Plus Two More Bouts Added To ONE SAMURAI 7",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "raa068ff4d5",
+   "org": "Boksen",
+   "date": "2026-12-21",
+   "ts": 1797844480.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/anthony-joshua-will-avoid-jarrell-miller-after-accra-knockout/",
+   "title": "Anthony Joshua Will Avoid Jarrell Miller After Accra Knockout",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "ra15ab69c7d",
+   "org": "ONE",
+   "date": "2026-12-21",
+   "ts": 1797844237.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/its-an-unforgiving-sport-nico-carrillo-breaks-silence-after-losing-one-world-title-to-nabil-anane/",
+   "title": "‘It’s An Unforgiving Sport’ – Nico Carrillo Breaks Silence After Losing ONE World Title To Nabil Anane",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "raf180ac2f3",
    "org": "Boksen",
    "date": "2026-12-21",
@@ -8326,20 +8368,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r2d4a3b3b70",
-   "org": "Boksen",
-   "date": "2026-12-20",
-   "ts": 1797792149.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/hearn-reveals-benavidez-team-wants-anthony-joshua-heavyweight-fight/",
-   "title": "Hearn Reveals Benavidez Team Wants Anthony Joshua Heavyweight Fight",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r3bc56cfec1",
@@ -8700,34 +8728,6 @@
    "lang": "en",
    "url": "https://www.onefc.com/news/one-fight-night-50-main-event-result-ricardo-bravo-stops-bampara-kouyate-via-third-round-tko/",
    "title": "ONE Fight Night 50 Main Event Result: Ricardo Bravo Stops Bampara Kouyate Via Third-Round TKO",
-   "spoiler": true,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r6688ea4235",
-   "org": "ONE",
-   "date": "2026-12-19",
-   "ts": 1797661015.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/diogo-reis-defeats-bebeto-oliveira-retains-one-flyweight-submission-grappling-world-title-at-one-fight-night-50/",
-   "title": "ONE Fight Night 50 Co-Main Event Result: Diogo Reis Defeats Bebeto Oliveira, Retains Submission Grappling Gold",
-   "spoiler": true,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r31b6cb4a27",
-   "org": "ONE",
-   "date": "2026-12-19",
-   "ts": 1797656863.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/one-fight-night-50-mma-results-umarov-scores-debut-knockout-do-stays-unbeaten-ok-bounces-back-in-bangkok/",
-   "title": "ONE Fight Night 50 MMA Results: Umarov Scores Debut Knockout, Do Stays Unbeaten, Ok Bounces Back In Bangkok",
    "spoiler": true,
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
