@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-21T05:26:42+00:00",
+ "at": "2026-12-21T06:38:06+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-20T13:10:12+00:00",
-  "news": "2026-12-21T05:26:42+00:00",
-  "cards": "2026-12-21T04:57:40+00:00",
+  "news": "2026-12-21T06:38:06+00:00",
+  "cards": "2026-12-21T05:40:47+00:00",
   "events": "2026-12-21T02:34:27+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8258,6 +8258,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "rff6d4c3347",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 1797795016.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/miller-vs-yoka-scorecard/",
+   "title": "Miller vs Yoka Scorecard and Updates from Ghana",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rf3dd1d8000",
    "org": "UFC",
    "date": "2026-12-20",
@@ -8312,6 +8326,20 @@
    "img": "img/94bc9df8bd5a.jpg",
    "cred": "Chabe01 · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
+  },
+  {
+   "id": "r38c0ecd4eb",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 1797785181.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/deontay-wilder-cant-accept-defeat/",
+   "title": "Deontay Wilder Still Can’t Accept Defeat After Another Bad KO",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r85d0d2417d",
@@ -8393,6 +8421,20 @@
    "url": "https://boxingnewsonline.net/news/ryan-garcia-on-haney-paro/",
    "title": "Ryan Garcia sums up Devin Haney’s performance to beat Liam Paro in title unification",
    "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r3d5e39bbe5",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 1797762201.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/devin-haney-ryan-garcia-rematch/",
+   "title": "Devin Haney Unifies, Wants Ryan Garcia With or Without Titles",
+   "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
@@ -8538,6 +8580,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
   },
   {
+   "id": "r5e7836eed6",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797702342.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/floyd-mayweather-comments-19m-chase/",
+   "title": "Floyd Mayweather Turns Off Comments Amid $1M Bet and $19M Chase",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rdec8f63684",
    "org": "RIZIN",
    "date": "2026-12-19",
@@ -8550,6 +8606,20 @@
    "img": "img/f40fe9ee3f23.jpg",
    "cred": "KKPCW（Kyu3） · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
+  },
+  {
+   "id": "r15b1ba8d03",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797695533.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/cacace-vs-ball-scorecard/",
+   "title": "Cacace vs Ball Scorecard",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r279bebd2fc",
@@ -8592,6 +8662,20 @@
    "img": "img/94bc9df8bd5a.jpg",
    "cred": "Chabe01 · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
+  },
+  {
+   "id": "r67209b5137",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797688685.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/joshua-fury-rematch-heavy-price/",
+   "title": "Joshua vs Fury Rematch Could Cost Millions and a World Title",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r1886dc2e3d",
