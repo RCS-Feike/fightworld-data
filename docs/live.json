@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-21T12:36:48+00:00",
+ "at": "2026-12-21T13:48:06+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-20T13:10:12+00:00",
-  "news": "2026-12-21T12:36:48+00:00",
+  "news": "2026-12-21T13:48:06+00:00",
   "cards": "2026-12-21T11:53:46+00:00",
   "events": "2026-12-21T02:34:27+00:00"
  },
@@ -8076,6 +8076,20 @@
  },
  "news": [
   {
+   "id": "rd52218aa9b",
+   "org": "Boksen",
+   "date": "2026-12-21",
+   "ts": 1797859551.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/artur-szpilka-deontay-wilder-title-win/",
+   "title": "Heavyweight KO’d by Deontay Wilder Wins Title in 18 Seconds",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rf443f4b67c",
    "org": "Boksen",
    "date": "2026-12-21",
@@ -8662,20 +8676,6 @@
    "img": "img/94bc9df8bd5a.jpg",
    "cred": "Chabe01 · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
-  },
-  {
-   "id": "r5e7836eed6",
-   "org": "Boksen",
-   "date": "2026-12-19",
-   "ts": 1797702342.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/floyd-mayweather-comments-19m-chase/",
-   "title": "Floyd Mayweather Turns Off Comments Amid $1M Bet and $19M Chase",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rdec8f63684",
