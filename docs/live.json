@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-21T02:34:27+00:00",
+ "at": "2026-12-21T04:14:39+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-20T13:10:12+00:00",
-  "news": "2026-12-21T01:51:22+00:00",
+  "news": "2026-12-21T04:14:39+00:00",
   "cards": "2026-12-21T02:34:27+00:00",
   "events": "2026-12-21T02:34:27+00:00"
  },
@@ -8076,6 +8076,20 @@
  },
  "news": [
   {
+   "id": "r4cf8dbfcba",
+   "org": "Boksen",
+   "date": "2026-12-21",
+   "ts": 1797823380.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/inoue-takes-calculated-risk-against-bruce-carrington/",
+   "title": "Inoue Takes Calculated Risk Against Bruce Carrington",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "ra416708c9c",
    "org": "Boksen",
    "date": "2026-12-21",
@@ -8111,7 +8125,7 @@
    "src": "Boxing News 24",
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/jarrell-miller-wins-comeback-knockout-over-tony-yoka-theo-lopez-allotey-stops-charlie-edwards/",
-   "title": "Jarrell Miller Wins Comeback Knockout Over Tony Yoka, Theo Lopez Allotey Stops Charlie Edwards",
+   "title": "Jarrell Miller Wins Comeback Knockout Over Tony Yoka, Theo Allotey Stops Charlie Edwards",
    "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8494,20 +8508,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r73c2100658",
-   "org": "Boksen",
-   "date": "2026-12-20",
-   "ts": 1797740079.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/brian-norman-jr-dominates-abel-ramos-in-return/",
-   "title": "Brian Norman Jr. Dominates Abel Ramos in Return",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r90d98c5581",
