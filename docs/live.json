@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-21T11:24:55+00:00",
+ "at": "2026-12-21T12:36:48+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-20T13:10:12+00:00",
-  "news": "2026-12-21T11:24:55+00:00",
-  "cards": "2026-12-21T10:56:25+00:00",
+  "news": "2026-12-21T12:36:48+00:00",
+  "cards": "2026-12-21T11:53:46+00:00",
   "events": "2026-12-21T02:34:27+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8076,6 +8076,76 @@
  },
  "news": [
   {
+   "id": "rf443f4b67c",
+   "org": "Boksen",
+   "date": "2026-12-21",
+   "ts": 1797855483.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/hrgovic-compares-usyk-and-benavidez/",
+   "title": "Filip Hrgovic compares Oleksandr Usyk and David Benavidez: “He’s different”",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rb88baf52a5",
+   "org": "UFC",
+   "date": "2026-12-21",
+   "ts": 1797853654.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/georges-st-pierre/ufc-legend-wants-to-see-justin-gaethje-return-and-fight-conor-mcgregor/?utm_source=rss&utm_medium=rss&utm_campaign=ufc-legend-wants-to-see-justin-gaethje-return-and-fight-conor-mcgregor",
+   "title": "UFC legend wants to see Justin Gaethje return and fight Conor McGregor",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "r915ffdfc70",
+   "org": "UFC",
+   "date": "2026-12-21",
+   "ts": 1797853222.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/jon-anik/ufc-commentator-reveals-key-factor-behind-alex-pereiras-big-win-at-ufc-335/?utm_source=rss&utm_medium=rss&utm_campaign=ufc-commentator-reveals-key-factor-behind-alex-pereiras-big-win-at-ufc-335",
+   "title": "UFC commentator reveals key factor behind Alex Pereira’s big win at UFC 335",
+   "spoiler": true,
+   "img": "img/7b90ddf73046.jpg",
+   "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
+  },
+  {
+   "id": "r40e605e74e",
+   "org": "Boksen",
+   "date": "2026-12-21",
+   "ts": 1797852996.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/moses-and-the-promised-land-matchmakers-assess-itaumas-comeback",
+   "title": "Moses and the promised land: Matchmakers assess Itauma’s comeback",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r16982f351b",
+   "org": "Boksen",
+   "date": "2026-12-21",
+   "ts": 1797852759.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/fury-joshua-judge-alexander-scorecard/",
+   "title": "Fury vs. Joshua Draw Judge Turns In Another Unusual Scorecard",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r9aa02b9c76",
    "org": "Boksen",
    "date": "2026-12-21",
@@ -8356,20 +8426,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rb551ea560e",
-   "org": "Boksen",
-   "date": "2026-12-20",
-   "ts": 1797796204.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/abel-sanchez-on-usyk-vs-benavidez/",
-   "title": "Filip Hrgovic trainer Abel Sanchez predicts Oleksandr Usyk vs David Benavidez: “He’s more active”",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rcf71ffbbdc",
    "org": "UFC",
    "date": "2026-12-20",
@@ -8580,20 +8636,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "r90d98c5581",
-   "org": "Boksen",
-   "date": "2026-12-20",
-   "ts": 1797739014.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/brian-norman-jnr-knocks-around-julio-luna-in-wide-points-win",
-   "title": "Brian Norman Jnr knocks around Julio Luna in wide points win",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r9832c27e64",
    "org": "ONE",
    "date": "2026-12-19",
@@ -8648,20 +8690,6 @@
    "img": "img/f40fe9ee3f23.jpg",
    "cred": "KKPCW（Kyu3） · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
-  },
-  {
-   "id": "r15b1ba8d03",
-   "org": "Boksen",
-   "date": "2026-12-19",
-   "ts": 1797695533.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/cacace-vs-ball-scorecard/",
-   "title": "Cacace vs Ball Scorecard",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r279bebd2fc",
@@ -8732,34 +8760,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "rfc0eb262ce",
-   "org": "ONE",
-   "date": "2026-12-18",
-   "ts": 1797627647.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/one-championship/jaradchai-maxjandee-defends-perfect-one-record-against-sandro-bosi-at-one-friday-fights-183/?utm_source=rss&utm_medium=rss&utm_campaign=jaradchai-maxjandee-defends-perfect-one-record-against-sandro-bosi-at-one-friday-fights-183",
-   "title": "Jaradchai Maxjandee defends perfect ONE record against Sandro Bosi at ONE Friday Fights 183",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r6c6708b0b4",
-   "org": "UFC",
-   "date": "2026-12-18",
-   "ts": 1797619615.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/ufc/dana-white-will-not-give-arman-tsarukyan-next-ufc-lightweight-title-shot-claims-ex-champion-hes-being-sarcastic/?utm_source=rss&utm_medium=rss&utm_campaign=dana-white-will-not-give-arman-tsarukyan-next-ufc-lightweight-title-shot-claims-ex-champion-hes-being-sarcastic",
-   "title": "Dana White will not give Arman Tsarukyan next UFC lightweight title shot, claims ex-champion: “He’s being sarcastic”",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
    "id": "r3cbb7a42ed",
