@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-20T22:16:45+00:00",
+ "at": "2026-12-21T00:40:08+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-20T13:10:12+00:00",
-  "news": "2026-12-20T22:16:45+00:00",
-  "cards": "2026-12-20T20:22:26+00:00",
+  "news": "2026-12-21T00:40:08+00:00",
+  "cards": "2026-12-20T23:28:26+00:00",
   "events": "2026-12-20T17:16:46+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8076,6 +8076,62 @@
  },
  "news": [
   {
+   "id": "ra416708c9c",
+   "org": "Boksen",
+   "date": "2026-12-21",
+   "ts": 1797811215.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/jarrell-miller-gets-off-canvas-to-stop-tony-yoka-in-ghana",
+   "title": "Jarrell Miller gets off canvas to stop Tony Yoka in Ghana",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r1011c6e834",
+   "org": "Boksen",
+   "date": "2026-12-21",
+   "ts": 1797811206.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/claressa-shields-on-crawford-return/",
+   "title": "Claressa Shields names the fighter she wants to see Terence Crawford return against",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rcc705f5854",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 1797809804.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/jarrell-miller-wins-comeback-knockout-over-tony-yoka-theo-lopez-allotey-stops-charlie-edwards/",
+   "title": "Jarrell Miller Wins Comeback Knockout Over Tony Yoka, Theo Lopez Allotey Stops Charlie Edwards",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r1cc565ad3f",
+   "org": "UFC",
+   "date": "2026-12-20",
+   "ts": 1797809551.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/ufc/sean-omalley-wants-to-grapple-with-ufc-legends-after-raf-16-win-theres-some-fun-guys-out-there/?utm_source=rss&utm_medium=rss&utm_campaign=sean-omalley-wants-to-grapple-with-ufc-legends-after-raf-16-win-theres-some-fun-guys-out-there",
+   "title": "Sean O’Malley wants to grapple with UFC legends after RAF 16 win: “There’s some fun guys out there”",
+   "spoiler": true,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
    "id": "r80b7e893bd",
    "org": "Boksen",
    "date": "2026-12-20",
@@ -8370,20 +8426,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r108975e683",
-   "org": "Boksen",
-   "date": "2026-12-20",
-   "ts": 1797759666.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/rival-says-itauma-was-exposed-vs-hrgovic/",
-   "title": "Rival heavyweight says Moses Itauma was ‘exposed’ in Filip Hrgovic defeat",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r19820f50e7",
    "org": "Boksen",
    "date": "2026-12-20",
@@ -8496,20 +8538,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
   },
   {
-   "id": "r3d3c7da8da",
-   "org": "Boksen",
-   "date": "2026-12-20",
-   "ts": 1797734156.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/devin-haney-vs-liam-paro-live-results-and-round-by-round-updates/",
-   "title": "Devin Haney vs. Liam Paro Live Results and Round-by-Round Updates",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r1b0ee262f3",
    "org": "Boksen",
    "date": "2026-12-20",
@@ -8533,20 +8561,6 @@
    "url": "https://www.boxingscene.com/articles/anthony-cacace-outpoints-nick-ball-to-set-sights-on-oshaquie-foster",
    "title": "Anthony Cacace outpoints Nick Ball to set sights on O’Shaquie Foster",
    "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r1f7bea3f1a",
-   "org": "Boksen",
-   "date": "2026-12-19",
-   "ts": 1797720018.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/lewis-crocker-demolishes-owen-cooper-in-three-rounds-on-belfast-return",
-   "title": "Lewis Crocker demolishes Owen Cooper in three rounds on Belfast return",
-   "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
@@ -8816,20 +8830,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r8e6623c452",
-   "org": "UFC",
-   "date": "2026-12-18",
-   "ts": 1797599652.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/ilia-topuria/ilia-topuria-claims-he-was-throwing-punches-blind-at-ufc-freedom-250/?utm_source=rss&utm_medium=rss&utm_campaign=ilia-topuria-claims-he-was-throwing-punches-blind-at-ufc-freedom-250",
-   "title": "Ilia Topuria claims he was ‘throwing punches blind’ at UFC Freedom 250",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
    "id": "rb31f0eecbe",
