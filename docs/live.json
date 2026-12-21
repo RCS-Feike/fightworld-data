@@ -1,12 +1,12 @@
 {
  "v": 1,
- "at": "2026-12-21T01:51:22+00:00",
+ "at": "2026-12-21T02:34:27+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-20T13:10:12+00:00",
   "news": "2026-12-21T01:51:22+00:00",
-  "cards": "2026-12-20T23:28:26+00:00",
-  "events": "2026-12-20T17:16:46+00:00"
+  "cards": "2026-12-21T02:34:27+00:00",
+  "events": "2026-12-21T02:34:27+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
  "events": [
@@ -1376,18 +1376,18 @@
    "src": "List of UFC events"
   },
   {
-   "id": "w-bkfsea-bruise-cruise-0123",
+   "id": "w-bkfc-98-at-sea-0123",
    "date": "2027-01-23",
    "org": "BKFC",
    "orgLabel": "BKFC",
    "disc": "Boksen",
-   "title": "BKFSea Bruise Cruise: Stewart vs. Duran",
+   "title": "BKFC 98 at Sea: Stewart vs. Duran",
    "est": "20:00",
    "venue": "Norwegian Jewel",
    "city": "The Bahamas",
    "cc": "",
    "tz": "",
-   "wiki": "2027 in Bare Knuckle Fighting Championship#BKFSea Bruise Cruise: Stewart vs. Duran",
+   "wiki": "2027 in Bare Knuckle Fighting Championship#BKFC 98 at Sea: Stewart vs. Duran",
    "src": "2027 in Bare Knuckle Fighting Championship"
   },
   {
@@ -3013,105 +3013,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-20T17:16:45+00:00"
-  },
-  "w-bkfsea-bruise-cruise-0123": {
-   "fights": [
-    {
-     "sec": "main",
-     "cls": {
-      "c": "F",
-      "w": false,
-      "kg": 66
-     },
-     "a": "Kai Stewart",
-     "b": "Bryan Duran",
-     "awp": "Kai Stewart",
-     "title": true,
-     "role": "main"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "W",
-      "w": false,
-      "kg": 75
-     },
-     "a": "George Thorpe",
-     "b": "Josh Kuhne",
-     "role": "co"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "F",
-      "w": false,
-      "kg": 66
-     },
-     "a": "Nathan Rivera",
-     "b": "Brandon Meneses",
-     "role": ""
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "",
-      "w": false,
-      "raw": "Ironweight 102 kg",
-      "kg": 102
-     },
-     "a": "Julio Perez Rodriguez",
-     "b": "Gabriel Mota",
-     "role": ""
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "F",
-      "w": false,
-      "kg": 66
-     },
-     "a": "Ramiro Figueroa",
-     "b": "Mick Whitehead",
-     "role": ""
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "L",
-      "w": false,
-      "kg": 70
-     },
-     "a": "Famez",
-     "b": "Josh Marer",
-     "role": ""
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "F",
-      "w": false,
-      "kg": 66
-     },
-     "a": "Joey Gambino",
-     "b": "Matt Denning",
-     "role": ""
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "L",
-      "w": false,
-      "kg": 70
-     },
-     "a": "Cole Ferrell",
-     "b": "Amos Collins",
-     "role": ""
-    }
-   ],
-   "done": false,
-   "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-20T17:16:45+00:00"
+   "at": "2026-12-21T02:34:27+00:00"
   },
   "w-bkfc-fight-night-uruguay-0725": {
    "fights": [
@@ -7530,7 +7432,105 @@
    ],
    "done": false,
    "page": "UFC 336",
-   "at": "2026-12-20T17:16:46+00:00"
+   "at": "2026-12-21T02:34:27+00:00"
+  },
+  "w-bkfc-98-at-sea-0123": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Kai Stewart",
+     "b": "Bryan Duran",
+     "awp": "Kai Stewart",
+     "title": true,
+     "role": "main"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 75
+     },
+     "a": "George Thorpe",
+     "b": "Josh Kuhne",
+     "role": "co"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Nathan Rivera",
+     "b": "Brandon Meneses",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "",
+      "w": false,
+      "raw": "Ironweight 102 kg",
+      "kg": 102
+     },
+     "a": "Julio Perez Rodriguez",
+     "b": "Gabriel Mota",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Ramiro Figueroa",
+     "b": "Mick Whitehead",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Famez",
+     "b": "Josh Marer",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 66
+     },
+     "a": "Joey Gambino",
+     "b": "Matt Denning",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Cole Ferrell",
+     "b": "Robert Armas",
+     "role": ""
+    }
+   ],
+   "done": false,
+   "page": "2027 in Bare Knuckle Fighting Championship",
+   "at": "2026-12-21T02:34:27+00:00"
   }
  },
  "champions": {
