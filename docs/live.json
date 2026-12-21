@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-21T13:48:06+00:00",
+ "at": "2026-12-21T14:59:38+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-20T13:10:12+00:00",
-  "news": "2026-12-21T13:48:06+00:00",
-  "cards": "2026-12-21T11:53:46+00:00",
+  "news": "2026-12-21T14:59:38+00:00",
+  "cards": "2026-12-21T14:59:38+00:00",
   "events": "2026-12-21T02:34:27+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -3013,7 +3013,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-21T02:34:27+00:00"
+   "at": "2026-12-21T14:59:26+00:00"
   },
   "w-bkfc-fight-night-uruguay-0725": {
    "fights": [
@@ -7432,7 +7432,7 @@
    ],
    "done": false,
    "page": "UFC 336",
-   "at": "2026-12-21T02:34:27+00:00"
+   "at": "2026-12-21T14:59:27+00:00"
   },
   "w-bkfc-98-at-sea-0123": {
    "fights": [
@@ -7530,7 +7530,7 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-21T02:34:27+00:00"
+   "at": "2026-12-21T14:59:26+00:00"
   }
  },
  "champions": {
@@ -8076,6 +8076,34 @@
  },
  "news": [
   {
+   "id": "rf5602c33dc",
+   "org": "Boksen",
+   "date": "2026-12-21",
+   "ts": 1797863250.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/p4p-star-wants-to-fight-joshua-for-title/",
+   "title": "Pound for pound star wants to move up in weight to fight Anthony Joshua for his heavyweight title",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r5ffb3f669e",
+   "org": "ONE",
+   "date": "2026-12-21",
+   "ts": 1797862385.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/like-a-nightmare-nabil-anane-breaks-down-his-five-round-masterclass-over-nico-carrillo/",
+   "title": "‘Like A Nightmare’ – Nabil Anane Breaks Down His Five-Round Masterclass Over Nico Carrillo",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "rd52218aa9b",
    "org": "Boksen",
    "date": "2026-12-21",
@@ -8396,20 +8424,6 @@
    "img": "img/7b90ddf73046.jpg",
    "cred": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg"
-  },
-  {
-   "id": "r1d11a3f79f",
-   "org": "Boksen",
-   "date": "2026-12-20",
-   "ts": 1797799775.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/pacquiao-still-on-champions-hit-list/",
-   "title": "Manny Pacquiao still on two-time world champion’s hit list for next fight",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "ra8e614cff4",
@@ -8746,20 +8760,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r760bd69454",
-   "org": "ONE",
-   "date": "2026-12-19",
-   "ts": 1797661998.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/one-fight-night-50-main-event-result-ricardo-bravo-stops-bampara-kouyate-via-third-round-tko/",
-   "title": "ONE Fight Night 50 Main Event Result: Ricardo Bravo Stops Bampara Kouyate Via Third-Round TKO",
-   "spoiler": true,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r3cbb7a42ed",
