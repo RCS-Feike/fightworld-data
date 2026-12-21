@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-21T17:22:15+00:00",
+ "at": "2026-12-21T18:33:43+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-20T13:10:12+00:00",
-  "news": "2026-12-21T17:22:15+00:00",
-  "cards": "2026-12-21T17:07:45+00:00",
+  "news": "2026-12-21T18:33:43+00:00",
+  "cards": "2026-12-21T18:04:54+00:00",
   "events": "2026-12-21T02:34:27+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8076,6 +8076,62 @@
  },
  "news": [
   {
+   "id": "r87e69c660a",
+   "org": "UFC",
+   "date": "2026-12-21",
+   "ts": 1797876546.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/ufc/paddy-pimblett-blames-ego-for-loss-to-justin-gaethje-in-ufc-title-fight-i-was-true-to-my-word/?utm_source=rss&utm_medium=rss&utm_campaign=paddy-pimblett-blames-ego-for-loss-to-justin-gaethje-in-ufc-title-fight-i-was-true-to-my-word",
+   "title": "Paddy Pimblett blames ego for loss to Justin Gaethje in UFC title fight: “I was true to my word”",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "rf6085fd29c",
+   "org": "Boksen",
+   "date": "2026-12-21",
+   "ts": 1797875671.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/edgar-berlanga-gets-the-headline-andy-hiraoka-brings-the-talent/",
+   "title": "Edgar Berlanga Gets the Headline, Andy Hiraoka Brings the Talent",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r491cc9c2b0",
+   "org": "Boksen",
+   "date": "2026-12-21",
+   "ts": 1797875060.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/judah-on-the-new-p4p-best-fighter/",
+   "title": "Zab Judah names the new pound for pound best fighter in the world",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r15710301f8",
+   "org": "UFC",
+   "date": "2026-12-21",
+   "ts": 1797874062.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/21/jessica-andrade-tina-black-officially-confirmed-ufc-337/",
+   "title": "Jessica Andrade vs. Tina Black Officially Confirmed for UFC 337",
+   "spoiler": false,
+   "img": "img/58161b55df42.jpg",
+   "cred": "Familydestinationsguide.com Images · CC BY 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Orlando_Skyline_-_Illustration.jpg"
+  },
+  {
    "id": "red830ce9f1",
    "org": "Boksen",
    "date": "2026-12-21",
@@ -8188,20 +8244,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "rd52218aa9b",
-   "org": "Boksen",
-   "date": "2026-12-21",
-   "ts": 1797859551.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/artur-szpilka-deontay-wilder-title-win/",
-   "title": "Heavyweight KO’d by Deontay Wilder Wins Title in 18 Seconds",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rf443f4b67c",
    "org": "Boksen",
    "date": "2026-12-21",
@@ -8253,20 +8295,6 @@
    "url": "https://www.boxingscene.com/articles/moses-and-the-promised-land-matchmakers-assess-itaumas-comeback",
    "title": "Moses and the promised land: Matchmakers assess Itauma’s comeback",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r16982f351b",
-   "org": "Boksen",
-   "date": "2026-12-21",
-   "ts": 1797852759.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/fury-joshua-judge-alexander-scorecard/",
-   "title": "Fury vs. Joshua Draw Judge Turns In Another Unusual Scorecard",
-   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
@@ -8384,20 +8412,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r2e62273c39",
-   "org": "Boksen",
-   "date": "2026-12-21",
-   "ts": 1797840696.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/naoya-inoue-five-weight-world-champion/",
-   "title": "Inoue Aims to Join Mayweather, Hearns, Crawford and Leonard",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r6230363a1b",
    "org": "Boksen",
    "date": "2026-12-21",
@@ -8482,20 +8496,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "r80b7e893bd",
-   "org": "Boksen",
-   "date": "2026-12-20",
-   "ts": 1797803446.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/bob-arum-on-carrington-inoue/",
-   "title": "Bob Arum sums up Bruce Carrington’s chances of becoming the first to beat Naoya Inoue",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "ref3f6e94d1",
    "org": "UFC",
    "date": "2026-12-20",
@@ -8519,48 +8519,6 @@
    "url": "https://www.bjpenn.com/boxing-news/devin-haney-seeks-revenge-on-ryan-garcia-after-defeating-liam-paro-its-the-biggest-fight-in-boxing/?utm_source=rss&utm_medium=rss&utm_campaign=devin-haney-seeks-revenge-on-ryan-garcia-after-defeating-liam-paro-its-the-biggest-fight-in-boxing",
    "title": "Devin Haney seeks revenge on Ryan Garcia after defeating Liam Paro: “It’s the biggest fight in boxing”",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r84995e9b4f",
-   "org": "Boksen",
-   "date": "2026-12-20",
-   "ts": 1797796653.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/odel-kamara-amateur-record-explains-his-lack-of-power/",
-   "title": "Odel Kamara Amateur Record Explains His Lack Of Power",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rcf71ffbbdc",
-   "org": "UFC",
-   "date": "2026-12-20",
-   "ts": 1797795537.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/ufc/khamzat-chimaev-detests-ufc-rule-following-dominant-raf-16-win-i-dont-know-whats-the-problem-with-that/?utm_source=rss&utm_medium=rss&utm_campaign=khamzat-chimaev-detests-ufc-rule-following-dominant-raf-16-win-i-dont-know-whats-the-problem-with-that",
-   "title": "Khamzat Chimaev detests UFC rule following dominant RAF 16 win: “I don’t know what’s the problem with that”",
-   "spoiler": true,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "rff6d4c3347",
-   "org": "Boksen",
-   "date": "2026-12-20",
-   "ts": 1797795016.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/miller-vs-yoka-scorecard/",
-   "title": "Miller vs Yoka Scorecard and Updates from Ghana",
-   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
@@ -8608,20 +8566,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
   },
   {
-   "id": "r38c0ecd4eb",
-   "org": "Boksen",
-   "date": "2026-12-20",
-   "ts": 1797785181.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/deontay-wilder-cant-accept-defeat/",
-   "title": "Deontay Wilder Still Can’t Accept Defeat After Another Bad KO",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r85d0d2417d",
    "org": "KSW",
    "date": "2026-12-20",
@@ -8662,20 +8606,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r3d5e39bbe5",
-   "org": "Boksen",
-   "date": "2026-12-20",
-   "ts": 1797762201.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/devin-haney-ryan-garcia-rematch/",
-   "title": "Devin Haney Unifies, Wants Ryan Garcia With or Without Titles",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rc342fc73da",
@@ -8762,20 +8692,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
   },
   {
-   "id": "r1886dc2e3d",
-   "org": "UFC",
-   "date": "2026-12-19",
-   "ts": 1797688604.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/19/ufc-star-tommy-mcmillen-three-doses-narcan-two-baggies-cocaine/",
-   "title": "UFC Star Tommy McMillen Received Three Doses of Narcan, Had Two Baggies of Suspected Cocaine During OD: Report",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
    "id": "r3cbb7a42ed",
    "org": "Boksen",
    "date": "2026-12-18",
@@ -8826,6 +8742,20 @@
    "lang": "en",
    "url": "https://www.ufc.com/news/zuffa-boxing-year-one-review",
    "title": "Zuffa Boxing | Year One In Review",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r5c09e7f260",
+   "org": "Boksen",
+   "date": "2026-12-21",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121449/edgar-berlanga-set-to-face-connor-coyle-january-29-boxing-news-2026",
+   "title": "Edgar Berlanga set to face Connor Coyle, January 29",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8896,20 +8826,6 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-news/121288/liam-paro-challenges-devin-haney-to-throw-down-in-unification-fight-boxing-news-2026",
    "title": "‘Meet me in the middle of the ring’: Liam Paro challenges Devin Haney in unification fight",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rb0d3b42f0e",
-   "org": "Boksen",
-   "date": "2026-12-17",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121283/lindolfo-delgado-vs-arthur-biyarslanov-vacant-title-fight-rescheduled-for-january-30th",
-   "title": "Lindolfo Delgado vs Arthur Biyarslanov vacant title fight rescheduled for January 30th",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
