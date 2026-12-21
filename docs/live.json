@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-21T07:50:21+00:00",
+ "at": "2026-12-21T09:01:51+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-20T13:10:12+00:00",
-  "news": "2026-12-21T07:50:21+00:00",
-  "cards": "2026-12-21T05:40:47+00:00",
+  "news": "2026-12-21T09:01:51+00:00",
+  "cards": "2026-12-21T08:47:37+00:00",
   "events": "2026-12-21T02:34:27+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8076,6 +8076,48 @@
  },
  "news": [
   {
+   "id": "raf180ac2f3",
+   "org": "Boksen",
+   "date": "2026-12-21",
+   "ts": 1797840956.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/fury-sparring-partner-on-injury-rumours/",
+   "title": "Tyson Fury’s sparring partner addresses rumours that he was injured before Joshua fight",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r34b09dba14",
+   "org": "Boksen",
+   "date": "2026-12-21",
+   "ts": 1797840762.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/arum-calls-deontay-wilder-an-accident-ready-to-happen/",
+   "title": "Arum Calls Deontay Wilder An Accident Ready To Happen",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r2e62273c39",
+   "org": "Boksen",
+   "date": "2026-12-21",
+   "ts": 1797840696.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/naoya-inoue-five-weight-world-champion/",
+   "title": "Inoue Aims to Join Mayweather, Hearns, Crawford and Leonard",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r6230363a1b",
    "org": "Boksen",
    "date": "2026-12-21",
@@ -8258,6 +8300,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "rff6d4c3347",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 1797795016.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/miller-vs-yoka-scorecard/",
+   "title": "Miller vs Yoka Scorecard and Updates from Ghana",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rf3dd1d8000",
    "org": "UFC",
    "date": "2026-12-20",
@@ -8312,6 +8368,20 @@
    "img": "img/94bc9df8bd5a.jpg",
    "cred": "Chabe01 · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
+  },
+  {
+   "id": "r38c0ecd4eb",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 1797785181.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/deontay-wilder-cant-accept-defeat/",
+   "title": "Deontay Wilder Still Can’t Accept Defeat After Another Bad KO",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r85d0d2417d",
@@ -8384,15 +8454,15 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "r6935e847cd",
+   "id": "r3d5e39bbe5",
    "org": "Boksen",
    "date": "2026-12-20",
-   "ts": 1797762951.0,
-   "src": "Boxing News",
+   "ts": 1797762201.0,
+   "src": "World Boxing News",
    "lang": "en",
-   "url": "https://boxingnewsonline.net/news/ryan-garcia-on-haney-paro/",
-   "title": "Ryan Garcia sums up Devin Haney’s performance to beat Liam Paro in title unification",
-   "spoiler": true,
+   "url": "https://www.worldboxingnews.com/devin-haney-ryan-garcia-rematch/",
+   "title": "Devin Haney Unifies, Wants Ryan Garcia With or Without Titles",
+   "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
@@ -8406,20 +8476,6 @@
    "lang": "en",
    "url": "https://www.boxingscene.com/articles/martin-bakole-and-johnny-fisher-to-feature-on-zuffa-boxings-london-show",
    "title": "Martin Bakole and Johnny Fisher to feature on Zuffa Boxing’s London show",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r19820f50e7",
-   "org": "Boksen",
-   "date": "2026-12-20",
-   "ts": 1797751122.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/haney-calls-out-ryan-garcia-again-after-paro-snoozer/",
-   "title": "Forget a 50/50 Split: Devin Haney Has No Leverage Against Ryan Garcia",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8538,6 +8594,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
   },
   {
+   "id": "r5e7836eed6",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797702342.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/floyd-mayweather-comments-19m-chase/",
+   "title": "Floyd Mayweather Turns Off Comments Amid $1M Bet and $19M Chase",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rdec8f63684",
    "org": "RIZIN",
    "date": "2026-12-19",
@@ -8550,6 +8620,20 @@
    "img": "img/f40fe9ee3f23.jpg",
    "cred": "KKPCW（Kyu3） · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
+  },
+  {
+   "id": "r15b1ba8d03",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 1797695533.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/cacace-vs-ball-scorecard/",
+   "title": "Cacace vs Ball Scorecard",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r279bebd2fc",
