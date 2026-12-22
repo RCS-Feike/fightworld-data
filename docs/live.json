@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-22T13:23:56+00:00",
+ "at": "2026-12-22T13:38:15+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-22T12:26:33+00:00",
+  "news": "2026-12-22T13:38:15+00:00",
   "cards": "2026-12-22T12:40:56+00:00",
   "events": "2026-12-21T02:34:27+00:00"
  },
@@ -8065,6 +8065,90 @@
  },
  "news": [
   {
+   "id": "r183998fa35",
+   "org": "Boksen",
+   "date": "2026-12-22",
+   "ts": 1797946145.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/ngannou-on-the-heavy-nobody-can-stop/",
+   "title": "Francis Ngannou says there is one heavyweight boxer nobody can stop: “It’s his time”",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r622f979faa",
+   "org": "ONE",
+   "date": "2026-12-22",
+   "ts": 1797944434.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/22/gilbert-nakatani-vs-karen-ghazaryan-set-for-one-fight-night-51-jan-29/",
+   "title": "Gilbert Nakatani vs. Karen Ghazaryan Set For ONE Fight Night 51 Jan 29",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "r05b1c66ca2",
+   "org": "Boksen",
+   "date": "2026-12-22",
+   "ts": 1797943432.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/federacion-argelina-de-boxeo-se-afilia-al-wbc/203195",
+   "title": "Federación Argelina de Boxeo se afilia al WBC",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r9ebf0a5d5b",
+   "org": "Boksen",
+   "date": "2026-12-22",
+   "ts": 1797941631.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/berlanga-vs-coyle-protagonistas-del-evento-de-zuffa-boxing-15-en-the-cosmopolitan-of-las-vegas-el-29-de-enero/203189",
+   "title": "Berlanga vs. Coyle protagonistas del evento de Zuffa Boxing 15 en The Cosmopolitan of Las Vegas el 29 de enero",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r4acf022191",
+   "org": "Boksen",
+   "date": "2026-12-22",
+   "ts": 1797941504.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/matchroom-boxing-confirma-su-primer-evento-en-el-reino-unido-para-2027/203187",
+   "title": "Matchroom Boxing confirma su primer evento en el Reino Unido para 2027.",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r3bdf3bc919",
+   "org": "Boksen",
+   "date": "2026-12-22",
+   "ts": 1797941363.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/inoue-carrington-por-el-campeonato-mundial-de-peso-pluma-del-wbc-en-vivo-a-nivel-mundial-por-netflix-el-martes-9-de-marzo/203185",
+   "title": "Inoue-Carrington por el Campeonato Mundial de Peso Pluma del WBC en vivo a nivel mundial por Netflix el martes 9 de marzo",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r7b6402c75d",
    "org": "Boksen",
    "date": "2026-12-22",
@@ -8345,20 +8429,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r24cb67fa56",
-   "org": "Boksen",
-   "date": "2026-12-21",
-   "ts": 1797880655.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/miller-sights-on-one-goal-after-yoka-ko/",
-   "title": "Jarrell Miller sets his sights on one goal after Tony Yoka KO",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rae3eb883d2",
    "org": "Boksen",
    "date": "2026-12-21",
@@ -8499,20 +8569,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rd947effec5",
-   "org": "Boksen",
-   "date": "2026-12-21",
-   "ts": 1797868816.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/matchroom-boxing-confirms-its-first-uk-event-for-2027/203140",
-   "title": "Matchroom Boxing Confirms Its First UK Event For 2027",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r62bb61339b",
    "org": "Boksen",
    "date": "2026-12-21",
@@ -8539,20 +8595,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r2ba1690692",
-   "org": "Boksen",
-   "date": "2026-12-21",
-   "ts": 1797865389.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/germanys-arminius-rolle-16-becomes-youngest-wba-youth-world-champion-ever/203135",
-   "title": "Germany’s Arminius Rolle, 16, Becomes Youngest WBA Youth World Champion Ever",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r5ffb3f669e",
@@ -8619,20 +8661,6 @@
    "lang": "en",
    "url": "https://www.boxingscene.com/articles/netflix-to-stream-naoya-inoue-bruce-carrington-showdown-from-tokyo-dome",
    "title": "Netflix to stream Naoya Inoue-Bruce Carrington showdown from Tokyo Dome",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r83dabb5812",
-   "org": "Boksen",
-   "date": "2026-12-21",
-   "ts": 1797846727.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/naoya-the-monster-inoue-and-bruce-shu-shu-carrington-to-collide-in-blockbuster-wbc-featherweight-world-championship-showdown-streaming-live-globally-on-netflix-tue/203107",
-   "title": "Naoya “The Monster” Inoue And Bruce “Shu Shu” Carrington To Collide In Blockbuster WBC Featherweight World Championship Showdown, Streaming Live Globally On Netflix Tuesday, March 9",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8807,20 +8835,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
   },
   {
-   "id": "ra44333d5f7",
-   "org": "PFL",
-   "date": "2026-12-19",
-   "ts": 1797688832.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/19/pfl-lyon-lapilus-vs-mckee-results/",
-   "title": "PFL Lyon: Lapilus vs. McKee Results",
-   "spoiler": true,
-   "img": "img/94bc9df8bd5a.jpg",
-   "cred": "Chabe01 · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
-  },
-  {
    "id": "r3cbb7a42ed",
    "org": "Boksen",
    "date": "2026-12-18",
@@ -8886,20 +8900,6 @@
    "url": "https://www.badlefthook.com/boxing-news/121433/devin-haney-says-ryan-garcia-still-his-preferred-target-boxing-news-2026",
    "title": "With two titles in hand, Devin Haney says Ryan Garcia still his preferred target",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r26eb97b1ec",
-   "org": "Boksen",
-   "date": "2026-12-20",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/live-boxing-updates/121295/devin-haney-vs-liam-paro-live-blog-round-by-round-and-results",
-   "title": "Devin Haney vs Liam Paro: Live blog, round-by-round and results",
-   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
