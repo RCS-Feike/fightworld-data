@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-22T01:42:23+00:00",
+ "at": "2026-12-22T04:05:57+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-20T13:10:12+00:00",
-  "news": "2026-12-22T01:42:23+00:00",
-  "cards": "2026-12-22T00:16:38+00:00",
+  "news": "2026-12-22T04:05:57+00:00",
+  "cards": "2026-12-22T03:22:42+00:00",
   "events": "2026-12-21T02:34:27+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8076,6 +8076,20 @@
  },
  "news": [
   {
+   "id": "r34c02103c3",
+   "org": "ONE",
+   "date": "2026-12-22",
+   "ts": 1797909663.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/i-want-to-be-a-champion-ricardo-bravo-reflects-on-tko-win-eyes-one-featherweight-muay-thai-world-title/",
+   "title": "‘I Want To Be A Champion’ – Ricardo Bravo Reflects On TKO Win, Eyes ONE Featherweight Muay Thai World Title",
+   "spoiler": true,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "rc09b280107",
    "org": "Boksen",
    "date": "2026-12-22",
@@ -8314,20 +8328,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Orlando_Skyline_-_Illustration.jpg"
   },
   {
-   "id": "r48ecbd5eb1",
-   "org": "Boksen",
-   "date": "2026-12-21",
-   "ts": 1797873658.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/brandon-moore-fury-joshua-injury/",
-   "title": "Tyson Fury ‘Got His A** Beat’ by Joshua, Says Ex-Sparring Partner",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "red830ce9f1",
    "org": "Boksen",
    "date": "2026-12-21",
@@ -8440,20 +8440,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "rd52218aa9b",
-   "org": "Boksen",
-   "date": "2026-12-21",
-   "ts": 1797859551.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/artur-szpilka-deontay-wilder-title-win/",
-   "title": "Heavyweight KO’d by Deontay Wilder Wins Title in 18 Seconds",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rf443f4b67c",
    "org": "Boksen",
    "date": "2026-12-21",
@@ -8477,20 +8463,6 @@
    "url": "https://www.boxingscene.com/articles/moses-and-the-promised-land-matchmakers-assess-itaumas-comeback",
    "title": "Moses and the promised land: Matchmakers assess Itauma’s comeback",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r16982f351b",
-   "org": "Boksen",
-   "date": "2026-12-21",
-   "ts": 1797852759.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/fury-joshua-judge-alexander-scorecard/",
-   "title": "Fury vs. Joshua Draw Judge Turns In Another Unusual Scorecard",
-   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
@@ -8538,13 +8510,13 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r85c0ede0fe",
+   "id": "r01ce664bbf",
    "org": "ONE",
    "date": "2026-12-21",
    "ts": 1797846616.0,
    "src": "ONE Championship",
    "lang": "en",
-   "url": "https://www.onefc.com/uncategorized/kurosawa-vs-tanoue-ishii-vs-petnamkhong-plus-two-more-bouts-added-to-one-samurai-7/",
+   "url": "https://www.onefc.com/news/kurosawa-vs-tanoue-ishii-vs-petnamkhong-plus-two-more-bouts-added-to-one-samurai-7/",
    "title": "Kurosawa Vs. Tanoue, Ishii Vs. Petnamkhong Plus Two More Bouts Added To ONE SAMURAI 7",
    "spoiler": false,
    "img": "img/3f0c70bfca3e.jpg",
@@ -8594,20 +8566,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r2e62273c39",
-   "org": "Boksen",
-   "date": "2026-12-21",
-   "ts": 1797840696.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/naoya-inoue-five-weight-world-champion/",
-   "title": "Inoue Aims to Join Mayweather, Hearns, Crawford and Leonard",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r6230363a1b",
    "org": "Boksen",
    "date": "2026-12-21",
@@ -8630,20 +8588,6 @@
    "lang": "en",
    "url": "https://www.boxingscene.com/articles/jarrell-miller-gets-off-canvas-to-stop-tony-yoka-in-ghana",
    "title": "Jarrell Miller gets off canvas to stop Tony Yoka in Ghana",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rff6d4c3347",
-   "org": "Boksen",
-   "date": "2026-12-20",
-   "ts": 1797795016.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/miller-vs-yoka-scorecard/",
-   "title": "Miller vs Yoka Scorecard and Updates from Ghana",
    "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8692,20 +8636,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
   },
   {
-   "id": "r38c0ecd4eb",
-   "org": "Boksen",
-   "date": "2026-12-20",
-   "ts": 1797785181.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/deontay-wilder-cant-accept-defeat/",
-   "title": "Deontay Wilder Still Can’t Accept Defeat After Another Bad KO",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r85d0d2417d",
    "org": "KSW",
    "date": "2026-12-20",
@@ -8742,20 +8672,6 @@
    "lang": "en",
    "url": "https://www.onefc.com/news/suakim-vs-nontachai-set-for-thrilling-bantamweight-muay-thai-clash-at-one-friday-fights-184/",
    "title": "Suakim Vs. Nontachai Set For Thrilling Bantamweight Muay Thai Clash At ONE Friday Fights 184",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "rc342fc73da",
-   "org": "ONE",
-   "date": "2026-12-20",
-   "ts": 1797742714.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/features/the-best-pictures-from-one-fight-night-50-bravo-vs-kouyate/",
-   "title": "The Best Pictures From ONE Fight Night 50: Bravo Vs. Kouyate",
    "spoiler": false,
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
@@ -8911,6 +8827,34 @@
    "url": "https://www.badlefthook.com/live-boxing-updates/121295/devin-haney-vs-liam-paro-live-blog-round-by-round-and-results",
    "title": "Devin Haney vs Liam Paro: Live blog, round-by-round and results",
    "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r0d7125b4a1",
+   "org": "Boksen",
+   "date": "2026-12-19",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/live-boxing-updates/121293/anthony-cacace-vs-nick-ball-live-blog-round-by-round-results-dazn-boxing-news-2026",
+   "title": "Anthony Cacace vs Nick Ball: Live blog, round-by-round and results",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r86999b7b98",
+   "org": "Boksen",
+   "date": "2026-12-18",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121288/liam-paro-challenges-devin-haney-to-throw-down-in-unification-fight-boxing-news-2026",
+   "title": "‘Meet me in the middle of the ring’: Liam Paro challenges Devin Haney in unification fight",
+   "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
