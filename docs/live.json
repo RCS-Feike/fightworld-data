@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-22T20:47:38+00:00",
+ "at": "2026-12-22T21:59:00+00:00",
  "changed": {
-  "fighters": "2026-12-22T18:53:15+00:00",
+  "fighters": "2026-12-22T21:59:00+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-22T20:47:38+00:00",
-  "cards": "2026-12-22T18:53:15+00:00",
+  "news": "2026-12-22T21:59:00+00:00",
+  "cards": "2026-12-22T21:59:00+00:00",
   "events": "2026-12-21T02:34:27+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -2969,6 +2969,17 @@
     {
      "sec": "main",
      "cls": {
+      "c": "L",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Dani Regter",
+     "b": "Burak Gürsaz",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
       "c": "B",
       "w": false,
       "kg": 61
@@ -3002,7 +3013,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-22T06:28:56+00:00"
+   "at": "2026-12-22T21:58:55+00:00"
   },
   "w-bkfc-fight-night-uruguay-0725": {
    "fights": [
@@ -7421,7 +7432,7 @@
    ],
    "done": false,
    "page": "UFC 336",
-   "at": "2026-12-22T06:28:56+00:00"
+   "at": "2026-12-22T21:58:56+00:00"
   },
   "w-bkfc-98-at-sea-0123": {
    "fights": [
@@ -7519,7 +7530,7 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-22T06:28:56+00:00"
+   "at": "2026-12-22T21:58:55+00:00"
   }
  },
  "champions": {
@@ -8065,6 +8076,34 @@
  },
  "news": [
   {
+   "id": "raf68a97cae",
+   "org": "UFC",
+   "date": "2026-12-22",
+   "ts": 1797975782.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/ciryl-gane/ciryl-gane-josh-hokit-referee-breaks-silence-ufc-334-eye-poke/?utm_source=rss&utm_medium=rss&utm_campaign=ciryl-gane-josh-hokit-referee-breaks-silence-ufc-334-eye-poke",
+   "title": "Ciryl Gane vs. Josh Hokit referee breaks silence on UFC 334 eye poke controversy",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "r0e55bc8d46",
+   "org": "Boksen",
+   "date": "2026-12-22",
+   "ts": 1797974024.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/lomachenko-comeback-opponent-confirmed/",
+   "title": "Vasiliy Lomachenko comeback opponent confirmed as he prepares for undisputed run",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r514dc7b4cf",
    "org": "Boksen",
    "date": "2026-12-22",
@@ -8527,20 +8566,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rd2698fdc84",
-   "org": "Boksen",
-   "date": "2026-12-22",
-   "ts": 1797923568.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/andy-lee-on-fury-performance-vs-joshua/",
-   "title": "Andy Lee sums up Tyson Fury’s performance in Anthony Joshua defeat",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rf116d43e9b",
    "org": "Boksen",
    "date": "2026-12-22",
@@ -8609,20 +8634,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "rf2d0291e56",
-   "org": "UFC",
-   "date": "2026-12-21",
-   "ts": 1797888313.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/georges-st-pierre/georges-st-pierre-real-american-freestyle-deal/?utm_source=rss&utm_medium=rss&utm_campaign=georges-st-pierre-real-american-freestyle-deal",
-   "title": "UFC legend Georges St-Pierre nearing Real American Freestyle deal according to top executive",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
    "id": "rae3eb883d2",
@@ -8835,6 +8846,34 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
   },
   {
+   "id": "r6f6342b322",
+   "org": "Boksen",
+   "date": "2026-12-22",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121457/ibf-orders-middleweight-champ-aaron-mckenna-to-face-amari-jones",
+   "title": "IBF orders middleweight champ Aaron McKenna to face Amari Jones",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "ra4d9d8e31c",
+   "org": "Boksen",
+   "date": "2026-12-22",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121453/chris-eubank-jr-vs-kell-brook-official-for-march-6th-on-dazn",
+   "title": "Chris Eubank Jr vs Kell Brook official for March 6th on DAZN",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r5c09e7f260",
    "org": "Boksen",
    "date": "2026-12-21",
@@ -8872,34 +8911,6 @@
    "url": "https://www.badlefthook.com/boxing-news/121433/devin-haney-says-ryan-garcia-still-his-preferred-target-boxing-news-2026",
    "title": "With two titles in hand, Devin Haney says Ryan Garcia still his preferred target",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r26eb97b1ec",
-   "org": "Boksen",
-   "date": "2026-12-20",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/live-boxing-updates/121295/devin-haney-vs-liam-paro-live-blog-round-by-round-and-results",
-   "title": "Devin Haney vs Liam Paro: Live blog, round-by-round and results",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r0d7125b4a1",
-   "org": "Boksen",
-   "date": "2026-12-19",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/live-boxing-updates/121293/anthony-cacace-vs-nick-ball-live-blog-round-by-round-results-dazn-boxing-news-2026",
-   "title": "Anthony Cacace vs Nick Ball: Live blog, round-by-round and results",
-   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
@@ -10100,6 +10111,10 @@
    "cc": "TH",
    "born": "2004-04-30",
    "h": 193
+  },
+  "Abdallah Ondash": {
+   "wp": "Abdallah_Ondash",
+   "born": "2001-07-08"
   }
  },
  "tickets": []
