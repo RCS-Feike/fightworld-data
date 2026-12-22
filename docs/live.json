@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-22T14:49:44+00:00",
+ "at": "2026-12-22T16:01:11+00:00",
  "changed": {
-  "fighters": "2026-12-19T22:38:46+00:00",
+  "fighters": "2026-12-22T15:46:52+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-22T14:49:44+00:00",
-  "cards": "2026-12-22T12:40:56+00:00",
+  "news": "2026-12-22T16:01:11+00:00",
+  "cards": "2026-12-22T15:46:52+00:00",
   "events": "2026-12-21T02:34:27+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8065,6 +8065,34 @@
  },
  "news": [
   {
+   "id": "r38dabdf344",
+   "org": "Boksen",
+   "date": "2026-12-22",
+   "ts": 1797952856.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/jake-paul-i-did-a-better-job-against-anthony-joshua-than-tyson-fury",
+   "title": "Jake Paul: ‘I did a better job against Anthony Joshua than Tyson Fury’",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r4bb79cfff8",
+   "org": "ONE",
+   "date": "2026-12-22",
+   "ts": 1797951119.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/elbek-alyshov-to-defend-bantamweight-mma-gold-against-carlo-bumina-ang-in-rematch-at-the-inner-circle-45/",
+   "title": "Elbek Alyshov To Defend Bantamweight MMA Gold Against Carlo Bumina-ang In Rematch At The Inner Circle 45",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "ra893f6f49e",
    "org": "UFC",
    "date": "2026-12-22",
@@ -8597,20 +8625,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r62bb61339b",
-   "org": "Boksen",
-   "date": "2026-12-21",
-   "ts": 1797868495.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/molly-mccann-to-face-chloe-watson-for-commonwealth-title-in-liverpool",
-   "title": "Molly McCann to face Chloe Watson for Commonwealth title in Liverpool",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rbdec565a1f",
    "org": "ONE",
    "date": "2026-12-21",
@@ -8675,20 +8689,6 @@
    "lang": "en",
    "url": "https://www.onefc.com/news/kurosawa-vs-tanoue-ishii-vs-petnamkhong-plus-two-more-bouts-added-to-one-samurai-7/",
    "title": "Kurosawa Vs. Tanoue, Ishii Vs. Petnamkhong Plus Two More Bouts Added To ONE SAMURAI 7",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "ra15ab69c7d",
-   "org": "ONE",
-   "date": "2026-12-21",
-   "ts": 1797844237.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/its-an-unforgiving-sport-nico-carrillo-breaks-silence-after-losing-one-world-title-to-nabil-anane/",
-   "title": "‘It’s An Unforgiving Sport’ – Nico Carrillo Breaks Silence After Losing ONE World Title To Nabil Anane",
    "spoiler": false,
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
