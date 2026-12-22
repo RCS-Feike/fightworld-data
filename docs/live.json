@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-22T06:29:00+00:00",
+ "at": "2026-12-22T07:40:21+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-20T13:10:12+00:00",
-  "news": "2026-12-22T06:29:00+00:00",
+  "news": "2026-12-22T07:40:21+00:00",
   "cards": "2026-12-22T06:29:00+00:00",
   "events": "2026-12-21T02:34:27+00:00"
  },
@@ -8065,6 +8065,20 @@
  },
  "news": [
   {
+   "id": "rd2698fdc84",
+   "org": "Boksen",
+   "date": "2026-12-22",
+   "ts": 1797923568.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/andy-lee-on-fury-performance-vs-joshua/",
+   "title": "Andy Lee sums up Tyson Fury’s performance in Anthony Joshua defeat",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rf116d43e9b",
    "org": "Boksen",
    "date": "2026-12-22",
@@ -8550,20 +8564,6 @@
    "url": "https://www.boxingscene.com/articles/netflix-to-stream-naoya-inoue-bruce-carrington-showdown-from-tokyo-dome",
    "title": "Netflix to stream Naoya Inoue-Bruce Carrington showdown from Tokyo Dome",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "re6b0c1d6e1",
-   "org": "Boksen",
-   "date": "2026-12-21",
-   "ts": 1797848454.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/carl-froch-on-joshua-next-fight/",
-   "title": "Carl Froch names the man Anthony Joshua should fight next: “Guaranteed win”",
-   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
