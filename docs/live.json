@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-22T08:52:04+00:00",
+ "at": "2026-12-22T10:03:32+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-20T13:10:12+00:00",
-  "news": "2026-12-22T08:52:04+00:00",
-  "cards": "2026-12-22T06:29:00+00:00",
+  "news": "2026-12-22T10:03:32+00:00",
+  "cards": "2026-12-22T09:35:02+00:00",
   "events": "2026-12-21T02:34:27+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8065,6 +8065,48 @@
  },
  "news": [
   {
+   "id": "rfe6503b8e2",
+   "org": "Boksen",
+   "date": "2026-12-22",
+   "ts": 1797933600.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/audley-harrison-it-took-my-soul-but-i-got-my-soul-back",
+   "title": "Audley Harrison: 'It took my soul, but I got my soul back'",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rc0f4e93b2a",
+   "org": "Boksen",
+   "date": "2026-12-22",
+   "ts": 1797931222.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/tim-bradley-spots-bill-haney-scouting-fluffy-ryan-garcia/",
+   "title": "Tim Bradley Spots Bill Haney Scouting Fluffy Ryan Garcia",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r054e50dce6",
+   "org": "Boksen",
+   "date": "2026-12-22",
+   "ts": 1797929597.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/daniel-dubois-on-fury-joshua/",
+   "title": "Daniel Dubois sums up Anthony Joshua’s win over Tyson Fury",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r01148841ed",
    "org": "Boksen",
    "date": "2026-12-22",
@@ -8527,20 +8569,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rf443f4b67c",
-   "org": "Boksen",
-   "date": "2026-12-21",
-   "ts": 1797855483.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/hrgovic-compares-usyk-and-benavidez/",
-   "title": "Filip Hrgovic compares Oleksandr Usyk and David Benavidez: “He’s different”",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r40e605e74e",
    "org": "Boksen",
    "date": "2026-12-21",
@@ -8611,20 +8639,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "raa068ff4d5",
-   "org": "Boksen",
-   "date": "2026-12-21",
-   "ts": 1797844480.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/anthony-joshua-will-avoid-jarrell-miller-after-accra-knockout/",
-   "title": "Anthony Joshua Will Avoid Jarrell Miller After Accra Knockout",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "ra15ab69c7d",
    "org": "ONE",
    "date": "2026-12-21",
@@ -8648,20 +8662,6 @@
    "url": "https://www.worldboxingnews.com/naoya-inoue-five-weight-world-champion/",
    "title": "Inoue Aims to Join Mayweather, Hearns, Crawford and Leonard",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "ra416708c9c",
-   "org": "Boksen",
-   "date": "2026-12-21",
-   "ts": 1797811215.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/jarrell-miller-gets-off-canvas-to-stop-tony-yoka-in-ghana",
-   "title": "Jarrell Miller gets off canvas to stop Tony Yoka in Ghana",
-   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
