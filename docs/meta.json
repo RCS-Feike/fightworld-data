@@ -15,24 +15,11 @@
   "cards": "2026-12-22T18:53:15+00:00",
   "events": "2026-12-21T02:34:27+00:00"
  },
- "last_run": "2026-12-22T18:53:15+00:00",
- "last_changes": [
-  "cards",
-  "fighters"
- ],
+ "last_run": "2026-12-22T19:07:22+00:00",
+ "last_changes": [],
  "errors": [],
  "log": [
-  "18:53:06 events UFC: 31",
-  "18:53:08 events PFL: 11",
-  "18:53:09 events ONE: 5",
-  "18:53:09 events Glory: 7",
-  "18:53:11 events K-1: 19",
-  "18:53:12 events RIZIN: 5",
-  "18:53:13 events BKFC: 17",
-  "18:53:13 events KSW: 6",
-  "18:53:14 events OKTAGON: 17",
-  "18:53:15 kaarten: 0 op wedstrijddag bekeken, 34 kaarten in totaal",
-  "18:53:15 fighters: 1 nieuw opgehaald, 240 in totaal",
-  "18:53:15 foto's: 1 bij evenement, 59 standaard, 0 nieuw gezocht"
+  "19:07:22 kaarten: 0 op wedstrijddag bekeken, 34 kaarten in totaal",
+  "19:07:22 foto's: 1 bij evenement, 59 standaard, 0 nieuw gezocht"
  ]
 }
