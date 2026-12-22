@@ -3,7 +3,7 @@
   "events": "2026-12-22T15:46:51+00:00",
   "cards": "2026-12-22T15:46:52+00:00",
   "results_old": "2026-12-22T11:29:25+00:00",
-  "news": "2026-12-22T16:01:11+00:00",
+  "news": "2026-12-22T17:12:49+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
   "fighters": "2026-12-22T15:46:52+00:00",
   "tickets": "2026-12-22T13:23:56+00:00"
@@ -11,15 +11,29 @@
  "changed": {
   "fighters": "2026-12-22T15:46:52+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-22T16:01:11+00:00",
+  "news": "2026-12-22T17:12:49+00:00",
   "cards": "2026-12-22T15:46:52+00:00",
   "events": "2026-12-21T02:34:27+00:00"
  },
- "last_run": "2026-12-22T16:58:27+00:00",
- "last_changes": [],
+ "last_run": "2026-12-22T17:12:49+00:00",
+ "last_changes": [
+  "news"
+ ],
  "errors": [],
  "log": [
-  "16:58:27 kaarten: 0 op wedstrijddag bekeken, 34 kaarten in totaal",
-  "16:58:27 foto's: 2 bij evenement, 58 standaard, 0 nieuw gezocht"
+  "17:12:43 kaarten: 0 op wedstrijddag bekeken, 34 kaarten in totaal",
+  "17:12:43 news UFC.com: 6",
+  "17:12:44 news ONE Championship: 6",
+  "17:12:44 news Cageside Press: 6",
+  "17:12:45 news Boxing News: 6",
+  "17:12:46 news BoxingScene: 6",
+  "17:12:46 news World Boxing News: 6",
+  "17:12:47 news Boxing News 24: 6",
+  "17:12:47 news Fightnews: 5",
+  "17:12:48 news Combat Press: 3",
+  "17:12:49 news BJPenn.com: 6",
+  "17:12:49 news Bad Left Hook: 6",
+  "17:12:49 foto's: 1 bij evenement, 59 standaard, 0 nieuw gezocht",
+  "17:12:49 live.json bijgewerkt"
  ]
 }
