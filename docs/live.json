@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-22T10:03:32+00:00",
+ "at": "2026-12-22T11:14:59+00:00",
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-20T13:10:12+00:00",
-  "news": "2026-12-22T10:03:32+00:00",
+  "news": "2026-12-22T11:14:59+00:00",
   "cards": "2026-12-22T09:35:02+00:00",
   "events": "2026-12-21T02:34:27+00:00"
  },
@@ -8065,6 +8065,20 @@
  },
  "news": [
   {
+   "id": "r20935186a4",
+   "org": "Boksen",
+   "date": "2026-12-22",
+   "ts": 1797937126.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/usyk-in-talks-for-fight-in-mexico/",
+   "title": "Oleksandr Usyk in talks for stadium fight in Mexico",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rfe6503b8e2",
    "org": "Boksen",
    "date": "2026-12-22",
@@ -8521,20 +8535,6 @@
    "lang": "en",
    "url": "https://fightnews.com/germanys-arminius-rolle-16-becomes-youngest-wba-youth-world-champion-ever/203135",
    "title": "Germany’s Arminius Rolle, 16, Becomes Youngest WBA Youth World Champion Ever",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rf5602c33dc",
-   "org": "Boksen",
-   "date": "2026-12-21",
-   "ts": 1797863250.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/p4p-star-wants-to-fight-joshua-for-title/",
-   "title": "Pound for pound star wants to move up in weight to fight Anthony Joshua for his heavyweight title",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
