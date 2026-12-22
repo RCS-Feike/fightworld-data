@@ -1,25 +1,49 @@
 {
  "ran": {
-  "events": "2026-12-22T03:22:41+00:00",
-  "cards": "2026-12-22T03:22:42+00:00",
+  "events": "2026-12-22T06:28:56+00:00",
+  "cards": "2026-12-22T06:28:56+00:00",
   "results_old": "2026-12-22T05:17:33+00:00",
-  "news": "2026-12-22T05:17:37+00:00",
+  "news": "2026-12-22T06:29:00+00:00",
   "champions": "2026-12-21T13:19:31+00:00",
-  "fighters": "2026-12-22T05:17:37+00:00",
+  "fighters": "2026-12-22T06:29:00+00:00",
   "tickets": "2026-12-21T13:19:31+00:00"
  },
  "changed": {
   "fighters": "2026-12-19T22:38:46+00:00",
   "champions": "2026-12-20T13:10:12+00:00",
-  "news": "2026-12-22T05:17:37+00:00",
-  "cards": "2026-12-22T05:17:37+00:00",
+  "news": "2026-12-22T06:29:00+00:00",
+  "cards": "2026-12-22T06:29:00+00:00",
   "events": "2026-12-21T02:34:27+00:00"
  },
- "last_run": "2026-12-22T06:14:38+00:00",
- "last_changes": [],
+ "last_run": "2026-12-22T06:29:00+00:00",
+ "last_changes": [
+  "cards",
+  "news"
+ ],
  "errors": [],
  "log": [
-  "06:14:38 kaarten: 0 op wedstrijddag bekeken, 34 kaarten in totaal",
-  "06:14:38 foto's: 2 bij evenement, 58 standaard, 0 nieuw gezocht"
+  "06:28:53 events UFC: 31",
+  "06:28:53 events PFL: 11",
+  "06:28:53 events ONE: 5",
+  "06:28:53 events Glory: 7",
+  "06:28:54 events K-1: 19",
+  "06:28:55 events RIZIN: 5",
+  "06:28:55 events BKFC: 17",
+  "06:28:56 events KSW: 6",
+  "06:28:56 events OKTAGON: 17",
+  "06:28:56 kaarten: 0 op wedstrijddag bekeken, 34 kaarten in totaal",
+  "06:28:56 news UFC.com: 6",
+  "06:28:57 news ONE Championship: 6",
+  "06:28:57 news Cageside Press: 6",
+  "06:28:57 news Boxing News: 6",
+  "06:28:57 news BoxingScene: 6",
+  "06:28:58 news World Boxing News: 6",
+  "06:28:58 news Boxing News 24: 6",
+  "06:28:58 news Fightnews: 5",
+  "06:28:59 news Combat Press: 3",
+  "06:29:00 news BJPenn.com: 6",
+  "06:29:00 news Bad Left Hook: 6",
+  "06:29:00 foto's: 2 bij evenement, 58 standaard, 0 nieuw gezocht",
+  "06:29:00 live.json bijgewerkt"
  ]
 }
