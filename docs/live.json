@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-23T19:26:16+00:00",
+ "at": "2026-12-23T20:37:32+00:00",
  "changed": {
-  "fighters": "2026-12-23T01:04:30+00:00",
+  "fighters": "2026-12-23T19:40:33+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-23T19:26:16+00:00",
-  "cards": "2026-12-23T18:29:13+00:00",
+  "news": "2026-12-23T20:37:32+00:00",
+  "cards": "2026-12-23T19:40:33+00:00",
   "events": "2026-12-23T01:04:30+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8017,6 +8017,48 @@
  },
  "news": [
   {
+   "id": "r8cc97c6728",
+   "org": "Boksen",
+   "date": "2026-12-23",
+   "ts": 1798056889.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/liam-paro-on-haney-vs-garcia-rematch/",
+   "title": "Liam Paro predicts Devin Haney vs Ryan Garcia rematch after defeat to Haney",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r6f902b9636",
+   "org": "Boksen",
+   "date": "2026-12-23",
+   "ts": 1798054829.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/eddie-hearn-says-anthony-joshua-is-showing-no-signs-of-physical-decline-after-barely-beating-38-year-old-fury/",
+   "title": "Eddie Hearn Says Anthony Joshua Is “Showing No Signs of Physical Decline” After Barely Beating 38-Year-Old Fury",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "ra9bf073938",
+   "org": "Boksen",
+   "date": "2026-12-23",
+   "ts": 1798054813.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/david-benavidez-opetaia-usyk-joshua/",
+   "title": "David Benavidez Could Face Opetaia, Usyk and Joshua in a Year",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rc0e7aea8da",
    "org": "UFC",
    "date": "2026-12-23",
@@ -8367,20 +8409,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "rc0aefce0ee",
-   "org": "Boksen",
-   "date": "2026-12-23",
-   "ts": 1797994256.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/devin-haney-hasnt-looked-the-same-since-ryan-garcia-dropped-him-three-times/",
-   "title": "Devin Haney Hasn’t Looked the Same Since Ryan Garcia Dropped Him Three Times",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r08446567da",
    "org": "ONE",
    "date": "2026-12-23",
@@ -8403,20 +8431,6 @@
    "lang": "en",
    "url": "https://www.boxingscene.com/articles/de-la-hoya-claims-ryan-garcia-took-something-from-devin-haney",
    "title": "De La Hoya claims Ryan Garcia took something from Devin Haney",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r0afb867758",
-   "org": "Boksen",
-   "date": "2026-12-22",
-   "ts": 1797978288.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/spence-on-best-fighter-in-generation/",
-   "title": "Errol Spence Jr names the best fighter of the current generation: “He’s going to take over”",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8631,20 +8645,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "rd4b0a256a2",
-   "org": "Boksen",
-   "date": "2026-12-22",
-   "ts": 1797938816.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/teofimo-lopez-wba-belt-ryan-garcia/",
-   "title": "Teofimo Lopez Flaunts WBA Belt He May Not Defend vs Ryan Garcia",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rae3eb883d2",
