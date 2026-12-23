@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-23T08:42:57+00:00",
+ "at": "2026-12-23T09:54:29+00:00",
  "changed": {
   "fighters": "2026-12-23T01:04:30+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-23T08:42:57+00:00",
+  "news": "2026-12-23T09:54:29+00:00",
   "cards": "2026-12-23T07:17:09+00:00",
   "events": "2026-12-23T01:04:30+00:00"
  },
@@ -8006,6 +8006,20 @@
  },
  "news": [
   {
+   "id": "re6c582f7d4",
+   "org": "Boksen",
+   "date": "2026-12-23",
+   "ts": 1798019367.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/chisora-on-who-joshua-will-fight-next/",
+   "title": "Derek Chisora names the heavyweight Anthony Joshua will fight next: “That’s going to happen”",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rd12ebff661",
    "org": "Boksen",
    "date": "2026-12-23",
@@ -8536,20 +8550,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r7b6402c75d",
-   "org": "Boksen",
-   "date": "2026-12-22",
-   "ts": 1797939927.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/andre-ward-predicts-garcia-vs-lopez/",
-   "title": "Andre Ward predicts Ryan Garcia vs Teofimo Lopez: “He won’t take risks”",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rd4b0a256a2",
