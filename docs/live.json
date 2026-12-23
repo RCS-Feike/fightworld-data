@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-23T18:14:56+00:00",
+ "at": "2026-12-23T19:26:16+00:00",
  "changed": {
   "fighters": "2026-12-23T01:04:30+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-23T18:14:56+00:00",
-  "cards": "2026-12-23T16:34:56+00:00",
+  "news": "2026-12-23T19:26:16+00:00",
+  "cards": "2026-12-23T18:29:13+00:00",
   "events": "2026-12-23T01:04:30+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8017,6 +8017,20 @@
  },
  "news": [
   {
+   "id": "rc0e7aea8da",
+   "org": "UFC",
+   "date": "2026-12-23",
+   "ts": 1798052502.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/ufc/mike-perry-must-be-in-consideration-for-conor-mcgregors-potential-farewell-fight-says-ex-ufc-contender/?utm_source=rss&utm_medium=rss&utm_campaign=mike-perry-must-be-in-consideration-for-conor-mcgregors-potential-farewell-fight-says-ex-ufc-contender",
+   "title": "Mike Perry must be in consideration for Conor McGregor’s potential farewell fight, says ex-UFC contender",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
    "id": "rd7c38c6baa",
    "org": "Boksen",
    "date": "2026-12-23",
@@ -8631,20 +8645,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rbb5a2edbe4",
-   "org": "UFC",
-   "date": "2026-12-22",
-   "ts": 1797898105.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/deiveson-figueiredo/deiveson-figueiredo-vs-brandon-moreno-5-booked/?utm_source=rss&utm_medium=rss&utm_campaign=deiveson-figueiredo-vs-brandon-moreno-5-booked",
-   "title": "Deiveson Figueiredo vs. Brandon Moreno 5 booked as UFC flyweight rivalry enters new chapter",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
    "id": "rae3eb883d2",
