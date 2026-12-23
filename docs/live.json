@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-22T23:10:24+00:00",
+ "at": "2026-12-23T00:21:45+00:00",
  "changed": {
   "fighters": "2026-12-22T21:59:00+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-22T23:10:24+00:00",
-  "cards": "2026-12-22T21:59:00+00:00",
+  "news": "2026-12-23T00:21:45+00:00",
+  "cards": "2026-12-22T23:53:12+00:00",
   "events": "2026-12-21T02:34:27+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8076,6 +8076,20 @@
  },
  "news": [
   {
+   "id": "r4fcf11a0d3",
+   "org": "Boksen",
+   "date": "2026-12-22",
+   "ts": 1797981935.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/de-la-hoya-claims-ryan-garcia-took-something-from-devin-haney",
+   "title": "De La Hoya claims Ryan Garcia took something from Devin Haney",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r3ab4cfb8e3",
    "org": "Boksen",
    "date": "2026-12-22",
@@ -8085,6 +8099,20 @@
    "url": "https://www.boxingnews24.com/2026/12/oscar-de-la-hoya-praises-devin-haneys-win-after-ryan-garcia-calls-it-trash/",
    "title": "Oscar De La Hoya Praises Devin Haney’s Win After Ryan Garcia Calls It ‘Trash’",
    "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r42be825e52",
+   "org": "Boksen",
+   "date": "2026-12-22",
+   "ts": 1797978660.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/round-12-2026-a-year-of-great-battles-and-emotions-for-world-boxing-part-two/203251",
+   "title": "Round 12: 2026, A Year Of Great Battles And Emotions For World Boxing (Part Two)",
+   "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
@@ -8462,20 +8490,6 @@
    "lang": "en",
    "url": "https://www.boxingscene.com/articles/mikaela-mayer-now-accepts-defeat-to-chantelle-cameron-but-vows-revenge",
    "title": "Mikaela Mayer now accepts defeat to Chantelle Cameron but vows revenge",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r414f79ec6b",
-   "org": "Boksen",
-   "date": "2026-12-22",
-   "ts": 1797946913.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/chris-eubank-jnr-and-kell-brook-edge-closer-to-2027-showdown",
-   "title": "Chris Eubank Jnr and Kell Brook edge closer to 2027 showdown",
    "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
