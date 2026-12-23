@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-23T03:56:26+00:00",
+ "at": "2026-12-23T05:07:56+00:00",
  "changed": {
   "fighters": "2026-12-23T01:04:30+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-23T03:56:26+00:00",
-  "cards": "2026-12-23T01:04:30+00:00",
+  "news": "2026-12-23T05:07:56+00:00",
+  "cards": "2026-12-23T04:10:40+00:00",
   "events": "2026-12-23T01:04:30+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8006,6 +8006,20 @@
  },
  "news": [
   {
+   "id": "r5075c2d276",
+   "org": "ONE",
+   "date": "2026-12-23",
+   "ts": 1797999851.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/i-have-a-lot-more-to-give-jeremy-mercera-breaks-down-his-dazzling-debut-in-one-championship/",
+   "title": "‘I Have A Lot More To Give’ – Jeremy Mercera Breaks Down His Dazzling Debut In ONE Championship",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "rc0aefce0ee",
    "org": "Boksen",
    "date": "2026-12-23",
@@ -8662,20 +8676,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rbdec565a1f",
-   "org": "ONE",
-   "date": "2026-12-21",
-   "ts": 1797868337.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/i-didnt-come-here-to-play-abdallah-ondash-breaks-down-historic-world-title-win-at-the-inner-circle-43/",
-   "title": "‘I Didn’t Come Here To Play’ – Abdallah Ondash Breaks Down Historic World Title Win At The Inner Circle 43",
-   "spoiler": true,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "rd52218aa9b",
