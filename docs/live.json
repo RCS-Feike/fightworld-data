@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-23T09:54:29+00:00",
+ "at": "2026-12-23T11:05:42+00:00",
  "changed": {
   "fighters": "2026-12-23T01:04:30+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-23T09:54:29+00:00",
-  "cards": "2026-12-23T07:17:09+00:00",
+  "news": "2026-12-23T11:05:42+00:00",
+  "cards": "2026-12-23T10:22:58+00:00",
   "events": "2026-12-23T01:04:30+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8342,20 +8342,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "rb9323ed4f0",
-   "org": "Boksen",
-   "date": "2026-12-22",
-   "ts": 1797959666.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/a-message-from-mauricio-sulaiman-and-the-wbc/203218",
-   "title": "A Message From Mauricio Sulaimán And The WBC",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r10b834d4db",
    "org": "Boksen",
    "date": "2026-12-22",
@@ -8840,6 +8826,20 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-schedule/121437/how-to-watch-jake-paul-doumbe-mayer-cameron-nicholson-valle-streaming-tv-schedule-boxing-news-2026",
    "title": "Jake Paul, Cameron-Mayer 2, Skye Nicholson, Yoka Valle, and more: Boxing schedule and previews for December 24, 2026",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r1dba68f396",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121433/devin-haney-says-ryan-garcia-still-his-preferred-target-boxing-news-2026",
+   "title": "With two titles in hand, Devin Haney says Ryan Garcia still his preferred target",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
