@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-23T15:51:57+00:00",
+ "at": "2026-12-23T17:03:24+00:00",
  "changed": {
   "fighters": "2026-12-23T01:04:30+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-23T15:51:57+00:00",
-  "cards": "2026-12-23T13:29:04+00:00",
+  "news": "2026-12-23T17:03:24+00:00",
+  "cards": "2026-12-23T16:34:56+00:00",
   "events": "2026-12-23T01:04:30+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8017,6 +8017,62 @@
  },
  "news": [
   {
+   "id": "re8cc9de45a",
+   "org": "ONE",
+   "date": "2026-12-23",
+   "ts": 1798044372.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/ben-tynan-vs-marlon-godoy-heavyweight-mma-clash-headlines-one-fight-night-51-five-more-bouts-confirmed/",
+   "title": "Ben Tynan Vs. Marlon Godoy Heavyweight MMA Clash Headlines ONE Fight Night 51, Five More Bouts Confirmed",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "ra4008933f4",
+   "org": "UFC",
+   "date": "2026-12-23",
+   "ts": 1798043400.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/the-knockouts-ufccom-2026-awards",
+   "title": "The Knockouts | UFC.com 2026 Awards",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "r72b1b3a625",
+   "org": "Boksen",
+   "date": "2026-12-23",
+   "ts": 1798043100.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/naoya-inoue-questions-whether-featherweight-is-beyond-his-limits",
+   "title": "Naoya Inoue questions whether featherweight is beyond his limits",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r635f3c1bac",
+   "org": "Boksen",
+   "date": "2026-12-23",
+   "ts": 1798041064.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/saudi-arabia-boxing-spend/",
+   "title": "Saudi Arabia’s Estimated $2 Billion Boxing Spend in Three Years",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r830ccff195",
    "org": "Boksen",
    "date": "2026-12-23",
@@ -8339,20 +8395,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r42be825e52",
-   "org": "Boksen",
-   "date": "2026-12-22",
-   "ts": 1797978660.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/round-12-2026-a-year-of-great-battles-and-emotions-for-world-boxing-part-two/203251",
-   "title": "Round 12: 2026, A Year Of Great Battles And Emotions For World Boxing (Part Two)",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r0afb867758",
    "org": "Boksen",
    "date": "2026-12-22",
@@ -8493,20 +8535,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "r3365270fe4",
-   "org": "Boksen",
-   "date": "2026-12-22",
-   "ts": 1797955988.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/proboxtv-mexico-to-launch-monthly-series-on-february-5",
-   "title": "ProBoxTV Mexico to launch monthly series on February 5",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r547082ce97",
    "org": "ONE",
    "date": "2026-12-22",
@@ -8605,20 +8633,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r3a07b47a8a",
-   "org": "ONE",
-   "date": "2026-12-22",
-   "ts": 1797915667.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/he-didnt-want-to-fight-diogo-reis-reveals-how-he-coasted-to-victory-at-one-fight-night-50/",
-   "title": "‘He Didn’t Want To Fight’ – Diogo Reis Reveals How He Coasted To Victory At ONE Fight Night 50",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
    "id": "rbb5a2edbe4",
    "org": "UFC",
    "date": "2026-12-22",
@@ -8673,20 +8687,6 @@
    "img": "img/58161b55df42.jpg",
    "cred": "Familydestinationsguide.com Images · CC BY 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Orlando_Skyline_-_Illustration.jpg"
-  },
-  {
-   "id": "r48ecbd5eb1",
-   "org": "Boksen",
-   "date": "2026-12-21",
-   "ts": 1797873658.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/brandon-moore-fury-joshua-injury/",
-   "title": "Tyson Fury ‘Got His A** Beat’ by Joshua, Says Ex-Sparring Partner",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r6632b7a5d2",
@@ -8757,20 +8757,6 @@
    "img": "img/f40fe9ee3f23.jpg",
    "cred": "KKPCW（Kyu3） · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
-  },
-  {
-   "id": "r279bebd2fc",
-   "org": "UFC",
-   "date": "2026-12-19",
-   "ts": 1797694623.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/ilia-topuria-steps-mob-control",
-   "title": "Ilia Topuria Steps Into Mob Control!",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
    "id": "rbc80ac98e7",
@@ -8851,6 +8837,20 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-schedule/121437/how-to-watch-jake-paul-doumbe-mayer-cameron-nicholson-valle-streaming-tv-schedule-boxing-news-2026",
    "title": "Jake Paul, Cameron-Mayer 2, Skye Nicholson, Yoka Valle, and more: Boxing schedule and previews for December 24, 2026",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r1dba68f396",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121433/devin-haney-says-ryan-garcia-still-his-preferred-target-boxing-news-2026",
+   "title": "With two titles in hand, Devin Haney says Ryan Garcia still his preferred target",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
