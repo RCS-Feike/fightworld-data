@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-23T12:17:26+00:00",
+ "at": "2026-12-23T13:29:04+00:00",
  "changed": {
   "fighters": "2026-12-23T01:04:30+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-23T12:17:26+00:00",
-  "cards": "2026-12-23T12:17:26+00:00",
+  "news": "2026-12-23T13:29:04+00:00",
+  "cards": "2026-12-23T13:29:04+00:00",
   "events": "2026-12-23T01:04:30+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -2968,7 +2968,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-23T01:04:29+00:00"
+   "at": "2026-12-23T13:28:57+00:00"
   },
   "w-bkfc-fight-night-newcastle-0801": {
    "fights": [
@@ -7210,7 +7210,7 @@
    ],
    "done": false,
    "page": "UFC 336",
-   "at": "2026-12-23T01:04:29+00:00"
+   "at": "2026-12-23T13:28:58+00:00"
   },
   "w-bkfc-98-at-sea-0123": {
    "fights": [
@@ -7308,7 +7308,7 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-23T01:04:29+00:00"
+   "at": "2026-12-23T13:28:57+00:00"
   },
   "w-glory-111-0206": {
    "fights": [
@@ -7332,7 +7332,7 @@
       "w": false
      },
      "a": "Tariq Osaro",
-     "b": "TBA",
+     "b": "TBD",
      "awp": "Tariq Osaro",
      "role": "co"
     },
@@ -7343,7 +7343,7 @@
       "w": false
      },
      "a": "Michael Boapeah",
-     "b": "TBA",
+     "b": "TBD",
      "awp": "Michael Boapeah",
      "role": ""
     },
@@ -7354,7 +7354,7 @@
       "w": false
      },
      "a": "Anis Bouzid",
-     "b": "TBA",
+     "b": "TBD",
      "awp": "Anis Bouzid",
      "role": ""
     },
@@ -7365,7 +7365,7 @@
       "w": false
      },
      "a": "Nidal Bchiri",
-     "b": "TBA",
+     "b": "TBD",
      "awp": "Nidal Bchiri",
      "role": ""
     },
@@ -7375,8 +7375,8 @@
       "c": "OW",
       "w": false
      },
-     "a": "Bouziane Kaddani",
-     "b": "TBA",
+     "a": "TBD",
+     "b": "Bouziane Kaddani",
      "role": ""
     },
     {
@@ -7385,9 +7385,9 @@
       "c": "OW",
       "w": false
      },
-     "a": "Giannis Stoforidis",
-     "b": "TBA",
-     "awp": "Giannis Stoforidis",
+     "a": "TBD",
+     "b": "Giannis Stoforidis",
+     "bwp": "Giannis Stoforidis",
      "role": ""
     },
     {
@@ -7396,8 +7396,8 @@
       "c": "OW",
       "w": false
      },
-     "a": "Loic Njeya",
-     "b": "TBA",
+     "a": "TBD",
+     "b": "Loic Njeya",
      "role": ""
     },
     {
@@ -7406,9 +7406,9 @@
       "c": "OW",
       "w": false
      },
-     "a": "Beybulat Isaev",
-     "b": "TBA",
-     "awp": "Beybulat Isaev",
+     "a": "TBD",
+     "b": "Beybulat Isaev",
+     "bwp": "Beybulat Isaev",
      "role": ""
     },
     {
@@ -7422,6 +7422,17 @@
      "b": "Joshua Akingbade",
      "awp": "Serkan Ozcaglayan",
      "bwp": "Joshua Akingbade",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 77
+     },
+     "a": "Soufiane Abdelkhalek",
+     "b": "Nick Regter",
      "role": ""
     },
     {
@@ -7460,7 +7471,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-23T01:04:29+00:00"
+   "at": "2026-12-23T13:28:58+00:00"
   }
  },
  "champions": {
@@ -8006,6 +8017,20 @@
  },
  "news": [
   {
+   "id": "r4822cb31a9",
+   "org": "Boksen",
+   "date": "2026-12-23",
+   "ts": 1798031871.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/jake-paul-questions-scales-after-initially-missing-cruiserweight-limit",
+   "title": "Jake Paul questions scales after initially missing cruiserweight limit",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "re2ad320f12",
    "org": "UFC",
    "date": "2026-12-23",
@@ -8533,20 +8558,6 @@
    "url": "https://www.worldboxingnews.com/fury-joshua-clinch-analysis/",
    "title": "Tyson Fury Clinched Three Times More Than Anthony Joshua",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r32d20d0c28",
-   "org": "Boksen",
-   "date": "2026-12-22",
-   "ts": 1797948042.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/mikaela-mayer-now-accepts-defeat-to-chantelle-cameron-but-vows-revenge",
-   "title": "Mikaela Mayer now accepts defeat to Chantelle Cameron but vows revenge",
-   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
