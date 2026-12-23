@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-23T01:04:30+00:00",
+ "at": "2026-12-23T01:33:14+00:00",
  "changed": {
   "fighters": "2026-12-23T01:04:30+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-23T00:21:45+00:00",
+  "news": "2026-12-23T01:33:14+00:00",
   "cards": "2026-12-23T01:04:30+00:00",
   "events": "2026-12-23T01:04:30+00:00"
  },
@@ -8006,6 +8006,34 @@
  },
  "news": [
   {
+   "id": "r08446567da",
+   "org": "ONE",
+   "date": "2026-12-23",
+   "ts": 1797988073.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/hardest-fight-of-my-career-viet-anh-do-proves-hes-title-worthy-after-win-over-antonio-cesar/",
+   "title": "‘Hardest Fight Of My Career’ – Viet Anh Do Proves He’s Title Worthy After Win Over Antonio Cesar",
+   "spoiler": true,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "ra0d99c7ac1",
+   "org": "Boksen",
+   "date": "2026-12-23",
+   "ts": 1797986590.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/el-presidente-del-wbc-mauricio-sulaiman-en-emotivo-mensaje-comparte-su-estado-de-salud/203254",
+   "title": "El presidente del WBC Mauricio Sulaimán en emotivo mensaje comparte su estado de salud",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r4fcf11a0d3",
    "org": "Boksen",
    "date": "2026-12-22",
@@ -8650,20 +8678,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "r5ffb3f669e",
-   "org": "ONE",
-   "date": "2026-12-21",
-   "ts": 1797862385.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/like-a-nightmare-nabil-anane-breaks-down-his-five-round-masterclass-over-nico-carrillo/",
-   "title": "‘Like A Nightmare’ – Nabil Anane Breaks Down His Five-Round Masterclass Over Nico Carrillo",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
    "id": "rd52218aa9b",
    "org": "Boksen",
    "date": "2026-12-21",
@@ -8826,20 +8840,6 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-schedule/121437/how-to-watch-jake-paul-doumbe-mayer-cameron-nicholson-valle-streaming-tv-schedule-boxing-news-2026",
    "title": "Jake Paul, Cameron-Mayer 2, Skye Nicholson, Yoka Valle, and more: Boxing schedule and previews for December 24, 2026",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r1dba68f396",
-   "org": "Boksen",
-   "date": "2026-12-20",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121433/devin-haney-says-ryan-garcia-still-his-preferred-target-boxing-news-2026",
-   "title": "With two titles in hand, Devin Haney says Ryan Garcia still his preferred target",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
