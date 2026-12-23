@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-23T17:03:24+00:00",
+ "at": "2026-12-23T18:14:56+00:00",
  "changed": {
   "fighters": "2026-12-23T01:04:30+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-23T17:03:24+00:00",
+  "news": "2026-12-23T18:14:56+00:00",
   "cards": "2026-12-23T16:34:56+00:00",
   "events": "2026-12-23T01:04:30+00:00"
  },
@@ -8017,6 +8017,34 @@
  },
  "news": [
   {
+   "id": "rd7c38c6baa",
+   "org": "Boksen",
+   "date": "2026-12-23",
+   "ts": 1798049222.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/jake-paul-vs-cedric-doumbe-christmas-eve-live-on-dazn-prime-ppv/",
+   "title": "Jake Paul vs Cedric Doumbe Christmas Eve, Live On DAZN/Prime PPV",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rc0efc6d982",
+   "org": "Boksen",
+   "date": "2026-12-23",
+   "ts": 1798048601.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/zuffa-boxing-comebacks-year-2026",
+   "title": "Zuffa Boxing | Comebacks Of The Year 2026",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "re8cc9de45a",
    "org": "ONE",
    "date": "2026-12-23",
@@ -8353,20 +8381,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "ra0d99c7ac1",
-   "org": "Boksen",
-   "date": "2026-12-23",
-   "ts": 1797986590.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/el-presidente-del-wbc-mauricio-sulaiman-en-emotivo-mensaje-comparte-su-estado-de-salud/203254",
-   "title": "El presidente del WBC Mauricio Sulaimán en emotivo mensaje comparte su estado de salud",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r4fcf11a0d3",
    "org": "Boksen",
    "date": "2026-12-22",
@@ -8376,20 +8390,6 @@
    "url": "https://www.boxingscene.com/articles/de-la-hoya-claims-ryan-garcia-took-something-from-devin-haney",
    "title": "De La Hoya claims Ryan Garcia took something from Devin Haney",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r3ab4cfb8e3",
-   "org": "Boksen",
-   "date": "2026-12-22",
-   "ts": 1797979124.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/oscar-de-la-hoya-praises-devin-haneys-win-after-ryan-garcia-calls-it-trash/",
-   "title": "Oscar De La Hoya Praises Devin Haney’s Win After Ryan Garcia Calls It ‘Trash’",
-   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
@@ -8687,20 +8687,6 @@
    "img": "img/58161b55df42.jpg",
    "cred": "Familydestinationsguide.com Images · CC BY 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Orlando_Skyline_-_Illustration.jpg"
-  },
-  {
-   "id": "r6632b7a5d2",
-   "org": "Boksen",
-   "date": "2026-12-21",
-   "ts": 1797869357.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/zuffa-boxing-kick-2027-las-vegas-friday-january-29-live-paramount",
-   "title": "ZUFFA BOXING TO KICK OFF 2027 IN LAS VEGAS ON FRIDAY, JANUARY 29 LIVE ON PARAMOUNT+",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rf3dd1d8000",
