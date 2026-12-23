@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-23T05:07:56+00:00",
+ "at": "2026-12-23T06:19:25+00:00",
  "changed": {
   "fighters": "2026-12-23T01:04:30+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-23T05:07:56+00:00",
-  "cards": "2026-12-23T04:10:40+00:00",
+  "news": "2026-12-23T06:19:25+00:00",
+  "cards": "2026-12-23T06:05:10+00:00",
   "events": "2026-12-23T01:04:30+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8006,6 +8006,20 @@
  },
  "news": [
   {
+   "id": "r042917cf8e",
+   "org": "Boksen",
+   "date": "2026-12-23",
+   "ts": 1798004570.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/caleb-plant-announces-2027-comeback-but-a-two-year-layoff-likely-cost-him-a-canelo-rematch/",
+   "title": "Caleb Plant Announces 2027 Comeback, but a Long Layoff Likely Cost Him a Canelo Rematch",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r5075c2d276",
    "org": "ONE",
    "date": "2026-12-23",
@@ -8294,20 +8308,6 @@
    "lang": "en",
    "url": "https://fightnews.com/a-message-from-mauricio-sulaiman-and-the-wbc/203218",
    "title": "A Message From Mauricio Sulaimán And The WBC",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r32a9c31ce9",
-   "org": "Boksen",
-   "date": "2026-12-22",
-   "ts": 1797959145.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/kell-brook-comes-out-of-retirement-to-face-chris-eubank-jr-at-168/",
-   "title": "Kell Brook Ends Five Year Retirement For Chris Eubank Jr PPV Cash Grab",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
