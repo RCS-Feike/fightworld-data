@@ -1,60 +1,15 @@
 {
  "v": 1,
- "at": "2026-12-23T00:21:45+00:00",
+ "at": "2026-12-23T01:04:30+00:00",
  "changed": {
-  "fighters": "2026-12-22T21:59:00+00:00",
+  "fighters": "2026-12-23T01:04:30+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
   "news": "2026-12-23T00:21:45+00:00",
-  "cards": "2026-12-22T23:53:12+00:00",
-  "events": "2026-12-21T02:34:27+00:00"
+  "cards": "2026-12-23T01:04:30+00:00",
+  "events": "2026-12-23T01:04:30+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
  "events": [
-  {
-   "id": "w-bkfc-fight-night-uruguay-0725",
-   "date": "2026-07-25",
-   "org": "BKFC",
-   "orgLabel": "BKFC",
-   "disc": "Boksen",
-   "title": "BKFC Fight Night Uruguay: Reyno vs. Krejci",
-   "est": "20:00",
-   "venue": "Antel Arena",
-   "city": "Montevideo",
-   "cc": "",
-   "tz": "",
-   "wiki": "2026 in Bare Knuckle Fighting Championship#BKFC Fight Night Uruguay: Reyno vs. Krejci",
-   "src": "2026 in Bare Knuckle Fighting Championship"
-  },
-  {
-   "id": "w-pfl-washington-dc-0725",
-   "date": "2026-07-25",
-   "org": "PFL",
-   "orgLabel": "PFL",
-   "disc": "MMA",
-   "title": "PFL Washington DC: Jean vs. Rodriguez",
-   "est": "20:00",
-   "venue": "CareFirst Arena",
-   "city": "Washington",
-   "cc": "US",
-   "tz": "America/Los_Angeles",
-   "wiki": "",
-   "src": "List of Professional Fighters League events"
-  },
-  {
-   "id": "w-ufc-fight-night-0725",
-   "date": "2026-07-25",
-   "org": "UFC",
-   "orgLabel": "UFC",
-   "disc": "MMA",
-   "title": "UFC Fight Night: Ankalaev vs. Guskov",
-   "est": "19:00",
-   "venue": "Etihad Arena",
-   "city": "Abu Dhabi",
-   "cc": "AE",
-   "tz": "Asia/Dubai",
-   "wiki": "",
-   "src": "List of UFC events"
-  },
   {
    "id": "w-pfl-new-york-0731",
    "date": "2026-07-31",
@@ -3013,184 +2968,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-22T21:58:55+00:00"
-  },
-  "w-bkfc-fight-night-uruguay-0725": {
-   "fights": [
-    {
-     "sec": "main",
-     "cls": {
-      "c": "L",
-      "w": false,
-      "kg": 70
-     },
-     "a": "Gaston Reyno",
-     "b": "Josh Krejci",
-     "role": "main",
-     "m": "TKO",
-     "r": 1,
-     "tm": "1:29",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "F",
-      "w": false,
-      "kg": 66
-     },
-     "a": "Guido Cannetti",
-     "b": "Emiliano Nielli",
-     "awp": "Guido Cannetti",
-     "role": "co",
-     "m": "DEC",
-     "dt": "U",
-     "r": 5,
-     "tm": "2:00",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "H",
-      "w": false,
-      "kg": 120
-     },
-     "a": "Javier Torres",
-     "b": "Luis Jimenez",
-     "role": "",
-     "m": "DEC",
-     "dt": "U",
-     "r": 5,
-     "tm": "2:00",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "B",
-      "w": false,
-      "kg": 61
-     },
-     "a": "Marilyn Contin",
-     "b": "Gisela Luna",
-     "role": "",
-     "m": "TKO",
-     "r": 1,
-     "tm": "1:13",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "F",
-      "w": false,
-      "kg": 66
-     },
-     "a": "Nicolas Jara",
-     "b": "Ramon Mascarena",
-     "role": "",
-     "m": "DEC",
-     "dt": "U",
-     "r": 5,
-     "tm": "2:00",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "F",
-      "w": false,
-      "kg": 66
-     },
-     "a": "Nicolas Mujica",
-     "b": "Gonzalo Diaz Arredondo",
-     "role": "",
-     "m": "DEC",
-     "dt": "U",
-     "r": 5,
-     "tm": "2:00",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "LH",
-      "w": false,
-      "kg": 84
-     },
-     "a": "Harel Nicodella",
-     "b": "Franco Perochena",
-     "role": "",
-     "m": "TKO",
-     "r": 3,
-     "tm": "0:48",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "FL",
-      "w": false,
-      "kg": 57
-     },
-     "a": "Jacqueline Ayala",
-     "b": "Giuliana Cosnard",
-     "role": "",
-     "m": "DEC",
-     "dt": "S",
-     "r": 5,
-     "tm": "2:00",
-     "win": "a"
-    },
-    {
-     "sec": "pre",
-     "cls": {
-      "c": "B",
-      "w": false,
-      "kg": 61
-     },
-     "a": "Nicolas Acevedo",
-     "b": "Victor Borda",
-     "m": "DEC",
-     "dt": "U",
-     "r": 5,
-     "tm": "2:00",
-     "win": "a"
-    },
-    {
-     "sec": "pre",
-     "cls": {
-      "c": "L",
-      "w": false,
-      "kg": 70
-     },
-     "a": "Joel Dorado",
-     "b": "Gonzalo Barrera",
-     "m": "DEC",
-     "dt": "U",
-     "r": 5,
-     "tm": "2:00",
-     "win": "a"
-    },
-    {
-     "sec": "pre",
-     "cls": {
-      "c": "W",
-      "w": false,
-      "kg": 75
-     },
-     "a": "Leandro Torres",
-     "b": "Gonzalo Jara",
-     "m": "TKO",
-     "r": 3,
-     "tm": "1:38",
-     "win": "a"
-    }
-   ],
-   "done": true,
-   "page": "2026 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-12T23:40:32+00:00"
+   "at": "2026-12-23T01:04:29+00:00"
   },
   "w-bkfc-fight-night-newcastle-0801": {
    "fights": [
@@ -7432,7 +7210,7 @@
    ],
    "done": false,
    "page": "UFC 336",
-   "at": "2026-12-22T21:58:56+00:00"
+   "at": "2026-12-23T01:04:29+00:00"
   },
   "w-bkfc-98-at-sea-0123": {
    "fights": [
@@ -7530,7 +7308,159 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-22T21:58:55+00:00"
+   "at": "2026-12-23T01:04:29+00:00"
+  },
+  "w-glory-111-0206": {
+   "fights": [
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 65
+     },
+     "a": "Deniz Demirkapu",
+     "b": "Berjan Peposhi",
+     "awp": "Deniz Demirkapu",
+     "bwp": "Berjan Peposhi",
+     "role": "main"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "OW",
+      "w": false
+     },
+     "a": "Tariq Osaro",
+     "b": "TBA",
+     "awp": "Tariq Osaro",
+     "role": "co"
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "OW",
+      "w": false
+     },
+     "a": "Michael Boapeah",
+     "b": "TBA",
+     "awp": "Michael Boapeah",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "OW",
+      "w": false
+     },
+     "a": "Anis Bouzid",
+     "b": "TBA",
+     "awp": "Anis Bouzid",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "OW",
+      "w": false
+     },
+     "a": "Nidal Bchiri",
+     "b": "TBA",
+     "awp": "Nidal Bchiri",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "OW",
+      "w": false
+     },
+     "a": "Bouziane Kaddani",
+     "b": "TBA",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "OW",
+      "w": false
+     },
+     "a": "Giannis Stoforidis",
+     "b": "TBA",
+     "awp": "Giannis Stoforidis",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "OW",
+      "w": false
+     },
+     "a": "Loic Njeya",
+     "b": "TBA",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "OW",
+      "w": false
+     },
+     "a": "Beybulat Isaev",
+     "b": "TBA",
+     "awp": "Beybulat Isaev",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 85
+     },
+     "a": "Serkan Özçağlayan",
+     "b": "Joshua Akingbade",
+     "awp": "Serkan Ozcaglayan",
+     "bwp": "Joshua Akingbade",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 65
+     },
+     "a": "Jan Kaffa",
+     "b": "Mohamed Hamami",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "F",
+      "w": false,
+      "kg": 65
+     },
+     "a": "André Santos",
+     "b": "Jeremi Monteiro",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "W",
+      "w": false,
+      "kg": 77
+     },
+     "a": "Michael Samperi",
+     "b": "Romano Bakboord",
+     "role": ""
+    }
+   ],
+   "done": false,
+   "page": "2027 in Glory",
+   "at": "2026-12-23T01:04:29+00:00"
   }
  },
  "champions": {
@@ -10115,6 +10045,24 @@
   "Abdallah Ondash": {
    "wp": "Abdallah_Ondash",
    "born": "2001-07-08"
+  },
+  "Anis Bouzid": {
+   "wp": "Anis_Bouzid",
+   "born": "1995-02-01"
+  },
+  "Giannis Stoforidis": {
+   "wp": "Giannis_Stoforidis",
+   "cc": "GR",
+   "born": "1989-05-08"
+  },
+  "Beybulat Isaev": {
+   "wp": "Beybulat_Isaev",
+   "cc": "RU",
+   "born": "1994-05-03"
+  },
+  "Serkan Özçağlayan": {
+   "wp": "Serkan_Ozcaglayan",
+   "cc": "TR"
   }
  },
  "tickets": []
