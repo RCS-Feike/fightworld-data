@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-23T06:19:25+00:00",
+ "at": "2026-12-23T07:31:19+00:00",
  "changed": {
   "fighters": "2026-12-23T01:04:30+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-23T06:19:25+00:00",
-  "cards": "2026-12-23T06:05:10+00:00",
+  "news": "2026-12-23T07:31:19+00:00",
+  "cards": "2026-12-23T07:17:09+00:00",
   "events": "2026-12-23T01:04:30+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8006,6 +8006,34 @@
  },
  "news": [
   {
+   "id": "r5f528b2cae",
+   "org": "Boksen",
+   "date": "2026-12-23",
+   "ts": 1798010310.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/dont-hold-your-breath-for-moses-itauma-vs-filip-hrgovic-2-in-2027/",
+   "title": "Don’t Hold Your Breath for Moses Itauma vs. Filip Hrgovic 2 in 2027",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r7658ce445f",
+   "org": "ONE",
+   "date": "2026-12-23",
+   "ts": 1798009319.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/jake-peacock-re-signs-with-one-championship/",
+   "title": "Jake Peacock Re-Signs With ONE Championship",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "r042917cf8e",
    "org": "Boksen",
    "date": "2026-12-23",
@@ -8266,20 +8294,6 @@
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/mikaela-mayer-gets-10-extra-minutes-to-settle-the-score-with-chantelle-cameron/",
    "title": "Chantelle Cameron vs. Mikaela Mayer Is the Fight to Watch on Jake Paul’s Thursday Card",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rd7f8392edc",
-   "org": "Boksen",
-   "date": "2026-12-22",
-   "ts": 1797963856.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/jake-paul-and-cedric-doumbe-vow-to-retire-if-they-lose-on-christmas-eve/",
-   "title": "Jake Paul vs. Cédric Doumbé Tops 14-Fight Christmas Eve Card in Dubai",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8561,20 +8575,6 @@
    "url": "https://www.onefc.com/news/he-didnt-want-to-fight-diogo-reis-reveals-how-he-coasted-to-victory-at-one-fight-night-50/",
    "title": "‘He Didn’t Want To Fight’ – Diogo Reis Reveals How He Coasted To Victory At ONE Fight Night 50",
    "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r34c02103c3",
-   "org": "ONE",
-   "date": "2026-12-22",
-   "ts": 1797909663.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/i-want-to-be-a-champion-ricardo-bravo-reflects-on-tko-win-eyes-one-featherweight-muay-thai-world-title/",
-   "title": "‘I Want To Be A Champion’ – Ricardo Bravo Reflects On TKO Win, Eyes ONE Featherweight Muay Thai World Title",
-   "spoiler": true,
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
