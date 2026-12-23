@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-23T11:05:42+00:00",
+ "at": "2026-12-23T12:17:26+00:00",
  "changed": {
   "fighters": "2026-12-23T01:04:30+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-23T11:05:42+00:00",
-  "cards": "2026-12-23T10:22:58+00:00",
+  "news": "2026-12-23T12:17:26+00:00",
+  "cards": "2026-12-23T12:17:26+00:00",
   "events": "2026-12-23T01:04:30+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -5536,7 +5536,7 @@
    ],
    "done": false,
    "page": "2026 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-22T05:17:31+00:00"
+   "at": "2026-12-23T12:17:20+00:00"
   },
   "w-bkfc-95-newark-1017": {
    "fights": [
@@ -8006,6 +8006,48 @@
  },
  "news": [
   {
+   "id": "re2ad320f12",
+   "org": "UFC",
+   "date": "2026-12-23",
+   "ts": 1798027416.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/merab-dvalishvili/merab-dvalishvili-reveals-possible-next-opponent-for-his-ufc-return/?utm_source=rss&utm_medium=rss&utm_campaign=merab-dvalishvili-reveals-possible-next-opponent-for-his-ufc-return",
+   "title": "Merab Dvalishvili reveals possible next opponent for his UFC return",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "r452501e32f",
+   "org": "Boksen",
+   "date": "2026-12-23",
+   "ts": 1798027048.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/mauricio-sulaiman-health-battle/",
+   "title": "WBC President Mauricio Sulaiman ‘Winning’ in Health Battle",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r170a094992",
+   "org": "Boksen",
+   "date": "2026-12-23",
+   "ts": 1798026350.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/jake-paul-on-fury-performance-joshua/",
+   "title": "Jake Paul sums up Tyson Fury’s performance after one-sided defeat to Anthony Joshua",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "re6c582f7d4",
    "org": "Boksen",
    "date": "2026-12-23",
@@ -8510,20 +8552,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r183998fa35",
-   "org": "Boksen",
-   "date": "2026-12-22",
-   "ts": 1797946145.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/ngannou-on-the-heavy-nobody-can-stop/",
-   "title": "Francis Ngannou says there is one heavyweight boxer nobody can stop: “It’s his time”",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r622f979faa",
    "org": "ONE",
    "date": "2026-12-22",
@@ -8578,20 +8606,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r27d90273d9",
-   "org": "ONE",
-   "date": "2026-12-22",
-   "ts": 1797897600.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/one-championship/suakim-to-defend-no-2-ranking-against-nontachai-at-one-friday-fights-184/?utm_source=rss&utm_medium=rss&utm_campaign=suakim-to-defend-no-2-ranking-against-nontachai-at-one-friday-fights-184",
-   "title": "Suakim to defend No. 2 ranking against Nontachai at ONE Friday Fights 184",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "rae3eb883d2",
@@ -8659,20 +8673,6 @@
    "url": "https://www.ufc.com/news/zuffa-boxing-kick-2027-las-vegas-friday-january-29-live-paramount",
    "title": "ZUFFA BOXING TO KICK OFF 2027 IN LAS VEGAS ON FRIDAY, JANUARY 29 LIVE ON PARAMOUNT+",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rd52218aa9b",
-   "org": "Boksen",
-   "date": "2026-12-21",
-   "ts": 1797859551.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/artur-szpilka-deontay-wilder-title-win/",
-   "title": "Heavyweight KO’d by Deontay Wilder Wins Title in 18 Seconds",
-   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
