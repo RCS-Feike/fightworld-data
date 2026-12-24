@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-24T19:15:25+00:00",
+ "at": "2026-12-24T21:38:13+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-24T19:15:25+00:00",
-  "cards": "2026-12-24T19:15:25+00:00",
+  "news": "2026-12-24T21:38:13+00:00",
+  "cards": "2026-12-24T20:26:45+00:00",
   "events": "2026-12-24T17:21:28+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8033,6 +8033,48 @@
  },
  "news": [
   {
+   "id": "r51a63cc5a3",
+   "org": "Boksen",
+   "date": "2026-12-24",
+   "ts": 1798146464.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/tamm-thibeault-drops-melinda-watpool-three-times/",
+   "title": "Tamm Thibeault Drops Melinda Watpool Three Times",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r34905e5108",
+   "org": "ONE",
+   "date": "2026-12-24",
+   "ts": 1798146023.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/one-championship/ben-tynan-meets-unbeaten-marlon-godoy-in-one-fight-night-51-heavyweight-headliner/?utm_source=rss&utm_medium=rss&utm_campaign=ben-tynan-meets-unbeaten-marlon-godoy-in-one-fight-night-51-heavyweight-headliner",
+   "title": "Ben Tynan meets unbeaten Marlon Godoy in ONE Fight Night 51 heavyweight headliner",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "raa70988e0d",
+   "org": "Boksen",
+   "date": "2026-12-24",
+   "ts": 1798145147.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/tamm-thibeault-and-skye-nicolson-defend-titles-in-dubai",
+   "title": "Tamm Thibeault and Skye Nicolson defend titles in Dubai",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r4d50fd2b92",
    "org": "Boksen",
    "date": "2026-12-24",
@@ -8411,20 +8453,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "rd7c38c6baa",
-   "org": "Boksen",
-   "date": "2026-12-23",
-   "ts": 1798049222.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/jake-paul-vs-cedric-doumbe-christmas-eve-live-on-dazn-prime-ppv/",
-   "title": "Jake Paul vs Cedric Doumbe Christmas Eve, Live On DAZN/Prime PPV",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rc0efc6d982",
    "org": "Boksen",
    "date": "2026-12-23",
@@ -8523,20 +8551,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r4822cb31a9",
-   "org": "Boksen",
-   "date": "2026-12-23",
-   "ts": 1798031871.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/jake-paul-questions-scales-after-initially-missing-cruiserweight-limit",
-   "title": "Jake Paul questions scales after initially missing cruiserweight limit",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "re2ad320f12",
    "org": "UFC",
    "date": "2026-12-23",
@@ -8615,20 +8629,6 @@
    "lang": "en",
    "url": "https://www.bjpenn.com/mma-news/ciryl-gane/ciryl-gane-josh-hokit-referee-breaks-silence-ufc-334-eye-poke/?utm_source=rss&utm_medium=rss&utm_campaign=ciryl-gane-josh-hokit-referee-breaks-silence-ufc-334-eye-poke",
    "title": "Ciryl Gane vs. Josh Hokit referee breaks silence on UFC 334 eye poke controversy",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "rd6ef0884de",
-   "org": "UFC",
-   "date": "2026-12-22",
-   "ts": 1797969528.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/bare-knuckle-boxing/anthony-smith-inks-bkfc-deal-to-fight-fellow-ex-ufc-star-at-knucklemania-7/?utm_source=rss&utm_medium=rss&utm_campaign=anthony-smith-inks-bkfc-deal-to-fight-fellow-ex-ufc-star-at-knucklemania-7",
-   "title": "Anthony Smith inks BKFC deal to fight fellow ex-UFC star at KnuckleMania 7",
    "spoiler": false,
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
