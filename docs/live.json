@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-24T06:09:34+00:00",
+ "at": "2026-12-24T07:20:49+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-24T06:09:34+00:00",
-  "cards": "2026-12-24T04:57:40+00:00",
+  "news": "2026-12-24T07:20:49+00:00",
+  "cards": "2026-12-24T06:52:07+00:00",
   "events": "2026-12-23T01:04:30+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8116,6 +8116,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
+   "id": "raf63b9f0ff",
+   "org": "Boksen",
+   "date": "2026-12-23",
+   "ts": 1798061571.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/brandon-moore-dana-white-heavyweight/",
+   "title": "US Heavyweight Wants to Give Dana White a Piece of His Mind",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r7790277980",
    "org": "Boksen",
    "date": "2026-12-23",
@@ -8166,6 +8180,20 @@
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/eddie-hearn-says-anthony-joshua-is-showing-no-signs-of-physical-decline-after-barely-beating-38-year-old-fury/",
    "title": "Eddie Hearn Says Anthony Joshua Is “Showing No Signs of Physical Decline” After Barely Beating 38-Year-Old Fury",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "ra9bf073938",
+   "org": "Boksen",
+   "date": "2026-12-23",
+   "ts": 1798054813.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/david-benavidez-opetaia-usyk-joshua/",
+   "title": "David Benavidez Could Face Opetaia, Usyk and Joshua in a Year",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8250,6 +8278,20 @@
    "lang": "en",
    "url": "https://www.boxingscene.com/articles/naoya-inoue-questions-whether-featherweight-is-beyond-his-limits",
    "title": "Naoya Inoue questions whether featherweight is beyond his limits",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r635f3c1bac",
+   "org": "Boksen",
+   "date": "2026-12-23",
+   "ts": 1798041064.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/saudi-arabia-boxing-spend/",
+   "title": "Saudi Arabia’s Estimated $2 Billion Boxing Spend in Three Years",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8382,6 +8424,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "r452501e32f",
+   "org": "Boksen",
+   "date": "2026-12-23",
+   "ts": 1798027048.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/mauricio-sulaiman-health-battle/",
+   "title": "WBC President Mauricio Sulaiman ‘Winning’ in Health Battle",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r170a094992",
    "org": "Boksen",
    "date": "2026-12-23",
@@ -8494,6 +8550,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "r514dc7b4cf",
+   "org": "Boksen",
+   "date": "2026-12-22",
+   "ts": 1797969529.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/jeff-mayweather-lagos-exhibition/",
+   "title": "Jeff Mayweather, 62, Dwarfed by Huge Opponent in Lagos",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rd6ef0884de",
    "org": "UFC",
    "date": "2026-12-22",
@@ -8562,6 +8632,20 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "r25d377b93d",
+   "org": "Boksen",
+   "date": "2026-12-22",
+   "ts": 1797955397.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/heather-hardy-brain-injuries-falls/",
+   "title": "Heather Hardy: ‘I Have Too Many Brain Injuries to Count’",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r622f979faa",
