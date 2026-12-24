@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-24T14:30:07+00:00",
+ "at": "2026-12-24T15:41:13+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-24T14:30:07+00:00",
+  "news": "2026-12-24T15:41:13+00:00",
   "cards": "2026-12-24T14:15:25+00:00",
   "events": "2026-12-23T01:04:30+00:00"
  },
@@ -8018,6 +8018,20 @@
  },
  "news": [
   {
+   "id": "rfa0ec016b5",
+   "org": "Boksen",
+   "date": "2026-12-24",
+   "ts": 1798125027.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/adrien-broner-comeback-weight/",
+   "title": "Adrien Broner Told to Change Contract After Weighing 183 Pounds",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r7935a8daa1",
    "org": "Boksen",
    "date": "2026-12-24",
@@ -8082,6 +8096,20 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/chisora-on-joshua-vs-dubois-rematch/",
    "title": "Derek Chisora sums up Anthony Joshua’s chances of beating Daniel Dubois in a rematch",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r2ade9d1b42",
+   "org": "Boksen",
+   "date": "2026-12-24",
+   "ts": 1798106522.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/dazn-sale-dana-white-boxing/",
+   "title": "Dana White’s DAZN Connection Puts Boxing Rivals on Notice",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8186,6 +8214,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
+   "id": "raf63b9f0ff",
+   "org": "Boksen",
+   "date": "2026-12-23",
+   "ts": 1798061571.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/brandon-moore-dana-white-heavyweight/",
+   "title": "US Heavyweight Wants to Give Dana White a Piece of His Mind",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r7790277980",
    "org": "Boksen",
    "date": "2026-12-23",
@@ -8236,6 +8278,20 @@
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/eddie-hearn-says-anthony-joshua-is-showing-no-signs-of-physical-decline-after-barely-beating-38-year-old-fury/",
    "title": "Eddie Hearn Says Anthony Joshua Is “Showing No Signs of Physical Decline” After Barely Beating 38-Year-Old Fury",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "ra9bf073938",
+   "org": "Boksen",
+   "date": "2026-12-23",
+   "ts": 1798054813.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/david-benavidez-opetaia-usyk-joshua/",
+   "title": "David Benavidez Could Face Opetaia, Usyk and Joshua in a Year",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8320,6 +8376,20 @@
    "lang": "en",
    "url": "https://www.boxingscene.com/articles/naoya-inoue-questions-whether-featherweight-is-beyond-his-limits",
    "title": "Naoya Inoue questions whether featherweight is beyond his limits",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r635f3c1bac",
+   "org": "Boksen",
+   "date": "2026-12-23",
+   "ts": 1798041064.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/saudi-arabia-boxing-spend/",
+   "title": "Saudi Arabia’s Estimated $2 Billion Boxing Spend in Three Years",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8422,6 +8492,20 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "r452501e32f",
+   "org": "Boksen",
+   "date": "2026-12-23",
+   "ts": 1798027048.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/mauricio-sulaiman-health-battle/",
+   "title": "WBC President Mauricio Sulaiman ‘Winning’ in Health Battle",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r7658ce445f",
