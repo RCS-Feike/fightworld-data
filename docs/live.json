@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-23T23:00:28+00:00",
+ "at": "2026-12-24T00:11:44+00:00",
  "changed": {
   "fighters": "2026-12-23T22:46:19+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-23T23:00:28+00:00",
+  "news": "2026-12-24T00:11:44+00:00",
   "cards": "2026-12-23T22:46:19+00:00",
   "events": "2026-12-23T01:04:30+00:00"
  },
@@ -8017,6 +8017,20 @@
  },
  "news": [
   {
+   "id": "r5e8351b828",
+   "org": "Boksen",
+   "date": "2026-12-23",
+   "ts": 1798066821.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/ryan-garcia-gate-numbers-leave-devin-haney-without-leverage/",
+   "title": "Ryan Garcia Gate Numbers Leave Devin Haney Without Leverage",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rb7c2373f14",
    "org": "Boksen",
    "date": "2026-12-23",
@@ -8435,20 +8449,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r042917cf8e",
-   "org": "Boksen",
-   "date": "2026-12-23",
-   "ts": 1798004570.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/caleb-plant-announces-2027-comeback-but-a-two-year-layoff-likely-cost-him-a-canelo-rematch/",
-   "title": "Caleb Plant Announces 2027 Comeback, but a Long Layoff Likely Cost Him a Canelo Rematch",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r5075c2d276",
