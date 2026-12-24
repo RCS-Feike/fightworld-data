@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-24T21:38:13+00:00",
+ "at": "2026-12-24T22:49:34+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-24T21:38:13+00:00",
+  "news": "2026-12-24T22:49:34+00:00",
   "cards": "2026-12-24T20:26:45+00:00",
   "events": "2026-12-24T17:21:28+00:00"
  },
@@ -8033,6 +8033,34 @@
  },
  "news": [
   {
+   "id": "ref47c85933",
+   "org": "Boksen",
+   "date": "2026-12-24",
+   "ts": 1798150844.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/ryan-garcia-begs-wba-for-christmas-favor-to-bypass-jack-catterall/",
+   "title": "Ryan Garcia Begs WBA for Christmas Favor to Bypass Jack Catterall",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rce12cc7e1d",
+   "org": "Boksen",
+   "date": "2026-12-24",
+   "ts": 1798150488.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/chantelle-cameron-makes-mikaela-mayer-pay-with-right-hands-in-dubai-rematch/",
+   "title": "Chantelle Cameron Makes Mikaela Mayer Pay With Right Hands In Dubai Rematch",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r51a63cc5a3",
    "org": "Boksen",
    "date": "2026-12-24",
@@ -8327,20 +8355,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "r5e8351b828",
-   "org": "Boksen",
-   "date": "2026-12-23",
-   "ts": 1798066821.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/ryan-garcia-gate-numbers-leave-devin-haney-without-leverage/",
-   "title": "Ryan Garcia Gate Numbers Leave Devin Haney Without Leverage",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rb7c2373f14",
    "org": "Boksen",
    "date": "2026-12-23",
@@ -8406,20 +8420,6 @@
    "url": "https://boxingnewsonline.net/news/liam-paro-on-haney-vs-garcia-rematch/",
    "title": "Liam Paro predicts Devin Haney vs Ryan Garcia rematch after defeat to Haney",
    "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r6f902b9636",
-   "org": "Boksen",
-   "date": "2026-12-23",
-   "ts": 1798054829.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/eddie-hearn-says-anthony-joshua-is-showing-no-signs-of-physical-decline-after-barely-beating-38-year-old-fury/",
-   "title": "Eddie Hearn Says Anthony Joshua Is “Showing No Signs of Physical Decline” After Barely Beating 38-Year-Old Fury",
-   "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
