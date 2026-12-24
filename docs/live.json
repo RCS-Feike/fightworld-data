@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-24T12:06:54+00:00",
+ "at": "2026-12-24T13:18:18+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-24T12:06:54+00:00",
-  "cards": "2026-12-24T11:09:38+00:00",
+  "news": "2026-12-24T13:18:18+00:00",
+  "cards": "2026-12-24T13:03:59+00:00",
   "events": "2026-12-23T01:04:30+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8018,6 +8018,20 @@
  },
  "news": [
   {
+   "id": "r7935a8daa1",
+   "org": "Boksen",
+   "date": "2026-12-24",
+   "ts": 1798116737.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/terence-crawford-world-title-fight/",
+   "title": "Terence Crawford offered world title fight in the one division he skipped: “I’m ready”",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "red46f340b0",
    "org": "Boksen",
    "date": "2026-12-24",
@@ -8432,20 +8446,6 @@
    "lang": "en",
    "url": "https://fightnews.com/wbo-award-for-ses-boxing/203274",
    "title": "WBO Award For SES Boxing",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r4c0310d060",
-   "org": "Boksen",
-   "date": "2026-12-23",
-   "ts": 1798035973.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/lennox-lewis-on-unbeatable-heavyweight/",
-   "title": "Lennox Lewis says there is one heavyweight who could be unbeatable",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
