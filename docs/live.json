@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-24T08:32:40+00:00",
+ "at": "2026-12-24T10:55:37+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-24T08:32:40+00:00",
+  "news": "2026-12-24T10:55:37+00:00",
   "cards": "2026-12-24T08:03:44+00:00",
   "events": "2026-12-23T01:04:30+00:00"
  },
@@ -8018,6 +8018,48 @@
  },
  "news": [
   {
+   "id": "r8a8754d95a",
+   "org": "Boksen",
+   "date": "2026-12-24",
+   "ts": 1798109128.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/anthony-joshua-chance-to-avenge-loss/",
+   "title": "“I’m calling you out”: Anthony Joshua offered chance to avenge one of his losses",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r9f435f2d7f",
+   "org": "Boksen",
+   "date": "2026-12-24",
+   "ts": 1798107647.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/filip-hrgovic-on-moses-itauma-trainer/",
+   "title": "Filip Hrgovic names the man who should train Moses Itauma: “You’ll never get beaten again”",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rf9f81c96bf",
+   "org": "Boksen",
+   "date": "2026-12-24",
+   "ts": 1798107172.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/chisora-on-joshua-vs-dubois-rematch/",
+   "title": "Derek Chisora sums up Anthony Joshua’s chances of beating Daniel Dubois in a rematch",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r37a336da55",
    "org": "UFC",
    "date": "2026-12-24",
@@ -8380,48 +8422,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r170a094992",
-   "org": "Boksen",
-   "date": "2026-12-23",
-   "ts": 1798026350.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/jake-paul-on-fury-performance-joshua/",
-   "title": "Jake Paul sums up Tyson Fury’s performance after one-sided defeat to Anthony Joshua",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "re6c582f7d4",
-   "org": "Boksen",
-   "date": "2026-12-23",
-   "ts": 1798019367.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/chisora-on-who-joshua-will-fight-next/",
-   "title": "Derek Chisora names the heavyweight Anthony Joshua will fight next: “That’s going to happen”",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rd12ebff661",
-   "org": "Boksen",
-   "date": "2026-12-23",
-   "ts": 1798013409.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/hughie-fury-on-tyson-loss-to-joshua/",
-   "title": "Hughie Fury sums up cousin Tyson Fury’s performance against Anthony Joshua",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r7658ce445f",
