@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-24T04:57:40+00:00",
+ "at": "2026-12-24T06:09:34+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-24T04:57:40+00:00",
+  "news": "2026-12-24T06:09:34+00:00",
   "cards": "2026-12-24T04:57:40+00:00",
   "events": "2026-12-23T01:04:30+00:00"
  },
@@ -8018,6 +8018,34 @@
  },
  "news": [
   {
+   "id": "r37a336da55",
+   "org": "UFC",
+   "date": "2026-12-24",
+   "ts": 1798091701.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/sean-strickland/sean-stricklands-coach-will-make-sure-hes-motivated-ahead-of-ufc-337/?utm_source=rss&utm_medium=rss&utm_campaign=sean-stricklands-coach-will-make-sure-hes-motivated-ahead-of-ufc-337",
+   "title": "Sean Strickland’s coach will “make sure he’s motivated” ahead of UFC 337",
+   "spoiler": false,
+   "img": "img/58161b55df42.jpg",
+   "cred": "Familydestinationsguide.com Images · CC BY 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Orlando_Skyline_-_Illustration.jpg"
+  },
+  {
+   "id": "r3e8d98c77b",
+   "org": "Boksen",
+   "date": "2026-12-24",
+   "ts": 1798089703.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/sergio-mora-blasts-jake-paul-for-fighting-much-smaller-cedric-doumbe/",
+   "title": "Sergio Mora Blasts Jake Paul for Fighting Much Smaller Cedric Doumbe",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r327d2c7e48",
    "org": "Boksen",
    "date": "2026-12-24",
@@ -8088,20 +8116,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "raf63b9f0ff",
-   "org": "Boksen",
-   "date": "2026-12-23",
-   "ts": 1798061571.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/brandon-moore-dana-white-heavyweight/",
-   "title": "US Heavyweight Wants to Give Dana White a Piece of His Mind",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r7790277980",
    "org": "Boksen",
    "date": "2026-12-23",
@@ -8152,20 +8166,6 @@
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/eddie-hearn-says-anthony-joshua-is-showing-no-signs-of-physical-decline-after-barely-beating-38-year-old-fury/",
    "title": "Eddie Hearn Says Anthony Joshua Is “Showing No Signs of Physical Decline” After Barely Beating 38-Year-Old Fury",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "ra9bf073938",
-   "org": "Boksen",
-   "date": "2026-12-23",
-   "ts": 1798054813.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/david-benavidez-opetaia-usyk-joshua/",
-   "title": "David Benavidez Could Face Opetaia, Usyk and Joshua in a Year",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8250,20 +8250,6 @@
    "lang": "en",
    "url": "https://www.boxingscene.com/articles/naoya-inoue-questions-whether-featherweight-is-beyond-his-limits",
    "title": "Naoya Inoue questions whether featherweight is beyond his limits",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r635f3c1bac",
-   "org": "Boksen",
-   "date": "2026-12-23",
-   "ts": 1798041064.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/saudi-arabia-boxing-spend/",
-   "title": "Saudi Arabia’s Estimated $2 Billion Boxing Spend in Three Years",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8382,20 +8368,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rbeb14bb1cb",
-   "org": "Boksen",
-   "date": "2026-12-23",
-   "ts": 1798031696.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/jake-paul-cedric-doumbe-lands-on-prime-video-and-dazn-ppv-for-december-24/",
-   "title": "Jake Paul and Cédric Doumbé Clash at Weigh-In Ahead of Christmas Eve Fight",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "re2ad320f12",
    "org": "UFC",
    "date": "2026-12-23",
@@ -8408,20 +8380,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r452501e32f",
-   "org": "Boksen",
-   "date": "2026-12-23",
-   "ts": 1798027048.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/mauricio-sulaiman-health-battle/",
-   "title": "WBC President Mauricio Sulaiman ‘Winning’ in Health Battle",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r170a094992",
@@ -8536,20 +8494,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "r514dc7b4cf",
-   "org": "Boksen",
-   "date": "2026-12-22",
-   "ts": 1797969529.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/jeff-mayweather-lagos-exhibition/",
-   "title": "Jeff Mayweather, 62, Dwarfed by Huge Opponent in Lagos",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rd6ef0884de",
    "org": "UFC",
    "date": "2026-12-22",
@@ -8558,20 +8502,6 @@
    "lang": "en",
    "url": "https://www.bjpenn.com/bare-knuckle-boxing/anthony-smith-inks-bkfc-deal-to-fight-fellow-ex-ufc-star-at-knucklemania-7/?utm_source=rss&utm_medium=rss&utm_campaign=anthony-smith-inks-bkfc-deal-to-fight-fellow-ex-ufc-star-at-knucklemania-7",
    "title": "Anthony Smith inks BKFC deal to fight fellow ex-UFC star at KnuckleMania 7",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r1a465471ba",
-   "org": "UFC",
-   "date": "2026-12-22",
-   "ts": 1797967082.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/ufc/jon-jones-welcomed-to-make-ufc-return-if-hes-serious-says-dana-white-id-definitely-do-it/?utm_source=rss&utm_medium=rss&utm_campaign=jon-jones-welcomed-to-make-ufc-return-if-hes-serious-says-dana-white-id-definitely-do-it",
-   "title": "Jon Jones welcomed to make UFC return if he’s serious, says Dana White: “I’d definitely do it”",
    "spoiler": false,
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
@@ -8632,20 +8562,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r25d377b93d",
-   "org": "Boksen",
-   "date": "2026-12-22",
-   "ts": 1797955397.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/heather-hardy-brain-injuries-falls/",
-   "title": "Heather Hardy: ‘I Have Too Many Brain Injuries to Count’",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r622f979faa",
