@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-24T17:21:28+00:00",
+ "at": "2026-12-24T18:04:10+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-24T16:52:54+00:00",
+  "news": "2026-12-24T18:04:10+00:00",
   "cards": "2026-12-24T17:21:28+00:00",
   "events": "2026-12-24T17:21:28+00:00"
  },
@@ -8033,6 +8033,34 @@
  },
  "news": [
   {
+   "id": "r329d362808",
+   "org": "ONE",
+   "date": "2026-12-24",
+   "ts": 1798133488.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/knockout-artists-johan-ghazali-and-jaosuayai-set-course-for-a-collision-at-the-inner-circle-44/",
+   "title": "Knockout Artists Johan Ghazali And Jaosuayai Set Course For A Collision At The Inner Circle 44",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "rcf6fc51e32",
+   "org": "UFC",
+   "date": "2026-12-24",
+   "ts": 1798132075.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/zuffa-boxings-ufc-model-means-no-richardson-hitchins-vs-oscar-duarte/",
+   "title": "Zuffa Boxing’s UFC Model Means No Richardson Hitchins vs. Oscar Duarte",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
    "id": "r9ebeaf77b9",
    "org": "UFC",
    "date": "2026-12-24",
@@ -8467,20 +8495,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r37c3716c9c",
-   "org": "Boksen",
-   "date": "2026-12-23",
-   "ts": 1798040220.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/kell-brook-comparing-himself-to-sugar-ray-leonard-ahead-of-eubank-jr-fight-is-a-joke/",
-   "title": "Kell Brook Comparing Himself to Sugar Ray Leonard Ahead of Eubank Jr. Fight Is a Joke",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r54b4809221",
    "org": "Boksen",
    "date": "2026-12-23",
@@ -8657,20 +8671,6 @@
    "lang": "en",
    "url": "https://combatpress.com/2026/12/charlie-guest-moves-up-to-face-gasham-mammadov-at-one-fight-night-51/?utm_source=rss&utm_medium=rss&utm_campaign=charlie-guest-moves-up-to-face-gasham-mammadov-at-one-fight-night-51",
    "title": "Charlie Guest Moves Up to Face Gasham Mammadov at ONE Fight Night 51",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r547082ce97",
-   "org": "ONE",
-   "date": "2026-12-22",
-   "ts": 1797955460.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/features/5-major-takeaways-from-the-inner-circle-43-and-one-fight-night-50/",
-   "title": "5 Major Takeaways From The Inner Circle 43 And ONE Fight Night 50",
    "spoiler": false,
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
