@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-24T01:23:13+00:00",
+ "at": "2026-12-24T04:57:40+00:00",
  "changed": {
-  "fighters": "2026-12-23T22:46:19+00:00",
+  "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-24T01:23:13+00:00",
-  "cards": "2026-12-24T00:40:15+00:00",
+  "news": "2026-12-24T04:57:40+00:00",
+  "cards": "2026-12-24T04:57:40+00:00",
   "events": "2026-12-23T01:04:30+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -2968,7 +2968,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-23T13:28:57+00:00"
+   "at": "2026-12-24T04:57:34+00:00"
   },
   "w-bkfc-fight-night-newcastle-0801": {
    "fights": [
@@ -7210,7 +7210,7 @@
    ],
    "done": false,
    "page": "UFC 336",
-   "at": "2026-12-23T13:28:58+00:00"
+   "at": "2026-12-24T04:57:34+00:00"
   },
   "w-bkfc-98-at-sea-0123": {
    "fights": [
@@ -7308,21 +7308,22 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-23T13:28:57+00:00"
+   "at": "2026-12-24T04:57:34+00:00"
   },
   "w-glory-111-0206": {
    "fights": [
     {
      "sec": "main",
      "cls": {
-      "c": "F",
+      "c": "H",
       "w": false,
-      "kg": 65
+      "kg": 95,
+      "plus": true
      },
-     "a": "Deniz Demirkapu",
-     "b": "Berjan Peposhi",
-     "awp": "Deniz Demirkapu",
-     "bwp": "Berjan Peposhi",
+     "a": "Mohamed Touchassie",
+     "b": "Cihad Kepenek",
+     "awp": "Mohamed Touchassie",
+     "bwp": "Cihad Kepenek",
      "role": "main"
     },
     {
@@ -7471,7 +7472,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-23T13:28:58+00:00"
+   "at": "2026-12-24T04:57:34+00:00"
   }
  },
  "champions": {
@@ -8017,6 +8018,20 @@
  },
  "news": [
   {
+   "id": "r327d2c7e48",
+   "org": "Boksen",
+   "date": "2026-12-24",
+   "ts": 1798084098.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/bruce-carrington-uses-terence-crawford-to-justify-gambling-against-inoue/",
+   "title": "Bruce Carrington Uses Terence Crawford to Justify Gambling Against Inoue",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r79055adcc0",
    "org": "Boksen",
    "date": "2026-12-24",
@@ -8445,20 +8460,6 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/hughie-fury-on-tyson-loss-to-joshua/",
    "title": "Hughie Fury sums up cousin Tyson Fury’s performance against Anthony Joshua",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r5f528b2cae",
-   "org": "Boksen",
-   "date": "2026-12-23",
-   "ts": 1798010310.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/dont-hold-your-breath-for-moses-itauma-vs-filip-hrgovic-2-in-2027/",
-   "title": "Don’t Hold Your Breath for Moses Itauma vs. Filip Hrgovic 2 in 2027",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -10060,6 +10061,11 @@
   "Serkan Özçağlayan": {
    "wp": "Serkan_Ozcaglayan",
    "cc": "TR"
+  },
+  "Cihad Kepenek": {
+   "wp": "Cihad_Kepenek",
+   "cc": "TR",
+   "born": "1993-10-01"
   }
  },
  "tickets": []
