@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-24T15:41:13+00:00",
+ "at": "2026-12-24T16:52:54+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-24T15:41:13+00:00",
+  "news": "2026-12-24T16:52:54+00:00",
   "cards": "2026-12-24T14:15:25+00:00",
   "events": "2026-12-23T01:04:30+00:00"
  },
@@ -8018,6 +8018,34 @@
  },
  "news": [
   {
+   "id": "r9ebeaf77b9",
+   "org": "UFC",
+   "date": "2026-12-24",
+   "ts": 1798128000.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/the-fights-ufccom-2026-awards",
+   "title": "The Fights | UFC.com 2026 Awards",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "r002ed42f0b",
+   "org": "Boksen",
+   "date": "2026-12-24",
+   "ts": 1798125198.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/christmas-gift-alexis-arguellos-boxing-lesson-with-joe-koizumi/203342",
+   "title": "Christmas Gift: Alexis Arguello‘s Boxing Lesson With Joe Koizumi",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rfa0ec016b5",
    "org": "Boksen",
    "date": "2026-12-24",
@@ -8026,6 +8054,20 @@
    "lang": "en",
    "url": "https://www.worldboxingnews.com/adrien-broner-comeback-weight/",
    "title": "Adrien Broner Told to Change Contract After Weighing 183 Pounds",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r2c98359d77",
+   "org": "Boksen",
+   "date": "2026-12-24",
+   "ts": 1798124758.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/203337-2/203337",
+   "title": "Sandstrom Defends The WBA Interim Flyweight Title January 23",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8424,20 +8466,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "ra585b9a754",
-   "org": "Boksen",
-   "date": "2026-12-23",
-   "ts": 1798040088.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/king-mo-wins-wbc-aisa-gold-featherweight-championship/203280",
-   "title": "“King Mo” Wins WBC Aisa Gold Featherweight Championship",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r54b4809221",
    "org": "Boksen",
    "date": "2026-12-23",
@@ -8446,20 +8474,6 @@
    "lang": "en",
    "url": "https://www.boxingscene.com/articles/dillian-whyte-targets-johnny-fisher-after-crushing-heavyweight-ranked-861st",
    "title": "Dillian Whyte targets Johnny Fisher after crushing heavyweight ranked 861st",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r33fdfbfb4e",
-   "org": "Boksen",
-   "date": "2026-12-23",
-   "ts": 1798036203.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/wbo-award-for-ses-boxing/203274",
-   "title": "WBO Award For SES Boxing",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8660,20 +8674,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "rae3eb883d2",
-   "org": "Boksen",
-   "date": "2026-12-21",
-   "ts": 1797879324.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/zuffa-boxing-best-moments-2026",
-   "title": "Zuffa Boxing | Best Moments Of 2026",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r15710301f8",
