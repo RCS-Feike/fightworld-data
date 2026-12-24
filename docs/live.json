@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-24T00:11:44+00:00",
+ "at": "2026-12-24T01:23:13+00:00",
  "changed": {
   "fighters": "2026-12-23T22:46:19+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-24T00:11:44+00:00",
-  "cards": "2026-12-23T22:46:19+00:00",
+  "news": "2026-12-24T01:23:13+00:00",
+  "cards": "2026-12-24T00:40:15+00:00",
   "events": "2026-12-23T01:04:30+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8017,6 +8017,34 @@
  },
  "news": [
   {
+   "id": "r79055adcc0",
+   "org": "Boksen",
+   "date": "2026-12-24",
+   "ts": 1798071915.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/dazn-amid-big-financial-losses-explores-possibility-of-sale",
+   "title": "DAZN, amid big financial losses, explores possibility of sale",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r30928a2fbb",
+   "org": "ONE",
+   "date": "2026-12-24",
+   "ts": 1798071525.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/im-literally-living-my-dream-olivia-bahsous-recalls-second-round-stoppage-of-rabiatul-yunus/",
+   "title": "‘I’m Literally Living My Dream’ – Olivia Bahsous Recalls Second-Round Stoppage Of Rabiatul Yunus",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "r5e8351b828",
    "org": "Boksen",
    "date": "2026-12-23",
@@ -8479,20 +8507,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "r4fcf11a0d3",
-   "org": "Boksen",
-   "date": "2026-12-22",
-   "ts": 1797981935.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/de-la-hoya-claims-ryan-garcia-took-something-from-devin-haney",
-   "title": "De La Hoya claims Ryan Garcia took something from Devin Haney",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r950898a589",
    "org": "BKFC",
    "date": "2026-12-22",
@@ -8631,20 +8645,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r4bb79cfff8",
-   "org": "ONE",
-   "date": "2026-12-22",
-   "ts": 1797951119.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/elbek-alyshov-to-defend-bantamweight-mma-gold-against-carlo-bumina-ang-in-rematch-at-the-inner-circle-45/",
-   "title": "Elbek Alyshov To Defend Bantamweight MMA Gold Against Carlo Bumina-ang In Rematch At The Inner Circle 45",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r622f979faa",
