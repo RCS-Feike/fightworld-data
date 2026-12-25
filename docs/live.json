@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-25T07:09:09+00:00",
+ "at": "2026-12-25T08:20:40+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-25T07:09:09+00:00",
-  "cards": "2026-12-25T05:43:28+00:00",
+  "news": "2026-12-25T08:20:40+00:00",
+  "cards": "2026-12-25T07:37:43+00:00",
   "events": "2026-12-24T17:21:28+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8033,6 +8033,20 @@
  },
  "news": [
   {
+   "id": "r8985eeef85",
+   "org": "Boksen",
+   "date": "2026-12-25",
+   "ts": 1798185600.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/the-big-boxingscene-quiz-of-2026",
+   "title": "The Big BoxingScene Quiz of 2026",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r62044bdcc7",
    "org": "Boksen",
    "date": "2026-12-25",
@@ -8461,20 +8475,6 @@
    "lang": "en",
    "url": "https://www.worldboxingnews.com/brandon-moore-dana-white-heavyweight/",
    "title": "US Heavyweight Wants to Give Dana White a Piece of His Mind",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r7790277980",
-   "org": "Boksen",
-   "date": "2026-12-23",
-   "ts": 1798061230.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/richardson-hitchins-oscar-duarte-may-be-on-collision-course",
-   "title": "Richardson Hitchins, Oscar Duarte may be on collision course",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
