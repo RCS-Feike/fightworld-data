@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-25T15:28:33+00:00",
+ "at": "2026-12-25T17:51:18+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-25T15:28:33+00:00",
+  "news": "2026-12-25T17:51:18+00:00",
   "cards": "2026-12-25T15:00:09+00:00",
   "events": "2026-12-24T17:21:28+00:00"
  },
@@ -8033,6 +8033,20 @@
  },
  "news": [
   {
+   "id": "r69dbd5012f",
+   "org": "UFC",
+   "date": "2026-12-25",
+   "ts": 1798218000.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/fighters-ufccom-2026-awards",
+   "title": "The Fighters | UFC.com 2026 Awards",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
    "id": "r7ad77c4f11",
    "org": "ONE",
    "date": "2026-12-25",
@@ -8647,20 +8661,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r79a3d65af2",
-   "org": "UFC",
-   "date": "2026-12-22",
-   "ts": 1797962400.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/the-submissions-ufccom-2026-awards",
-   "title": "The Submissions | UFC.com 2026 Awards",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
    "id": "r19520f9bd2",
