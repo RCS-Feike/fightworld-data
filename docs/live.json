@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-25T17:51:18+00:00",
+ "at": "2026-12-25T19:02:47+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-25T17:51:18+00:00",
-  "cards": "2026-12-25T15:00:09+00:00",
+  "news": "2026-12-25T19:02:47+00:00",
+  "cards": "2026-12-25T18:05:34+00:00",
   "events": "2026-12-24T17:21:28+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8173,20 +8173,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r1731010dcc",
-   "org": "Boksen",
-   "date": "2026-12-25",
-   "ts": 1798159394.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/merry-christmas-from-world-boxing-news/",
-   "title": "Merry Christmas from World Boxing News",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r6ff8b8d584",
    "org": "Boksen",
    "date": "2026-12-25",
@@ -8313,20 +8299,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r4d50fd2b92",
-   "org": "Boksen",
-   "date": "2026-12-24",
-   "ts": 1798139237.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/eddie-hearn-dazn-boxing-nightmare/",
-   "title": "Eddie Hearn’s Worst Boxing Nightmare Sits on the Boardroom Table",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r329d362808",
    "org": "ONE",
    "date": "2026-12-24",
@@ -8363,20 +8335,6 @@
    "lang": "en",
    "url": "https://fightnews.com/christmas-gift-alexis-arguellos-boxing-lesson-with-joe-koizumi/203342",
    "title": "Christmas Gift: Alexis Arguello‘s Boxing Lesson With Joe Koizumi",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rfa0ec016b5",
-   "org": "Boksen",
-   "date": "2026-12-24",
-   "ts": 1798125027.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/adrien-broner-comeback-weight/",
-   "title": "Adrien Broner Told to Change Contract After Weighing 183 Pounds",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8439,20 +8397,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r2ade9d1b42",
-   "org": "Boksen",
-   "date": "2026-12-24",
-   "ts": 1798106522.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/dazn-sale-dana-white-boxing/",
-   "title": "Dana White’s DAZN Connection Puts Boxing Rivals on Notice",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r37a336da55",
    "org": "UFC",
    "date": "2026-12-24",
@@ -8495,20 +8439,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "raf63b9f0ff",
-   "org": "Boksen",
-   "date": "2026-12-23",
-   "ts": 1798061571.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/brandon-moore-dana-white-heavyweight/",
-   "title": "US Heavyweight Wants to Give Dana White a Piece of His Mind",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r063aa21e8f",
    "org": "UFC",
    "date": "2026-12-23",
@@ -8521,20 +8451,6 @@
    "img": "img/58161b55df42.jpg",
    "cred": "Familydestinationsguide.com Images · CC BY 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Orlando_Skyline_-_Illustration.jpg"
-  },
-  {
-   "id": "ra9bf073938",
-   "org": "Boksen",
-   "date": "2026-12-23",
-   "ts": 1798054813.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/david-benavidez-opetaia-usyk-joshua/",
-   "title": "David Benavidez Could Face Opetaia, Usyk and Joshua in a Year",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rc0e7aea8da",
@@ -8747,6 +8663,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
   },
   {
+   "id": "r9b7f0d2a84",
+   "org": "Boksen",
+   "date": "2026-12-25",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-commentary-opinion/121472/boxing-mailbag-giving-gifts-to-fighters-covering-up-santas-infidelity-and-more",
+   "title": "Boxing Mailbag: Giving gifts to fighters, covering up Santa’s infidelity, and more!",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r01b5480025",
    "org": "Boksen",
    "date": "2026-12-24",
@@ -8811,20 +8741,6 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-news/121449/edgar-berlanga-set-to-face-connor-coyle-january-29-boxing-news-2026",
    "title": "Edgar Berlanga set to face Connor Coyle, January 29",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rffa85c9588",
-   "org": "Boksen",
-   "date": "2026-12-20",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-schedule/121437/how-to-watch-jake-paul-doumbe-mayer-cameron-nicholson-valle-streaming-tv-schedule-boxing-news-2026",
-   "title": "Jake Paul, Cameron-Mayer 2, Skye Nicholson, Yoka Valle, and more: Boxing schedule and previews for December 24, 2026",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
