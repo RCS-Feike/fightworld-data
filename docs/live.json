@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-25T20:14:14+00:00",
+ "at": "2026-12-25T21:25:19+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-25T20:14:14+00:00",
-  "cards": "2026-12-25T19:59:49+00:00",
+  "news": "2026-12-25T21:25:19+00:00",
+  "cards": "2026-12-25T21:11:04+00:00",
   "events": "2026-12-24T17:21:28+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8033,6 +8033,20 @@
  },
  "news": [
   {
+   "id": "r47cb9bd65f",
+   "org": "Boksen",
+   "date": "2026-12-25",
+   "ts": 1798230979.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/fury-on-heavy-who-will-be-undisputed/",
+   "title": "Peter Fury says one man will become the next undisputed heavyweight champion: “He’ll go through the others”",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r70c2203d8b",
    "org": "Boksen",
    "date": "2026-12-25",
@@ -8419,20 +8433,6 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/nelson-picks-winner-in-eubank-vs-brook/",
    "title": "Johnny Nelson sums up Kell Brook’s chances of beating Chris Eubank Jr at 168lbs after 5 years out",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r8a8754d95a",
-   "org": "Boksen",
-   "date": "2026-12-24",
-   "ts": 1798109128.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/anthony-joshua-chance-to-avenge-loss/",
-   "title": "“I’m calling you out”: Anthony Joshua offered chance to avenge one of his losses",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
