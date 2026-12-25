@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-25T01:12:08+00:00",
+ "at": "2026-12-25T03:34:53+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-25T01:12:08+00:00",
-  "cards": "2026-12-24T23:32:25+00:00",
+  "news": "2026-12-25T03:34:53+00:00",
+  "cards": "2026-12-25T02:37:53+00:00",
   "events": "2026-12-24T17:21:28+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8033,6 +8033,34 @@
  },
  "news": [
   {
+   "id": "r87d58571c9",
+   "org": "ONE",
+   "date": "2026-12-25",
+   "ts": 1798166911.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/features/icymi-everything-that-went-down-in-one-championship-in-december-2026/",
+   "title": "ICYMI: Everything That Went Down In ONE Championship In December 2026",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "r78ff83897b",
+   "org": "Boksen",
+   "date": "2026-12-25",
+   "ts": 1798166470.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/nakisa-bidarian-blasts-ksi-for-shoving-jake-paul-in-the-face-after-knockout-loss/",
+   "title": "Nakisa Bidarian Blasts KSI For Shoving Jake Paul In The Face After Knockout Loss",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r1731010dcc",
    "org": "Boksen",
    "date": "2026-12-25",
@@ -8153,20 +8181,6 @@
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/chantelle-cameron-makes-mikaela-mayer-pay-with-right-hands-in-dubai-rematch/",
    "title": "Chantelle Cameron Makes Mikaela Mayer Pay With Right Hands In Dubai Rematch",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r51a63cc5a3",
-   "org": "Boksen",
-   "date": "2026-12-24",
-   "ts": 1798146464.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/tamm-thibeault-drops-melinda-watpool-three-times/",
-   "title": "Tamm Thibeault Drops Melinda Watpool Three Times",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8593,20 +8607,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "r08446567da",
-   "org": "ONE",
-   "date": "2026-12-23",
-   "ts": 1797988073.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/hardest-fight-of-my-career-viet-anh-do-proves-hes-title-worthy-after-win-over-antonio-cesar/",
-   "title": "‘Hardest Fight Of My Career’ – Viet Anh Do Proves He’s Title Worthy After Win Over Antonio Cesar",
-   "spoiler": true,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
    "id": "r950898a589",
    "org": "BKFC",
    "date": "2026-12-22",
@@ -8755,20 +8755,6 @@
    "lang": "en",
    "url": "https://cagesidepress.com/2026/12/19/takumi-hamada-breaks-silence-on-passing-of-rizin-55-opponent-sekihara/",
    "title": "Takumi Hamada Breaks Silence on Passing of RIZIN 55 Opponent Sekihara",
-   "spoiler": false,
-   "img": "img/f40fe9ee3f23.jpg",
-   "cred": "KKPCW（Kyu3） · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
-  },
-  {
-   "id": "rbc80ac98e7",
-   "org": "RIZIN",
-   "date": "2026-12-19",
-   "ts": 1797691982.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/19/memorial-rizin-sho-sekihara-never-fought-alone/",
-   "title": "Memorial Held for RIZIN’s Sho Sekihara: “My Son Knows Now That He Never Fought Alone”",
    "spoiler": false,
    "img": "img/f40fe9ee3f23.jpg",
    "cred": "KKPCW（Kyu3） · CC BY-SA 4.0",
