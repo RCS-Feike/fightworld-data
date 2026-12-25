@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-25T00:00:52+00:00",
+ "at": "2026-12-25T01:12:08+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-25T00:00:52+00:00",
+  "news": "2026-12-25T01:12:08+00:00",
   "cards": "2026-12-24T23:32:25+00:00",
   "events": "2026-12-24T17:21:28+00:00"
  },
@@ -8033,6 +8033,34 @@
  },
  "news": [
   {
+   "id": "r1731010dcc",
+   "org": "Boksen",
+   "date": "2026-12-25",
+   "ts": 1798159394.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/merry-christmas-from-world-boxing-news/",
+   "title": "Merry Christmas from World Boxing News",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r6ff8b8d584",
+   "org": "Boksen",
+   "date": "2026-12-25",
+   "ts": 1798159301.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/jake-paul-vs-cedric-doumbe-full-undercard-results-cameron-tops-mayer-hiruta-stops-silva-nicolson-dominates/",
+   "title": "Jake Paul vs. Cedric Doumbe Full Undercard Results: Cameron Tops Mayer, Hiruta Stops Silva, Nicolson Dominates",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r968ae0cc98",
    "org": "Boksen",
    "date": "2026-12-24",
@@ -8199,20 +8227,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "rcf6fc51e32",
-   "org": "UFC",
-   "date": "2026-12-24",
-   "ts": 1798132075.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/zuffa-boxings-ufc-model-means-no-richardson-hitchins-vs-oscar-duarte/",
-   "title": "Zuffa Boxing’s UFC Model Means No Richardson Hitchins vs. Oscar Duarte",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
    "id": "r9ebeaf77b9",
@@ -8537,20 +8551,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "r635f3c1bac",
-   "org": "Boksen",
-   "date": "2026-12-23",
-   "ts": 1798041064.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/saudi-arabia-boxing-spend/",
-   "title": "Saudi Arabia’s Estimated $2 Billion Boxing Spend in Three Years",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "re2ad320f12",
    "org": "UFC",
    "date": "2026-12-23",
@@ -8775,6 +8775,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
   },
   {
+   "id": "r01b5480025",
+   "org": "Boksen",
+   "date": "2026-12-24",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121465/jake-paul-knocked-out-cold-by-cedric-doumbe-boxing-news-2026",
+   "title": "Jake Paul gets knocked out by Cedric Doumbe in sixth round",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r292fe40be3",
    "org": "Boksen",
    "date": "2026-12-22",
@@ -8839,20 +8853,6 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-schedule/121437/how-to-watch-jake-paul-doumbe-mayer-cameron-nicholson-valle-streaming-tv-schedule-boxing-news-2026",
    "title": "Jake Paul, Cameron-Mayer 2, Skye Nicholson, Yoka Valle, and more: Boxing schedule and previews for December 24, 2026",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r1dba68f396",
-   "org": "Boksen",
-   "date": "2026-12-20",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121433/devin-haney-says-ryan-garcia-still-his-preferred-target-boxing-news-2026",
-   "title": "With two titles in hand, Devin Haney says Ryan Garcia still his preferred target",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
