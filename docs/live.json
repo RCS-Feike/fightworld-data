@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-26T11:42:34+00:00",
+ "at": "2026-12-26T12:54:04+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-26T11:42:34+00:00",
-  "cards": "2026-12-26T09:34:10+00:00",
+  "news": "2026-12-26T12:54:04+00:00",
+  "cards": "2026-12-26T12:39:52+00:00",
   "events": "2026-12-26T00:17:23+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8033,6 +8033,48 @@
  },
  "news": [
   {
+   "id": "r1bbd6db5c1",
+   "org": "Boksen",
+   "date": "2026-12-26",
+   "ts": 1798288044.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/lewis-on-problem-fury-had-vs-joshua/",
+   "title": "Lennox Lewis exposes the major issue Tyson Fury had going into Anthony Joshua fight",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r32292ec1d2",
+   "org": "Boksen",
+   "date": "2026-12-26",
+   "ts": 1798286773.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/pacquiao-on-mayweather-and-crawford/",
+   "title": "Manny Pacquiao compares Floyd Mayweather and Terence Crawford",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r8ed2f32ede",
+   "org": "Boksen",
+   "date": "2026-12-26",
+   "ts": 1798286161.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/calzaghe-offered-return-vs-ex-rival-son/",
+   "title": "Joe Calzaghe was offered big money comeback fight against former opponent’s son",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "ra3eaece2fe",
    "org": "Boksen",
    "date": "2026-12-26",
@@ -8103,20 +8145,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rfc519349f3",
-   "org": "Boksen",
-   "date": "2026-12-26",
-   "ts": 1798270010.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/gervonta-davis-on-jake-paul-loss/",
-   "title": "Gervonta Davis sums up Jake Paul’s KO defeat to Cedric Doumbe",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "ra23ff0be12",
    "org": "ONE",
    "date": "2026-12-26",
@@ -8129,20 +8157,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "re04b7bf58c",
-   "org": "Boksen",
-   "date": "2026-12-26",
-   "ts": 1798267033.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/hearn-says-fisher-whyte-could-end-badly/",
-   "title": "Eddie Hearn sees only one winner in Johnny Fisher vs Dillian Whyte: “It could end badly”",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rac67e8f650",
@@ -8167,20 +8181,6 @@
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/rolly-romero-wants-faded-george-kambosos-jr-if-tank-davis-doesnt-take-him-first/",
    "title": "Rolly Romero Wants Faded George Kambosos Jr. If Tank Davis Doesn’t Take Him First",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r47cb9bd65f",
-   "org": "Boksen",
-   "date": "2026-12-25",
-   "ts": 1798230979.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/fury-on-heavy-who-will-be-undisputed/",
-   "title": "Peter Fury says one man will become the next undisputed heavyweight champion: “He’ll go through the others”",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
