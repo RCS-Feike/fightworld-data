@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-26T08:08:41+00:00",
+ "at": "2026-12-26T09:19:51+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-26T08:08:41+00:00",
-  "cards": "2026-12-26T06:28:34+00:00",
+  "news": "2026-12-26T09:19:51+00:00",
+  "cards": "2026-12-26T08:22:54+00:00",
   "events": "2026-12-26T00:17:23+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8033,6 +8033,20 @@
  },
  "news": [
   {
+   "id": "r874f647821",
+   "org": "Boksen",
+   "date": "2026-12-26",
+   "ts": 1798274925.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/ward-urges-joshua-to-avoid-one-man/",
+   "title": "Andre Ward says Anthony Joshua must avoid one ‘dangerous’ heavyweight: “That’s a dead end”",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "ra0a5460a3d",
    "org": "Boksen",
    "date": "2026-12-26",
@@ -8237,20 +8251,6 @@
    "lang": "en",
    "url": "https://www.boxingscene.com/articles/the-big-boxingscene-quiz-of-2026",
    "title": "The Big BoxingScene Quiz of 2026",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r62044bdcc7",
-   "org": "Boksen",
-   "date": "2026-12-25",
-   "ts": 1798182481.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/lewis-on-the-fight-that-got-away/",
-   "title": "Lennox Lewis reflects on the fight that got away: “He called me a hairdresser”",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
