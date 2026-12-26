@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-26T06:57:14+00:00",
+ "at": "2026-12-26T08:08:41+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-26T06:57:14+00:00",
+  "news": "2026-12-26T08:08:41+00:00",
   "cards": "2026-12-26T06:28:34+00:00",
   "events": "2026-12-26T00:17:23+00:00"
  },
@@ -8033,6 +8033,34 @@
  },
  "news": [
   {
+   "id": "ra0a5460a3d",
+   "org": "Boksen",
+   "date": "2026-12-26",
+   "ts": 1798272000.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/who-will-rule-the-heavyweight-division-at-the-end-of-2027",
+   "title": "Who will rule the heavyweight division at the end of 2027?",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rfc519349f3",
+   "org": "Boksen",
+   "date": "2026-12-26",
+   "ts": 1798270010.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/gervonta-davis-on-jake-paul-loss/",
+   "title": "Gervonta Davis sums up Jake Paul’s KO defeat to Cedric Doumbe",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "ra23ff0be12",
    "org": "ONE",
    "date": "2026-12-26",
@@ -8341,20 +8369,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "raa70988e0d",
-   "org": "Boksen",
-   "date": "2026-12-24",
-   "ts": 1798145147.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/tamm-thibeault-and-skye-nicolson-defend-titles-in-dubai",
-   "title": "Tamm Thibeault and Skye Nicolson defend titles in Dubai",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r4d50fd2b92",
    "org": "Boksen",
    "date": "2026-12-24",
@@ -8433,20 +8447,6 @@
    "lang": "en",
    "url": "https://fightnews.com/203337-2/203337",
    "title": "Sandstrom Defends The WBA Interim Flyweight Title January 23",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r7935a8daa1",
-   "org": "Boksen",
-   "date": "2026-12-24",
-   "ts": 1798116737.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/terence-crawford-world-title-fight/",
-   "title": "Terence Crawford offered world title fight in the one division he skipped: “I’m ready”",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
