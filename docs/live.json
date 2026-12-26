@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-26T05:45:50+00:00",
+ "at": "2026-12-26T06:57:14+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-26T05:45:50+00:00",
-  "cards": "2026-12-26T03:23:02+00:00",
+  "news": "2026-12-26T06:57:14+00:00",
+  "cards": "2026-12-26T06:28:34+00:00",
   "events": "2026-12-26T00:17:23+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8033,6 +8033,34 @@
  },
  "news": [
   {
+   "id": "ra23ff0be12",
+   "org": "ONE",
+   "date": "2026-12-26",
+   "ts": 1798267065.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/vladimir-kuzmin-battles-yi-yuxuan-liu-mengyang-welcomes-andre-martins-at-the-inner-circle-45/",
+   "title": "Vladimir Kuzmin Battles Yi Yuxuan, Liu Mengyang Welcomes Andre Martins At The Inner Circle 45",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "re04b7bf58c",
+   "org": "Boksen",
+   "date": "2026-12-26",
+   "ts": 1798267033.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/hearn-says-fisher-whyte-could-end-badly/",
+   "title": "Eddie Hearn sees only one winner in Johnny Fisher vs Dillian Whyte: “It could end badly”",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rac67e8f650",
    "org": "Boksen",
    "date": "2026-12-26",
@@ -8425,20 +8453,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "red46f340b0",
-   "org": "Boksen",
-   "date": "2026-12-24",
-   "ts": 1798113790.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/nelson-picks-winner-in-eubank-vs-brook/",
-   "title": "Johnny Nelson sums up Kell Brook’s chances of beating Chris Eubank Jr at 168lbs after 5 years out",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r2ade9d1b42",
    "org": "Boksen",
    "date": "2026-12-24",
@@ -8605,20 +8619,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r7658ce445f",
-   "org": "ONE",
-   "date": "2026-12-23",
-   "ts": 1798009319.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/jake-peacock-re-signs-with-one-championship/",
-   "title": "Jake Peacock Re-Signs With ONE Championship",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r950898a589",
