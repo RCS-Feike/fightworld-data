@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-26T14:05:40+00:00",
+ "at": "2026-12-26T16:28:25+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-26T14:05:40+00:00",
-  "cards": "2026-12-26T12:39:52+00:00",
+  "news": "2026-12-26T16:28:25+00:00",
+  "cards": "2026-12-26T15:45:41+00:00",
   "events": "2026-12-26T00:17:23+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8033,6 +8033,20 @@
  },
  "news": [
   {
+   "id": "rea34b142f8",
+   "org": "Boksen",
+   "date": "2026-12-26",
+   "ts": 1798300800.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/zuffa-boxing-biggest-upsets-2026",
+   "title": "Zuffa Boxing | Biggest Upsets Of 2026",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r9617bf7f3b",
    "org": "Boksen",
    "date": "2026-12-26",
@@ -8647,20 +8661,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r4d852da4ff",
-   "org": "Boksen",
-   "date": "2026-12-22",
-   "ts": 1797965836.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/zuffa-boxing-top-5-fastest-kos-2026",
-   "title": "Zuffa Boxing | Top 5 Fastest KOs of 2026",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r19520f9bd2",
