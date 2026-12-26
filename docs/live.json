@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-26T12:54:04+00:00",
+ "at": "2026-12-26T14:05:40+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-26T12:54:04+00:00",
+  "news": "2026-12-26T14:05:40+00:00",
   "cards": "2026-12-26T12:39:52+00:00",
   "events": "2026-12-26T00:17:23+00:00"
  },
@@ -8033,6 +8033,20 @@
  },
  "news": [
   {
+   "id": "r9617bf7f3b",
+   "org": "Boksen",
+   "date": "2026-12-26",
+   "ts": 1798290152.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/jake-paul-broken-promise-ksi-face-off/",
+   "title": "Jake Paul’s Broken Promise and a Bizarre Post-KO Face-Off",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r1bbd6db5c1",
    "org": "Boksen",
    "date": "2026-12-26",
@@ -8535,20 +8549,6 @@
    "img": "img/58161b55df42.jpg",
    "cred": "Familydestinationsguide.com Images · CC BY 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Orlando_Skyline_-_Illustration.jpg"
-  },
-  {
-   "id": "ra9bf073938",
-   "org": "Boksen",
-   "date": "2026-12-23",
-   "ts": 1798054813.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/david-benavidez-opetaia-usyk-joshua/",
-   "title": "David Benavidez Could Face Opetaia, Usyk and Joshua in a Year",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rc0e7aea8da",
