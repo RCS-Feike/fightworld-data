@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-26T10:31:09+00:00",
+ "at": "2026-12-26T11:42:34+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-26T10:31:09+00:00",
+  "news": "2026-12-26T11:42:34+00:00",
   "cards": "2026-12-26T09:34:10+00:00",
   "events": "2026-12-26T00:17:23+00:00"
  },
@@ -8033,6 +8033,20 @@
  },
  "news": [
   {
+   "id": "ra3eaece2fe",
+   "org": "Boksen",
+   "date": "2026-12-26",
+   "ts": 1798282800.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/galal-yafai-reveals-lasting-damage-from-francisco-rodriguez-fight",
+   "title": "Galal Yafai reveals lasting damage from Francisco Rodriguez fight",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r348ecd6ba8",
    "org": "Boksen",
    "date": "2026-12-26",
@@ -8336,20 +8350,6 @@
    "url": "https://www.boxingscene.com/articles/chantelle-cameron-outpoints-mikaela-mayer-to-retain-world-titles",
    "title": "Chantelle Cameron outpoints Mikaela Mayer to retain world titles",
    "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r8adbb15465",
-   "org": "Boksen",
-   "date": "2026-12-24",
-   "ts": 1798152800.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/mizuki-hiruta-steals-christmas-and-yokasta-valle-cruises",
-   "title": "Mizuki Hiruta 'steals Christmas' and Yokasta Valle cruises",
-   "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
