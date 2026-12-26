@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-26T16:28:25+00:00",
+ "at": "2026-12-26T17:39:43+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-26T16:28:25+00:00",
+  "news": "2026-12-26T17:39:43+00:00",
   "cards": "2026-12-26T15:45:41+00:00",
   "events": "2026-12-26T00:17:23+00:00"
  },
@@ -8033,6 +8033,34 @@
  },
  "news": [
   {
+   "id": "r271df8cd67",
+   "org": "Boksen",
+   "date": "2026-12-26",
+   "ts": 1798304341.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/champion-wants-to-beat-canelo-and-bivol/",
+   "title": "World champion KO artist wants to beat Canelo Alvarez and then ‘go straight for Bivol’",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r99f3428cc8",
+   "org": "ONE",
+   "date": "2026-12-26",
+   "ts": 1798302502.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/its-just-a-matter-of-time-olivia-bahsous-targets-unbeaten-rivals-and-atomweight-gold-in-2027/",
+   "title": "‘It’s Just A Matter Of Time’ – Olivia Bahsous Targets Unbeaten Rivals And Atomweight Gold In 2027",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "rea34b142f8",
    "org": "Boksen",
    "date": "2026-12-26",
@@ -8139,20 +8167,6 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/shields-predicts-usyk-vs-benavidez/",
    "title": "Claressa Shields names the man to spoil David Benavidez’s undefeated record",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r874f647821",
-   "org": "Boksen",
-   "date": "2026-12-26",
-   "ts": 1798274925.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/ward-urges-joshua-to-avoid-one-man/",
-   "title": "Andre Ward says Anthony Joshua must avoid one ‘dangerous’ heavyweight: “That’s a dead end”",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8591,20 +8605,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "re8cc9de45a",
-   "org": "ONE",
-   "date": "2026-12-23",
-   "ts": 1798044372.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/ben-tynan-vs-marlon-godoy-heavyweight-mma-clash-headlines-one-fight-night-51-five-more-bouts-confirmed/",
-   "title": "Ben Tynan Vs. Marlon Godoy Heavyweight MMA Clash Headlines ONE Fight Night 51, Five More Bouts Confirmed",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "ra4008933f4",
