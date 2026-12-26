@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-26T02:11:34+00:00",
+ "at": "2026-12-26T04:34:14+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-26T02:11:34+00:00",
-  "cards": "2026-12-26T02:11:34+00:00",
+  "news": "2026-12-26T04:34:14+00:00",
+  "cards": "2026-12-26T03:23:02+00:00",
   "events": "2026-12-26T00:17:23+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8033,6 +8033,20 @@
  },
  "news": [
   {
+   "id": "rac67e8f650",
+   "org": "Boksen",
+   "date": "2026-12-26",
+   "ts": 1798257079.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/former-world-champ-paul-spadafora-injured-in-las-vegas-motorcycle-crash/",
+   "title": "Former World Champ Paul Spadafora Injured In Las Vegas Motorcycle Crash",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r36e3abc26d",
    "org": "Boksen",
    "date": "2026-12-26",
@@ -8237,20 +8251,6 @@
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/jake-paul-vs-cedric-doumbe-full-undercard-results-cameron-tops-mayer-hiruta-stops-silva-nicolson-dominates/",
    "title": "Jake Paul vs. Cedric Doumbe Full Undercard Results: Cameron Tops Mayer, Hiruta Stops Silva, Nicolson Dominates",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r968ae0cc98",
-   "org": "Boksen",
-   "date": "2026-12-24",
-   "ts": 1798154193.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/cedric-doumbe-knocks-out-jake-paul-in-sixth/",
-   "title": "Cédric Doumbé Knocks Out Jake Paul in Sixth",
    "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8747,20 +8747,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
   },
   {
-   "id": "r9b7f0d2a84",
-   "org": "Boksen",
-   "date": "2026-12-25",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-commentary-opinion/121472/boxing-mailbag-giving-gifts-to-fighters-covering-up-santas-infidelity-and-more",
-   "title": "Boxing Mailbag: Giving gifts to fighters, covering up Santa’s infidelity, and more!",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r01b5480025",
    "org": "Boksen",
    "date": "2026-12-24",
@@ -8825,6 +8811,20 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-news/121449/edgar-berlanga-set-to-face-connor-coyle-january-29-boxing-news-2026",
    "title": "Edgar Berlanga set to face Connor Coyle, January 29",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rffa85c9588",
+   "org": "Boksen",
+   "date": "2026-12-20",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-schedule/121437/how-to-watch-jake-paul-doumbe-mayer-cameron-nicholson-valle-streaming-tv-schedule-boxing-news-2026",
+   "title": "Jake Paul, Cameron-Mayer 2, Skye Nicholson, Yoka Valle, and more: Boxing schedule and previews for December 24, 2026",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
