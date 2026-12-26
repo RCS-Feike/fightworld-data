@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-26T09:19:51+00:00",
+ "at": "2026-12-26T10:31:09+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-26T09:19:51+00:00",
-  "cards": "2026-12-26T08:22:54+00:00",
+  "news": "2026-12-26T10:31:09+00:00",
+  "cards": "2026-12-26T09:34:10+00:00",
   "events": "2026-12-26T00:17:23+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8033,6 +8033,34 @@
  },
  "news": [
   {
+   "id": "r348ecd6ba8",
+   "org": "Boksen",
+   "date": "2026-12-26",
+   "ts": 1798280991.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/bradley-on-carrington-chances-vs-inoue/",
+   "title": "Tim Bradley sums up Bruce Carrington’s chances of becoming the first to beat Naoya Inoue",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "re7a98f5dfe",
+   "org": "Boksen",
+   "date": "2026-12-26",
+   "ts": 1798280102.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/shields-predicts-usyk-vs-benavidez/",
+   "title": "Claressa Shields names the man to spoil David Benavidez’s undefeated record",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r874f647821",
    "org": "Boksen",
    "date": "2026-12-26",
@@ -8210,34 +8238,6 @@
    "url": "https://www.boxingscene.com/articles/its-in-dazns-best-interest-to-make-the-best-possible-bouts",
    "title": "It's in DAZN's best interest to make the best possible bouts",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r35c8df9691",
-   "org": "Boksen",
-   "date": "2026-12-25",
-   "ts": 1798188577.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/carl-froch-predicts-dubois-vs-parker/",
-   "title": "Carl Froch predicts Daniel Dubois vs Joseph Parker: “It’s not a bad fight”",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r4074cd2cbe",
-   "org": "Boksen",
-   "date": "2026-12-25",
-   "ts": 1798188536.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/robert-garcia-on-if-joshua-should-retire/",
-   "title": "Former Joshua trainer Robert Garcia delivers verdict on whether AJ should retire after Fury win",
-   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
