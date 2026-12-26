@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-26T01:00:06+00:00",
+ "at": "2026-12-26T02:11:34+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-26T01:00:06+00:00",
-  "cards": "2026-12-26T00:17:23+00:00",
+  "news": "2026-12-26T02:11:34+00:00",
+  "cards": "2026-12-26T02:11:34+00:00",
   "events": "2026-12-26T00:17:23+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -5551,7 +5551,7 @@
    ],
    "done": false,
    "page": "2026 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-24T19:15:20+00:00"
+   "at": "2026-12-26T02:11:28+00:00"
   },
   "w-bkfc-95-newark-1017": {
    "fights": [
@@ -8033,6 +8033,20 @@
  },
  "news": [
   {
+   "id": "r36e3abc26d",
+   "org": "Boksen",
+   "date": "2026-12-26",
+   "ts": 1798250109.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/rolly-romero-wants-faded-george-kambosos-jr-if-tank-davis-doesnt-take-him-first/",
+   "title": "Rolly Romero Wants Faded George Kambosos Jr. If Tank Davis Doesn’t Take Him First",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r47cb9bd65f",
    "org": "Boksen",
    "date": "2026-12-25",
@@ -8266,20 +8280,6 @@
    "url": "https://www.boxingscene.com/articles/chantelle-cameron-outpoints-mikaela-mayer-to-retain-world-titles",
    "title": "Chantelle Cameron outpoints Mikaela Mayer to retain world titles",
    "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r7390254de4",
-   "org": "Boksen",
-   "date": "2026-12-24",
-   "ts": 1798152954.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/jake-paul-brutally-knocked-out-by-cedric-doumbe-is-it-time-to-stick-to-promoting/",
-   "title": "Jake Paul Agrees To Fight KSI After Brutal Cédric Doumbé Knockout Loss",
-   "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
