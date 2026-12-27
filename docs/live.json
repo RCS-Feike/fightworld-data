@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-27T21:03:00+00:00",
+ "at": "2026-12-27T22:14:12+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-27T21:03:00+00:00",
-  "cards": "2026-12-27T19:37:12+00:00",
+  "news": "2026-12-27T22:14:12+00:00",
+  "cards": "2026-12-27T21:31:26+00:00",
   "events": "2026-12-26T00:17:23+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8033,6 +8033,20 @@
  },
  "news": [
   {
+   "id": "rce6379bc70",
+   "org": "UFC",
+   "date": "2026-12-27",
+   "ts": 1798408297.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/ufc/jorge-masvidal-vows-to-out-violent-mike-perry-in-ufc-337-return-fight-im-gonna-hit-him-with-everything-and-the-kitchen-sink/?utm_source=rss&utm_medium=rss&utm_campaign=jorge-masvidal-vows-to-out-violent-mike-perry-in-ufc-337-return-fight-im-gonna-hit-him-with-everything-and-the-kitchen-sink",
+   "title": "Jorge Masvidal vows to out-violent Mike Perry in UFC 337 return fight: “I’m gonna hit him with everything and the kitchen sink”",
+   "spoiler": false,
+   "img": "img/58161b55df42.jpg",
+   "cred": "Familydestinationsguide.com Images · CC BY 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Orlando_Skyline_-_Illustration.jpg"
+  },
+  {
    "id": "rd43ab42d3d",
    "org": "Boksen",
    "date": "2026-12-27",
@@ -8633,20 +8647,6 @@
    "img": "img/58161b55df42.jpg",
    "cred": "Familydestinationsguide.com Images · CC BY 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Orlando_Skyline_-_Illustration.jpg"
-  },
-  {
-   "id": "rc0e7aea8da",
-   "org": "UFC",
-   "date": "2026-12-23",
-   "ts": 1798052502.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/ufc/mike-perry-must-be-in-consideration-for-conor-mcgregors-potential-farewell-fight-says-ex-ufc-contender/?utm_source=rss&utm_medium=rss&utm_campaign=mike-perry-must-be-in-consideration-for-conor-mcgregors-potential-farewell-fight-says-ex-ufc-contender",
-   "title": "Mike Perry must be in consideration for Conor McGregor’s potential farewell fight, says ex-UFC contender",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
    "id": "rc0efc6d982",
