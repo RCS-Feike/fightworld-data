@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-27T07:56:40+00:00",
+ "at": "2026-12-27T09:08:04+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-27T07:56:40+00:00",
-  "cards": "2026-12-27T07:13:39+00:00",
+  "news": "2026-12-27T09:08:04+00:00",
+  "cards": "2026-12-27T09:08:04+00:00",
   "events": "2026-12-26T00:17:23+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -5551,7 +5551,7 @@
    ],
    "done": false,
    "page": "2026 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-26T02:11:28+00:00"
+   "at": "2026-12-27T09:07:41+00:00"
   },
   "w-bkfc-95-newark-1017": {
    "fights": [
@@ -8033,6 +8033,20 @@
  },
  "news": [
   {
+   "id": "rb1d11823d4",
+   "org": "Boksen",
+   "date": "2026-12-27",
+   "ts": 1798358400.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/oleksandr-usyk-would-risk-it-all-with-return-to-cruiserweight",
+   "title": "Oleksandr Usyk would risk it all with return to cruiserweight",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r679f307c56",
    "org": "ONE",
    "date": "2026-12-27",
@@ -8419,20 +8433,6 @@
    "lang": "en",
    "url": "https://www.boxingscene.com/articles/cedric-doumbe-finishes-jake-paul-with-one-punch-knockout",
    "title": "Cedric Doumbe finishes Jake Paul with one-punch knockout",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rc1ada48d7b",
-   "org": "Boksen",
-   "date": "2026-12-24",
-   "ts": 1798153334.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/chantelle-cameron-outpoints-mikaela-mayer-to-retain-world-titles",
-   "title": "Chantelle Cameron outpoints Mikaela Mayer to retain world titles",
    "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
