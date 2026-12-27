@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-27T22:14:12+00:00",
+ "at": "2026-12-27T23:25:36+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-27T22:14:12+00:00",
-  "cards": "2026-12-27T21:31:26+00:00",
+  "news": "2026-12-27T23:25:36+00:00",
+  "cards": "2026-12-27T22:42:53+00:00",
   "events": "2026-12-26T00:17:23+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8033,6 +8033,20 @@
  },
  "news": [
   {
+   "id": "r0ffecef051",
+   "org": "Boksen",
+   "date": "2026-12-27",
+   "ts": 1798410595.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/oleksandr-usyk-demands-undisputed-and-big-payday-for-david-benavidez/",
+   "title": "Oleksandr Usyk Demands Undisputed And Big Payday For David Benavidez",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rce6379bc70",
    "org": "UFC",
    "date": "2026-12-27",
@@ -8425,20 +8439,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r36e3abc26d",
-   "org": "Boksen",
-   "date": "2026-12-26",
-   "ts": 1798250109.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/rolly-romero-wants-faded-george-kambosos-jr-if-tank-davis-doesnt-take-him-first/",
-   "title": "Rolly Romero Wants Faded George Kambosos Jr. If Tank Davis Doesn’t Take Him First",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r69dbd5012f",
    "org": "UFC",
    "date": "2026-12-25",
@@ -8747,6 +8747,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
   },
   {
+   "id": "r3941938e1c",
+   "org": "Boksen",
+   "date": "2026-12-27",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-schedule/121479/how-to-watch-classic-fights-recommendation-boxing-great-fights-streaming-tv-schedule-boxing-news-2027",
+   "title": "Great fights to watch in a week with no live shows: Boxing schedule and previews for the week of January 1, 2027",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r9b7f0d2a84",
    "org": "Boksen",
    "date": "2026-12-25",
@@ -8811,20 +8825,6 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-news/121453/chris-eubank-jr-vs-kell-brook-official-for-march-6th-on-dazn",
    "title": "Chris Eubank Jr vs Kell Brook official for March 6th on DAZN",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r5c09e7f260",
-   "org": "Boksen",
-   "date": "2026-12-21",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121449/edgar-berlanga-set-to-face-connor-coyle-january-29-boxing-news-2026",
-   "title": "Edgar Berlanga set to face Connor Coyle, January 29",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
