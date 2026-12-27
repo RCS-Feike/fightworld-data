@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-27T18:40:07+00:00",
+ "at": "2026-12-27T19:51:47+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-27T18:40:07+00:00",
-  "cards": "2026-12-27T16:31:16+00:00",
+  "news": "2026-12-27T19:51:47+00:00",
+  "cards": "2026-12-27T19:37:12+00:00",
   "events": "2026-12-26T00:17:23+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8033,6 +8033,62 @@
  },
  "news": [
   {
+   "id": "rd43ab42d3d",
+   "org": "Boksen",
+   "date": "2026-12-27",
+   "ts": 1798399746.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/ex-champ-says-he-will-embarrass-davis/",
+   "title": "Former world champion says he’ll ’embarrass’ Gervonta Davis in comeback fight: “Sign the contract”",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r15197cc8d0",
+   "org": "Boksen",
+   "date": "2026-12-27",
+   "ts": 1798399037.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/khan-on-brook-chances-eubank/",
+   "title": "Amir Khan sums up Kell Brook’s chances of beating Chris Eubank Jr five years after their fight",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r162714e148",
+   "org": "UFC",
+   "date": "2026-12-27",
+   "ts": 1798398797.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/boxing-news/ksi-picked-the-perfect-time-to-start-building-jake-paul-fight-after-stunning-ko-says-former-ufc-contender/?utm_source=rss&utm_medium=rss&utm_campaign=ksi-picked-the-perfect-time-to-start-building-jake-paul-fight-after-stunning-ko-says-former-ufc-contender",
+   "title": "KSI picked the perfect time to start building Jake Paul fight after stunning KO, says former UFC contender",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "ra3732257e4",
+   "org": "Boksen",
+   "date": "2026-12-27",
+   "ts": 1798398023.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/errol-spence-calls-jaron-ennis-that-guy/",
+   "title": "Errol Spence Calls Jaron Ennis “That Guy”",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r342d15aec9",
    "org": "UFC",
    "date": "2026-12-27",
@@ -8117,20 +8173,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rb2e1656567",
-   "org": "Boksen",
-   "date": "2026-12-27",
-   "ts": 1798362464.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/usyk-on-if-he-would-face-joshua-again/",
-   "title": "Usyk addresses the possibility of Anthony Joshua trilogy following Tyson Fury win",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rb1d11823d4",
    "org": "Boksen",
    "date": "2026-12-27",
@@ -8196,20 +8238,6 @@
    "url": "https://www.boxingnews24.com/2026/12/devin-haney-going-undisputed-at-147-wont-move-ppv-numbers/",
    "title": "Devin Haney Going Undisputed At 147 Won’t Move PPV Numbers",
    "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "ra136eb8e8c",
-   "org": "Boksen",
-   "date": "2026-12-26",
-   "ts": 1798318492.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/champ-on-wilder-team-letting-him-fight/",
-   "title": "Former world champion says Deontay Wilder’s team should be in jail for allowing him to fight",
-   "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
@@ -8321,20 +8349,6 @@
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/rolly-romero-wants-faded-george-kambosos-jr-if-tank-davis-doesnt-take-him-first/",
    "title": "Rolly Romero Wants Faded George Kambosos Jr. If Tank Davis Doesn’t Take Him First",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r70c2203d8b",
-   "org": "Boksen",
-   "date": "2026-12-25",
-   "ts": 1798228287.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/age-means-nothing-canelo-looks-older-than-43-year-old-erislandy-lara/",
-   "title": "Age Means Nothing: Canelo Looks Older Than 43 Year Old Erislandy Lara",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8563,20 +8577,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "re2ad320f12",
-   "org": "UFC",
-   "date": "2026-12-23",
-   "ts": 1798027416.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/merab-dvalishvili/merab-dvalishvili-reveals-possible-next-opponent-for-his-ufc-return/?utm_source=rss&utm_medium=rss&utm_campaign=merab-dvalishvili-reveals-possible-next-opponent-for-his-ufc-return",
-   "title": "Merab Dvalishvili reveals possible next opponent for his UFC return",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
    "id": "r950898a589",
