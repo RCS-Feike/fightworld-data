@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-27T10:19:42+00:00",
+ "at": "2026-12-27T11:31:37+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-27T10:19:42+00:00",
+  "news": "2026-12-27T11:31:37+00:00",
   "cards": "2026-12-27T10:19:42+00:00",
   "events": "2026-12-26T00:17:23+00:00"
  },
@@ -8033,6 +8033,20 @@
  },
  "news": [
   {
+   "id": "r4401f4eb1a",
+   "org": "Boksen",
+   "date": "2026-12-27",
+   "ts": 1798367221.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/whyte-on-fury-performacne-joshua/",
+   "title": "Dillian Whyte sums up Tyson Fury’s performance in defeat to Anthony Joshua having faced both men",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r3c857101b7",
    "org": "Boksen",
    "date": "2026-12-27",
@@ -8041,20 +8055,6 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/warren-verdict-on-eubank-jr-vs-brook/",
    "title": "Frank Warren delivers honest verdict on Kell Brook making a comeback to fight Chris Eubank Jr at 168lbs",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r6d6dfe76fa",
-   "org": "Boksen",
-   "date": "2026-12-27",
-   "ts": 1798366106.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/wbn-fighter-of-the-year-2026-nominees/",
-   "title": "Ryan Garcia, David Benavidez on WBN Fighter of the Year 2026 List",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8173,20 +8173,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r3cd9fa1b86",
-   "org": "Boksen",
-   "date": "2026-12-26",
-   "ts": 1798310796.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/mike-tyson-wild-night-buster-douglas/",
-   "title": "Mike Tyson’s Wild Night Before Buster Douglas Shock KO",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r6768df0e27",
    "org": "Boksen",
    "date": "2026-12-26",
@@ -8238,34 +8224,6 @@
    "url": "https://www.ufc.com/news/zuffa-boxing-biggest-upsets-2026",
    "title": "Zuffa Boxing | Biggest Upsets Of 2026",
    "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r9617bf7f3b",
-   "org": "Boksen",
-   "date": "2026-12-26",
-   "ts": 1798290152.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/jake-paul-broken-promise-ksi-face-off/",
-   "title": "Jake Paul’s Broken Promise and a Bizarre Post-KO Face-Off",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r1bbd6db5c1",
-   "org": "Boksen",
-   "date": "2026-12-26",
-   "ts": 1798288044.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/lewis-on-problem-fury-had-vs-joshua/",
-   "title": "Lennox Lewis exposes the major issue Tyson Fury had going into Anthony Joshua fight",
-   "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
@@ -8425,20 +8383,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "r1731010dcc",
-   "org": "Boksen",
-   "date": "2026-12-25",
-   "ts": 1798159394.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/merry-christmas-from-world-boxing-news/",
-   "title": "Merry Christmas from World Boxing News",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rf5048faea9",
    "org": "Boksen",
    "date": "2026-12-24",
@@ -8465,20 +8409,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r4d50fd2b92",
-   "org": "Boksen",
-   "date": "2026-12-24",
-   "ts": 1798139237.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/eddie-hearn-dazn-boxing-nightmare/",
-   "title": "Eddie Hearn’s Worst Boxing Nightmare Sits on the Boardroom Table",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r329d362808",
@@ -8517,20 +8447,6 @@
    "lang": "en",
    "url": "https://fightnews.com/christmas-gift-alexis-arguellos-boxing-lesson-with-joe-koizumi/203342",
    "title": "Christmas Gift: Alexis Arguello‘s Boxing Lesson With Joe Koizumi",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rfa0ec016b5",
-   "org": "Boksen",
-   "date": "2026-12-24",
-   "ts": 1798125027.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/adrien-broner-comeback-weight/",
-   "title": "Adrien Broner Told to Change Contract After Weighing 183 Pounds",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
