@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-27T12:42:50+00:00",
+ "at": "2026-12-27T15:05:33+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-27T12:42:50+00:00",
-  "cards": "2026-12-27T10:19:42+00:00",
+  "news": "2026-12-27T15:05:33+00:00",
+  "cards": "2026-12-27T13:25:28+00:00",
   "events": "2026-12-26T00:17:23+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8033,6 +8033,34 @@
  },
  "news": [
   {
+   "id": "re64136c732",
+   "org": "Boksen",
+   "date": "2026-12-27",
+   "ts": 1798380355.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/morales-on-the-2026-fighter-of-the-year/",
+   "title": "Erik Morales weighs in on the 2026 Fighter of the Year debate",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r6e315689ac",
+   "org": "Boksen",
+   "date": "2026-12-27",
+   "ts": 1798380274.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/joshua-on-calls-for-him-to-retire/",
+   "title": "Anthony Joshua has final say on calls for him to retire",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r28c94aa2b2",
    "org": "Boksen",
    "date": "2026-12-27",
@@ -8187,20 +8215,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "ra8bb34e6b5",
-   "org": "Boksen",
-   "date": "2026-12-26",
-   "ts": 1798318455.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/carrington-on-tyson-motivation-for-inoue/",
-   "title": "Bruce Carrington reveals Mike Tyson motivation for Naoya Inoue clash",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r3cd9fa1b86",
    "org": "Boksen",
    "date": "2026-12-26",
@@ -8224,20 +8238,6 @@
    "url": "https://www.boxingnews24.com/2026/12/at-34-and-coming-off-eye-surgery-galal-yafai-is-being-fed-to-sergio-mendoza-cordova/",
    "title": "At 34 And Coming Off Eye Surgery, Galal Yafai Is Being Fed To Sergio Mendoza Cordova",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r271df8cd67",
-   "org": "Boksen",
-   "date": "2026-12-26",
-   "ts": 1798304341.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/champion-wants-to-beat-canelo-and-bivol/",
-   "title": "World champion KO artist wants to beat Canelo Alvarez and then ‘go straight for Bivol’",
-   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
