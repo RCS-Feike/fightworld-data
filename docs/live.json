@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-27T17:28:27+00:00",
+ "at": "2026-12-27T18:40:07+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-27T17:28:27+00:00",
+  "news": "2026-12-27T18:40:07+00:00",
   "cards": "2026-12-27T16:31:16+00:00",
   "events": "2026-12-26T00:17:23+00:00"
  },
@@ -8033,6 +8033,20 @@
  },
  "news": [
   {
+   "id": "r342d15aec9",
+   "org": "UFC",
+   "date": "2026-12-27",
+   "ts": 1798396780.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/michael-morales-is-destined-for-gold-but-carlos-prates-vows-it-wont-happen-at-ufc-336-not-the-30th-of-january/?utm_source=rss&utm_medium=rss&utm_campaign=michael-morales-is-destined-for-gold-but-carlos-prates-vows-it-wont-happen-at-ufc-336-not-the-30th-of-january",
+   "title": "Michael Morales is destined for gold, but Carlos Prates vows it won’t happen at UFC 336: “Not the 30th of January”",
+   "spoiler": true,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
    "id": "r27ab23f33c",
    "org": "Boksen",
    "date": "2026-12-27",
@@ -8041,20 +8055,6 @@
    "lang": "en",
    "url": "https://www.ufc.com/news/zuffa-boxing-best-knockouts-2026",
    "title": "Zuffa Boxing | Best Knockouts Of 2026",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r7a3cda0cde",
-   "org": "Boksen",
-   "date": "2026-12-27",
-   "ts": 1798387368.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/dazn-boxing-disney-plus/",
-   "title": "To Disney+ and Beyond: A Whole New World for DAZN Boxing",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8089,20 +8089,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r28c94aa2b2",
-   "org": "Boksen",
-   "date": "2026-12-27",
-   "ts": 1798373702.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/ryan-garcia-devin-haney-undisputed-block/",
-   "title": "Ryan Garcia vs Devin Haney Rematch Hit With Undisputed Roadblock",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r4401f4eb1a",
    "org": "Boksen",
    "date": "2026-12-27",
@@ -8125,20 +8111,6 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/warren-verdict-on-eubank-jr-vs-brook/",
    "title": "Frank Warren delivers honest verdict on Kell Brook making a comeback to fight Chris Eubank Jr at 168lbs",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r6d6dfe76fa",
-   "org": "Boksen",
-   "date": "2026-12-27",
-   "ts": 1798366106.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/wbn-fighter-of-the-year-2026-nominees/",
-   "title": "Ryan Garcia, David Benavidez on WBN Fighter of the Year 2026 List",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8243,20 +8215,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r3cd9fa1b86",
-   "org": "Boksen",
-   "date": "2026-12-26",
-   "ts": 1798310796.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/mike-tyson-wild-night-buster-douglas/",
-   "title": "Mike Tyson’s Wild Night Before Buster Douglas Shock KO",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r6768df0e27",
    "org": "Boksen",
    "date": "2026-12-26",
@@ -8294,20 +8252,6 @@
    "url": "https://www.ufc.com/news/zuffa-boxing-biggest-upsets-2026",
    "title": "Zuffa Boxing | Biggest Upsets Of 2026",
    "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r9617bf7f3b",
-   "org": "Boksen",
-   "date": "2026-12-26",
-   "ts": 1798290152.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/jake-paul-broken-promise-ksi-face-off/",
-   "title": "Jake Paul’s Broken Promise and a Bizarre Post-KO Face-Off",
-   "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
@@ -8465,20 +8409,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r1731010dcc",
-   "org": "Boksen",
-   "date": "2026-12-25",
-   "ts": 1798159394.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/merry-christmas-from-world-boxing-news/",
-   "title": "Merry Christmas from World Boxing News",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rf5048faea9",
@@ -8661,20 +8591,6 @@
    "img": "img/2e8ddd576c75.jpg",
    "cred": "Dmoore5556 · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Seminole_Hard_Rock_Hotel_%26_Casino_Hollywood_2_(June_2019).jpg"
-  },
-  {
-   "id": "raf68a97cae",
-   "org": "UFC",
-   "date": "2026-12-22",
-   "ts": 1797975782.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/ciryl-gane/ciryl-gane-josh-hokit-referee-breaks-silence-ufc-334-eye-poke/?utm_source=rss&utm_medium=rss&utm_campaign=ciryl-gane-josh-hokit-referee-breaks-silence-ufc-334-eye-poke",
-   "title": "Ciryl Gane vs. Josh Hokit referee breaks silence on UFC 334 eye poke controversy",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
    "id": "r19520f9bd2",
