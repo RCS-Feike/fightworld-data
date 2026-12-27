@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-27T05:34:02+00:00",
+ "at": "2026-12-27T06:45:20+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-27T05:34:02+00:00",
+  "news": "2026-12-27T06:45:20+00:00",
   "cards": "2026-12-27T04:08:06+00:00",
   "events": "2026-12-26T00:17:23+00:00"
  },
@@ -8033,6 +8033,20 @@
  },
  "news": [
   {
+   "id": "r6c00485331",
+   "org": "Boksen",
+   "date": "2026-12-27",
+   "ts": 1798351430.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/claressa-shields-goes-quiet-after-tamm-thibeault-callout/",
+   "title": "Claressa Shields Goes Quiet After Tamm Thibeault Callout",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rfc93c85e16",
    "org": "UFC",
    "date": "2026-12-27",
@@ -8325,20 +8339,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r2318015aa9",
-   "org": "Boksen",
-   "date": "2026-12-25",
-   "ts": 1798208240.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/ryan-garcia-flips-on-jake-paul-hours-after-telling-him-to-retire/",
-   "title": "Ryan Garcia Flips On Jake Paul Hours After Telling Him To Retire",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r8c63fa5179",
