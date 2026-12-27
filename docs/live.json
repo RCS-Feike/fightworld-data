@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-27T09:08:04+00:00",
+ "at": "2026-12-27T10:19:42+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-27T09:08:04+00:00",
-  "cards": "2026-12-27T09:08:04+00:00",
+  "news": "2026-12-27T10:19:42+00:00",
+  "cards": "2026-12-27T10:19:42+00:00",
   "events": "2026-12-26T00:17:23+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -2983,7 +2983,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-26T18:51:18+00:00"
+   "at": "2026-12-27T10:19:19+00:00"
   },
   "w-bkfc-fight-night-newcastle-0801": {
    "fights": [
@@ -7225,7 +7225,7 @@
    ],
    "done": false,
    "page": "UFC 336",
-   "at": "2026-12-26T18:51:18+00:00"
+   "at": "2026-12-27T10:19:19+00:00"
   },
   "w-bkfc-98-at-sea-0123": {
    "fights": [
@@ -7323,7 +7323,7 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-26T18:51:18+00:00"
+   "at": "2026-12-27T10:19:19+00:00"
   },
   "w-glory-111-0206": {
    "fights": [
@@ -7487,7 +7487,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-26T18:51:18+00:00"
+   "at": "2026-12-27T10:19:19+00:00"
   }
  },
  "champions": {
@@ -8033,6 +8033,48 @@
  },
  "news": [
   {
+   "id": "r3c857101b7",
+   "org": "Boksen",
+   "date": "2026-12-27",
+   "ts": 1798366474.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/warren-verdict-on-eubank-jr-vs-brook/",
+   "title": "Frank Warren delivers honest verdict on Kell Brook making a comeback to fight Chris Eubank Jr at 168lbs",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r6d6dfe76fa",
+   "org": "Boksen",
+   "date": "2026-12-27",
+   "ts": 1798366106.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/wbn-fighter-of-the-year-2026-nominees/",
+   "title": "Ryan Garcia, David Benavidez on WBN Fighter of the Year 2026 List",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rb2e1656567",
+   "org": "Boksen",
+   "date": "2026-12-27",
+   "ts": 1798362464.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/usyk-on-if-he-would-face-joshua-again/",
+   "title": "Usyk addresses the possibility of Anthony Joshua trilogy following Tyson Fury win",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rb1d11823d4",
    "org": "Boksen",
    "date": "2026-12-27",
@@ -8223,34 +8265,6 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/lewis-on-problem-fury-had-vs-joshua/",
    "title": "Lennox Lewis exposes the major issue Tyson Fury had going into Anthony Joshua fight",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r32292ec1d2",
-   "org": "Boksen",
-   "date": "2026-12-26",
-   "ts": 1798286773.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/pacquiao-on-mayweather-and-crawford/",
-   "title": "Manny Pacquiao compares Floyd Mayweather and Terence Crawford",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r8ed2f32ede",
-   "org": "Boksen",
-   "date": "2026-12-26",
-   "ts": 1798286161.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/calzaghe-offered-return-vs-ex-rival-son/",
-   "title": "Joe Calzaghe was offered big money comeback fight against former opponent’s son",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8531,20 +8545,6 @@
    "lang": "en",
    "url": "https://fightnews.com/203337-2/203337",
    "title": "Sandstrom Defends The WBA Interim Flyweight Title January 23",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r2ade9d1b42",
-   "org": "Boksen",
-   "date": "2026-12-24",
-   "ts": 1798106522.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/dazn-sale-dana-white-boxing/",
-   "title": "Dana White’s DAZN Connection Puts Boxing Rivals on Notice",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
