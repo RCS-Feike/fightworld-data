@@ -1,12 +1,12 @@
 {
  "v": 1,
- "at": "2026-12-28T23:14:38+00:00",
+ "at": "2026-12-28T23:28:42+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
   "news": "2026-12-28T23:14:38+00:00",
-  "cards": "2026-12-28T22:16:46+00:00",
-  "events": "2026-12-26T00:17:23+00:00"
+  "cards": "2026-12-28T23:28:42+00:00",
+  "events": "2026-12-28T23:28:42+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
  "events": [
@@ -1511,12 +1511,12 @@
    "src": "List of UFC events"
   },
   {
-   "id": "w-ufc-fight-night-300-0227",
+   "id": "w-ufc-fight-night-0227",
    "date": "2027-02-27",
    "org": "UFC",
    "orgLabel": "UFC",
    "disc": "MMA",
-   "title": "UFC Fight Night 300",
+   "title": "UFC Fight Night: Fiziev vs. Ribovics",
    "est": "19:00",
    "venue": "Meta Apex",
    "city": "Las Vegas",
@@ -2983,7 +2983,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-27T10:19:19+00:00"
+   "at": "2026-12-28T23:28:41+00:00"
   },
   "w-bkfc-fight-night-newcastle-0801": {
    "fights": [
@@ -7151,23 +7151,23 @@
     {
      "sec": "main",
      "cls": {
+      "c": "H",
+      "w": false
+     },
+     "a": "Gable Steveson",
+     "b": "Terrance Chatman",
+     "awp": "Gable Steveson",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
       "c": "L",
       "w": false
      },
      "a": "Lance Gibson Jr.",
      "b": "Michael Johnson",
      "bwp": "Michael Johnson (fighter)",
-     "role": ""
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "H",
-      "w": false
-     },
-     "a": "Tanner Boser",
-     "b": "José Montanha",
-     "awp": "Tanner Boser",
      "role": ""
     },
     {
@@ -7184,22 +7184,22 @@
     {
      "sec": "main",
      "cls": {
-      "c": "H",
-      "w": false
-     },
-     "a": "Gable Steveson",
-     "b": "Terrance Chatman",
-     "awp": "Gable Steveson",
-     "role": ""
-    },
-    {
-     "sec": "main",
-     "cls": {
       "c": "B",
       "w": false
      },
      "a": "Serhiy Sidey",
      "b": "Louis Lee Scott",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "H",
+      "w": false
+     },
+     "a": "Tanner Boser",
+     "b": "José Montanha",
+     "awp": "Tanner Boser",
      "role": ""
     },
     {
@@ -7225,7 +7225,7 @@
    ],
    "done": false,
    "page": "UFC 336",
-   "at": "2026-12-27T10:19:19+00:00"
+   "at": "2026-12-28T23:28:41+00:00"
   },
   "w-bkfc-98-at-sea-0123": {
    "fights": [
@@ -7323,7 +7323,7 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-27T10:19:19+00:00"
+   "at": "2026-12-28T23:28:41+00:00"
   },
   "w-glory-111-0206": {
    "fights": [
@@ -7483,11 +7483,22 @@
      "a": "Michael Samperi",
      "b": "Romano Bakboord",
      "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 85
+     },
+     "a": "Imad Hadar",
+     "b": "Albert Ugrinčić",
+     "role": ""
     }
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-27T10:19:19+00:00"
+   "at": "2026-12-28T23:28:41+00:00"
   }
  },
  "champions": {
