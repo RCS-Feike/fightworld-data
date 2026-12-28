@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-28T19:39:43+00:00",
+ "at": "2026-12-28T20:51:06+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-28T19:39:43+00:00",
-  "cards": "2026-12-28T17:17:16+00:00",
+  "news": "2026-12-28T20:51:06+00:00",
+  "cards": "2026-12-28T20:22:43+00:00",
   "events": "2026-12-26T00:17:23+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8033,6 +8033,20 @@
  },
  "news": [
   {
+   "id": "rc4b9749ec8",
+   "org": "Boksen",
+   "date": "2026-12-28",
+   "ts": 1798489736.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/zuffa-buying-matchroom-makes-no-sense/",
+   "title": "Zuffa Buying Matchroom Makes No Sense",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rbcfaa73c53",
    "org": "Boksen",
    "date": "2026-12-28",
@@ -8325,20 +8339,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "ra3732257e4",
-   "org": "Boksen",
-   "date": "2026-12-27",
-   "ts": 1798398023.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/errol-spence-calls-jaron-ennis-that-guy/",
-   "title": "Errol Spence Calls Jaron Ennis “That Guy”",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r342d15aec9",
