@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-28T10:08:26+00:00",
+ "at": "2026-12-28T11:19:40+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-28T10:08:26+00:00",
-  "cards": "2026-12-28T09:54:11+00:00",
+  "news": "2026-12-28T11:19:40+00:00",
+  "cards": "2026-12-28T11:05:31+00:00",
   "events": "2026-12-26T00:17:23+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8033,6 +8033,48 @@
  },
  "news": [
   {
+   "id": "rb8479d0826",
+   "org": "Boksen",
+   "date": "2026-12-28",
+   "ts": 1798455634.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/former-joshua-trainer-urges-retirement/",
+   "title": "Former Anthony Joshua trainer urges him to ‘retire like a boss’ after Tyson Fury win",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r6476643bc9",
+   "org": "Boksen",
+   "date": "2026-12-28",
+   "ts": 1798455352.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/usyk-on-jake-paul-cedric-doumbe-ko/",
+   "title": "Oleksandr Usyk sums up why Jake Paul got knocked out by Cedric Doumbe",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rf0edaac91e",
+   "org": "Boksen",
+   "date": "2026-12-28",
+   "ts": 1798454370.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/dillian-whyte-predicts-joshua-vs-miller/",
+   "title": "Dillian Whyte makes KO pick for Anthony Joshua vs Jarrell Miller: “He’ll smash him”",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r9ec3eaaca9",
    "org": "Boksen",
    "date": "2026-12-28",
@@ -8243,34 +8285,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "re64136c732",
-   "org": "Boksen",
-   "date": "2026-12-27",
-   "ts": 1798380355.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/morales-on-the-2026-fighter-of-the-year/",
-   "title": "Erik Morales weighs in on the 2026 Fighter of the Year debate",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r6e315689ac",
-   "org": "Boksen",
-   "date": "2026-12-27",
-   "ts": 1798380274.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/joshua-on-calls-for-him-to-retire/",
-   "title": "Anthony Joshua has final say on calls for him to retire",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r28c94aa2b2",
    "org": "Boksen",
    "date": "2026-12-27",
@@ -8280,20 +8294,6 @@
    "url": "https://www.worldboxingnews.com/ryan-garcia-devin-haney-undisputed-block/",
    "title": "Ryan Garcia vs Devin Haney Rematch Hit With Undisputed Roadblock",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r4401f4eb1a",
-   "org": "Boksen",
-   "date": "2026-12-27",
-   "ts": 1798367221.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/whyte-on-fury-performacne-joshua/",
-   "title": "Dillian Whyte sums up Tyson Fury’s performance in defeat to Anthony Joshua having faced both men",
-   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
