@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-28T14:53:45+00:00",
+ "at": "2026-12-28T16:05:53+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-28T14:53:45+00:00",
-  "cards": "2026-12-28T14:10:56+00:00",
+  "news": "2026-12-28T16:05:53+00:00",
+  "cards": "2026-12-28T16:05:53+00:00",
   "events": "2026-12-26T00:17:23+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -5551,7 +5551,7 @@
    ],
    "done": false,
    "page": "2026 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-27T09:07:41+00:00"
+   "at": "2026-12-28T16:05:33+00:00"
   },
   "w-bkfc-95-newark-1017": {
    "fights": [
@@ -8033,6 +8033,20 @@
  },
  "news": [
   {
+   "id": "r9c1b5b62c5",
+   "org": "Boksen",
+   "date": "2026-12-28",
+   "ts": 1798468653.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/undefeated-nabf-heavyweight-champion-pryce-taylor-positioned-for-2027-run/204701",
+   "title": "Undefeated NABF Heavyweight Champion Pryce Taylor Positioned For 2027 Run",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r18d30098b0",
    "org": "Boksen",
    "date": "2026-12-28",
@@ -8061,20 +8075,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r8d3373bbca",
-   "org": "Boksen",
-   "date": "2026-12-28",
-   "ts": 1798465705.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/floyd-mayweather-cissokho-signing/",
-   "title": "Floyd Mayweather Wanted to Sign WBC #1 Whose Title Shot He Eyed",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r1a03c632f8",
    "org": "Boksen",
    "date": "2026-12-28",
@@ -8083,20 +8083,6 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/tony-bellew-reacts-to-jake-paul-ko/",
    "title": "Tony Bellew sends message to Jake Paul after being brutally knocked out by Cedric Doumbe",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rab838b2474",
-   "org": "Boksen",
-   "date": "2026-12-28",
-   "ts": 1798458847.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/naoya-inoue-weight-carrington/",
-   "title": "Naoya Inoue Bulks Up for Historic Bruce Carrington Title Bid",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8313,48 +8299,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r7a3cda0cde",
-   "org": "Boksen",
-   "date": "2026-12-27",
-   "ts": 1798387368.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/dazn-boxing-disney-plus/",
-   "title": "To Disney+ and Beyond: A Whole New World for DAZN Boxing",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r28c94aa2b2",
-   "org": "Boksen",
-   "date": "2026-12-27",
-   "ts": 1798373702.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/ryan-garcia-devin-haney-undisputed-block/",
-   "title": "Ryan Garcia vs Devin Haney Rematch Hit With Undisputed Roadblock",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r6d6dfe76fa",
-   "org": "Boksen",
-   "date": "2026-12-27",
-   "ts": 1798366106.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/wbn-fighter-of-the-year-2026-nominees/",
-   "title": "Ryan Garcia, David Benavidez on WBN Fighter of the Year 2026 List",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rb1d11823d4",
    "org": "Boksen",
    "date": "2026-12-27",
@@ -8409,20 +8353,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r3cd9fa1b86",
-   "org": "Boksen",
-   "date": "2026-12-26",
-   "ts": 1798310796.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/mike-tyson-wild-night-buster-douglas/",
-   "title": "Mike Tyson’s Wild Night Before Buster Douglas Shock KO",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r99f3428cc8",
@@ -8587,20 +8517,6 @@
    "lang": "en",
    "url": "https://fightnews.com/christmas-gift-alexis-arguellos-boxing-lesson-with-joe-koizumi/203342",
    "title": "Christmas Gift: Alexis Arguello‘s Boxing Lesson With Joe Koizumi",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r2c98359d77",
-   "org": "Boksen",
-   "date": "2026-12-24",
-   "ts": 1798124758.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/203337-2/203337",
-   "title": "Sandstrom Defends The WBA Interim Flyweight Title January 23",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
