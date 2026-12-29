@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-29T19:26:33+00:00",
+ "at": "2026-12-29T20:38:23+00:00",
  "changed": {
   "fighters": "2026-12-29T18:00:16+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-29T19:26:33+00:00",
+  "news": "2026-12-29T20:38:23+00:00",
   "cards": "2026-12-29T18:00:16+00:00",
   "events": "2026-12-29T14:54:34+00:00"
  },
@@ -7989,6 +7989,34 @@
  },
  "news": [
   {
+   "id": "r64cae346ac",
+   "org": "UFC",
+   "date": "2026-12-29",
+   "ts": 1798575697.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/paddy-pimblett/paddy-pimblett-reveals-timeline-for-ufc-return-potential-opponent/?utm_source=rss&utm_medium=rss&utm_campaign=paddy-pimblett-reveals-timeline-for-ufc-return-potential-opponent",
+   "title": "Paddy Pimblett reveals timeline for UFC return, potential opponent",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "r8bc0e4573c",
+   "org": "RIZIN",
+   "date": "2026-12-29",
+   "ts": 1798575442.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/29/ryotaro-ihara-cleared-super-rizin-6/",
+   "title": "Ryotaro Ihara Cleared to Fight at Super RIZIN 6",
+   "spoiler": false,
+   "img": "img/f40fe9ee3f23.jpg",
+   "cred": "KKPCW（Kyu3） · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
+  },
+  {
    "id": "rcfcb19f29b",
    "org": "Boksen",
    "date": "2026-12-29",
@@ -8521,20 +8549,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Orlando_Skyline_-_Illustration.jpg"
   },
   {
-   "id": "r162714e148",
-   "org": "UFC",
-   "date": "2026-12-27",
-   "ts": 1798398797.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/boxing-news/ksi-picked-the-perfect-time-to-start-building-jake-paul-fight-after-stunning-ko-says-former-ufc-contender/?utm_source=rss&utm_medium=rss&utm_campaign=ksi-picked-the-perfect-time-to-start-building-jake-paul-fight-after-stunning-ko-says-former-ufc-contender",
-   "title": "KSI picked the perfect time to start building Jake Paul fight after stunning KO, says former UFC contender",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
    "id": "r27ab23f33c",
    "org": "Boksen",
    "date": "2026-12-27",
@@ -8673,20 +8687,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r15710301f8",
-   "org": "UFC",
-   "date": "2026-12-21",
-   "ts": 1797874062.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/21/jessica-andrade-tina-black-officially-confirmed-ufc-337/",
-   "title": "Jessica Andrade vs. Tina Black Officially Confirmed for UFC 337",
-   "spoiler": false,
-   "img": "img/58161b55df42.jpg",
-   "cred": "Familydestinationsguide.com Images · CC BY 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Orlando_Skyline_-_Illustration.jpg"
   },
   {
    "id": "r3941938e1c",
