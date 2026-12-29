@@ -3,7 +3,7 @@
   "events": "2026-12-29T11:48:44+00:00",
   "cards": "2026-12-29T11:48:45+00:00",
   "results_old": "2026-12-29T10:21:53+00:00",
-  "news": "2026-12-29T11:06:14+00:00",
+  "news": "2026-12-29T12:17:41+00:00",
   "champions": "2026-12-28T13:42:29+00:00",
   "fighters": "2026-12-29T11:48:45+00:00",
   "tickets": "2026-12-28T13:42:29+00:00"
@@ -11,15 +11,29 @@
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-29T11:06:14+00:00",
+  "news": "2026-12-29T12:17:41+00:00",
   "cards": "2026-12-29T11:48:45+00:00",
   "events": "2026-12-29T02:38:39+00:00"
  },
- "last_run": "2026-12-29T12:02:54+00:00",
- "last_changes": [],
+ "last_run": "2026-12-29T12:17:41+00:00",
+ "last_changes": [
+  "news"
+ ],
  "errors": [],
  "log": [
-  "12:02:54 kaarten: 2 op wedstrijddag bekeken, 34 kaarten in totaal",
-  "12:02:54 foto's: 2 bij evenement, 47 standaard, 0 nieuw gezocht"
+  "12:17:22 kaarten: 2 op wedstrijddag bekeken, 34 kaarten in totaal",
+  "12:17:22 news UFC.com: 6",
+  "12:17:23 news ONE Championship: 6",
+  "12:17:23 news Cageside Press: 5",
+  "12:17:23 news Boxing News: 6",
+  "12:17:23 news BoxingScene: 6",
+  "12:17:39 news World Boxing News: ophalen mislukt: https://www.worldboxingnews.net/feed/ (HTTP Error 415: Unsupported Media Type)",
+  "12:17:39 news Boxing News 24: 6",
+  "12:17:39 news Fightnews: 1",
+  "12:17:39 news Combat Press: 2",
+  "12:17:41 news BJPenn.com: 5",
+  "12:17:41 news Bad Left Hook: 6",
+  "12:17:41 foto's: 2 bij evenement, 47 standaard, 0 nieuw gezocht",
+  "12:17:41 live.json bijgewerkt"
  ]
 }
