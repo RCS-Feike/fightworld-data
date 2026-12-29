@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-29T00:15:41+00:00",
+ "at": "2026-12-29T01:26:40+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-29T00:15:41+00:00",
+  "news": "2026-12-29T01:26:40+00:00",
   "cards": "2026-12-28T23:28:42+00:00",
   "events": "2026-12-28T23:28:42+00:00"
  },
@@ -8044,6 +8044,20 @@
  },
  "news": [
   {
+   "id": "rc6ec0ac533",
+   "org": "Boksen",
+   "date": "2026-12-29",
+   "ts": 1798505985.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/zuffa-boxing-best-rounds-year-2026",
+   "title": "Zuffa Boxing | Best Rounds Of The Year 2026",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rb628d97a80",
    "org": "Boksen",
    "date": "2026-12-28",
@@ -8654,20 +8668,6 @@
    "lang": "en",
    "url": "https://www.ufc.com/news/zuffa-boxing-atlantic-city-friday-february-5-live-paramount-plus",
    "title": "Zuffa Boxing Heads To Atlantic City On Friday, February 5 Live On Paramount+",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rc0efc6d982",
-   "org": "Boksen",
-   "date": "2026-12-23",
-   "ts": 1798048601.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/zuffa-boxing-comebacks-year-2026",
-   "title": "Zuffa Boxing | Comebacks Of The Year 2026",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
