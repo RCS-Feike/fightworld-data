@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-29T15:51:49+00:00",
+ "at": "2026-12-29T18:15:01+00:00",
  "changed": {
-  "fighters": "2026-12-24T04:57:40+00:00",
+  "fighters": "2026-12-29T18:00:16+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-29T15:51:49+00:00",
-  "cards": "2026-12-29T14:54:34+00:00",
+  "news": "2026-12-29T18:15:01+00:00",
+  "cards": "2026-12-29T18:00:16+00:00",
   "events": "2026-12-29T14:54:34+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -7989,6 +7989,34 @@
  },
  "news": [
   {
+   "id": "r74e238206e",
+   "org": "UFC",
+   "date": "2026-12-29",
+   "ts": 1798566757.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/brady-hiestand-out-old-new",
+   "title": "Brady Hiestand | Out With The Old, In With The New",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "r7d4c8e0824",
+   "org": "Boksen",
+   "date": "2026-12-29",
+   "ts": 1798566199.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/daniel-dubois-vs-joseph-parker-leads-a-busy-january-2027-boxing-schedule/",
+   "title": "Daniel Dubois vs Joseph Parker Leads A Busy January 2027 Boxing Schedule",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rf16b18927f",
    "org": "Boksen",
    "date": "2026-12-29",
@@ -8059,20 +8087,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rd454793cd7",
-   "org": "Boksen",
-   "date": "2026-12-29",
-   "ts": 1798551386.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/jack-catterall-step-aside-ryan-garcia/",
-   "title": "Ryan Garcia Offered Talks as Jack Catterall Camp Denies Deal",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rbec96c7ae8",
    "org": "Boksen",
    "date": "2026-12-29",
@@ -8095,20 +8109,6 @@
    "lang": "en",
    "url": "https://www.boxingscene.com/articles/david-benavidez-is-the-early-favorite-to-be-2027s-fighter-of-the-year",
    "title": "David Benavidez is the early favorite to be 2027's fighter of the year",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rcb6776d0e2",
-   "org": "Boksen",
-   "date": "2026-12-29",
-   "ts": 1798544661.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/curmel-moton-salita-deal/",
-   "title": "Floyd Mayweather’s 10-0 Protege Curmel Moton Signs Salita Deal",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8367,34 +8367,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r26142050df",
-   "org": "Boksen",
-   "date": "2026-12-28",
-   "ts": 1798479357.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/heavyweight-champions-sons-boxing/",
-   "title": "Three Sons of Heavyweight Champions Continue the Boxing Bloodline",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r6fc29e9667",
-   "org": "Boksen",
-   "date": "2026-12-28",
-   "ts": 1798472534.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/usyk-p4p-top-10-exit/",
-   "title": "Oleksandr Usyk Set to Drop Out of WBN Pound-for-Pound Top 10",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r9c1b5b62c5",
    "org": "Boksen",
    "date": "2026-12-28",
@@ -8423,34 +8395,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r8d3373bbca",
-   "org": "Boksen",
-   "date": "2026-12-28",
-   "ts": 1798465705.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/floyd-mayweather-cissokho-signing/",
-   "title": "Floyd Mayweather Wanted to Sign WBC #1 Whose Title Shot He Eyed",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rab838b2474",
-   "org": "Boksen",
-   "date": "2026-12-28",
-   "ts": 1798458847.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/naoya-inoue-weight-carrington/",
-   "title": "Naoya Inoue Bulks Up for Historic Bruce Carrington Title Bid",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r603a14c092",
    "org": "Boksen",
    "date": "2026-12-28",
@@ -8459,20 +8403,6 @@
    "lang": "en",
    "url": "https://www.boxingscene.com/articles/the-pressure-is-on-dana-white-and-zuffa-boxing-to-deliver-in-2027",
    "title": "The pressure is on Dana White and Zuffa Boxing to deliver in 2027",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r35964f2e9c",
-   "org": "Boksen",
-   "date": "2026-12-28",
-   "ts": 1798437140.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/naoya-inoue-risks-shooting-blanks-against-bruce-carrington-at-126-pounds/",
-   "title": "Naoya Inoue Risks Shooting Blanks Against Bruce Carrington At 126 Pounds",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8617,20 +8547,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "rb7c2373f14",
-   "org": "Boksen",
-   "date": "2026-12-23",
-   "ts": 1798063200.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/zuffa-boxing-atlantic-city-friday-february-5-live-paramount-plus",
-   "title": "Zuffa Boxing Heads To Atlantic City On Friday, February 5 Live On Paramount+",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r950898a589",
