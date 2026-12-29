@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-28T23:28:42+00:00",
+ "at": "2026-12-29T00:15:41+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-28T23:14:38+00:00",
+  "news": "2026-12-29T00:15:41+00:00",
   "cards": "2026-12-28T23:28:42+00:00",
   "events": "2026-12-28T23:28:42+00:00"
  },
@@ -8044,6 +8044,34 @@
  },
  "news": [
   {
+   "id": "rb628d97a80",
+   "org": "Boksen",
+   "date": "2026-12-28",
+   "ts": 1798500554.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/moses-itauma-hits-emergency-button-with-shakur-stevenson-camp/",
+   "title": "Moses Itauma Turns To Shakur Stevenson To Fix Stamina Issues",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r7b70c194f7",
+   "org": "ONE",
+   "date": "2026-12-28",
+   "ts": 1798500541.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/it-was-just-crazy-ubaid-hussain-looks-back-on-a-year-of-giant-leaps-ahead-of-world-title-fight/",
+   "title": "‘It Was Just Crazy’ – Ubaid Hussain Looks Back On A Year Of Giant Leaps Ahead Of World Title Fight",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "r6b4c2d7f51",
    "org": "RIZIN",
    "date": "2026-12-28",
@@ -8100,6 +8128,34 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
+   "id": "r26142050df",
+   "org": "Boksen",
+   "date": "2026-12-28",
+   "ts": 1798479357.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/heavyweight-champions-sons-boxing/",
+   "title": "Three Sons of Heavyweight Champions Continue the Boxing Bloodline",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r6fc29e9667",
+   "org": "Boksen",
+   "date": "2026-12-28",
+   "ts": 1798472534.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/usyk-p4p-top-10-exit/",
+   "title": "Oleksandr Usyk Set to Drop Out of WBN Pound-for-Pound Top 10",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r9c1b5b62c5",
    "org": "Boksen",
    "date": "2026-12-28",
@@ -8142,6 +8198,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
+   "id": "r8d3373bbca",
+   "org": "Boksen",
+   "date": "2026-12-28",
+   "ts": 1798465705.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/floyd-mayweather-cissokho-signing/",
+   "title": "Floyd Mayweather Wanted to Sign WBC #1 Whose Title Shot He Eyed",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r1a03c632f8",
    "org": "Boksen",
    "date": "2026-12-28",
@@ -8150,6 +8220,20 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/tony-bellew-reacts-to-jake-paul-ko/",
    "title": "Tony Bellew sends message to Jake Paul after being brutally knocked out by Cedric Doumbe",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rab838b2474",
+   "org": "Boksen",
+   "date": "2026-12-28",
+   "ts": 1798458847.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/naoya-inoue-weight-carrington/",
+   "title": "Naoya Inoue Bulks Up for Historic Bruce Carrington Title Bid",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8282,20 +8366,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "r0ffecef051",
-   "org": "Boksen",
-   "date": "2026-12-27",
-   "ts": 1798410595.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/oleksandr-usyk-demands-undisputed-and-big-payday-for-david-benavidez/",
-   "title": "Oleksandr Usyk Demands Undisputed And Big Payday For David Benavidez",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rce6379bc70",
    "org": "UFC",
    "date": "2026-12-27",
@@ -8346,6 +8416,34 @@
    "lang": "en",
    "url": "https://www.ufc.com/news/zuffa-boxing-best-knockouts-2026",
    "title": "Zuffa Boxing | Best Knockouts Of 2026",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r7a3cda0cde",
+   "org": "Boksen",
+   "date": "2026-12-27",
+   "ts": 1798387368.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/dazn-boxing-disney-plus/",
+   "title": "To Disney+ and Beyond: A Whole New World for DAZN Boxing",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r28c94aa2b2",
+   "org": "Boksen",
+   "date": "2026-12-27",
+   "ts": 1798373702.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/ryan-garcia-devin-haney-undisputed-block/",
+   "title": "Ryan Garcia vs Devin Haney Rematch Hit With Undisputed Roadblock",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8504,20 +8602,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r87d58571c9",
-   "org": "ONE",
-   "date": "2026-12-25",
-   "ts": 1798166911.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/features/icymi-everything-that-went-down-in-one-championship-in-december-2026/",
-   "title": "ICYMI: Everything That Went Down In ONE Championship In December 2026",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r34905e5108",
