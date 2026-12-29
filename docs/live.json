@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-29T05:26:50+00:00",
+ "at": "2026-12-29T06:38:05+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-29T05:26:50+00:00",
-  "cards": "2026-12-29T04:18:20+00:00",
+  "news": "2026-12-29T06:38:05+00:00",
+  "cards": "2026-12-29T05:41:08+00:00",
   "events": "2026-12-29T02:38:39+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -8029,6 +8029,34 @@
  },
  "news": [
   {
+   "id": "r1e949c1a80",
+   "org": "Boksen",
+   "date": "2026-12-29",
+   "ts": 1798526245.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/filip-hrgovic-mocks-moses-itauma-as-a-fake-philosopher/",
+   "title": "Filip Hrgovic Mocks Moses Itauma As A Fake Philosopher",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rdbcfa3432f",
+   "org": "Boksen",
+   "date": "2026-12-29",
+   "ts": 1798525960.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/amir-khan-on-fury-vs-joshua-fight/",
+   "title": "Amir Khan sums up Tyson Fury’s loss to Anthony Joshua",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rf1ffbe773d",
    "org": "ONE",
    "date": "2026-12-29",
@@ -8351,20 +8379,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r9ec3eaaca9",
-   "org": "Boksen",
-   "date": "2026-12-28",
-   "ts": 1798448227.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/verhoeven-accused-of-dodging-rival/",
-   "title": "Rico Verhoeven accused of dodging heavyweight rival seven months after Usyk fight",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r603a14c092",
    "org": "Boksen",
    "date": "2026-12-28",
@@ -8387,20 +8401,6 @@
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/naoya-inoue-risks-shooting-blanks-against-bruce-carrington-at-126-pounds/",
    "title": "Naoya Inoue Risks Shooting Blanks Against Bruce Carrington At 126 Pounds",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r6567db2987",
-   "org": "Boksen",
-   "date": "2026-12-28",
-   "ts": 1798427240.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/1968-olympian-sammy-goss-dies-at-79/",
-   "title": "1968 Olympian Sammy Goss Dies At 79",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
