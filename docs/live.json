@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-29T02:38:39+00:00",
+ "at": "2026-12-29T03:49:49+00:00",
  "changed": {
   "fighters": "2026-12-24T04:57:40+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-29T02:38:39+00:00",
+  "news": "2026-12-29T03:49:49+00:00",
   "cards": "2026-12-29T02:38:39+00:00",
   "events": "2026-12-29T02:38:39+00:00"
  },
@@ -8029,6 +8029,34 @@
  },
  "news": [
   {
+   "id": "rf02833b239",
+   "org": "UFC",
+   "date": "2026-12-29",
+   "ts": 1798514936.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/28/ufc-vegas-126-rafael-fiziev-esteban-ribovics-headliner/",
+   "title": "UFC Vegas 126 Gets Rafael Fiziev vs. Esteban Ribovics As Headliner",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "r36d512e48a",
+   "org": "ONE",
+   "date": "2026-12-29",
+   "ts": 1798513600.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/features/its-been-a-crazy-ride-how-titus-proctor-found-purpose-family-and-his-place-in-one-championship/",
+   "title": "‘It’s Been A Crazy Ride’ – How Titus Proctor Found Purpose, Family, And His Place In ONE Championship",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "rfa35640da9",
    "org": "Boksen",
    "date": "2026-12-29",
@@ -8589,20 +8617,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "r7ad77c4f11",
-   "org": "ONE",
-   "date": "2026-12-25",
-   "ts": 1798209328.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/asadula-imangazaliev-defends-world-title-against-ubaid-hussain-in-grand-prix-semifinals-at-the-inner-circle-46/",
-   "title": "Asadula Imangazaliev Defends World Title Against Ubaid Hussain In Grand Prix Semifinals At The Inner Circle 46",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
    "id": "r34905e5108",
    "org": "ONE",
    "date": "2026-12-24",
@@ -8629,20 +8643,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r002ed42f0b",
-   "org": "Boksen",
-   "date": "2026-12-24",
-   "ts": 1798125198.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/christmas-gift-alexis-arguellos-boxing-lesson-with-joe-koizumi/203342",
-   "title": "Christmas Gift: Alexis Arguello‘s Boxing Lesson With Joe Koizumi",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rb7c2373f14",
@@ -8713,20 +8713,6 @@
    "img": "img/58161b55df42.jpg",
    "cred": "Familydestinationsguide.com Images · CC BY 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Orlando_Skyline_-_Illustration.jpg"
-  },
-  {
-   "id": "r9586300dbc",
-   "org": "UFC",
-   "date": "2026-12-20",
-   "ts": 1797779477.0,
-   "src": "Cageside Press",
-   "lang": "en",
-   "url": "https://cagesidepress.com/2026/12/20/michal-oleksiejczuk-joins-brother-ufc-cleveland-vicente-luque/",
-   "title": "Michal Oleksiejczuk Joins Brother on UFC Cleveland Card, Draws Vicente Luque",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
    "id": "r3941938e1c",
