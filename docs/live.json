@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-29T20:38:23+00:00",
+ "at": "2026-12-29T21:51:53+00:00",
  "changed": {
-  "fighters": "2026-12-29T18:00:16+00:00",
+  "fighters": "2026-12-29T21:07:12+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-29T20:38:23+00:00",
-  "cards": "2026-12-29T18:00:16+00:00",
+  "news": "2026-12-29T21:51:53+00:00",
+  "cards": "2026-12-29T21:07:12+00:00",
   "events": "2026-12-29T14:54:34+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -7989,6 +7989,62 @@
  },
  "news": [
   {
+   "id": "r2447e76374",
+   "org": "UFC",
+   "date": "2026-12-29",
+   "ts": 1798580416.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/chael-sonnen/chael-sonnen-calms-fears-sean-strickland-mindset-ufc-337/?utm_source=rss&utm_medium=rss&utm_campaign=chael-sonnen-calms-fears-sean-strickland-mindset-ufc-337",
+   "title": "Chael Sonnen calms fears over Sean Strickland’s mindset heading into UFC 337 title fight",
+   "spoiler": false,
+   "img": "img/58161b55df42.jpg",
+   "cred": "Familydestinationsguide.com Images · CC BY 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Orlando_Skyline_-_Illustration.jpg"
+  },
+  {
+   "id": "r4e905fdf4c",
+   "org": "UFC",
+   "date": "2026-12-29",
+   "ts": 1798578950.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/sean-strickland/sean-strickland-vs-nassourdine-imavov-ufc-337-bout-breakdown-by-oktagon-100-star-who-broke-thumb-vs-strickland/?utm_source=rss&utm_medium=rss&utm_campaign=sean-strickland-vs-nassourdine-imavov-ufc-337-bout-breakdown-by-oktagon-100-star-who-broke-thumb-vs-strickland",
+   "title": "Sean Strickland vs. Nassourdine Imavov UFC 337 bout breakdown by Oktagon 100 star who broke thumb vs. Strickland",
+   "spoiler": false,
+   "img": "img/58161b55df42.jpg",
+   "cred": "Familydestinationsguide.com Images · CC BY 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Orlando_Skyline_-_Illustration.jpg"
+  },
+  {
+   "id": "r05174b34e3",
+   "org": "UFC",
+   "date": "2026-12-29",
+   "ts": 1798578830.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/mike-perry/mike-perry-ufc-return-spotlighted-by-decorated-bare-knuckle-champ-who-also-left-bkfc/?utm_source=rss&utm_medium=rss&utm_campaign=mike-perry-ufc-return-spotlighted-by-decorated-bare-knuckle-champ-who-also-left-bkfc",
+   "title": "Mike Perry UFC return spotlighted by decorated bare knuckle champ who also left BKFC",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "r76929e6dbb",
+   "org": "UFC",
+   "date": "2026-12-29",
+   "ts": 1798578659.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/usman-nurmagomedov/usman-nurmagomedov-responds-arman-tsarukyan-dismissals/?utm_source=rss&utm_medium=rss&utm_campaign=usman-nurmagomedov-responds-arman-tsarukyan-dismissals",
+   "title": "Usman Nurmagomedov responds to Arman Tsarukyan’s fight dismissals ahead of potential UFC signing",
+   "spoiler": false,
+   "img": "img/836dc692044a.jpg",
+   "cred": "Luodingyu · CC BY-SA 3.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_Oriental_Sports_Center_Indoor_Arena.jpg"
+  },
+  {
    "id": "r64cae346ac",
    "org": "UFC",
    "date": "2026-12-29",
@@ -8087,34 +8143,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rf16b18927f",
-   "org": "Boksen",
-   "date": "2026-12-29",
-   "ts": 1798555967.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/canelo-alvarez-called-out-for-rematch/",
-   "title": "Canelo called out for rematch ‘the fans have been waiting for’: “We have unfinished business”",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r83c9d42f8b",
-   "org": "Boksen",
-   "date": "2026-12-29",
-   "ts": 1798553991.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/atlas-on-who-bakole-should-fight-next/",
-   "title": "Teddy Atlas names the fight he wants Martin Bakole to take next: “It would be perfect”",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r1c512b72f5",
    "org": "UFC",
    "date": "2026-12-29",
@@ -8129,34 +8157,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "r028853496d",
-   "org": "UFC",
-   "date": "2026-12-29",
-   "ts": 1798552336.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/jon-jones/jon-jones-provides-update-on-the-temptation-of-a-ufc-return/?utm_source=rss&utm_medium=rss&utm_campaign=jon-jones-provides-update-on-the-temptation-of-a-ufc-return",
-   "title": "Jon Jones provides update on the temptation of a UFC return",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r5ceda85879",
-   "org": "Boksen",
-   "date": "2026-12-29",
-   "ts": 1798551844.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/daniel-cormier/daniel-cormier-praises-jake-paul-for-daring-to-be-great-in-his-boxing-run/?utm_source=rss&utm_medium=rss&utm_campaign=daniel-cormier-praises-jake-paul-for-daring-to-be-great-in-his-boxing-run",
-   "title": "Daniel Cormier praises Jake Paul for daring to be great in his boxing run",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rd454793cd7",
    "org": "Boksen",
    "date": "2026-12-29",
@@ -8165,20 +8165,6 @@
    "lang": "en",
    "url": "https://www.worldboxingnews.com/jack-catterall-step-aside-ryan-garcia/",
    "title": "Ryan Garcia Offered Talks as Jack Catterall Camp Denies Deal",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rbec96c7ae8",
-   "org": "Boksen",
-   "date": "2026-12-29",
-   "ts": 1798548061.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/crawford-on-who-compares-to-mayweather/",
-   "title": "Terence Crawford names the only 4 fighters in history who compare to Floyd Mayweather Jr",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8213,34 +8199,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r8aaf93cc1c",
-   "org": "Boksen",
-   "date": "2026-12-29",
-   "ts": 1798544176.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/robert-garcia-on-inoue-vs-carrington/",
-   "title": "Bam Rodriguez trainer Robert Garcia delivers verdict on Naoya Inoue vs Bruce Carrington",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rc407f4f2c9",
-   "org": "Boksen",
-   "date": "2026-12-29",
-   "ts": 1798544139.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/de-la-hoya-on-haney-performance-vs-paro/",
-   "title": "Oscar De La Hoya sums up Devin Haney’s performance in Liam Paro unification win",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rf1ffbe773d",
    "org": "ONE",
    "date": "2026-12-29",
@@ -8267,20 +8225,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r8e2c3f01b0",
-   "org": "Boksen",
-   "date": "2026-12-29",
-   "ts": 1798539573.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/collins-on-fighting-benn-and-eubank/",
-   "title": "Steve Collins compares Nigel Benn and Chris Eubank after beating both: “My toughest opponent”",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rbdd10fd26a",
@@ -8423,20 +8367,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
   },
   {
-   "id": "r13dc2255da",
-   "org": "UFC",
-   "date": "2026-12-28",
-   "ts": 1798496310.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/rafael-fiziev/rafael-fiziev-face-fight-of-the-year-winner-ufc-vegas-126-headliner/?utm_source=rss&utm_medium=rss&utm_campaign=rafael-fiziev-face-fight-of-the-year-winner-ufc-vegas-126-headliner",
-   "title": "Rafael Fiziev set to face ‘Fight of the Year’ winner in UFC Vegas 126 headliner",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
    "id": "rc4b9749ec8",
    "org": "Boksen",
    "date": "2026-12-28",
@@ -8533,20 +8463,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "rce6379bc70",
-   "org": "UFC",
-   "date": "2026-12-27",
-   "ts": 1798408297.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/ufc/jorge-masvidal-vows-to-out-violent-mike-perry-in-ufc-337-return-fight-im-gonna-hit-him-with-everything-and-the-kitchen-sink/?utm_source=rss&utm_medium=rss&utm_campaign=jorge-masvidal-vows-to-out-violent-mike-perry-in-ufc-337-return-fight-im-gonna-hit-him-with-everything-and-the-kitchen-sink",
-   "title": "Jorge Masvidal vows to out-violent Mike Perry in UFC 337 return fight: “I’m gonna hit him with everything and the kitchen sink”",
-   "spoiler": false,
-   "img": "img/58161b55df42.jpg",
-   "cred": "Familydestinationsguide.com Images · CC BY 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Orlando_Skyline_-_Illustration.jpg"
   },
   {
    "id": "r27ab23f33c",
