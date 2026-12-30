@@ -1,75 +1,15 @@
 {
  "v": 1,
- "at": "2026-12-29T23:02:16+00:00",
+ "at": "2026-12-30T00:13:35+00:00",
  "changed": {
-  "fighters": "2026-12-29T21:07:12+00:00",
+  "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-29T23:02:16+00:00",
-  "cards": "2026-12-29T22:18:52+00:00",
-  "events": "2026-12-29T14:54:34+00:00"
+  "news": "2026-12-30T00:13:35+00:00",
+  "cards": "2026-12-30T00:13:35+00:00",
+  "events": "2026-12-30T00:13:35+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
  "events": [
-  {
-   "id": "w-bkfc-fight-night-newcastle-0801",
-   "date": "2026-08-01",
-   "org": "BKFC",
-   "orgLabel": "BKFC",
-   "disc": "Boksen",
-   "title": "BKFC Fight Night Newcastle: Garside vs. Taylor",
-   "est": "20:00",
-   "venue": "Walker Activity Dome",
-   "city": "Newcastle upon Tyne",
-   "cc": "GB",
-   "tz": "Europe/London",
-   "wiki": "2026 in Bare Knuckle Fighting Championship#BKFC Fight Night Newcastle: Garside vs. Taylor",
-   "src": "2026 in Bare Knuckle Fighting Championship"
-  },
-  {
-   "id": "w-k-1-world-gp-90kg-preliminary-in-yekater-0801",
-   "date": "2026-08-01",
-   "org": "K-1",
-   "orgLabel": "K-1",
-   "disc": "Kickboksen",
-   "title": "K-1 World GP -90kg Preliminary in Yekaterinburg",
-   "est": "18:00",
-   "venue": "Archangel Michael Complex",
-   "city": "Yekaterinburg",
-   "cc": "RU",
-   "tz": "Europe/Moscow",
-   "wiki": "2026 in K-1#K-1 World GP -90kg Preliminary in Yekaterinburg",
-   "src": "2026 in K-1"
-  },
-  {
-   "id": "w-oktagon-92-0801",
-   "date": "2026-08-01",
-   "org": "OKTAGON",
-   "orgLabel": "OKTAGON",
-   "disc": "MMA",
-   "title": "Oktagon 92: Szabová vs. Pudilová",
-   "est": "19:00",
-   "venue": "Central Tennis Court Štvanice",
-   "city": "Prague",
-   "cc": "CZ",
-   "tz": "Europe/Prague",
-   "wiki": "2026 in Oktagon MMA#Oktagon 92: Szabová vs. Pudilová",
-   "src": "2026 in Oktagon MMA"
-  },
-  {
-   "id": "w-ufc-fight-night-0801",
-   "date": "2026-08-01",
-   "org": "UFC",
-   "orgLabel": "UFC",
-   "disc": "MMA",
-   "title": "UFC Fight Night: Medić vs. Rodriguez",
-   "est": "19:00",
-   "venue": "Belgrade Arena",
-   "city": "Belgrade",
-   "cc": "RS",
-   "tz": "Europe/Belgrade",
-   "wiki": "",
-   "src": "List of UFC events"
-  },
   {
    "id": "w-pfl-charlotte-0807",
    "date": "2026-08-07",
@@ -1496,18 +1436,18 @@
    "src": "List of UFC events"
   },
   {
-   "id": "w-ufc-fight-night-300-0227",
+   "id": "w-ufc-fight-night-0227",
    "date": "2027-02-27",
    "org": "UFC",
    "orgLabel": "UFC",
    "disc": "MMA",
-   "title": "UFC Fight Night 300",
+   "title": "UFC Fight Night: Fiziev vs. Ribovics",
    "est": "19:00",
    "venue": "Meta Apex",
    "city": "Las Vegas",
    "cc": "US",
    "tz": "America/Los_Angeles",
-   "wiki": "UFC Fight Night 300",
+   "wiki": "",
    "src": "List of UFC events"
   },
   {
@@ -2890,6 +2830,19 @@
     {
      "sec": "main",
      "cls": {
+      "c": "M",
+      "w": false,
+      "kg": 85
+     },
+     "a": "Chahid Hammouti",
+     "b": "Massimo Rigamonti",
+     "awp": "Chahid Hammouti",
+     "bwp": "Massimo Rigamonti",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
       "c": "F",
       "w": false,
       "kg": 65
@@ -2906,7 +2859,7 @@
       "kg": 65
      },
      "a": "Jousef Moujahid",
-     "b": "Petru Morari",
+     "b": "Spiro Beshiri",
      "role": ""
     },
     {
@@ -2968,183 +2921,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-29T14:54:34+00:00"
-  },
-  "w-bkfc-fight-night-newcastle-0801": {
-   "fights": [
-    {
-     "sec": "main",
-     "cls": {
-      "c": "B",
-      "w": false,
-      "kg": 61
-     },
-     "a": "Bradley Taylor",
-     "b": "Lewis Garside",
-     "title": true,
-     "role": "main",
-     "m": "DEC",
-     "dt": "U",
-     "r": 5,
-     "tm": "2:00",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "L",
-      "w": false,
-      "kg": 70
-     },
-     "a": "Lewis Keen",
-     "b": "Stew Martin",
-     "title": true,
-     "role": "co",
-     "m": "TKO",
-     "r": 4,
-     "tm": "1:27",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "W",
-      "w": false,
-      "kg": 75
-     },
-     "a": "Dylan Fail",
-     "b": "Liam Hutchinson",
-     "role": "",
-     "m": "DEC",
-     "dt": "U",
-     "r": 5,
-     "tm": "2:00",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "H",
-      "w": false,
-      "kg": 120
-     },
-     "a": "James Walker",
-     "b": "Barry Boyle",
-     "role": "",
-     "m": "DEC",
-     "dt": "U",
-     "r": 5,
-     "tm": "2:00",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "M",
-      "w": false,
-      "kg": 79
-     },
-     "a": "Mikey Nolan",
-     "b": "John Ferguson",
-     "role": "",
-     "m": "DEC",
-     "dt": "U",
-     "r": 5,
-     "tm": "2:00",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "LH",
-      "w": false,
-      "kg": 84
-     },
-     "a": "Harrison Cave",
-     "b": "Danny Moir",
-     "role": "",
-     "m": "DRAW",
-     "r": 5,
-     "tm": "2:00",
-     "win": ""
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "W",
-      "w": false,
-      "kg": 75
-     },
-     "a": "KJ Metcalfe",
-     "b": "Owen Webster",
-     "role": "",
-     "m": "TKO",
-     "r": 3,
-     "tm": "1:36",
-     "win": "a"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "B",
-      "w": false,
-      "kg": 61
-     },
-     "a": "Cory Chapman",
-     "b": "Jack Blair",
-     "role": "",
-     "m": "TKO",
-     "r": 2,
-     "tm": "1:59",
-     "win": "a"
-    },
-    {
-     "sec": "pre",
-     "cls": {
-      "c": "LH",
-      "w": false,
-      "kg": 84
-     },
-     "a": "Harry Bray",
-     "b": "Dylan Yendall",
-     "m": "TKO",
-     "r": 2,
-     "tm": "1:00",
-     "win": "a"
-    },
-    {
-     "sec": "pre",
-     "cls": {
-      "c": "H",
-      "w": false,
-      "kg": 120
-     },
-     "a": "Chris Burton",
-     "b": "Daniel Curtin",
-     "m": "DEC",
-     "dt": "U",
-     "r": 5,
-     "tm": "2:00",
-     "win": "a"
-    },
-    {
-     "sec": "pre",
-     "cls": {
-      "c": "FL",
-      "w": false,
-      "kg": 57
-     },
-     "a": "Sally Macdonald",
-     "b": "Sandra Rees",
-     "m": "TKO",
-     "r": 3,
-     "tm": "1:38",
-     "win": "a"
-    }
-   ],
-   "done": true,
-   "page": "2026 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-12T23:40:32+00:00"
+   "at": "2026-12-30T00:13:30+00:00"
   },
   "w-bkfc-fight-night-sturgis-0808": {
    "fights": [
@@ -7210,7 +6987,7 @@
    ],
    "done": false,
    "page": "UFC 336",
-   "at": "2026-12-29T14:54:34+00:00"
+   "at": "2026-12-30T00:13:30+00:00"
   },
   "w-bkfc-98-at-sea-0123": {
    "fights": [
@@ -7308,7 +7085,7 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-29T14:54:34+00:00"
+   "at": "2026-12-30T00:13:30+00:00"
   },
   "w-glory-111-0206": {
    "fights": [
@@ -7443,7 +7220,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-29T14:54:34+00:00"
+   "at": "2026-12-30T00:13:30+00:00"
   }
  },
  "champions": {
@@ -8101,6 +7878,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
   },
   {
+   "id": "rcfcb19f29b",
+   "org": "Boksen",
+   "date": "2026-12-29",
+   "ts": 1798572277.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/deontay-wilder-nothing-left-name/",
+   "title": "Deontay Wilder: The Fear Has Gone, the Name Remains",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "ra7cddb9ec6",
    "org": "Boksen",
    "date": "2026-12-29",
@@ -8137,6 +7928,20 @@
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/daniel-dubois-vs-joseph-parker-leads-a-busy-january-2027-boxing-schedule/",
    "title": "Daniel Dubois vs Joseph Parker Leads A Busy January 2027 Boxing Schedule",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r5513fa0863",
+   "org": "Boksen",
+   "date": "2026-12-29",
+   "ts": 1798565549.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/isis-sio-mayweather-gym-sparring/",
+   "title": "Isis Sio Body Sparring at Mayweather Gym Months After Coma",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8185,6 +7990,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "rd454793cd7",
+   "org": "Boksen",
+   "date": "2026-12-29",
+   "ts": 1798551386.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/jack-catterall-step-aside-ryan-garcia/",
+   "title": "Ryan Garcia Offered Talks as Jack Catterall Camp Denies Deal",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rbec96c7ae8",
    "org": "Boksen",
    "date": "2026-12-29",
@@ -8207,6 +8026,20 @@
    "lang": "en",
    "url": "https://www.boxingscene.com/articles/david-benavidez-is-the-early-favorite-to-be-2027s-fighter-of-the-year",
    "title": "David Benavidez is the early favorite to be 2027's fighter of the year",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rcb6776d0e2",
+   "org": "Boksen",
+   "date": "2026-12-29",
+   "ts": 1798544661.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/curmel-moton-salita-deal/",
+   "title": "Floyd Mayweather’s 10-0 Protege Curmel Moton Signs Salita Deal",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8431,6 +8264,34 @@
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/zuffa-buying-matchroom-makes-no-sense/",
    "title": "Zuffa Buying Matchroom Makes No Sense",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r26142050df",
+   "org": "Boksen",
+   "date": "2026-12-28",
+   "ts": 1798479357.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/heavyweight-champions-sons-boxing/",
+   "title": "Three Sons of Heavyweight Champions Continue the Boxing Bloodline",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r6fc29e9667",
+   "org": "Boksen",
+   "date": "2026-12-28",
+   "ts": 1798472534.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/usyk-p4p-top-10-exit/",
+   "title": "Oleksandr Usyk Set to Drop Out of WBN Pound-for-Pound Top 10",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -9939,6 +9800,9 @@
    "wp": "Cihad_Kepenek",
    "cc": "TR",
    "born": "1993-10-01"
+  },
+  "Massimo Rigamonti": {
+   "wp": "Massimo_Rigamonti"
   }
  },
  "tickets": []
