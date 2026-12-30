@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-30T01:25:03+00:00",
+ "at": "2026-12-30T02:36:16+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-30T01:25:03+00:00",
+  "news": "2026-12-30T02:36:16+00:00",
   "cards": "2026-12-30T00:13:35+00:00",
   "events": "2026-12-30T00:13:35+00:00"
  },
@@ -7766,6 +7766,20 @@
  },
  "news": [
   {
+   "id": "r2ac85a3338",
+   "org": "ONE",
+   "date": "2026-12-30",
+   "ts": 1798594074.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/features/four-world-titles-one-explosive-month-your-guide-to-ones-january-2027-lineup/",
+   "title": "Four World Titles, One Explosive Month: Your Guide To ONE’s January 2027 Lineup",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "r5592294155",
    "org": "Boksen",
    "date": "2026-12-30",
@@ -8380,20 +8394,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r679f307c56",
-   "org": "ONE",
-   "date": "2026-12-27",
-   "ts": 1798355386.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/features/2026-year-in-review-helena-crevar-reflects-on-flawless-year-as-one-world-title-shot-awaits/",
-   "title": "2026 Year-In-Review: Helena Crevar Reflects On Flawless Year As ONE World Title Shot Awaits",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "rfc93c85e16",
