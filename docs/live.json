@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-30T15:42:10+00:00",
+ "at": "2026-12-30T16:53:26+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-30T15:42:10+00:00",
-  "cards": "2026-12-30T15:42:10+00:00",
+  "news": "2026-12-30T16:53:26+00:00",
+  "cards": "2026-12-30T16:53:26+00:00",
   "events": "2026-12-30T15:42:10+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -5284,7 +5284,7 @@
    ],
    "done": false,
    "page": "2026 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-28T16:05:33+00:00"
+   "at": "2026-12-30T16:53:21+00:00"
   },
   "w-bkfc-95-newark-1017": {
    "fights": [
@@ -7737,6 +7737,20 @@
  },
  "news": [
   {
+   "id": "r4aaacb5324",
+   "org": "Boksen",
+   "date": "2026-12-30",
+   "ts": 1798646985.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/oleksandr-usyk-treats-cruiserweight-like-a-drive-thru-with-david-benavidez-callout/",
+   "title": "Oleksandr Usyk Treats Cruiserweight Like A Drive Thru With David Benavidez Callout",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rde0f8ae919",
    "org": "Boksen",
    "date": "2026-12-30",
@@ -8281,20 +8295,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "rfa35640da9",
-   "org": "Boksen",
-   "date": "2026-12-29",
-   "ts": 1798510408.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/caleb-plant-still-waiting-for-a-2027-opponent/",
-   "title": "Caleb Plant Still Waiting For A 2027 Opponent",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rc6ec0ac533",
