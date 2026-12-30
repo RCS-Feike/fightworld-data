@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-30T02:36:16+00:00",
+ "at": "2026-12-30T03:47:42+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-30T02:36:16+00:00",
-  "cards": "2026-12-30T00:13:35+00:00",
+  "news": "2026-12-30T03:47:42+00:00",
+  "cards": "2026-12-30T03:19:13+00:00",
   "events": "2026-12-30T00:13:35+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -7766,6 +7766,20 @@
  },
  "news": [
   {
+   "id": "r463a2435aa",
+   "org": "ONE",
+   "date": "2026-12-30",
+   "ts": 1798598642.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/features/5-intriguing-opponents-who-could-be-next-for-rodtang-in-one-championship/",
+   "title": "5 Intriguing Opponents Who Could Be Next For Rodtang In ONE Championship",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "r2ac85a3338",
    "org": "ONE",
    "date": "2026-12-30",
@@ -8352,20 +8366,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rd27f64cb1a",
-   "org": "ONE",
-   "date": "2026-12-27",
-   "ts": 1798414251.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/features/2026-year-in-review-jonathan-di-bella-cements-his-world-title-reign-eyes-flyweight-super-fights/",
-   "title": "2026 Year-In-Review: Jonathan Di Bella Cements His World Title Reign, Eyes Flyweight Super-Fights",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r27ab23f33c",
