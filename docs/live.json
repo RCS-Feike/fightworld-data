@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-30T20:27:41+00:00",
+ "at": "2026-12-30T22:50:33+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-30T20:27:41+00:00",
-  "cards": "2026-12-30T18:47:54+00:00",
+  "news": "2026-12-30T22:50:33+00:00",
+  "cards": "2026-12-30T21:53:37+00:00",
   "events": "2026-12-30T18:47:54+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -7737,6 +7737,20 @@
  },
  "news": [
   {
+   "id": "r06bdb53361",
+   "org": "Boksen",
+   "date": "2026-12-30",
+   "ts": 1798670315.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/william-zepeda-faces-first-real-puncher-in-five-years-against-jadier-herrera/",
+   "title": "William Zepeda Faces First Real Puncher In Five Years Against Jadier Herrera",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rac7b163fbe",
    "org": "UFC",
    "date": "2026-12-30",
@@ -8155,20 +8169,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r7d4c8e0824",
-   "org": "Boksen",
-   "date": "2026-12-29",
-   "ts": 1798566199.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/daniel-dubois-vs-joseph-parker-leads-a-busy-january-2027-boxing-schedule/",
-   "title": "Daniel Dubois vs Joseph Parker Leads A Busy January 2027 Boxing Schedule",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r5513fa0863",
