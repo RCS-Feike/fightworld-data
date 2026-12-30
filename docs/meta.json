@@ -15,36 +15,11 @@
   "cards": "2026-12-30T15:42:10+00:00",
   "events": "2026-12-30T15:42:10+00:00"
  },
- "last_run": "2026-12-30T15:42:10+00:00",
- "last_changes": [
-  "cards",
-  "events",
-  "news"
- ],
+ "last_run": "2026-12-30T15:56:17+00:00",
+ "last_changes": [],
  "errors": [],
  "log": [
-  "15:42:01 events UFC: 29",
-  "15:42:01 events PFL: 9",
-  "15:42:02 events ONE: 5",
-  "15:42:02 events Glory: 8",
-  "15:42:03 events K-1: 18",
-  "15:42:04 events RIZIN: 5",
-  "15:42:04 events BKFC: 15",
-  "15:42:05 events KSW: 6",
-  "15:42:06 events OKTAGON: 17",
-  "15:42:06 kaarten: 3 op wedstrijddag bekeken, 33 kaarten in totaal",
-  "15:42:06 news UFC.com: 6",
-  "15:42:06 news ONE Championship: 6",
-  "15:42:07 news Cageside Press: 5",
-  "15:42:07 news Boxing News: 6",
-  "15:42:07 news BoxingScene: 6",
-  "15:42:08 news World Boxing News: 6",
-  "15:42:08 news Boxing News 24: 6",
-  "15:42:08 news Fightnews: 2",
-  "15:42:09 news Combat Press: 2",
-  "15:42:10 news BJPenn.com: 6",
-  "15:42:10 news Bad Left Hook: 6",
-  "15:42:10 foto's: 3 bij evenement, 54 standaard, 0 nieuw gezocht",
-  "15:42:10 live.json bijgewerkt"
+  "15:56:17 kaarten: 3 op wedstrijddag bekeken, 33 kaarten in totaal",
+  "15:56:17 foto's: 3 bij evenement, 54 standaard, 0 nieuw gezocht"
  ]
 }
