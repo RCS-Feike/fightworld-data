@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-30T12:07:42+00:00",
+ "at": "2026-12-30T13:19:08+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-30T12:07:42+00:00",
-  "cards": "2026-12-30T10:41:59+00:00",
+  "news": "2026-12-30T13:19:08+00:00",
+  "cards": "2026-12-30T12:36:22+00:00",
   "events": "2026-12-30T00:13:35+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -7766,6 +7766,20 @@
  },
  "news": [
   {
+   "id": "r479806dd5c",
+   "org": "Boksen",
+   "date": "2026-12-30",
+   "ts": 1798633071.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/jake-paul-weighs-up-retirement-as-health-concerns-build-after-second-ko-loss",
+   "title": "Jake Paul weighs up retirement as health concerns build after second KO loss",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rca144f051e",
    "org": "Boksen",
    "date": "2026-12-30",
@@ -8362,20 +8376,6 @@
    "lang": "en",
    "url": "https://www.boxingscene.com/articles/the-2026-raskies-a-k-a-raskies-3-raskies-with-a-vengeance",
    "title": "The 2026 Raskies (a.k.a. Raskies 3: Raskies with a Vengeance)",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r603a14c092",
-   "org": "Boksen",
-   "date": "2026-12-28",
-   "ts": 1798444800.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/the-pressure-is-on-dana-white-and-zuffa-boxing-to-deliver-in-2027",
-   "title": "The pressure is on Dana White and Zuffa Boxing to deliver in 2027",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
