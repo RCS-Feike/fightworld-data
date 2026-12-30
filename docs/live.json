@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-30T06:10:55+00:00",
+ "at": "2026-12-30T09:44:58+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-30T06:10:55+00:00",
-  "cards": "2026-12-30T04:30:26+00:00",
+  "news": "2026-12-30T09:44:58+00:00",
+  "cards": "2026-12-30T09:30:45+00:00",
   "events": "2026-12-30T00:13:35+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -7766,6 +7766,20 @@
  },
  "news": [
   {
+   "id": "r0ad7afcc70",
+   "org": "Boksen",
+   "date": "2026-12-30",
+   "ts": 1798620359.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/daniel-dubois-on-anthony-joshua-rematch/",
+   "title": "Daniel Dubois makes his feelings clear on Anthony Joshua rematch",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r1ee4073ebe",
    "org": "Boksen",
    "date": "2026-12-30",
@@ -8170,20 +8184,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r8e2c3f01b0",
-   "org": "Boksen",
-   "date": "2026-12-29",
-   "ts": 1798539573.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/collins-on-fighting-benn-and-eubank/",
-   "title": "Steve Collins compares Nigel Benn and Chris Eubank after beating both: “My toughest opponent”",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rbdd10fd26a",
