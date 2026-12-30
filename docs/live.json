@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-30T19:16:26+00:00",
+ "at": "2026-12-30T20:27:41+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-30T19:16:26+00:00",
+  "news": "2026-12-30T20:27:41+00:00",
   "cards": "2026-12-30T18:47:54+00:00",
   "events": "2026-12-30T18:47:54+00:00"
  },
@@ -7737,6 +7737,62 @@
  },
  "news": [
   {
+   "id": "rac7b163fbe",
+   "org": "UFC",
+   "date": "2026-12-30",
+   "ts": 1798662230.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/ufc/joe-rogan-laments-francis-ngannou-and-ufc-failing-to-continue-relationship-the-biggest-bummer/?utm_source=rss&utm_medium=rss&utm_campaign=joe-rogan-laments-francis-ngannou-and-ufc-failing-to-continue-relationship-the-biggest-bummer",
+   "title": "Joe Rogan laments Francis Ngannou and UFC failing to continue relationship: “The biggest bummer”",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "r2cb31845d6",
+   "org": "Boksen",
+   "date": "2026-12-30",
+   "ts": 1798660836.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/eddie-hearn-brings-back-the-24-rib-breaks-excuse-for-anthony-joshua/",
+   "title": "Eddie Hearn Goes Into Late Damage Control Over Anthony Joshua’s Ugly 2026 Wins",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r99b5ceefce",
+   "org": "UFC",
+   "date": "2026-12-30",
+   "ts": 1798660661.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/boxing-news/ksi-shouldve-never-entered-the-ring-after-jake-pauls-ko-loss-says-ex-ufc-analyst-it-kind-of-just-spiraled-out-of-control/?utm_source=rss&utm_medium=rss&utm_campaign=ksi-shouldve-never-entered-the-ring-after-jake-pauls-ko-loss-says-ex-ufc-analyst-it-kind-of-just-spiraled-out-of-control",
+   "title": "KSI should’ve never entered the ring after Jake Paul’s KO loss, says ex-UFC analyst: “It kind of just spiraled out of control”",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "r6948271bee",
+   "org": "RIZIN",
+   "date": "2026-12-30",
+   "ts": 1798658411.0,
+   "src": "Cageside Press",
+   "lang": "en",
+   "url": "https://cagesidepress.com/2026/12/30/super-rizin-6-full-results/",
+   "title": "Super RIZIN 6 Full Results",
+   "spoiler": true,
+   "img": "img/f40fe9ee3f23.jpg",
+   "cred": "KKPCW（Kyu3） · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
+  },
+  {
    "id": "rbc3cf7209e",
    "org": "Boksen",
    "date": "2026-12-30",
@@ -8045,20 +8101,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_Oriental_Sports_Center_Indoor_Arena.jpg"
   },
   {
-   "id": "r64cae346ac",
-   "org": "UFC",
-   "date": "2026-12-29",
-   "ts": 1798575697.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/paddy-pimblett/paddy-pimblett-reveals-timeline-for-ufc-return-potential-opponent/?utm_source=rss&utm_medium=rss&utm_campaign=paddy-pimblett-reveals-timeline-for-ufc-return-potential-opponent",
-   "title": "Paddy Pimblett reveals timeline for UFC return, potential opponent",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
    "id": "r8bc0e4573c",
    "org": "RIZIN",
    "date": "2026-12-29",
@@ -8171,20 +8213,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r1c512b72f5",
-   "org": "UFC",
-   "date": "2026-12-29",
-   "ts": 1798552945.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/joe-rogan/joe-rogan-doesnt-regret-how-he-handled-josh-hokits-ufc-freedom-250-controversy/?utm_source=rss&utm_medium=rss&utm_campaign=joe-rogan-doesnt-regret-how-he-handled-josh-hokits-ufc-freedom-250-controversy",
-   "title": "Joe Rogan doesn’t regret how he handled Josh Hokit’s UFC Freedom 250 controversy",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
    "id": "rd454793cd7",
    "org": "Boksen",
    "date": "2026-12-29",
@@ -8249,20 +8277,6 @@
    "lang": "en",
    "url": "https://www.boxingscene.com/articles/another-floyd-mayweather-jnr-event-in-legal-peril-company-claims",
    "title": "Another Floyd Mayweather Jnr event in legal peril, company claims",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r1e949c1a80",
-   "org": "Boksen",
-   "date": "2026-12-29",
-   "ts": 1798526245.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/filip-hrgovic-mocks-moses-itauma-as-a-fake-philosopher/",
-   "title": "Filip Hrgovic Mocks Moses Itauma As A Fake Philosopher",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
