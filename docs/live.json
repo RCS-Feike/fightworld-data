@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-30T04:59:27+00:00",
+ "at": "2026-12-30T06:10:55+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-30T04:59:27+00:00",
+  "news": "2026-12-30T06:10:55+00:00",
   "cards": "2026-12-30T04:30:26+00:00",
   "events": "2026-12-30T00:13:35+00:00"
  },
@@ -7766,6 +7766,20 @@
  },
  "news": [
   {
+   "id": "r1ee4073ebe",
+   "org": "Boksen",
+   "date": "2026-12-30",
+   "ts": 1798608408.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/tim-bradley-calls-out-ryan-garcia-for-training-at-home-ahead-of-teofimo-lopez/",
+   "title": "Tim Bradley Calls Out Ryan Garcia For Training At Home Ahead Of Teofimo Lopez",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r36cd822586",
    "org": "Boksen",
    "date": "2026-12-30",
@@ -7934,6 +7948,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
   },
   {
+   "id": "rcfcb19f29b",
+   "org": "Boksen",
+   "date": "2026-12-29",
+   "ts": 1798572277.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/deontay-wilder-nothing-left-name/",
+   "title": "Deontay Wilder: The Fear Has Gone, the Name Remains",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "ra7cddb9ec6",
    "org": "Boksen",
    "date": "2026-12-29",
@@ -7970,6 +7998,20 @@
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/daniel-dubois-vs-joseph-parker-leads-a-busy-january-2027-boxing-schedule/",
    "title": "Daniel Dubois vs Joseph Parker Leads A Busy January 2027 Boxing Schedule",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r5513fa0863",
+   "org": "Boksen",
+   "date": "2026-12-29",
+   "ts": 1798565549.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/isis-sio-mayweather-gym-sparring/",
+   "title": "Isis Sio Body Sparring at Mayweather Gym Months After Coma",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8018,6 +8060,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "rd454793cd7",
+   "org": "Boksen",
+   "date": "2026-12-29",
+   "ts": 1798551386.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/jack-catterall-step-aside-ryan-garcia/",
+   "title": "Ryan Garcia Offered Talks as Jack Catterall Camp Denies Deal",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rbec96c7ae8",
    "org": "Boksen",
    "date": "2026-12-29",
@@ -8040,6 +8096,20 @@
    "lang": "en",
    "url": "https://www.boxingscene.com/articles/david-benavidez-is-the-early-favorite-to-be-2027s-fighter-of-the-year",
    "title": "David Benavidez is the early favorite to be 2027's fighter of the year",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rcb6776d0e2",
+   "org": "Boksen",
+   "date": "2026-12-29",
+   "ts": 1798544661.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/curmel-moton-salita-deal/",
+   "title": "Floyd Mayweather’s 10-0 Protege Curmel Moton Signs Salita Deal",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8214,20 +8284,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rb628d97a80",
-   "org": "Boksen",
-   "date": "2026-12-28",
-   "ts": 1798500554.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/moses-itauma-hits-emergency-button-with-shakur-stevenson-camp/",
-   "title": "Moses Itauma Turns To Shakur Stevenson To Fix Stamina Issues",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r7b70c194f7",
    "org": "ONE",
    "date": "2026-12-28",
@@ -8254,6 +8310,34 @@
    "img": "img/f40fe9ee3f23.jpg",
    "cred": "KKPCW（Kyu3） · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
+  },
+  {
+   "id": "r26142050df",
+   "org": "Boksen",
+   "date": "2026-12-28",
+   "ts": 1798479357.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/heavyweight-champions-sons-boxing/",
+   "title": "Three Sons of Heavyweight Champions Continue the Boxing Bloodline",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r6fc29e9667",
+   "org": "Boksen",
+   "date": "2026-12-28",
+   "ts": 1798472534.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/usyk-p4p-top-10-exit/",
+   "title": "Oleksandr Usyk Set to Drop Out of WBN Pound-for-Pound Top 10",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r9c1b5b62c5",
