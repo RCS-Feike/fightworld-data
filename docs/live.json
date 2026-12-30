@@ -1,12 +1,12 @@
 {
  "v": 1,
- "at": "2026-12-30T14:30:33+00:00",
+ "at": "2026-12-30T15:42:10+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-30T14:30:33+00:00",
-  "cards": "2026-12-30T12:36:22+00:00",
-  "events": "2026-12-30T00:13:35+00:00"
+  "news": "2026-12-30T15:42:10+00:00",
+  "cards": "2026-12-30T15:42:10+00:00",
+  "events": "2026-12-30T15:42:10+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
  "events": [
@@ -1541,6 +1541,21 @@
    "src": "List of UFC events"
   },
   {
+   "id": "w-oktagon-105-0404",
+   "date": "2027-04-04",
+   "org": "OKTAGON",
+   "orgLabel": "OKTAGON",
+   "disc": "MMA",
+   "title": "Oktagon 105",
+   "est": "19:00",
+   "venue": "Festhalle Messe Frankfurt",
+   "city": "Frankfurt",
+   "cc": "DE",
+   "tz": "Europe/Berlin",
+   "wiki": "2027 in Oktagon MMA#Oktagon 105",
+   "src": "2027 in Oktagon MMA"
+  },
+  {
    "id": "w-oktagon-106-0501",
    "date": "2027-05-01",
    "org": "OKTAGON",
@@ -2823,22 +2838,11 @@
       "w": false,
       "kg": 85
      },
-     "a": "TBD",
-     "b": "TBD",
-     "role": "co"
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "M",
-      "w": false,
-      "kg": 85
-     },
      "a": "Chahid Hammouti",
      "b": "Massimo Rigamonti",
      "awp": "Chahid Hammouti",
      "bwp": "Massimo Rigamonti",
-     "role": ""
+     "role": "co"
     },
     {
      "sec": "main",
@@ -2849,6 +2853,17 @@
      },
      "a": "Ayoub Bourass",
      "b": "Aitor Ibáñez",
+     "role": ""
+    },
+    {
+     "sec": "main",
+     "cls": {
+      "c": "L",
+      "w": false,
+      "kg": 70
+     },
+     "a": "Dani Regter",
+     "b": "Burak Gürsaz",
      "role": ""
     },
     {
@@ -2873,55 +2888,11 @@
      "a": "Chahid Chaquibi",
      "b": "Valentino Brunswijk",
      "role": ""
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "L",
-      "w": false,
-      "kg": 70
-     },
-     "a": "Dani Regter",
-     "b": "Burak Gürsaz",
-     "role": ""
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "B",
-      "w": false,
-      "kg": 61
-     },
-     "a": "Cosmin Brumă",
-     "b": "TBA",
-     "role": ""
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "M",
-      "w": false,
-      "kg": 85
-     },
-     "a": "TBA",
-     "b": "TBA",
-     "role": ""
-    },
-    {
-     "sec": "main",
-     "cls": {
-      "c": "M",
-      "w": false,
-      "kg": 85
-     },
-     "a": "TBA",
-     "b": "TBA",
-     "role": ""
     }
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-30T00:13:30+00:00"
+   "at": "2026-12-30T15:42:06+00:00"
   },
   "w-bkfc-fight-night-sturgis-0808": {
    "fights": [
@@ -6987,7 +6958,7 @@
    ],
    "done": false,
    "page": "UFC 336",
-   "at": "2026-12-30T00:13:30+00:00"
+   "at": "2026-12-30T15:42:06+00:00"
   },
   "w-bkfc-98-at-sea-0123": {
    "fights": [
@@ -7085,7 +7056,7 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-30T00:13:30+00:00"
+   "at": "2026-12-30T15:42:06+00:00"
   },
   "w-glory-111-0206": {
    "fights": [
@@ -7220,7 +7191,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-30T00:13:30+00:00"
+   "at": "2026-12-30T15:42:06+00:00"
   }
  },
  "champions": {
@@ -7766,6 +7737,34 @@
  },
  "news": [
   {
+   "id": "rde0f8ae919",
+   "org": "Boksen",
+   "date": "2026-12-30",
+   "ts": 1798643885.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/agit-kabayel-anthony-joshua-contract/",
+   "title": "Agit Kabayel Says He Signed a Contract, Anthony Joshua Never Did",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r7cddade4aa",
+   "org": "Boksen",
+   "date": "2026-12-30",
+   "ts": 1798642800.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/boxingscenes-2026-prospect-of-the-year",
+   "title": "BoxingScene’s 2026 Prospect of the Year",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rff36dd5094",
    "org": "Boksen",
    "date": "2026-12-30",
@@ -8298,20 +8297,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r856a058104",
-   "org": "Boksen",
-   "date": "2026-12-29",
-   "ts": 1798508006.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/curmel-moton-adds-wynn-records-salita-promotions-to-team",
-   "title": "Curmel Moton adds Wynn Records/Salita Promotions to team",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rc6ec0ac533",
    "org": "Boksen",
    "date": "2026-12-29",
@@ -8352,20 +8337,6 @@
    "img": "img/f40fe9ee3f23.jpg",
    "cred": "KKPCW（Kyu3） · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
-  },
-  {
-   "id": "r26142050df",
-   "org": "Boksen",
-   "date": "2026-12-28",
-   "ts": 1798479357.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/heavyweight-champions-sons-boxing/",
-   "title": "Three Sons of Heavyweight Champions Continue the Boxing Bloodline",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r27ab23f33c",
