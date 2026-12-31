@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-31T13:07:19+00:00",
+ "at": "2026-12-31T14:18:42+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-31T13:07:19+00:00",
-  "cards": "2026-12-31T11:27:18+00:00",
+  "news": "2026-12-31T14:18:42+00:00",
+  "cards": "2026-12-31T13:21:34+00:00",
   "events": "2026-12-30T18:47:54+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -7737,6 +7737,48 @@
  },
  "news": [
   {
+   "id": "r199943eaaa",
+   "org": "Boksen",
+   "date": "2026-12-31",
+   "ts": 1798725986.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/kazuto-ioka-retires-after-crushing-first-round-defeat-to-reymart-gaballo",
+   "title": "Kazuto Ioka retires after crushing first-round defeat to Reymart Gaballo",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rde6b53a72f",
+   "org": "Boksen",
+   "date": "2026-12-31",
+   "ts": 1798722953.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/kira-finishes-vargas-wins-wba-112lb-belt/204836",
+   "title": "Kira Finishes Vargas, Wins WBA 112lb Belt",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r30a688da95",
+   "org": "Boksen",
+   "date": "2026-12-31",
+   "ts": 1798722844.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/ex-wbo-champ-taniguchi-shuts-out-eric-rosa/204832",
+   "title": "Ex-WBO Champ Taniguchi Shuts Out Eric Rosa",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r18dc352f40",
    "org": "Boksen",
    "date": "2026-12-31",
@@ -8171,20 +8213,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r36cd822586",
-   "org": "Boksen",
-   "date": "2026-12-30",
-   "ts": 1798604048.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/oleksandr-usyk-to-david-benavidez-i-coming-for-you-bro",
-   "title": "Oleksandr Usyk to David Benavidez: 'I coming for you, bro'",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r463a2435aa",
    "org": "ONE",
    "date": "2026-12-30",
@@ -8543,20 +8571,6 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-news/121457/ibf-orders-middleweight-champ-aaron-mckenna-to-face-amari-jones",
    "title": "IBF orders middleweight champ Aaron McKenna to face Amari Jones",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "ra4d9d8e31c",
-   "org": "Boksen",
-   "date": "2026-12-22",
-   "ts": 0,
-   "src": "Bad Left Hook",
-   "lang": "en",
-   "url": "https://www.badlefthook.com/boxing-news/121453/chris-eubank-jr-vs-kell-brook-official-for-march-6th-on-dazn",
-   "title": "Chris Eubank Jr vs Kell Brook official for March 6th on DAZN",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
