@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-30T22:50:33+00:00",
+ "at": "2026-12-31T01:13:25+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-30T22:50:33+00:00",
-  "cards": "2026-12-30T21:53:37+00:00",
+  "news": "2026-12-31T01:13:25+00:00",
+  "cards": "2026-12-31T00:59:10+00:00",
   "events": "2026-12-30T18:47:54+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -7737,6 +7737,62 @@
  },
  "news": [
   {
+   "id": "r620f02aaaa",
+   "org": "Boksen",
+   "date": "2026-12-31",
+   "ts": 1798679577.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/artur-beterbiev-returns-at-42-against-unbeaten-badien-hasso-after-two-year-layoff/",
+   "title": "Artur Beterbiev Returns At 42 Against Unbeaten Badien Hasso After Two Year Layoff",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r5fe48be7c5",
+   "org": "UFC",
+   "date": "2026-12-31",
+   "ts": 1798675944.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/santiago-luna-embracing-ups-and-downs",
+   "title": "Santiago Luna | Embracing The Ups And Downs",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "rbc74de0341",
+   "org": "Boksen",
+   "date": "2026-12-30",
+   "ts": 1798674571.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/ring-officials-named-for-wbc-eliminator-in-japan/204817",
+   "title": "Ring Officials Named For WBC Eliminator In Japan",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r5e5312c116",
+   "org": "UFC",
+   "date": "2026-12-30",
+   "ts": 1798674469.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/youssef-zalal-aching-chance-compete",
+   "title": "Youssef Zalal Aching For A Chance To Compete",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
    "id": "r06bdb53361",
    "org": "Boksen",
    "date": "2026-12-30",
@@ -8143,20 +8199,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "ra7cddb9ec6",
-   "org": "Boksen",
-   "date": "2026-12-29",
-   "ts": 1798572271.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/oscar-de-la-hoya-plays-the-family-card-with-ryan-garcia-leaving-after-february-6/",
-   "title": "Oscar De La Hoya Discusses Ryan Garcia’s Future as Golden Boy Deal Nears Its End",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r74e238206e",
    "org": "UFC",
    "date": "2026-12-29",
@@ -8393,34 +8435,6 @@
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r69dbd5012f",
-   "org": "UFC",
-   "date": "2026-12-25",
-   "ts": 1798218000.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/fighters-ufccom-2026-awards",
-   "title": "The Fighters | UFC.com 2026 Awards",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r9ebeaf77b9",
-   "org": "UFC",
-   "date": "2026-12-24",
-   "ts": 1798128000.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/the-fights-ufccom-2026-awards",
-   "title": "The Fights | UFC.com 2026 Awards",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
    "id": "r950898a589",
