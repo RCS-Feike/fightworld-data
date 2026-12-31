@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-31T20:15:37+00:00",
+ "at": "2026-12-31T21:26:39+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-31T20:15:37+00:00",
+  "news": "2026-12-31T21:26:39+00:00",
   "cards": "2026-12-31T19:33:02+00:00",
   "events": "2026-12-31T16:27:07+00:00"
  },
@@ -7796,6 +7796,34 @@
  },
  "news": [
   {
+   "id": "reb1e2c2413",
+   "org": "Boksen",
+   "date": "2026-12-31",
+   "ts": 1798750792.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/romero-says-inoue-and-usyk-not-the-best/",
+   "title": "Rolly Romero overlooks Inoue and Usyk when naming the current best fighter in the world",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r61e9e7b05e",
+   "org": "Boksen",
+   "date": "2026-12-31",
+   "ts": 1798750701.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/malignaggi-on-inoue-vs-carrington/",
+   "title": "Paulie Malignaggi delivers honest verdict on Naoya Inoue vs Bruce Carrington: “This is a great opportunity”",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r29617784cf",
    "org": "Boksen",
    "date": "2026-12-31",
@@ -8076,34 +8104,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
   },
   {
-   "id": "rcc1de321c3",
-   "org": "Boksen",
-   "date": "2026-12-31",
-   "ts": 1798710183.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/joshua-reveals-new-goal-after-fury-win/",
-   "title": "Anthony Joshua reveals new target after Tyson Fury win: “It’s definitely possible”",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r4d139415b0",
-   "org": "Boksen",
-   "date": "2026-12-31",
-   "ts": 1798707721.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/wardley-could-face-champion-in-comeback/",
-   "title": "Fabio Wardley could face heavyweight champion in comeback fight",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r978393a696",
    "org": "Boksen",
    "date": "2026-12-31",
@@ -8354,20 +8354,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "rf7fe89cdc2",
-   "org": "Boksen",
-   "date": "2026-12-29",
-   "ts": 1798583518.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/bank-in-final-preparations-for-wbo-title-fight-against-alimkhanuly/204759",
-   "title": "Bank In Final Preparations For WBO Title Fight Against Alimkhanuly",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r2447e76374",
@@ -8630,6 +8616,20 @@
    "lang": "en",
    "url": "https://www.badlefthook.com/boxing-news/121457/ibf-orders-middleweight-champ-aaron-mckenna-to-face-amari-jones",
    "title": "IBF orders middleweight champ Aaron McKenna to face Amari Jones",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "ra4d9d8e31c",
+   "org": "Boksen",
+   "date": "2026-12-22",
+   "ts": 0,
+   "src": "Bad Left Hook",
+   "lang": "en",
+   "url": "https://www.badlefthook.com/boxing-news/121453/chris-eubank-jr-vs-kell-brook-official-for-march-6th-on-dazn",
+   "title": "Chris Eubank Jr vs Kell Brook official for March 6th on DAZN",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
