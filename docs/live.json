@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-31T21:26:39+00:00",
+ "at": "2026-12-31T22:38:25+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-31T21:26:39+00:00",
-  "cards": "2026-12-31T19:33:02+00:00",
+  "news": "2026-12-31T22:38:25+00:00",
+  "cards": "2026-12-31T22:38:25+00:00",
   "events": "2026-12-31T16:27:07+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -2952,7 +2952,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-31T16:27:07+00:00"
+   "at": "2026-12-31T22:38:21+00:00"
   },
   "w-bkfc-fight-night-sturgis-0808": {
    "fights": [
@@ -7018,7 +7018,7 @@
    ],
    "done": false,
    "page": "UFC 336",
-   "at": "2026-12-31T16:27:07+00:00"
+   "at": "2026-12-31T22:38:21+00:00"
   },
   "w-bkfc-98-at-sea-0123": {
    "fights": [
@@ -7116,7 +7116,7 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-31T16:27:07+00:00"
+   "at": "2026-12-31T22:38:21+00:00"
   },
   "w-glory-111-0206": {
    "fights": [
@@ -7250,7 +7250,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-31T16:27:07+00:00"
+   "at": "2026-12-31T22:38:21+00:00"
   }
  },
  "champions": {
@@ -7796,6 +7796,34 @@
  },
  "news": [
   {
+   "id": "rc70ee4ad74",
+   "org": "Boksen",
+   "date": "2026-12-31",
+   "ts": 1798754460.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/ryan-garcia-enrolled-in-vada-ready-to-be-tested-says-advisor",
+   "title": "Ryan Garcia enrolled in VADA, ready to be tested, says advisor",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r1cf7bfc296",
+   "org": "UFC",
+   "date": "2026-12-31",
+   "ts": 1798752584.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/josh-hokit/josh-hokit-raf-debut-fresno-vs-former-ufc-standout/?utm_source=rss&utm_medium=rss&utm_campaign=josh-hokit-raf-debut-fresno-vs-former-ufc-standout",
+   "title": "Josh Hokit set for RAF debut in Fresno vs. former UFC standout",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
    "id": "reb1e2c2413",
    "org": "Boksen",
    "date": "2026-12-31",
@@ -8314,20 +8342,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r479806dd5c",
-   "org": "Boksen",
-   "date": "2026-12-30",
-   "ts": 1798633071.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/jake-paul-weighs-up-retirement-as-health-concerns-build-after-second-ko-loss",
-   "title": "Jake Paul weighs up retirement as health concerns build after second KO loss",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r463a2435aa",
    "org": "ONE",
    "date": "2026-12-30",
@@ -8396,20 +8410,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r76929e6dbb",
-   "org": "UFC",
-   "date": "2026-12-29",
-   "ts": 1798578659.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/usman-nurmagomedov/usman-nurmagomedov-responds-arman-tsarukyan-dismissals/?utm_source=rss&utm_medium=rss&utm_campaign=usman-nurmagomedov-responds-arman-tsarukyan-dismissals",
-   "title": "Usman Nurmagomedov responds to Arman Tsarukyan’s fight dismissals ahead of potential UFC signing",
-   "spoiler": false,
-   "img": "img/836dc692044a.jpg",
-   "cred": "Luodingyu · CC BY-SA 3.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_Oriental_Sports_Center_Indoor_Arena.jpg"
   },
   {
    "id": "r8bc0e4573c",
