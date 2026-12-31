@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-31T03:36:28+00:00",
+ "at": "2026-12-31T04:47:40+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-31T03:36:28+00:00",
-  "cards": "2026-12-31T00:59:10+00:00",
+  "news": "2026-12-31T04:47:40+00:00",
+  "cards": "2026-12-31T04:04:57+00:00",
   "events": "2026-12-30T18:47:54+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -7737,6 +7737,34 @@
  },
  "news": [
   {
+   "id": "r978393a696",
+   "org": "Boksen",
+   "date": "2026-12-31",
+   "ts": 1798691455.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/eddie-hearn-is-wasting-teremoana-teremoana-on-training-wheels-at-almost-29/",
+   "title": "Eddie Hearn Is Wasting Teremoana Teremoana On Training Wheels At Almost 29",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r488fb0bfe5",
+   "org": "Boksen",
+   "date": "2026-12-31",
+   "ts": 1798689718.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/devin-haney-camp-prodding-ryan-garcia-to-start-vada-testing",
+   "title": "Devin Haney camp prodding Ryan Garcia to start VADA testing",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r620f02aaaa",
    "org": "Boksen",
    "date": "2026-12-31",
@@ -8073,20 +8101,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "r5592294155",
-   "org": "Boksen",
-   "date": "2026-12-30",
-   "ts": 1798590244.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/anthony-joshua-claims-undisputed-is-possible-but-three-champions-stand-in-his-way/",
-   "title": "Anthony Joshua Claims Undisputed Is Possible But Three Champions Stand In His Way",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rf7fe89cdc2",
    "org": "Boksen",
    "date": "2026-12-29",
@@ -8309,20 +8323,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "rbdd10fd26a",
-   "org": "Boksen",
-   "date": "2026-12-29",
-   "ts": 1798526928.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/another-floyd-mayweather-jnr-event-in-legal-peril-company-claims",
-   "title": "Another Floyd Mayweather Jnr event in legal peril, company claims",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rf02833b239",
