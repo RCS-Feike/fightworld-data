@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-31T22:38:25+00:00",
+ "at": "2026-12-31T23:50:01+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-31T22:38:25+00:00",
-  "cards": "2026-12-31T22:38:25+00:00",
+  "news": "2026-12-31T23:50:01+00:00",
+  "cards": "2026-12-31T23:50:01+00:00",
   "events": "2026-12-31T16:27:07+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -5344,7 +5344,7 @@
    ],
    "done": false,
    "page": "2026 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-30T16:53:21+00:00"
+   "at": "2026-12-31T23:49:55+00:00"
   },
   "w-bkfc-95-newark-1017": {
    "fights": [
@@ -7796,6 +7796,90 @@
  },
  "news": [
   {
+   "id": "r6e91213848",
+   "org": "Boksen",
+   "date": "2026-12-31",
+   "ts": 1798759519.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/bradley-on-muratalla-vs-stevenson/",
+   "title": "Tim Bradley sums up Raymond Muratalla’s chances of being the first to beat Shakur Stevenson",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rc299377760",
+   "org": "Boksen",
+   "date": "2026-12-31",
+   "ts": 1798759436.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/joseph-parker-taking-on-daniel-dubois-without-a-tune-up-looks-like-a-mistake/",
+   "title": "Joseph Parker Taking On Daniel Dubois Without A Tune Up Looks Like A Mistake",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "ra9dea5d040",
+   "org": "Boksen",
+   "date": "2026-12-31",
+   "ts": 1798759224.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/robert-garcia-on-fighter-of-the-year/",
+   "title": "Top trainer Robert Garcia delivers verdict on Fighter of the Year 2026: “Nobody mentions him”",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rbf718e89ec",
+   "org": "UFC",
+   "date": "2026-12-31",
+   "ts": 1798757950.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/a-j-mckee/video-aj-mckee-live-reacts-mvp-mma-cut-calls-out-ufc-champ/?utm_source=rss&utm_medium=rss&utm_campaign=video-aj-mckee-live-reacts-mvp-mma-cut-calls-out-ufc-champ",
+   "title": "VIDEO | AJ McKee live reacts to MVP MMA cut, calls out former UFC champ ahead of possible signing",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
+   "id": "r2c6bcf7db2",
+   "org": "Boksen",
+   "date": "2026-12-31",
+   "ts": 1798757399.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/morales-names-his-2026-of-of-the-year/",
+   "title": "Erik Morales names his 2026 Knockout of the Year",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r7035459944",
+   "org": "Boksen",
+   "date": "2026-12-31",
+   "ts": 1798757352.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/features/the-top-5-best-knockouts-of-2026/",
+   "title": "The top 5 best knockouts of 2026",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rc70ee4ad74",
    "org": "Boksen",
    "date": "2026-12-31",
@@ -7922,20 +8006,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r9b8e1831e0",
-   "org": "Boksen",
-   "date": "2026-12-31",
-   "ts": 1798734475.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/shane-fury-on-one-excuse-for-tyson-vs-aj/",
-   "title": "Shane Fury: There is ‘only one excuse’ we can give for Tyson’s performance against Anthony Joshua",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r3a7d439e63",
    "org": "Boksen",
    "date": "2026-12-31",
@@ -7945,20 +8015,6 @@
    "url": "https://www.worldboxingnews.com/kazuto-ioka-retires/",
    "title": "Four-Weight World Champion Retires After First-Round Shocker",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r374048dafc",
-   "org": "Boksen",
-   "date": "2026-12-31",
-   "ts": 1798728764.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/contender-vows-to-upset-devin-haney/",
-   "title": "Top contender vows to upset Devin Haney’s undisputed plans: “I want him now”",
-   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
@@ -8020,20 +8076,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r18dc352f40",
-   "org": "Boksen",
-   "date": "2026-12-31",
-   "ts": 1798722118.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/roy-jones-jr-on-biggest-upset/",
-   "title": "Roy Jones Jr says one win stands alone as the biggest upset of 2026: “Everyone wrote him off”",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "read989f973",
    "org": "Boksen",
    "date": "2026-12-31",
@@ -8060,20 +8102,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r85e4718571",
-   "org": "Boksen",
-   "date": "2026-12-31",
-   "ts": 1798714116.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/hrgovic-trainer-sanchez-on-ituama-champ/",
-   "title": "Filip Hrgovic trainer Abel Sanchez sums up Moses Itauma’s chances of ever becoming world champion",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r6d2df52862",
@@ -8244,20 +8272,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "r2cb31845d6",
-   "org": "Boksen",
-   "date": "2026-12-30",
-   "ts": 1798660836.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/eddie-hearn-brings-back-the-24-rib-breaks-excuse-for-anthony-joshua/",
-   "title": "Eddie Hearn Goes Into Late Damage Control Over Anthony Joshua’s Ugly 2026 Wins",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r99b5ceefce",
    "org": "UFC",
    "date": "2026-12-30",
@@ -8396,20 +8410,6 @@
    "img": "img/58161b55df42.jpg",
    "cred": "Familydestinationsguide.com Images · CC BY 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Orlando_Skyline_-_Illustration.jpg"
-  },
-  {
-   "id": "r05174b34e3",
-   "org": "UFC",
-   "date": "2026-12-29",
-   "ts": 1798578830.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/mike-perry/mike-perry-ufc-return-spotlighted-by-decorated-bare-knuckle-champ-who-also-left-bkfc/?utm_source=rss&utm_medium=rss&utm_campaign=mike-perry-ufc-return-spotlighted-by-decorated-bare-knuckle-champ-who-also-left-bkfc",
-   "title": "Mike Perry UFC return spotlighted by decorated bare knuckle champ who also left BKFC",
-   "spoiler": false,
-   "img": "img/a1373a34b035.jpg",
-   "cred": "Ron Mader · CC BY-SA 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
    "id": "r8bc0e4573c",
