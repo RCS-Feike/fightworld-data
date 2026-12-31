@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-31T11:56:09+00:00",
+ "at": "2026-12-31T13:07:19+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-31T11:56:09+00:00",
+  "news": "2026-12-31T13:07:19+00:00",
   "cards": "2026-12-31T11:27:18+00:00",
   "events": "2026-12-30T18:47:54+00:00"
  },
@@ -7737,6 +7737,34 @@
  },
  "news": [
   {
+   "id": "r18dc352f40",
+   "org": "Boksen",
+   "date": "2026-12-31",
+   "ts": 1798722118.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/roy-jones-jr-on-biggest-upset/",
+   "title": "Roy Jones Jr says one win stands alone as the biggest upset of 2026: “Everyone wrote him off”",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "read989f973",
+   "org": "Boksen",
+   "date": "2026-12-31",
+   "ts": 1798720496.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/benavidez-opetaia-garcia-haney-ii-and-other-dream-fights-for-2027",
+   "title": "Benavidez-Opetaia, Garcia-Haney II and other dream fights for 2027",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r9c5d4f4dcf",
    "org": "ONE",
    "date": "2026-12-31",
@@ -7777,6 +7805,34 @@
    "img": "img/f40fe9ee3f23.jpg",
    "cred": "KKPCW（Kyu3） · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
+  },
+  {
+   "id": "r48cab8b4c9",
+   "org": "Boksen",
+   "date": "2026-12-31",
+   "ts": 1798712708.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/ioka-vs-gaballo-scorecard/",
+   "title": "Kazuto Ioka vs Reymart Gaballo Scorecard",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rd851702d87",
+   "org": "Boksen",
+   "date": "2026-12-31",
+   "ts": 1798711967.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/ioka-vs-gaballo-results/",
+   "title": "Kazuto Ioka vs Reymart Gaballo Results from Japan",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r97f30b11b3",
@@ -7975,6 +8031,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
   },
   {
+   "id": "rbc3cf7209e",
+   "org": "Boksen",
+   "date": "2026-12-30",
+   "ts": 1798657553.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/adrien-broner-clean-four-days/",
+   "title": "Adrien Broner Fighting Back From $23 Low, Clean for Four Days",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r4aaacb5324",
    "org": "Boksen",
    "date": "2026-12-30",
@@ -7983,6 +8053,20 @@
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/oleksandr-usyk-treats-cruiserweight-like-a-drive-thru-with-david-benavidez-callout/",
    "title": "Oleksandr Usyk Treats Cruiserweight Like A Drive Thru With David Benavidez Callout",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rde0f8ae919",
+   "org": "Boksen",
+   "date": "2026-12-30",
+   "ts": 1798643885.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/agit-kabayel-anthony-joshua-contract/",
+   "title": "Agit Kabayel Says He Signed a Contract, Anthony Joshua Never Did",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8059,14 +8143,14 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "rb68234295f",
+   "id": "rac4e0cab5c",
    "org": "Boksen",
    "date": "2026-12-30",
-   "ts": 1798628024.0,
-   "src": "Boxing News",
+   "ts": 1798630209.0,
+   "src": "World Boxing News",
    "lang": "en",
-   "url": "https://boxingnewsonline.net/news/usyk-preparing-for-champion/",
-   "title": "Oleksandr Usyk says he’s preparing to face world champion next year: “I’m coming for you”",
+   "url": "https://www.worldboxingnews.com/oleksandr-usyk-third-weight-title-option/",
+   "title": "Oleksandr Usyk Has Third Weight Title Option Before Benavidez",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8227,6 +8311,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
   },
   {
+   "id": "rcfcb19f29b",
+   "org": "Boksen",
+   "date": "2026-12-29",
+   "ts": 1798572277.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/deontay-wilder-nothing-left-name/",
+   "title": "Deontay Wilder: The Fear Has Gone, the Name Remains",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r74e238206e",
    "org": "UFC",
    "date": "2026-12-29",
@@ -8239,20 +8337,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "rdedfc75fb2",
-   "org": "Boksen",
-   "date": "2026-12-29",
-   "ts": 1798545600.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/david-benavidez-is-the-early-favorite-to-be-2027s-fighter-of-the-year",
-   "title": "David Benavidez is the early favorite to be 2027's fighter of the year",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rf1ffbe773d",
