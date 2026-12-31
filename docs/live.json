@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-31T14:18:42+00:00",
+ "at": "2026-12-31T15:29:54+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-31T14:18:42+00:00",
+  "news": "2026-12-31T15:29:54+00:00",
   "cards": "2026-12-31T13:21:34+00:00",
   "events": "2026-12-30T18:47:54+00:00"
  },
@@ -7737,6 +7737,34 @@
  },
  "news": [
   {
+   "id": "r3a7d439e63",
+   "org": "Boksen",
+   "date": "2026-12-31",
+   "ts": 1798730117.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/kazuto-ioka-retires/",
+   "title": "Four-Weight World Champion Retires After First-Round Shocker",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r374048dafc",
+   "org": "Boksen",
+   "date": "2026-12-31",
+   "ts": 1798728764.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/contender-vows-to-upset-devin-haney/",
+   "title": "Top contender vows to upset Devin Haney’s undisputed plans: “I want him now”",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r199943eaaa",
    "org": "Boksen",
    "date": "2026-12-31",
@@ -8171,20 +8199,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r8589d80023",
-   "org": "Boksen",
-   "date": "2026-12-30",
-   "ts": 1798632236.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/mayweather-wants-world-title-winner/",
-   "title": "Floyd Mayweather targets the winner of upcoming world title fight: “Let’s make it happen”",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rac4e0cab5c",
    "org": "Boksen",
    "date": "2026-12-30",
@@ -8337,20 +8351,6 @@
    "img": "img/f40fe9ee3f23.jpg",
    "cred": "KKPCW（Kyu3） · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
-  },
-  {
-   "id": "rcfcb19f29b",
-   "org": "Boksen",
-   "date": "2026-12-29",
-   "ts": 1798572277.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/deontay-wilder-nothing-left-name/",
-   "title": "Deontay Wilder: The Fear Has Gone, the Name Remains",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r74e238206e",
