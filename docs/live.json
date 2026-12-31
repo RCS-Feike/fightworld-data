@@ -1,12 +1,12 @@
 {
  "v": 1,
- "at": "2026-12-31T15:29:54+00:00",
+ "at": "2026-12-31T16:27:07+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
   "news": "2026-12-31T15:29:54+00:00",
-  "cards": "2026-12-31T13:21:34+00:00",
-  "events": "2026-12-30T18:47:54+00:00"
+  "cards": "2026-12-31T16:27:07+00:00",
+  "events": "2026-12-31T16:27:07+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
  "events": [
@@ -1466,6 +1466,36 @@
    "src": "2027 in Oktagon MMA"
   },
   {
+   "id": "w-rizin-landmark-17-0306",
+   "date": "2027-03-06",
+   "org": "RIZIN",
+   "orgLabel": "RIZIN",
+   "disc": "MMA",
+   "title": "Rizin Landmark 17",
+   "est": "14:00",
+   "venue": "Anabuki Arena Kagawa",
+   "city": "Takamatsu",
+   "cc": "JP",
+   "tz": "Asia/Tokyo",
+   "wiki": "2027 in Rizin Fighting Federation#Rizin Landmark 17",
+   "src": "2027 in Rizin Fighting Federation"
+  },
+  {
+   "id": "w-rizin-world-series-in-hawaii-0306",
+   "date": "2027-03-06",
+   "org": "RIZIN",
+   "orgLabel": "RIZIN",
+   "disc": "MMA",
+   "title": "Rizin World Series in Hawaii",
+   "est": "14:00",
+   "venue": "Neal S. Blaisdell Center",
+   "city": "Honolulu",
+   "cc": "US",
+   "tz": "Pacific/Honolulu",
+   "wiki": "2027 in Rizin Fighting Federation#Rizin World Series in Hawaii",
+   "src": "2027 in Rizin Fighting Federation"
+  },
+  {
    "id": "w-ufc-fight-night-301-0306",
    "date": "2027-03-06",
    "org": "UFC",
@@ -1556,6 +1586,21 @@
    "src": "2027 in Oktagon MMA"
   },
   {
+   "id": "w-rizin-56-0424",
+   "date": "2027-04-24",
+   "org": "RIZIN",
+   "orgLabel": "RIZIN",
+   "disc": "MMA",
+   "title": "Rizin 56",
+   "est": "14:00",
+   "venue": "Ariake Arena",
+   "city": "Tokyo",
+   "cc": "JP",
+   "tz": "Asia/Tokyo",
+   "wiki": "2027 in Rizin Fighting Federation#Rizin 56",
+   "src": "2027 in Rizin Fighting Federation"
+  },
+  {
    "id": "w-oktagon-106-0501",
    "date": "2027-05-01",
    "org": "OKTAGON",
@@ -1599,6 +1644,21 @@
    "tz": "Europe/Berlin",
    "wiki": "2027 in Oktagon MMA#Oktagon Infinity: Düsseldorf",
    "src": "2027 in Oktagon MMA"
+  },
+  {
+   "id": "w-super-rizin-7-0529",
+   "date": "2027-05-29",
+   "org": "RIZIN",
+   "orgLabel": "RIZIN",
+   "disc": "MMA",
+   "title": "Super Rizin 7",
+   "est": "14:00",
+   "venue": "Mizuho PayPay Dome Fukuoka",
+   "city": "Fukuoka",
+   "cc": "JP",
+   "tz": "Asia/Tokyo",
+   "wiki": "2027 in Rizin Fighting Federation#Super Rizin 7",
+   "src": "2027 in Rizin Fighting Federation"
   },
   {
    "id": "w-glory-collision-11-0612",
@@ -2892,7 +2952,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-30T18:47:54+00:00"
+   "at": "2026-12-31T16:27:07+00:00"
   },
   "w-bkfc-fight-night-sturgis-0808": {
    "fights": [
@@ -6958,7 +7018,7 @@
    ],
    "done": false,
    "page": "UFC 336",
-   "at": "2026-12-30T18:47:54+00:00"
+   "at": "2026-12-31T16:27:07+00:00"
   },
   "w-bkfc-98-at-sea-0123": {
    "fights": [
@@ -7056,7 +7116,7 @@
    ],
    "done": false,
    "page": "2027 in Bare Knuckle Fighting Championship",
-   "at": "2026-12-30T18:47:54+00:00"
+   "at": "2026-12-31T16:27:07+00:00"
   },
   "w-glory-111-0206": {
    "fights": [
@@ -7127,10 +7187,9 @@
       "w": false,
       "kg": 85
      },
-     "a": "Serkan Özçağlayan",
-     "b": "Joshua Akingbade",
-     "awp": "Serkan Ozcaglayan",
-     "bwp": "Joshua Akingbade",
+     "a": "Joshua Akingbade",
+     "b": "Karoo Giahi",
+     "awp": "Joshua Akingbade",
      "role": ""
     },
     {
@@ -7191,7 +7250,7 @@
    ],
    "done": false,
    "page": "2027 in Glory",
-   "at": "2026-12-30T18:47:54+00:00"
+   "at": "2026-12-31T16:27:07+00:00"
   }
  },
  "champions": {
