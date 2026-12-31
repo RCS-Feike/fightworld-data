@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2026-12-31T04:47:40+00:00",
+ "at": "2026-12-31T09:33:34+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-31T04:47:40+00:00",
-  "cards": "2026-12-31T04:04:57+00:00",
+  "news": "2026-12-31T09:33:34+00:00",
+  "cards": "2026-12-31T07:10:25+00:00",
   "events": "2026-12-30T18:47:54+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -7737,6 +7737,20 @@
  },
  "news": [
   {
+   "id": "r4d139415b0",
+   "org": "Boksen",
+   "date": "2026-12-31",
+   "ts": 1798707721.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/wardley-could-face-champion-in-comeback/",
+   "title": "Fabio Wardley could face heavyweight champion in comeback fight",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r978393a696",
    "org": "Boksen",
    "date": "2026-12-31",
@@ -7891,20 +7905,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
   },
   {
-   "id": "rbc3cf7209e",
-   "org": "Boksen",
-   "date": "2026-12-30",
-   "ts": 1798657553.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/adrien-broner-clean-four-days/",
-   "title": "Adrien Broner Fighting Back From $23 Low, Clean for Four Days",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r4aaacb5324",
    "org": "Boksen",
    "date": "2026-12-30",
@@ -7913,20 +7913,6 @@
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/oleksandr-usyk-treats-cruiserweight-like-a-drive-thru-with-david-benavidez-callout/",
    "title": "Oleksandr Usyk Treats Cruiserweight Like A Drive Thru With David Benavidez Callout",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rde0f8ae919",
-   "org": "Boksen",
-   "date": "2026-12-30",
-   "ts": 1798643885.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/agit-kabayel-anthony-joshua-contract/",
-   "title": "Agit Kabayel Says He Signed a Contract, Anthony Joshua Never Did",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -7997,20 +7983,6 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/mayweather-wants-world-title-winner/",
    "title": "Floyd Mayweather targets the winner of upcoming world title fight: “Let’s make it happen”",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rac4e0cab5c",
-   "org": "Boksen",
-   "date": "2026-12-30",
-   "ts": 1798630209.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/oleksandr-usyk-third-weight-title-option/",
-   "title": "Oleksandr Usyk Has Third Weight Title Option Before Benavidez",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -8199,20 +8171,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
   },
   {
-   "id": "rcfcb19f29b",
-   "org": "Boksen",
-   "date": "2026-12-29",
-   "ts": 1798572277.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/deontay-wilder-nothing-left-name/",
-   "title": "Deontay Wilder: The Fear Has Gone, the Name Remains",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r74e238206e",
    "org": "UFC",
    "date": "2026-12-29",
@@ -8227,20 +8185,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "r5513fa0863",
-   "org": "Boksen",
-   "date": "2026-12-29",
-   "ts": 1798565549.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/isis-sio-mayweather-gym-sparring/",
-   "title": "Isis Sio Body Sparring at Mayweather Gym Months After Coma",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "rf16b18927f",
    "org": "Boksen",
    "date": "2026-12-29",
@@ -8249,34 +8193,6 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/canelo-alvarez-called-out-for-rematch/",
    "title": "Canelo called out for rematch ‘the fans have been waiting for’: “We have unfinished business”",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r83c9d42f8b",
-   "org": "Boksen",
-   "date": "2026-12-29",
-   "ts": 1798553991.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/atlas-on-who-bakole-should-fight-next/",
-   "title": "Teddy Atlas names the fight he wants Martin Bakole to take next: “It would be perfect”",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rd454793cd7",
-   "org": "Boksen",
-   "date": "2026-12-29",
-   "ts": 1798551386.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/jack-catterall-step-aside-ryan-garcia/",
-   "title": "Ryan Garcia Offered Talks as Jack Catterall Camp Denies Deal",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
