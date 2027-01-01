@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2027-01-01T15:14:38+00:00",
+ "at": "2027-01-01T16:26:18+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2027-01-01T15:14:38+00:00",
+  "news": "2027-01-01T16:26:18+00:00",
   "cards": "2027-01-01T14:03:20+00:00",
   "events": "2027-01-01T01:44:05+00:00"
  },
@@ -4333,6 +4333,20 @@
  },
  "news": [
   {
+   "id": "r21cdd63e74",
+   "org": "Boksen",
+   "date": "2027-01-01",
+   "ts": 1798818027.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/full-report-wbc7-ozaki-finishes-wbc2-in-wbc-eliminator-for-1/204891",
+   "title": "Full Report WBC#7 Ozaki Finishes WBC#2 In WBC Eliminator For #1",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "re9d3f30143",
    "org": "Boksen",
    "date": "2027-01-01",
@@ -4439,20 +4453,6 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/benavidez-on-usyk-calling-him-out/",
    "title": "David Benavidez sends direct message to Usyk after being called out for cruiserweight fight in Mexico",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r7d29e8d462",
-   "org": "Boksen",
-   "date": "2027-01-01",
-   "ts": 1798807845.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/mike-tyson-heavyweight-clone/",
-   "title": "Mike Tyson KO’d His Own Heavyweight Clone Who Retired at Just 26",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -4669,20 +4669,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "rc6e7aaccd7",
-   "org": "Boksen",
-   "date": "2026-12-31",
-   "ts": 1798744492.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/isis-sio-2027-ambitions/",
-   "title": "Isis Sio Talks Coma Recovery, Jake Paul’s MVP and 2027 Ambitions",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r0cde770505",
    "org": "Boksen",
    "date": "2026-12-31",
@@ -4691,20 +4677,6 @@
    "lang": "en",
    "url": "https://www.ufc.com/news/zuffa-boxing-best-fights-2026",
    "title": "Zuffa Boxing | Best Fights Of 2026",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r3a7d439e63",
-   "org": "Boksen",
-   "date": "2026-12-31",
-   "ts": 1798730117.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/kazuto-ioka-retires/",
-   "title": "Four-Weight World Champion Retires After First-Round Shocker",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -4734,20 +4706,6 @@
    "url": "https://fightnews.com/eridson-garcia-puts-final-touches-on-training-camp-ahead-of-career-defining-wba-title-eliminator/204843",
    "title": "Eridson Garcia Puts Final Touches On Training Camp Ahead Of Career Defining WBA Title Eliminator",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rde6b53a72f",
-   "org": "Boksen",
-   "date": "2026-12-31",
-   "ts": 1798722953.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/kira-finishes-vargas-wins-wba-112lb-belt/204836",
-   "title": "Kira Finishes Vargas, Wins WBA 112lb Belt",
-   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
@@ -4793,34 +4751,6 @@
    "img": "img/f40fe9ee3f23.jpg",
    "cred": "KKPCW（Kyu3） · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
-  },
-  {
-   "id": "r48cab8b4c9",
-   "org": "Boksen",
-   "date": "2026-12-31",
-   "ts": 1798712708.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/ioka-vs-gaballo-scorecard/",
-   "title": "Kazuto Ioka vs Reymart Gaballo Scorecard",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rd851702d87",
-   "org": "Boksen",
-   "date": "2026-12-31",
-   "ts": 1798711967.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/ioka-vs-gaballo-results/",
-   "title": "Kazuto Ioka vs Reymart Gaballo Results from Japan",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r97f30b11b3",
@@ -4905,20 +4835,6 @@
    "img": "img/f40fe9ee3f23.jpg",
    "cred": "KKPCW（Kyu3） · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
-  },
-  {
-   "id": "rbc3cf7209e",
-   "org": "Boksen",
-   "date": "2026-12-30",
-   "ts": 1798657553.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/adrien-broner-clean-four-days/",
-   "title": "Adrien Broner Fighting Back From $23 Low, Clean for Four Days",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r463a2435aa",
