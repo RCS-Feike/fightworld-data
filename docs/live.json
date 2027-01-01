@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2027-01-01T21:10:08+00:00",
+ "at": "2027-01-01T22:20:59+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2027-01-01T21:10:08+00:00",
+  "news": "2027-01-01T22:20:59+00:00",
   "cards": "2027-01-01T20:13:28+00:00",
   "events": "2027-01-01T01:44:05+00:00"
  },
@@ -4333,6 +4333,20 @@
  },
  "news": [
   {
+   "id": "rd3f28de713",
+   "org": "PFL",
+   "date": "2027-01-01",
+   "ts": 1798839388.0,
+   "src": "BJPenn.com",
+   "lang": "en",
+   "url": "https://www.bjpenn.com/mma-news/donn-davis/pfl-co-founder-donn-davis-emotional-statement-fighters-cut-mvp-mma/?utm_source=rss&utm_medium=rss&utm_campaign=pfl-co-founder-donn-davis-emotional-statement-fighters-cut-mvp-mma",
+   "title": "PFL co-founder Donn Davis issues emotional statement as hundreds of fighters cut from MVP MMA",
+   "spoiler": false,
+   "img": "img/94bc9df8bd5a.jpg",
+   "cred": "Chabe01 · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2025-02-07_-_1.jpg"
+  },
+  {
    "id": "r920c55b0bd",
    "org": "Boksen",
    "date": "2027-01-01",
@@ -4985,20 +4999,6 @@
    "lang": "en",
    "url": "https://www.bjpenn.com/mma-news/chael-sonnen/chael-sonnen-calms-fears-sean-strickland-mindset-ufc-337/?utm_source=rss&utm_medium=rss&utm_campaign=chael-sonnen-calms-fears-sean-strickland-mindset-ufc-337",
    "title": "Chael Sonnen calms fears over Sean Strickland’s mindset heading into UFC 337 title fight",
-   "spoiler": false,
-   "img": "img/58161b55df42.jpg",
-   "cred": "Familydestinationsguide.com Images · CC BY 2.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Orlando_Skyline_-_Illustration.jpg"
-  },
-  {
-   "id": "r4e905fdf4c",
-   "org": "UFC",
-   "date": "2026-12-29",
-   "ts": 1798578950.0,
-   "src": "BJPenn.com",
-   "lang": "en",
-   "url": "https://www.bjpenn.com/mma-news/sean-strickland/sean-strickland-vs-nassourdine-imavov-ufc-337-bout-breakdown-by-oktagon-100-star-who-broke-thumb-vs-strickland/?utm_source=rss&utm_medium=rss&utm_campaign=sean-strickland-vs-nassourdine-imavov-ufc-337-bout-breakdown-by-oktagon-100-star-who-broke-thumb-vs-strickland",
-   "title": "Sean Strickland vs. Nassourdine Imavov UFC 337 bout breakdown by Oktagon 100 star who broke thumb vs. Strickland",
    "spoiler": false,
    "img": "img/58161b55df42.jpg",
    "cred": "Familydestinationsguide.com Images · CC BY 2.0",
