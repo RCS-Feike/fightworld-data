@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2027-01-01T03:23:40+00:00",
+ "at": "2027-01-01T05:45:27+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2027-01-01T03:23:40+00:00",
-  "cards": "2027-01-01T01:44:05+00:00",
+  "news": "2027-01-01T05:45:27+00:00",
+  "cards": "2027-01-01T04:48:47+00:00",
   "events": "2027-01-01T01:44:05+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -4333,6 +4333,34 @@
  },
  "news": [
   {
+   "id": "r2005d8f3b0",
+   "org": "ONE",
+   "date": "2027-01-01",
+   "ts": 1798781714.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/features/takerus-fifth-round-stoppage-of-rodtang-is-one-championships-2026-knockout-of-the-year/",
+   "title": "Takeru’s Fifth-Round Stoppage Of Rodtang Is ONE Championship’s 2026 Knockout Of The Year",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "r7d2bd8e42d",
+   "org": "Boksen",
+   "date": "2027-01-01",
+   "ts": 1798778461.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/canelo-alvarezs-undisputed-days-are-over-because-of-osleys-iglesias/",
+   "title": "Canelo Alvarez’s Undisputed Days Are Over Because Of Osleys Iglesias?",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r83eec971a3",
    "org": "Boksen",
    "date": "2027-01-01",
@@ -4753,20 +4781,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
   },
   {
-   "id": "r978393a696",
-   "org": "Boksen",
-   "date": "2026-12-31",
-   "ts": 1798691455.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/eddie-hearn-is-wasting-teremoana-teremoana-on-training-wheels-at-almost-29/",
-   "title": "Eddie Hearn Is Wasting Teremoana Teremoana On Training Wheels At Almost 29",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r488fb0bfe5",
    "org": "Boksen",
    "date": "2026-12-31",
@@ -4793,20 +4807,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "rbc74de0341",
-   "org": "Boksen",
-   "date": "2026-12-30",
-   "ts": 1798674571.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/ring-officials-named-for-wbc-eliminator-in-japan/204817",
-   "title": "Ring Officials Named For WBC Eliminator In Japan",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r5e5312c116",
@@ -5014,20 +5014,6 @@
    "url": "https://www.onefc.com/features/all-the-one-championship-fighters-who-won-main-roster-contracts-this-year/",
    "title": "All The ONE Championship Fighters Who Won Main Roster Contracts This Year",
    "spoiler": true,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "ra00a7b4f43",
-   "org": "ONE",
-   "date": "2026-12-29",
-   "ts": 1798540578.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/news/a-new-era-of-the-peacock-jake-peacock-ready-to-entertain-fans-prove-hes-a-top-contender-in-2027/",
-   "title": "‘A New Era Of The Peacock’ – Jake Peacock Ready To Entertain Fans, Prove He’s A Top Contender In 2027",
-   "spoiler": false,
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
