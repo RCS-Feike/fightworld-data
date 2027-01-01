@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2027-01-01T10:29:34+00:00",
+ "at": "2027-01-01T11:41:01+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2027-01-01T10:29:34+00:00",
-  "cards": "2027-01-01T07:53:34+00:00",
+  "news": "2027-01-01T11:41:01+00:00",
+  "cards": "2027-01-01T10:58:15+00:00",
   "events": "2027-01-01T01:44:05+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -4333,6 +4333,20 @@
  },
  "news": [
   {
+   "id": "r23452d98a3",
+   "org": "Boksen",
+   "date": "2027-01-01",
+   "ts": 1798800313.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/whyte-predicts-itauma-vs-makhmudov/",
+   "title": "Dillian Whyte sums up Arslanbek Makhmudov’s chances of beating Moses Itauma",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rd1793faa7e",
    "org": "Boksen",
    "date": "2027-01-01",
@@ -4557,20 +4571,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "reb1e2c2413",
-   "org": "Boksen",
-   "date": "2026-12-31",
-   "ts": 1798750792.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/romero-says-inoue-and-usyk-not-the-best/",
-   "title": "Rolly Romero overlooks Inoue and Usyk when naming the current best fighter in the world",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r29617784cf",
    "org": "Boksen",
    "date": "2026-12-31",
@@ -4599,20 +4599,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "rc6e7aaccd7",
-   "org": "Boksen",
-   "date": "2026-12-31",
-   "ts": 1798744492.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/isis-sio-2027-ambitions/",
-   "title": "Isis Sio Talks Coma Recovery, Jake Paul’s MVP and 2027 Ambitions",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r0cde770505",
    "org": "Boksen",
    "date": "2026-12-31",
@@ -4635,20 +4621,6 @@
    "lang": "en",
    "url": "https://www.boxingnews24.com/2026/12/jeff-fenech-fires-off-a-shotgun-list-of-excuses-after-erislandy-lara-flattens-tim-tszyu/",
    "title": "Jeff Fenech Fires Off A Shotgun List Of Excuses After Erislandy Lara Flattens Tim Tszyu",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r3a7d439e63",
-   "org": "Boksen",
-   "date": "2026-12-31",
-   "ts": 1798730117.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/kazuto-ioka-retires/",
-   "title": "Four-Weight World Champion Retires After First-Round Shocker",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -4753,34 +4725,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
   },
   {
-   "id": "r48cab8b4c9",
-   "org": "Boksen",
-   "date": "2026-12-31",
-   "ts": 1798712708.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/ioka-vs-gaballo-scorecard/",
-   "title": "Kazuto Ioka vs Reymart Gaballo Scorecard",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rd851702d87",
-   "org": "Boksen",
-   "date": "2026-12-31",
-   "ts": 1798711967.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/ioka-vs-gaballo-results/",
-   "title": "Kazuto Ioka vs Reymart Gaballo Results from Japan",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r97f30b11b3",
    "org": "RIZIN",
    "date": "2026-12-31",
@@ -4877,34 +4821,6 @@
    "img": "img/f40fe9ee3f23.jpg",
    "cred": "KKPCW（Kyu3） · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
-  },
-  {
-   "id": "rbc3cf7209e",
-   "org": "Boksen",
-   "date": "2026-12-30",
-   "ts": 1798657553.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/adrien-broner-clean-four-days/",
-   "title": "Adrien Broner Fighting Back From $23 Low, Clean for Four Days",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rde0f8ae919",
-   "org": "Boksen",
-   "date": "2026-12-30",
-   "ts": 1798643885.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/agit-kabayel-anthony-joshua-contract/",
-   "title": "Agit Kabayel Says He Signed a Contract, Anthony Joshua Never Did",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r7cddade4aa",
