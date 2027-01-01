@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2027-01-01T14:03:20+00:00",
+ "at": "2027-01-01T15:14:38+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2027-01-01T14:03:20+00:00",
+  "news": "2027-01-01T15:14:38+00:00",
   "cards": "2027-01-01T14:03:20+00:00",
   "events": "2027-01-01T01:44:05+00:00"
  },
@@ -4333,6 +4333,34 @@
  },
  "news": [
   {
+   "id": "re9d3f30143",
+   "org": "Boksen",
+   "date": "2027-01-01",
+   "ts": 1798815858.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/boxingscenes-2026-upset-of-the-year",
+   "title": "BoxingScene’s 2026 Upset of the Year",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "ra65dc7f277",
+   "org": "Boksen",
+   "date": "2027-01-01",
+   "ts": 1798814764.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/jeff-fenech-mark-nelson-nearly-got-tim-tszyu-killed",
+   "title": "Jeff Fenech: 'Mark Nelson nearly got Tim Tszyu killed'",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "rc0f6fb5f37",
    "org": "Boksen",
    "date": "2027-01-01",
@@ -4809,20 +4837,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
   },
   {
-   "id": "r488fb0bfe5",
-   "org": "Boksen",
-   "date": "2026-12-31",
-   "ts": 1798689718.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/devin-haney-camp-prodding-ryan-garcia-to-start-vada-testing",
-   "title": "Devin Haney camp prodding Ryan Garcia to start VADA testing",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r5fe48be7c5",
    "org": "UFC",
    "date": "2026-12-31",
@@ -4901,20 +4915,6 @@
    "lang": "en",
    "url": "https://www.worldboxingnews.com/adrien-broner-clean-four-days/",
    "title": "Adrien Broner Fighting Back From $23 Low, Clean for Four Days",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r7cddade4aa",
-   "org": "Boksen",
-   "date": "2026-12-30",
-   "ts": 1798642800.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/boxingscenes-2026-prospect-of-the-year",
-   "title": "BoxingScene’s 2026 Prospect of the Year",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
