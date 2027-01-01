@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2027-01-01T22:20:59+00:00",
+ "at": "2027-01-01T23:31:55+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2027-01-01T22:20:59+00:00",
-  "cards": "2027-01-01T20:13:28+00:00",
+  "news": "2027-01-01T23:31:55+00:00",
+  "cards": "2027-01-01T23:17:44+00:00",
   "events": "2027-01-01T01:44:05+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -4333,6 +4333,20 @@
  },
  "news": [
   {
+   "id": "r6955a6c714",
+   "org": "ONE",
+   "date": "2027-01-01",
+   "ts": 1798845801.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/takeru-and-rodtangs-epic-rematch-wins-one-championships-2026-fight-of-the-year/",
+   "title": "Takeru And Rodtang’s Epic Rematch Wins ONE Championship’s 2026 Fight Of The Year",
+   "spoiler": true,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
    "id": "rd3f28de713",
    "org": "PFL",
    "date": "2027-01-01",
@@ -5033,20 +5047,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "rf1ffbe773d",
-   "org": "ONE",
-   "date": "2026-12-29",
-   "ts": 1798540632.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/features/all-the-one-championship-fighters-who-won-main-roster-contracts-this-year/",
-   "title": "All The ONE Championship Fighters Who Won Main Roster Contracts This Year",
-   "spoiler": true,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
    "id": "rf02833b239",
    "org": "UFC",
    "date": "2026-12-29",
@@ -5073,20 +5073,6 @@
    "img": "img/2e8ddd576c75.jpg",
    "cred": "Dmoore5556 · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Seminole_Hard_Rock_Hotel_%26_Casino_Hollywood_2_(June_2019).jpg"
-  },
-  {
-   "id": "r19520f9bd2",
-   "org": "ONE",
-   "date": "2026-12-22",
-   "ts": 1797956090.0,
-   "src": "Combat Press",
-   "lang": "en",
-   "url": "https://combatpress.com/2026/12/charlie-guest-moves-up-to-face-gasham-mammadov-at-one-fight-night-51/?utm_source=rss&utm_medium=rss&utm_campaign=charlie-guest-moves-up-to-face-gasham-mammadov-at-one-fight-night-51",
-   "title": "Charlie Guest Moves Up to Face Gasham Mammadov at ONE Fight Night 51",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
    "id": "r0dc7776ec3",
