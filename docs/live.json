@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2027-01-01T19:59:19+00:00",
+ "at": "2027-01-01T21:10:08+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2027-01-01T19:59:19+00:00",
-  "cards": "2027-01-01T17:08:35+00:00",
+  "news": "2027-01-01T21:10:08+00:00",
+  "cards": "2027-01-01T20:13:28+00:00",
   "events": "2027-01-01T01:44:05+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -4333,6 +4333,34 @@
  },
  "news": [
   {
+   "id": "r920c55b0bd",
+   "org": "Boksen",
+   "date": "2027-01-01",
+   "ts": 1798835697.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/morales-on-opetaia-chances-vs-benavidez/",
+   "title": "Erik Morales sums up Jai Opetaia’s chances of beating David Benavidez",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rb220d1297c",
+   "org": "UFC",
+   "date": "2027-01-01",
+   "ts": 1798834920.0,
+   "src": "UFC.com",
+   "lang": "en",
+   "url": "https://www.ufc.com/news/the-10-lets-get-it-started",
+   "title": "The 10 | Let’s Get It Started!",
+   "spoiler": false,
+   "img": "img/a1373a34b035.jpg",
+   "cred": "Ron Mader · CC BY-SA 2.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
+  },
+  {
    "id": "r0718b04f5d",
    "org": "Boksen",
    "date": "2027-01-01",
@@ -4565,20 +4593,6 @@
    "lang": "en",
    "url": "https://www.boxingscene.com/articles/the-big-heavyweight-boxingscene-quiz",
    "title": "The Big Heavyweight BoxingScene Quiz",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r772054fcbe",
-   "org": "Boksen",
-   "date": "2027-01-01",
-   "ts": 1798796326.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/froch-new-verdict-on-usyk-vs-benavidez/",
-   "title": "Carl Froch delivers new verdict on Usyk vs Benavidez at cruiserweight: “He’s a bad man”",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -5045,20 +5059,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "rc6ec0ac533",
-   "org": "Boksen",
-   "date": "2026-12-29",
-   "ts": 1798505985.0,
-   "src": "UFC.com",
-   "lang": "en",
-   "url": "https://www.ufc.com/news/zuffa-boxing-best-rounds-year-2026",
-   "title": "Zuffa Boxing | Best Rounds Of The Year 2026",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r950898a589",
