@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2026-12-31T23:50:01+00:00",
+ "at": "2027-01-01T01:01:15+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2026-12-31T23:50:01+00:00",
+  "news": "2027-01-01T01:01:15+00:00",
   "cards": "2026-12-31T23:50:01+00:00",
   "events": "2026-12-31T16:27:07+00:00"
  },
@@ -7796,6 +7796,20 @@
  },
  "news": [
   {
+   "id": "r7f138b7caa",
+   "org": "Boksen",
+   "date": "2027-01-01",
+   "ts": 1798764337.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2026/12/four-excuses-later-david-benavidez-keeps-finding-reasons-to-avoid-jai-opetaia/",
+   "title": "Four Excuses Later: David Benavidez Keeps Finding Reasons To Avoid Jai Opetaia",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r6e91213848",
    "org": "Boksen",
    "date": "2026-12-31",
@@ -8242,20 +8256,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r06bdb53361",
-   "org": "Boksen",
-   "date": "2026-12-30",
-   "ts": 1798670315.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/william-zepeda-faces-first-real-puncher-in-five-years-against-jadier-herrera/",
-   "title": "William Zepeda Faces First Real Puncher In Five Years Against Jadier Herrera",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rac7b163fbe",
