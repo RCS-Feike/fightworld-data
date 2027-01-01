@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2027-01-01T16:26:18+00:00",
+ "at": "2027-01-01T17:37:18+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2027-01-01T16:26:18+00:00",
-  "cards": "2027-01-01T14:03:20+00:00",
+  "news": "2027-01-01T17:37:18+00:00",
+  "cards": "2027-01-01T17:08:35+00:00",
   "events": "2027-01-01T01:44:05+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -4333,6 +4333,34 @@
  },
  "news": [
   {
+   "id": "r989c299b1a",
+   "org": "Boksen",
+   "date": "2027-01-01",
+   "ts": 1798818132.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/ex-wbc-champ-higa-sinks-wba6-rondon/204909",
+   "title": "Ex-WBC Champ Higa Sinks WBA#6 Rondon",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r8df3095d77",
+   "org": "Boksen",
+   "date": "2027-01-01",
+   "ts": 1798818063.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/full-report-ex-wbo-champ-taniguchi-shuts-out-eric-rosa/204900",
+   "title": "Full Report Ex-WBO Champ Taniguchi Shuts Out Eric Rosa",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r21cdd63e74",
    "org": "Boksen",
    "date": "2027-01-01",
@@ -4692,20 +4720,6 @@
    "url": "https://www.boxingscene.com/articles/kazuto-ioka-retires-after-crushing-first-round-defeat-to-reymart-gaballo",
    "title": "Kazuto Ioka retires after crushing first-round defeat to Reymart Gaballo",
    "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rc40b25ffa2",
-   "org": "Boksen",
-   "date": "2026-12-31",
-   "ts": 1798723079.0,
-   "src": "Fightnews",
-   "lang": "en",
-   "url": "https://fightnews.com/eridson-garcia-puts-final-touches-on-training-camp-ahead-of-career-defining-wba-title-eliminator/204843",
-   "title": "Eridson Garcia Puts Final Touches On Training Camp Ahead Of Career Defining WBA Title Eliminator",
-   "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
