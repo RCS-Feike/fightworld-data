@@ -1,30 +1,49 @@
 {
  "ran": {
-  "events": "2027-01-01T10:58:15+00:00",
-  "cards": "2027-01-01T10:58:15+00:00",
+  "events": "2027-01-01T14:03:17+00:00",
+  "cards": "2027-01-01T14:03:17+00:00",
   "results_old": "2027-01-01T12:09:11+00:00",
-  "news": "2027-01-01T12:52:06+00:00",
+  "news": "2027-01-01T14:03:20+00:00",
   "champions": "2027-01-01T13:49:07+00:00",
-  "fighters": "2027-01-01T10:58:15+00:00",
+  "fighters": "2027-01-01T14:03:20+00:00",
   "tickets": "2027-01-01T13:49:07+00:00"
  },
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2027-01-01T12:52:06+00:00",
-  "cards": "2027-01-01T10:58:15+00:00",
+  "news": "2027-01-01T14:03:20+00:00",
+  "cards": "2027-01-01T14:03:20+00:00",
   "events": "2027-01-01T01:44:05+00:00"
  },
- "last_run": "2027-01-01T13:49:07+00:00",
- "last_changes": [],
+ "last_run": "2027-01-01T14:03:20+00:00",
+ "last_changes": [
+  "cards",
+  "news"
+ ],
  "errors": [],
  "log": [
-  "13:49:05 kaarten: 0 op wedstrijddag bekeken, 16 kaarten in totaal",
-  "13:49:06 champions UFC: 11",
-  "13:49:06 champions ONE: 31",
-  "13:49:07 champions PFL: 10",
-  "13:49:07 champions Glory: 7",
-  "13:49:07 tickets: geen TM_KEY, overgeslagen",
-  "13:49:07 foto's: 2 bij evenement, 57 standaard, 0 nieuw gezocht"
+  "14:03:15 events UFC: 29",
+  "14:03:15 events PFL: 9",
+  "14:03:15 events ONE: 5",
+  "14:03:16 events Glory: 4",
+  "14:03:16 events K-1: 16",
+  "14:03:16 events RIZIN: 4",
+  "14:03:17 events BKFC: 1",
+  "14:03:17 events KSW: 2",
+  "14:03:17 events OKTAGON: 9",
+  "14:03:17 kaarten: 0 op wedstrijddag bekeken, 16 kaarten in totaal",
+  "14:03:17 news UFC.com: 6",
+  "14:03:17 news ONE Championship: 6",
+  "14:03:18 news Cageside Press: 6",
+  "14:03:18 news Boxing News: 6",
+  "14:03:18 news BoxingScene: 6",
+  "14:03:19 news World Boxing News: 6",
+  "14:03:19 news Boxing News 24: 6",
+  "14:03:19 news Fightnews: 3",
+  "14:03:19 news Combat Press: 2",
+  "14:03:20 news BJPenn.com: 6",
+  "14:03:20 news Bad Left Hook: 6",
+  "14:03:20 foto's: 2 bij evenement, 57 standaard, 0 nieuw gezocht",
+  "14:03:20 live.json bijgewerkt"
  ]
 }
