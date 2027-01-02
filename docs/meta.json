@@ -4,9 +4,9 @@
   "cards": "2027-01-02T11:36:55+00:00",
   "results_old": "2027-01-02T12:47:43+00:00",
   "news": "2027-01-02T13:44:32+00:00",
-  "champions": "2027-01-01T13:49:07+00:00",
+  "champions": "2027-01-02T13:58:38+00:00",
   "fighters": "2027-01-02T11:36:55+00:00",
-  "tickets": "2027-01-01T13:49:07+00:00"
+  "tickets": "2027-01-02T13:58:38+00:00"
  },
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
@@ -15,25 +15,16 @@
   "cards": "2027-01-02T11:36:55+00:00",
   "events": "2027-01-01T01:44:05+00:00"
  },
- "last_run": "2027-01-02T13:44:32+00:00",
- "last_changes": [
-  "news"
- ],
+ "last_run": "2027-01-02T13:58:38+00:00",
+ "last_changes": [],
  "errors": [],
  "log": [
-  "13:44:28 kaarten: 0 op wedstrijddag bekeken, 16 kaarten in totaal",
-  "13:44:28 news UFC.com: 6",
-  "13:44:28 news ONE Championship: 6",
-  "13:44:28 news Cageside Press: 6",
-  "13:44:29 news Boxing News: 6",
-  "13:44:29 news BoxingScene: 6",
-  "13:44:29 news World Boxing News: 6",
-  "13:44:29 news Boxing News 24: 6",
-  "13:44:30 news Fightnews: 2",
-  "13:44:31 news Combat Press: 1",
-  "13:44:32 news BJPenn.com: 6",
-  "13:44:32 news Bad Left Hook: 6",
-  "13:44:32 foto's: 1 bij evenement, 55 standaard, 0 nieuw gezocht",
-  "13:44:32 live.json bijgewerkt"
+  "13:58:37 kaarten: 0 op wedstrijddag bekeken, 16 kaarten in totaal",
+  "13:58:37 champions UFC: 11",
+  "13:58:38 champions ONE: 31",
+  "13:58:38 champions PFL: 10",
+  "13:58:38 champions Glory: 7",
+  "13:58:38 tickets: geen TM_KEY, overgeslagen",
+  "13:58:38 foto's: 1 bij evenement, 55 standaard, 0 nieuw gezocht"
  ]
 }
