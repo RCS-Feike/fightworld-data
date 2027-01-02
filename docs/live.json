@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2027-01-02T05:27:52+00:00",
+ "at": "2027-01-02T07:49:30+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2027-01-02T05:27:52+00:00",
+  "news": "2027-01-02T07:49:30+00:00",
   "cards": "2027-01-02T05:27:52+00:00",
   "events": "2027-01-01T01:44:05+00:00"
  },
@@ -4333,6 +4333,20 @@
  },
  "news": [
   {
+   "id": "r214473223b",
+   "org": "Boksen",
+   "date": "2027-01-02",
+   "ts": 1798872678.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2027/01/ryan-garcia-claims-a-mental-fortress-as-doubters-target-him-ahead-of-teofimo-lopez/",
+   "title": "Ryan Garcia Claims a “Mental Fortress” as Doubters Target Him Ahead of Teofimo Lopez",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r7e7710482b",
    "org": "Boksen",
    "date": "2027-01-02",
@@ -4549,20 +4563,6 @@
    "url": "https://www.boxingscene.com/articles/jeff-fenech-mark-nelson-nearly-got-tim-tszyu-killed",
    "title": "Jeff Fenech: 'Mark Nelson nearly got Tim Tszyu killed'",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "rf3e0f12dfb",
-   "org": "Boksen",
-   "date": "2027-01-01",
-   "ts": 1798810030.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2027/01/matty-floyd-vows-to-knock-out-floyd-mayweather-in-bangkok/",
-   "title": "Matty Floyd Vows to Knock Out Floyd Mayweather in Bangkok",
-   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
