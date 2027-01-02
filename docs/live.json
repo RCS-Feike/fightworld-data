@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2027-01-01T23:31:55+00:00",
+ "at": "2027-01-02T00:42:57+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2027-01-01T23:31:55+00:00",
+  "news": "2027-01-02T00:42:57+00:00",
   "cards": "2027-01-01T23:17:44+00:00",
   "events": "2027-01-01T01:44:05+00:00"
  },
@@ -4333,6 +4333,20 @@
  },
  "news": [
   {
+   "id": "r142fecdf82",
+   "org": "Boksen",
+   "date": "2027-01-02",
+   "ts": 1798848232.0,
+   "src": "Boxing News 24",
+   "lang": "en",
+   "url": "https://www.boxingnews24.com/2027/01/john-l-sullivan-wasted-his-prime-eating-and-drinking-instead-of-training/",
+   "title": "John L. Sullivan Wasted His Prime Eating And Drinking Instead Of Training",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r6955a6c714",
    "org": "ONE",
    "date": "2027-01-01",
@@ -4345,6 +4359,20 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "r0e2b5b26e2",
+   "org": "Boksen",
+   "date": "2027-01-01",
+   "ts": 1798844259.0,
+   "src": "Fightnews",
+   "lang": "en",
+   "url": "https://fightnews.com/british-irish-boxing-authority-biba-announces-2026-year-end-award-winners/204953",
+   "title": "British & Irish Boxing Authority (BIBA) Announces 2026 Year-End Award Winners",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rd3f28de713",
@@ -4695,20 +4723,6 @@
    "img": "img/3f0c70bfca3e.jpg",
    "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
-   "id": "r7f138b7caa",
-   "org": "Boksen",
-   "date": "2027-01-01",
-   "ts": 1798764337.0,
-   "src": "Boxing News 24",
-   "lang": "en",
-   "url": "https://www.boxingnews24.com/2026/12/four-excuses-later-david-benavidez-keeps-finding-reasons-to-avoid-jai-opetaia/",
-   "title": "Four Excuses Later: David Benavidez Keeps Finding Reasons To Avoid Jai Opetaia",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "rbf718e89ec",
