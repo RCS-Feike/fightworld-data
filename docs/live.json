@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2027-01-02T12:33:35+00:00",
+ "at": "2027-01-02T13:44:32+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2027-01-02T12:33:35+00:00",
+  "news": "2027-01-02T13:44:32+00:00",
   "cards": "2027-01-02T11:36:55+00:00",
   "events": "2027-01-01T01:44:05+00:00"
  },
@@ -4333,6 +4333,48 @@
  },
  "news": [
   {
+   "id": "raf2ae0d63f",
+   "org": "Boksen",
+   "date": "2027-01-02",
+   "ts": 1798896182.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/tim-bradley-backs-heavyweight-contender/",
+   "title": "Tim Bradley backs heavyweight contender to give ‘everyone issues’ if he ‘gets serious’",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r88a56f2e36",
+   "org": "Boksen",
+   "date": "2027-01-02",
+   "ts": 1798895800.0,
+   "src": "Boxing News",
+   "lang": "en",
+   "url": "https://boxingnewsonline.net/news/bellew-on-the-hardest-puncher-he-faced/",
+   "title": "Tony Bellew says one former champion stands alone as the hardest puncher he faced in his career",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r68bc495a5e",
+   "org": "Boksen",
+   "date": "2027-01-02",
+   "ts": 1798894739.0,
+   "src": "BoxingScene",
+   "lang": "en",
+   "url": "https://www.boxingscene.com/articles/filip-hrgovic-will-never-be-the-same-after-moses-itauma-war-says-frank-sanchezs-manager",
+   "title": "Filip Hrgovic ‘will never be the same’ after Moses Itauma war, says Frank Sanchez’s manager",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r527fccc5fb",
    "org": "Boksen",
    "date": "2027-01-02",
@@ -4638,34 +4680,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r6e46977cd6",
-   "org": "Boksen",
-   "date": "2027-01-01",
-   "ts": 1798809827.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/nelson-on-two-men-who-beat-benavidez/",
-   "title": "Former cruiserweight champion Johnny Nelson names the two fighters who will beat David Benavidez",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r76cb3db345",
-   "org": "Boksen",
-   "date": "2027-01-01",
-   "ts": 1798809571.0,
-   "src": "Boxing News",
-   "lang": "en",
-   "url": "https://boxingnewsonline.net/news/holmes-on-tyson-chances-vs-foreman/",
-   "title": "Larry Holmes sums up prime Mike Tyson’s chances of beating prime George Foreman",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r7d29e8d462",
    "org": "Boksen",
    "date": "2027-01-01",
@@ -4829,20 +4843,6 @@
    "url": "https://www.worldboxingnews.com/kazuto-ioka-retires/",
    "title": "Four-Weight World Champion Retires After First-Round Shocker",
    "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r199943eaaa",
-   "org": "Boksen",
-   "date": "2026-12-31",
-   "ts": 1798725986.0,
-   "src": "BoxingScene",
-   "lang": "en",
-   "url": "https://www.boxingscene.com/articles/kazuto-ioka-retires-after-crushing-first-round-defeat-to-reymart-gaballo",
-   "title": "Kazuto Ioka retires after crushing first-round defeat to Reymart Gaballo",
-   "spoiler": true,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
