@@ -1,11 +1,11 @@
 {
  "v": 1,
- "at": "2027-01-02T13:44:32+00:00",
+ "at": "2027-01-02T14:56:25+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2027-01-02T13:44:32+00:00",
-  "cards": "2027-01-02T11:36:55+00:00",
+  "news": "2027-01-02T14:56:25+00:00",
+  "cards": "2027-01-02T14:41:39+00:00",
   "events": "2027-01-01T01:44:05+00:00"
  },
  "licence": "Feiten uit Wikipedia (CC BY-SA 4.0, Wikipedia-bijdragers) en Wikidata (CC0); nieuws = kop + link naar de bron.",
@@ -4389,20 +4389,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "r03b78d5722",
-   "org": "Boksen",
-   "date": "2027-01-02",
-   "ts": 1798891714.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/adrien-broner-sobriety-secret-injury/",
-   "title": "Adrien Broner Breaks Sobriety in Six Days, Reveals Secret Injury",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r9321c35865",
    "org": "Boksen",
    "date": "2027-01-02",
@@ -4638,20 +4624,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
-   "id": "reaa67a14e8",
-   "org": "Boksen",
-   "date": "2027-01-01",
-   "ts": 1798817411.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/agit-kabayel-summer-unification-plans/",
-   "title": "Agit Kabayel Reveals Summer Return and Unification Plans",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "re9d3f30143",
    "org": "Boksen",
    "date": "2027-01-01",
@@ -4674,20 +4646,6 @@
    "lang": "en",
    "url": "https://www.boxingscene.com/articles/jeff-fenech-mark-nelson-nearly-got-tim-tszyu-killed",
    "title": "Jeff Fenech: 'Mark Nelson nearly got Tim Tszyu killed'",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r7d29e8d462",
-   "org": "Boksen",
-   "date": "2027-01-01",
-   "ts": 1798807845.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/mike-tyson-heavyweight-clone/",
-   "title": "Mike Tyson KO’d His Own Heavyweight Clone Who Retired at Just 26",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -4806,20 +4764,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
-   "id": "rc6e7aaccd7",
-   "org": "Boksen",
-   "date": "2026-12-31",
-   "ts": 1798744492.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/isis-sio-2027-ambitions/",
-   "title": "Isis Sio Talks Coma Recovery, Jake Paul’s MVP and 2027 Ambitions",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
    "id": "r0cde770505",
    "org": "Boksen",
    "date": "2026-12-31",
@@ -4828,20 +4772,6 @@
    "lang": "en",
    "url": "https://www.ufc.com/news/zuffa-boxing-best-fights-2026",
    "title": "Zuffa Boxing | Best Fights Of 2026",
-   "spoiler": false,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
-  },
-  {
-   "id": "r3a7d439e63",
-   "org": "Boksen",
-   "date": "2026-12-31",
-   "ts": 1798730117.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/kazuto-ioka-retires/",
-   "title": "Four-Weight World Champion Retires After First-Round Shocker",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -4874,20 +4804,6 @@
    "img": "img/f40fe9ee3f23.jpg",
    "cred": "KKPCW（Kyu3） · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
-  },
-  {
-   "id": "r48cab8b4c9",
-   "org": "Boksen",
-   "date": "2026-12-31",
-   "ts": 1798712708.0,
-   "src": "World Boxing News",
-   "lang": "en",
-   "url": "https://www.worldboxingnews.com/ioka-vs-gaballo-scorecard/",
-   "title": "Kazuto Ioka vs Reymart Gaballo Scorecard",
-   "spoiler": true,
-   "img": "img/b3df6f0165cf.jpg",
-   "cred": "S. Kleinmichel · CC BY 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r97f30b11b3",
