@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": "2027-01-02T03:05:34+00:00",
+ "at": "2027-01-02T04:16:28+00:00",
  "changed": {
   "fighters": "2026-12-30T00:13:35+00:00",
   "champions": "2026-12-22T13:23:56+00:00",
-  "news": "2027-01-02T03:05:34+00:00",
+  "news": "2027-01-02T04:16:28+00:00",
   "cards": "2027-01-02T02:22:11+00:00",
   "events": "2027-01-01T01:44:05+00:00"
  },
@@ -4333,6 +4333,31 @@
  },
  "news": [
   {
+   "id": "r2717b3fb6c",
+   "org": "ONE",
+   "date": "2027-01-02",
+   "ts": 1798862400.0,
+   "src": "ONE Championship",
+   "lang": "en",
+   "url": "https://www.onefc.com/news/abdallah-ondash-named-one-championships-2026-breakout-fighter-of-the-year/",
+   "title": "Abdallah Ondash Named ONE Championship’s 2026 Breakout Fighter Of The Year",
+   "spoiler": false,
+   "img": "img/3f0c70bfca3e.jpg",
+   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+  },
+  {
+   "id": "rf474bd805d",
+   "org": "OKTAGON",
+   "date": "2027-01-02",
+   "ts": 1798861455.0,
+   "src": "Combat Press",
+   "lang": "en",
+   "url": "https://combatpress.com/2027/01/oktagon-100-results-and-video-muradov-outlasts-jotko-for-title/?utm_source=rss&utm_medium=rss&utm_campaign=oktagon-100-results-and-video-muradov-outlasts-jotko-for-title",
+   "title": "OKTAGON 100 Results and Video: Muradov Outlasts Jotko for Title",
+   "spoiler": true
+  },
+  {
    "id": "ra264c25d68",
    "org": "Boksen",
    "date": "2027-01-02",
@@ -4473,6 +4498,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
+   "id": "reaa67a14e8",
+   "org": "Boksen",
+   "date": "2027-01-01",
+   "ts": 1798817411.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/agit-kabayel-summer-unification-plans/",
+   "title": "Agit Kabayel Reveals Summer Return and Unification Plans",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "re9d3f30143",
    "org": "Boksen",
    "date": "2027-01-01",
@@ -4565,6 +4604,20 @@
    "lang": "en",
    "url": "https://boxingnewsonline.net/news/benavidez-on-usyk-calling-him-out/",
    "title": "David Benavidez sends direct message to Usyk after being called out for cruiserweight fight in Mexico",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r7d29e8d462",
+   "org": "Boksen",
+   "date": "2027-01-01",
+   "ts": 1798807845.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/mike-tyson-heavyweight-clone/",
+   "title": "Mike Tyson KO’d His Own Heavyweight Clone Who Retired at Just 26",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -4711,6 +4764,20 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
   },
   {
+   "id": "rc6e7aaccd7",
+   "org": "Boksen",
+   "date": "2026-12-31",
+   "ts": 1798744492.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/isis-sio-2027-ambitions/",
+   "title": "Isis Sio Talks Coma Recovery, Jake Paul’s MVP and 2027 Ambitions",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
    "id": "r0cde770505",
    "org": "Boksen",
    "date": "2026-12-31",
@@ -4719,6 +4786,20 @@
    "lang": "en",
    "url": "https://www.ufc.com/news/zuffa-boxing-best-fights-2026",
    "title": "Zuffa Boxing | Best Fights Of 2026",
+   "spoiler": false,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "r3a7d439e63",
+   "org": "Boksen",
+   "date": "2026-12-31",
+   "ts": 1798730117.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/kazuto-ioka-retires/",
+   "title": "Four-Weight World Champion Retires After First-Round Shocker",
    "spoiler": false,
    "img": "img/b3df6f0165cf.jpg",
    "cred": "S. Kleinmichel · CC BY 4.0",
@@ -4779,6 +4860,34 @@
    "img": "img/f40fe9ee3f23.jpg",
    "cred": "KKPCW（Kyu3） · CC BY-SA 4.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Dome_-_2.jpg"
+  },
+  {
+   "id": "r48cab8b4c9",
+   "org": "Boksen",
+   "date": "2026-12-31",
+   "ts": 1798712708.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/ioka-vs-gaballo-scorecard/",
+   "title": "Kazuto Ioka vs Reymart Gaballo Scorecard",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
+  },
+  {
+   "id": "rd851702d87",
+   "org": "Boksen",
+   "date": "2026-12-31",
+   "ts": 1798711967.0,
+   "src": "World Boxing News",
+   "lang": "en",
+   "url": "https://www.worldboxingnews.com/ioka-vs-gaballo-results/",
+   "title": "Kazuto Ioka vs Reymart Gaballo Results from Japan",
+   "spoiler": true,
+   "img": "img/b3df6f0165cf.jpg",
+   "cred": "S. Kleinmichel · CC BY 4.0",
+   "credUrl": "https://commons.wikimedia.org/wiki/File:Yekaterinburg%27s_downtown.jpg"
   },
   {
    "id": "r97f30b11b3",
@@ -4879,20 +4988,6 @@
    "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
   },
   {
-   "id": "r2ac85a3338",
-   "org": "ONE",
-   "date": "2026-12-30",
-   "ts": 1798594074.0,
-   "src": "ONE Championship",
-   "lang": "en",
-   "url": "https://www.onefc.com/features/four-world-titles-one-explosive-month-your-guide-to-ones-january-2027-lineup/",
-   "title": "Four World Titles, One Explosive Month: Your Guide To ONE’s January 2027 Lineup",
-   "spoiler": false,
-   "img": "img/3f0c70bfca3e.jpg",
-   "cred": "Mr.Sayompoo Setabhrahmana · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
-  },
-  {
    "id": "r2447e76374",
    "org": "UFC",
    "date": "2026-12-29",
@@ -4947,20 +5042,6 @@
    "img": "img/a1373a34b035.jpg",
    "cred": "Ron Mader · CC BY-SA 2.0",
    "credUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_05.2020_-_T-Mobile_Arena.jpg"
-  },
-  {
-   "id": "r950898a589",
-   "org": "BKFC",
-   "date": "2026-12-22",
-   "ts": 1797976740.0,
-   "src": "Combat Press",
-   "lang": "en",
-   "url": "https://combatpress.com/2026/12/bkfc-adds-three-blockbuster-bouts-to-knucklemania-vii/?utm_source=rss&utm_medium=rss&utm_campaign=bkfc-adds-three-blockbuster-bouts-to-knucklemania-vii",
-   "title": "BKFC Adds Three Blockbuster Bouts to KnuckleMania VII",
-   "spoiler": false,
-   "img": "img/2e8ddd576c75.jpg",
-   "cred": "Dmoore5556 · CC BY-SA 4.0",
-   "credUrl": "https://commons.wikimedia.org/wiki/File:Seminole_Hard_Rock_Hotel_%26_Casino_Hollywood_2_(June_2019).jpg"
   },
   {
    "id": "r0dc7776ec3",
